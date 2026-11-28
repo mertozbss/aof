@@ -30,6 +30,12 @@
       "ad": "Karar Modelleri",
       "kod": "YBS403U",
       "dosya": "km.json"
+    },
+    {
+      "id": "ya",
+      "ad": "Yöneylem Araştırması",
+      "kod": "YBS401U",
+      "dosya": "ya.json"
     }
   ]
 }

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1115">
+<title>AÖF Sınav</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  :root{
+    --bg:#0f1115;--card:#181b22;--card2:#20242d;--line:#2a2f3a;--tx:#e8eaf0;--mut:#9aa1b1;
+    --acc:#5b8cff;--ok:#2fbf71;--bad:#ef5a5a;--warn:#f2b84b;--r:14px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  body{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+  main{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+  header.top{display:flex;align-items:center;gap:10px;margin:4px 0 16px;min-height:40px}
+  header.top h1{font-size:19px;margin:0;flex:1;line-height:1.25}
+  header.top small{display:block;color:var(--mut);font-weight:400;font-size:13px}
+  .back{background:var(--card);border:1px solid var(--line);color:var(--tx);width:40px;height:40px;border-radius:12px;font-size:20px;flex:none}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin-bottom:12px}
+  .card h3{margin:0 0 4px;font-size:16px}
+  .mut{color:var(--mut);font-size:14px}
+  .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  button.b{flex:1;min-width:120px;border:0;border-radius:12px;padding:12px 14px;font:600 15px/1.2 inherit;color:#fff;background:var(--acc)}
+  button.b.sec{background:var(--card2);color:var(--tx);border:1px solid var(--line)}
+  button.b.big{width:100%;padding:16px;font-size:16px}
+  button.b:disabled{opacity:.4}
+  .pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--card2);color:var(--mut);margin-left:6px;vertical-align:middle}
+  .pill.ok{color:var(--ok)}.pill.bad{color:var(--bad)}
+  .bar{height:6px;background:var(--card2);border-radius:99px;overflow:hidden;margin:0 0 16px}
+  .bar i{display:block;height:100%;background:var(--acc);transition:width .25s}
+  .qmeta{display:flex;justify-content:space-between;color:var(--mut);font-size:13px;margin-bottom:8px}
+  .qtext{font-size:17px;font-weight:600;margin:0 0 14px}
+  pre.code{background:#0a0c10;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:13.5px/1.5 ui-monospace,Consolas,monospace;overflow-x:auto;margin:0 0 12px;white-space:pre}
+  .opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:12px;margin-bottom:8px;font:15px/1.4 inherit}
+  .opt b{flex:none;width:24px;height:24px;border-radius:7px;background:var(--card2);display:grid;place-items:center;font-size:13px}
+  .opt.ok{border-color:var(--ok);background:rgba(47,191,113,.12)} .opt.ok b{background:var(--ok)}
+  .opt.bad{border-color:var(--bad);background:rgba(239,90,90,.12)} .opt.bad b{background:var(--bad)}
+  .expl{border-left:3px solid var(--acc);background:var(--card2);padding:10px 12px;border-radius:8px;margin:6px 0 14px;font-size:14.5px}
+  .expl strong{display:block;margin-bottom:2px}
+  .score{text-align:center;padding:22px 14px}
+  .score .big{font-size:48px;font-weight:800;line-height:1}
+  .flip{min-height:230px;display:flex;flex-direction:column;justify-content:center;text-align:center;cursor:pointer;user-select:none}
+  .flip .f{font-size:20px;font-weight:700}
+  .flip .bk{font-size:16px;text-align:left;white-space:pre-line}
+  .center{text-align:center}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--card2);border:1px solid var(--line);padding:10px 16px;border-radius:12px;font-size:14px;z-index:9}
+  a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main id="app"><p class="mut">Yükleniyor…</p></main>
+<script>
+const LS = 'aof:v1';
+const st = load();
+const cache = {};          // ders verisi
+let quiz = null;           // aktif test
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function load(){ try{ return JSON.parse(localStorage.getItem(LS)) || {}; }catch(e){ return {}; } }
+function save(){ try{ localStorage.setItem(LS, JSON.stringify(st)); }catch(e){} }
+st.wrong = st.wrong || {}; st.best = st.best || {}; st.solved = st.solved || {};
+
+async function getJSON(path){
+  const r = await fetch(path, {cache:'no-cache'});
+  if(!r.ok) throw new Error(path);
+  return r.json();
+}
+async function ders(id){
+  if(cache[id]) return cache[id];
+  const idx = await index();
+  const meta = idx.dersler.find(d => d.id === id);
+  if(!meta) throw new Error('Ders bulunamadı');
+  cache[id] = await getJSON('data/' + meta.dosya);
+  return cache[id];
+}
+let idxCache = null;
+async function index(){ return idxCache || (idxCache = await getJSON('data/dersler.json')); }
+
+const shuffle = a => { a = a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const wrongOf = id => (st.wrong[id] = st.wrong[id] || {});
+const nWrong = id => Object.keys(st.wrong[id] || {}).length;
+
+function hdr(title, sub, backHash){
+  return `<header class="top">${backHash!=null?`<button class="back" onclick="location.hash='${backHash}'">‹</button>`:''}
+    <h1>${esc(title)}${sub?`<small>${esc(sub)}</small>`:''}</h1></header>`;
+}
+
+/* ---------- Ekranlar ---------- */
+async function vHome(){
+  const idx = await index();
+  let h = hdr('AÖF Sınav Hazırlık', 'Ders seç, 20 soruluk testlerle çalış');
+  for(const d of idx.dersler){
+    const w = nWrong(d.id), b = st.best[d.id+':karma'];
+    h += `<div class="card" onclick="location.hash='#/d/${d.id}'" style="cursor:pointer">
+      <h3>${esc(d.ad)}</h3>
+      <div class="mut">${esc(d.kod||'')}${b!=null?` <span class="pill">Deneme en iyi: ${b}</span>`:''}${w?` <span class="pill bad">${w} yanlış</span>`:''}</div>
+    </div>`;
+  }
+  h += `<p class="mut center" style="margin-top:24px">Soru bankası sürümü: ${esc(idx.surum||'-')}</p>`;
+  $('#app').innerHTML = h;
+}
+
+async function vDers(id){
+  const d = await ders(id);
+  const w = nWrong(id);
+  let h = hdr(d.ad, d.sinav || d.kod, '#/');
+  const kb = st.best[id+':karma'];
+  h += `<div class="card"><h3>Karma Deneme</h3>
+    <div class="mut">Tüm ünitelerden dengeli 20 soru, gerçek sınav gibi${kb!=null?` <span class="pill">En iyi: ${kb}</span>`:''}</div>
+    <div class="row"><button class="b" onclick="location.hash='#/q/${id}/karma'">Başla</button></div></div>`;
+  h += `<div class="card"><h3>Yanlışlarım <span class="pill ${w?'bad':''}">${w}</span></h3>
+    <div class="mut">Yanlış yaptığın sorular. Doğru cevapladığında listeden düşer.</div>
+    <div class="row"><button class="b ${w?'':'sec'}" ${w?'':'disabled'} onclick="location.hash='#/q/${id}/yanlis'">Yanlışları çöz</button></div></div>`;
+  for(const u of d.uniteler){
+    const n = d.sorular.filter(q => q.u === u.no).length;
+    const b = st.best[id+':u'+u.no];
+    h += `<div class="card"><h3>Ünite ${u.no}: ${esc(u.ad)}</h3>
+      <div class="mut">${n} soru${b!=null?` <span class="pill">En iyi: ${b}</span>`:''}</div>
+      <div class="row">
+        <button class="b" onclick="location.hash='#/q/${id}/u${u.no}'">Test (${Math.min(20,n)})</button>
+        ${u.kartlar&&u.kartlar.length?`<button class="b sec" onclick="location.hash='#/k/${id}/${u.no}'">Ezber kartları</button>`:''}
+      </div></div>`;
+  }
+  $('#app').innerHTML = h;
+}
+
+function pick(d, mode){
+  const id = d.id;
+  if(mode === 'yanlis'){
+    const ids = Object.keys(wrongOf(id));
+    return shuffle(d.sorular.filter(q => ids.includes(q.id))).slice(0, 20);
+  }
+  if(mode === 'karma'){
+    const us = d.uniteler.map(u => u.no), per = Math.floor(20 / us.length);
+    let out = [], rest = [];
+    for(const u of us){
+      const p = shuffle(d.sorular.filter(q => q.u === u));
+      out = out.concat(p.slice(0, per)); rest = rest.concat(p.slice(per));
+    }
+    out = out.concat(shuffle(rest).slice(0, 20 - out.length));
+    return out.sort((a,b) => a.u - b.u);
+  }
+  const u = +mode.slice(1);
+  return shuffle(d.sorular.filter(q => q.u === u)).slice(0, 20);
+}
+
+async function vQuiz(id, mode){
+  const d = await ders(id);
+  const qs = pick(d, mode);
+  if(!qs.length){ location.hash = '#/d/'+id; return; }
+  quiz = { id, mode, d, qs: qs.map(q => {
+      const order = shuffle(q.c.map((_, i) => i));
+      return { q, order, ans: null };
+    }), i: 0 };
+  renderQ();
+}
+
+function title(){
+  const m = quiz.mode;
+  if(m === 'karma') return 'Karma Deneme';
+  if(m === 'yanlis') return 'Yanlışlarım';
+  const u = quiz.d.uniteler.find(x => 'u'+x.no === m);
+  return `Ünite ${u.no}: ${u.ad}`;
+}
+
+function renderQ(){
+  const z = quiz, it = z.qs[z.i], q = it.q, L = 'ABCDE';
+  const parts = q.s.split('\n'), qt = parts.pop(), code = parts.join('\n');
+  let h = hdr(title(), z.d.ad, '#/d/'+z.id);
+  h += `<div class="bar"><i style="width:${(z.i)/z.qs.length*100}%"></i></div>`;
+  h += `<div class="qmeta"><span>Soru ${z.i+1} / ${z.qs.length}</span><span>Ünite ${q.u}</span></div>`;
+  if(code) h += `<pre class="code">${esc(code)}</pre>`;
+  h += `<p class="qtext">${esc(qt)}</p>`;
+  it.order.forEach((ci, k) => {
+    let cls = '';
+    if(it.ans != null){ if(ci === q.d) cls = 'ok'; else if(ci === it.ans) cls = 'bad'; }
+    h += `<button class="opt ${cls}" ${it.ans!=null?'disabled':''} onclick="answer(${ci})"><b>${L[k]}</b><span>${esc(q.c[ci])}</span></button>`;
+  });
+  if(it.ans != null){
+    const ok = it.ans === q.d;
+    h += `<div class="expl"><strong style="color:var(--${ok?'ok':'bad'})">${ok?'Doğru!':'Yanlış. Doğru cevap: '+esc(q.c[q.d])}</strong>${esc(q.a||'')}</div>`;
+    h += `<button class="b big" onclick="next()">${z.i+1<z.qs.length?'Sonraki soru':'Sonucu gör'}</button>`;
+  }
+  $('#app').innerHTML = h;
+  if(it.ans != null) window.scrollTo({top: document.body.scrollHeight, behavior:'smooth'});
+  else window.scrollTo(0,0);
+}
+
+function answer(ci){
+  const it = quiz.qs[quiz.i];
+  if(it.ans != null) return;
+  it.ans = ci;
+  const w = wrongOf(quiz.id);
+  if(ci === it.q.d) delete w[it.q.id]; else w[it.q.id] = (w[it.q.id]||0) + 1;
+  st.solved[quiz.id] = (st.solved[quiz.id]||0) + 1;
+  save(); renderQ();
+}
+function next(){ if(quiz.i+1 < quiz.qs.length){ quiz.i++; renderQ(); } else result(); }
+
+function result(){
+  const z = quiz, n = z.qs.length, ok = z.qs.filter(x => x.ans === x.q.d).length, pct = Math.round(ok/n*100);
+  if(z.mode !== 'yanlis'){
+    const k = z.id+':'+z.mode;
+    if(st.best[k] == null || pct > st.best[k]) st.best[k] = pct;
+    save();
+  }
+  const color = pct >= 70 ? 'ok' : pct >= 50 ? 'warn' : 'bad';
+  let h = hdr('Sonuç', title(), '#/d/'+z.id);
+  h += `<div class="card score"><div class="big" style="color:var(--${color})">${pct}</div>
+    <div class="mut" style="margin-top:6px">${ok} doğru · ${n-ok} yanlış · ${n} soru</div></div>`;
+  h += `<div class="row" style="margin-bottom:16px">
+    <button class="b" onclick="vQuiz('${z.id}','${z.mode}')">Yeni ${z.mode==='yanlis'?'tur':'test'}</button>
+    ${n-ok && nWrong(z.id)?`<button class="b sec" onclick="location.hash='#/q/${z.id}/yanlis'">Yanlışları çöz</button>`:''}
+  </div>`;
+  const wr = z.qs.filter(x => x.ans !== x.q.d);
+  if(wr.length){
+    h += `<h3 style="margin:8px 0 10px">Yanlışların</h3>`;
+    for(const x of wr){
+      const parts = x.q.s.split('\n'), qt = parts.pop(), code = parts.join('\n');
+      h += `<div class="card">${code?`<pre class="code">${esc(code)}</pre>`:''}<div style="font-weight:600;margin-bottom:6px">${esc(qt)}</div>
+        <div class="mut">Senin cevabın: <span style="color:var(--bad)">${esc(x.q.c[x.ans])}</span></div>
+        <div class="mut">Doğru: <span style="color:var(--ok)">${esc(x.q.c[x.q.d])}</span></div>
+        <div class="expl" style="margin-bottom:0">${esc(x.q.a||'')}</div></div>`;
+    }
+  }
+  $('#app').innerHTML = h; window.scrollTo(0,0);
+}
+
+let kart = null;
+async function vKart(id, no){
+  const d = await ders(id), u = d.uniteler.find(x => x.no === +no);
+  kart = { id, d, u, i: 0, flip: false };
+  renderK();
+}
+function renderK(){
+  const k = kart, c = k.u.kartlar[k.i];
+  let h = hdr(`Ünite ${k.u.no} kartları`, k.u.ad, '#/d/'+k.id);
+  h += `<div class="qmeta"><span>Kart ${k.i+1} / ${k.u.kartlar.length}</span><span>Çevirmek için dokun</span></div>`;
+  h += `<div class="card flip" onclick="kart.flip=!kart.flip;renderK()">${k.flip?`<div class="mut" style="margin-bottom:8px">${esc(c[0])}</div><div class="bk">${esc(c[1])}</div>`:`<div class="f">${esc(c[0])}</div>`}</div>`;
+  h += `<div class="row"><button class="b sec" ${k.i?'':'disabled'} onclick="kart.i--;kart.flip=false;renderK()">‹ Önceki</button>
+    <button class="b" onclick="${k.i+1<k.u.kartlar.length?'kart.i++;kart.flip=false;renderK()':`location.hash='#/q/${k.id}/u${k.u.no}'`}">${k.i+1<k.u.kartlar.length?'Sonraki ›':'Teste geç'}</button></div>`;
+  $('#app').innerHTML = h;
+}
+
+/* ---------- Yönlendirme ---------- */
+async function route(){
+  const p = location.hash.replace(/^#\/?/, '').split('/');
+  try{
+    if(p[0] === 'd') await vDers(p[1]);
+    else if(p[0] === 'q') await vQuiz(p[1], p[2]);
+    else if(p[0] === 'k') await vKart(p[1], p[2]);
+    else await vHome();
+  }catch(e){
+    $('#app').innerHTML = hdr('Bir sorun oldu', '', '#/') + `<div class="card">Veri yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.<div class="mut" style="margin-top:6px">${esc(e.message)}</div></div>`;
+  }
+}
+addEventListener('hashchange', route);
+route();
+
+if('serviceWorker' in navigator){
+  navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "surum": "2026-11-28",
+  "dersler": [
+    { "id": "itp", "ad": "İşlem Tablosu Programlama", "kod": "YBS301U", "dosya": "itp.json" }
+  ]
+}

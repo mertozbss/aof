@@ -24,6 +24,12 @@
       "ad": "İnternet ve Web Programlama",
       "kod": "YBS405U",
       "dosya": "iwp.json"
+    },
+    {
+      "id": "km",
+      "ad": "Karar Modelleri",
+      "kod": "YBS403U",
+      "dosya": "km.json"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "surum": "2026-11-28",
+  "surum": "2026-11-28b",
   "dersler": [
     {
       "id": "itp",
@@ -36,6 +36,12 @@
       "ad": "Yöneylem Araştırması",
       "kod": "YBS401U",
       "dosya": "ya.json"
+    },
+    {
+      "id": "yy",
+      "ad": "Yenilik Yönetimi",
+      "kod": "İŞY203U",
+      "dosya": "yy.json"
     }
   ]
 }

@@ -12,6 +12,12 @@
       "ad": "Girişimcilik ve İş Kurma",
       "kod": "İŞL203U",
       "dosya": "gik.json"
+    },
+    {
+      "id": "wtk",
+      "ad": "Web Tabanlı Kodlama",
+      "kod": "WTK207U",
+      "dosya": "wtk.json"
     }
   ]
 }

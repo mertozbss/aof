@@ -18,6 +18,12 @@
       "ad": "Web Tabanlı Kodlama",
       "kod": "WTK207U",
       "dosya": "wtk.json"
+    },
+    {
+      "id": "iwp",
+      "ad": "İnternet ve Web Programlama",
+      "kod": "YBS405U",
+      "dosya": "iwp.json"
     }
   ]
 }

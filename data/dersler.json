@@ -1,47 +1,47 @@
 {
-  "surum": "2026-11-28b",
-  "dersler": [
-    {
-      "id": "itp",
-      "ad": "İşlem Tablosu Programlama",
-      "kod": "YBS301U",
-      "dosya": "itp.json"
-    },
-    {
-      "id": "gik",
-      "ad": "Girişimcilik ve İş Kurma",
-      "kod": "İŞL203U",
-      "dosya": "gik.json"
-    },
-    {
-      "id": "wtk",
-      "ad": "Web Tabanlı Kodlama",
-      "kod": "WTK207U",
-      "dosya": "wtk.json"
-    },
-    {
-      "id": "iwp",
-      "ad": "İnternet ve Web Programlama",
-      "kod": "YBS405U",
-      "dosya": "iwp.json"
-    },
-    {
-      "id": "km",
-      "ad": "Karar Modelleri",
-      "kod": "YBS403U",
-      "dosya": "km.json"
-    },
-    {
-      "id": "ya",
-      "ad": "Yöneylem Araştırması",
-      "kod": "YBS401U",
-      "dosya": "ya.json"
-    },
-    {
-      "id": "yy",
-      "ad": "Yenilik Yönetimi",
-      "kod": "İŞY203U",
-      "dosya": "yy.json"
-    }
-  ]
+ "surum": "2026-12-04",
+ "dersler": [
+  {
+   "id": "itp",
+   "ad": "İşlem Tablosu Programlama",
+   "kod": "YBS301U",
+   "dosya": "itp.json"
+  },
+  {
+   "id": "gik",
+   "ad": "Girişimcilik ve İş Kurma",
+   "kod": "İŞL203U",
+   "dosya": "gik.json"
+  },
+  {
+   "id": "wtk",
+   "ad": "Web Tabanlı Kodlama",
+   "kod": "WTK207U",
+   "dosya": "wtk.json"
+  },
+  {
+   "id": "iwp",
+   "ad": "İnternet ve Web Programlama",
+   "kod": "YBS405U",
+   "dosya": "iwp.json"
+  },
+  {
+   "id": "km",
+   "ad": "Karar Modelleri",
+   "kod": "YBS403U",
+   "dosya": "km.json"
+  },
+  {
+   "id": "ya",
+   "ad": "Yöneylem Araştırması",
+   "kod": "YBS401U",
+   "dosya": "ya.json"
+  },
+  {
+   "id": "yy",
+   "ad": "Yenilik Yönetimi",
+   "kod": "İŞY203U",
+   "dosya": "yy.json"
+  }
+ ]
 }

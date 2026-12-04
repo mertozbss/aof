@@ -1,158 +1,4087 @@
 {
-  "id": "wtk",
-  "ad": "Web Tabanlı Kodlama",
-  "kod": "WTK207U",
-  "sinav": "Ara sınav: 20 soru, Ünite 1-4",
-  "uniteler": [
-    {"no":1,"ad":"Web Teknolojisinin Doğuşu ve Gelişimi","kartlar":[
-      ["Öncüler","Vannevar Bush, 1945: 'As We May Think' makalesi ve Memex. Ted Nelson, 1965: hipermetin kavramı; 1967: Xanadu. Licklider, 1962: Intergalaktik Ağ (ARPA). Doug Engelbart: NLS sistemi ve fareyi ilk kullanan kişi. Leonard Kleinrock, 1961: paket anahtarlama."],
-      ["ARPANET","1957'deki Sputnik'ten sonra ARPA kuruldu. ARPANET 1969'da doğdu; webin atasıdır. İlk paket anahtarlarına Arabirim Mesaj İşlemcileri (IMP) denir, bugünkü adları yönlendiricidir. İlk mesaj UCLA'ya gönderildi."],
-      ["Protokollerin tarihi","1974: Vint Cerf ve Bob Kahn TCP'yi yazdı. 1978: IP, TCP'den ayrıldı. 1982: TCP/IP standart oldu. 1976: Metcalfe ve Boggs Ethernet'i geliştirdi. 1984: Paul Mockapetris DNS'i ortaya koydu."],
-      ["Tim Berners-Lee (CERN)","1989'da öneriyi sundu. 1990'da webin 3 temel teknolojisini yazdı: HTTP, HTML, URI/URL. Ayrıca ilk tarayıcı WorldWideWeb'i (sonradan adı Nexus oldu) ve ilk sunucuyu kurdu. 1994'te W3C kuruldu."],
-      ["Tarayıcılar","1993: Mosaic (Andreessen); ilk grafik arayüzlü ve platformlar arası tarayıcı. 1994: Netscape. 1995: Internet Explorer ile tarayıcı savaşı. 1996: Opera. 1998: Mozilla. 2002: Firefox. 2003: Safari. 2008: Chrome. 2012: Yandex."],
-      ["Protokol eşleştirmeleri","HTTP: web sayfalarının iletimi. FTP: dosya iletimi (1971, Abhay Bhushan). SMTP: e-posta. TCP: paketlere bölerek iletim. DNS: IP adresini alan adıyla eşleştirir."],
-      ["E-posta","1971'de Ray Tomlinson geliştirdi; @ işaretini ilk kullanan odur. Asenkron bir iletişim aracıdır. Adresin solu posta kutusu adı, sağı sunucu adıdır."],
-      ["Sunucu türleri","Web, e-posta, DNS, FTP, proxy ve güvenlik sunucuları. 'Ethernet sunucusu' diye bir tür yoktur. Proxy, sayfaların kopyasını saklayarak erişimi hızlandırır. Sunucularda genellikle Linux kullanılır."],
-      ["IP adresleri","IPv4 32 bittir (yaklaşık 4 milyar adres), IPv6 128 bittir. Sınıflar başlangıç değerine göre: A 1-126, B 128-191, C 192-223. Yönetim ICANN ve IANA'dadır; Türkiye'de yetkili kurum ODTÜ'dür. Kullanıcılara adresi İnternet Servis Sağlayıcısı (İSS) verir."],
-      ["HTTP bağlantısı","Kalıcı bağlantıda tüm istekler tek bir TCP bağlantısından gider ve varsayılan budur. Kalıcı olmayan bağlantıda her istek için yeni bağlantı açılır."],
-      ["Web sayfası","İki resim ve bir animasyon içeren bir sayfa 4 dosyadan oluşur (HTML + 3 nesne). Sabit içerikli ve değişken (dinamik) içerikli sayfalar vardır. Dinamik sayfalar JavaScript, PHP ve ASP ile yapılır; CSS programlama dili değildir. Dosya uzantısı .htm ya da .html'dir."],
-      ["Mozilla Vakfı","İnternetin açık ve herkesin erişebildiği küresel bir kaynak olarak kalması amacıyla kuruldu. Firefox'u 2002'de geliştirdi."]
-    ]},
-    {"no":2,"ad":"Metinlerin Biçimlendirilmesi","kartlar":[
-      ["Temel yapı","Sayfa <html> ile başlar, </html> ile biter. <head>: başlık, karakter seti, meta verileri. <body>: görünen içerik. bgcolor özelliği <body> etiketinde kullanılır."],
-      ["Türkçe karakter","<meta charset=\"UTF-8\"> veya windows-1254 kullanılır."],
-      ["Metin etiketleri","<h1>…<h6> başlıktır. <b> koyu, <i> italik, <u> altı çizili yapar. <small> alt simge, <big> üst simge içindir. <font> etiketinin parametreleri: face (yazı tipi), size (büyüklük), color (renk)."],
-      ["Paragraf","<br> alt satıra geçirir ve kapatılmaz. <p> paragraf açar. align parametresi right, left, justify, center değerlerini alır. Başlığı ortalamak için <center> kullanılır."],
-      ["Özel karakterler","&nbsp; boşluk, &lt; <, &gt; >, &amp; &, &quot; çift tırnak."],
-      ["Listeler","<ol> sıralı liste; type değerleri A, a, 1, i, I. <ul> sırasız liste; type değerleri disk, circle, square. Her madde <li> ile yazılır. Tanım listesi: <dl>, <dt>, <dd>."],
-      ["Bağlantı","<a href=\"adres\">Metin</a>. Bağlantı adresi href özelliğine yazılır. Sayfalara olduğu kadar resim, ses ve dosyalara da bağlantı verilebilir."],
-      ["Stil kullanım yerleri","Satır içi (inline, etiketin içinde style=\"\"). Gömülü (<head> içinde <style>). Dış CSS dosyası (.css). CSS: Cascading Style Sheets."],
-      ["Seçiciler","Class seçici nokta (.) ile, id seçici diyez (#) ile tanımlanır. <span> kelime ya da cümle gibi özel seçimler için kullanılır."],
-      ["Dış CSS çağırma","<link rel=\"stylesheet\" type=\"text/css\" href=\"stil.css\"> ya da @import ile çağrılır. Bu satır harici CSS dosyasını sayfaya dahil eder."],
-      ["Stil değerleri","color: blue; text-align: left; background-color: red; doğru örneklerdir. font-family: 300px; yanlıştır (font-family yazı tipi adı alır). #EE67FF gibi renk kodları background-color'a verilir."]
-    ]},
-    {"no":3,"ad":"Çokluortam Öğelerinin Sunumu","kartlar":[
-      ["<img>","src (kaynak), width (genişlik), height (yükseklik), border (çerçeve), alt (resim açılmazsa görünen metin), align (yalnızca left ve right; ortalamak için <center>), usemap (resim haritası)."],
-      ["Dosya yolu","Yol, HTML dosyasının bulunduğu yere göre yazılır. Resim alt klasördeyse src=\"resimler/foto.jpg\" yazılır."],
-      ["Resim haritası","<img usemap=\"#ad\"> ile <map> ve <area> kullanılır. shape değerleri: rect (2 nokta: x1,y1,x2,y2), circle (merkez ve yarıçap: x,y,r), poly (çokgen, istenen sayıda nokta). href tıklanınca açılacak adresi belirtir."],
-      ["HTML5","Ses, video ve canvas desteği getirdi, hata kontrolü gelişti, yeni input türleri eklendi. HTML4 1999'da çıktı."],
-      ["<video>","Desteklenen formatlar mp4, webM, ogg. Parametreler: controls (oynat, durdur, ses kontrolü), loop (bitince yeniden başlat), autoplay (sayfa yüklenince başlat), poster (oynatılmadan önce gösterilen resim; kullanılacaksa autoplay kaldırılır), width. rel bir video parametresi değildir."],
-      ["<audio>","Desteklenen formatlar mp3, ogg, wav. loop parametresi oynatımı otomatik olarak yeniden başlatır."],
-      ["<figure> ve <figcaption>","<figure> resim, diyagram ya da kod gibi öğeleri gruplar ve sayfa akışından bağımsızdır. <figcaption> bu öğeye başlık ekler."],
-      ["<embed>","Flash (.swf), PDF ve eski sürümlerde video eklemek için kullanılır. Parametreleri: align (left/right), quality (high/medium/low), pluginspage."],
-      ["YouTube ve harita","YouTube'un 'Ekle' düğmesi <iframe> kodu üretir. Google Maps de aynı şekilde HTML kodu üretir, kopyalanıp sayfaya yapıştırılır."],
-      ["Medya stilleri","border: 1px solid #ccc; padding: 15px; background-color; box-shadow (gölge); border-radius (köşeleri yuvarlar). 'Encoder' diye bir stil özelliği yoktur."]
-    ]},
-    {"no":4,"ad":"Tablo Yapılarının Oluşturulması","kartlar":[
-      ["4 temel bileşen","Satır (row), sütun (column), hücre (cell), veri (data)."],
-      ["Tablo etiketleri","<table> tablo, <tr> satır (table row), <td> hücre (table data), <th> başlık hücresi (table heading; otomatik olarak koyu ve ortalı), <caption> tablo başlığı."],
-      ["Tam genişlik","<table style=\"width:100%\"> tabloyu sayfa genişliğinde yapar."],
-      ["Neden standart biçim?","Sayfanın yorumunu tarayıcıya bırakmamak, kolay yönetilebilirlik ve algılama kolaylığı (Gestalt benzerlik ilkesi)."],
-      ["Veri yerleşimi","border-spacing: hücre kenarlıkları arasındaki boşluk. padding: kenarlık ile veri arasındaki boşluk. text-align: verinin hizalanması."],
-      ["border-collapse","collapse değeri tablo ve hücre kenarlıklarını tek kenarlıkta birleştirir."],
-      ["id attribute","table#t01 { … } ile tablolara kimlik verilir ve istenen tablolara farklı özellikler uygulanır."],
-      ["Tek ve çift satırlar","tr:nth-child(odd) tek numaralı satırları, tr:nth-child(even) çift numaralı satırları seçer."],
-      ["Bölme ve birleştirme","colspan sütun yönünde birleştirir (yan yana hücreler). rowspan satır yönünde birleştirir (alt alta hücreler)."],
-      ["Örnek stiller","th { background-color: red; color: white; } başlık hücresinin arka planını kırmızı, yazısını beyaz yapar. Başlığı sola yaslamak için th { text-align: left; } yazılır."]
-    ]}
-  ],
-  "sorular": [
-    {"id":"u1-01","u":1,"s":"Web teknolojisinin atası sayılan ARPANET hangi yıl hayata geçmiştir?","c":["1969","1961","1962","1982","1990"],"d":0,"a":"İlk mesaj 1969'un Ağustos ayında UCLA'ya gönderilmiştir."},
-    {"id":"u1-02","u":1,"s":"İnternet üzerinden dosyaların iletilmesi amacıyla kullanılan protokol hangisidir?","c":["FTP","HTTP","SMTP","TCP","DNS"],"d":0,"a":"FTP 1971'de Abhay Bhushan tarafından yazılmıştır. Hemen her yıl sınavda çıkıyor."},
-    {"id":"u1-03","u":1,"s":"Web sayfalarının iletimini sağlamak için kullanılan protokol hangisidir?","c":["HTTP","SMTP","FTP","UDP","News"],"d":0,"a":"HTTP, web sunucusu ile istemci arasındaki iletişimi tanımlar."},
-    {"id":"u1-04","u":1,"s":"Elektronik postaların gönderilmesi için kullanılan protokol hangisidir?","c":["SMTP","HTTP","FTP","ARP","URP"],"d":0,"a":"Gönderici sunucudaki SMTP istemcisi, alıcı sunucuyla TCP üzerinden bağlantı kurar."},
-    {"id":"u1-05","u":1,"s":"Paket anahtarlama tekniği hangi araştırmacının çalışmaları sonucunda ortaya çıkmıştır?","c":["Leonard Kleinrock","Vannevar Bush","Doug Engelbart","Ted Nelson","Robert Metcalfe"],"d":0,"a":"Kleinrock 1961'de çalışmaya başladı. Paket anahtarlama ARPANET'in temel yapı taşıdır."},
-    {"id":"u1-06","u":1,"s":"Tim Berners-Lee'nin 1990'da yazdığı ve webin üç temel teknolojisi kabul edilen teknolojiler hangileridir?","c":["HTTP, HTML, URL (URI)","DNS, IP, URL","TCP, FTP, HTTP","SMTP, HTML, FTP","WWW, IP, DNS"],"d":0,"a":"Berners-Lee aynı yıl ilk tarayıcı WorldWideWeb'i yazmış ve ilk sunucuyu kurmuştur."},
-    {"id":"u1-07","u":1,"s":"1984 yılında ortaya konan ve IP adreslerini akılda kalıcı alan adlarıyla eşleştiren sistem hangisidir?","c":["Domain Name System (DNS)","File Transfer Protocol","Transmission Control Protocol","Interface Message Processors","World Wide Web"],"d":0,"a":"DNS, Paul Mockapetris tarafından ortaya konmuştur."},
-    {"id":"u1-08","u":1,"s":"Kullanıcıların internete kendi altyapıları üzerinden bağlanmasını sağlayan ticari kuruluşlara ne ad verilir?","c":["İnternet servis sağlayıcıları","Web sunucuları","Proxy sunucuları","Web tarayıcı üreticileri","İnternet protokolü tanımlayıcıları"],"d":0,"a":"İSS'ler IP adreslerini kullanıcılara tanımlar."},
-    {"id":"u1-09","u":1,"s":"Web ağına kesintisiz bağlı çalışan ve web sayfalarının dosyalarını barındırıp servis eden bilgisayarlara ne ad verilir?","c":["Web sunucusu","Web istemcisi","Ethernet","Arabirim mesaj işlemcisi","Network"],"d":0,"a":"Web sunucusunun temel görevi barındırma (hosting) hizmeti vermektir."},
-    {"id":"u1-10","u":1,"s":"Aşağıdakilerden hangisi web teknolojisinin gelişimiyle birlikte kullanılmaya başlanan sunuculardan biri değildir?","c":["Ethernet sunucusu","Web sunucusu","Proxy sunucusu","FTP sunucusu","DNS sunucusu"],"d":0,"a":"Ethernet bir yerel ağ teknolojisidir, bir sunucu türü değildir."},
-    {"id":"u1-11","u":1,"s":"Temel görevi internet trafiğini verimli kılmak ve aynı sayfayı isteyen kullanıcılara hızlı erişim sağlamak olan sunucu hangisidir?","c":["Proxy sunucusu","DNS sunucusu","FTP sunucusu","E-posta sunucusu","Web sunucusu"],"d":0,"a":"Proxy, girilen sayfaların kopyasını kendi diskinde saklar ve tekrar istendiğinde oradan sunar."},
-    {"id":"u1-12","u":1,"s":"Web ağına bağlanan kullanıcıların sitelerle bağlantı kurmak için kullandıkları yazılıma ne ad verilir?","c":["Web tarayıcısı","Web sunucusu","Web sitesi","Web protokolü","Web sayfası"],"d":0,"a":"Tarayıcı sunucudan HTML kodlarını alır ve görsel sayfaya dönüştürür."},
-    {"id":"u1-13","u":1,"s":"Tarayıcılar web sayfasını görüntülerken hangi dille oluşturulmuş dosyaları çözümler?","c":["HTML","ASP","PHP","Basic","Perl"],"d":0,"a":"PHP ve ASP sunucu tarafında çalışır, tarayıcıya giden sonuç HTML'dir."},
-    {"id":"u1-14","u":1,"s":"Grafik arayüzlü ve platformlar arası çalışan ilk web tarayıcısı hangisidir?","c":["Mosaic","WorldWideWeb","Netscape","Internet Explorer","Opera"],"d":0,"a":"Mosaic'i 1993'te Mark Andreessen NCSA'da geliştirdi. İlk tarayıcı WorldWideWeb'dir ama yalnızca NeXTStep'te çalışıyordu."},
-    {"id":"u1-15","u":1,"s":"192 ile 223 arasında bir değerle başlayan IP adresleri hangi sınıftadır?","c":["C sınıfı","A sınıfı","B sınıfı","D sınıfı","E sınıfı"],"d":0,"a":"A sınıfı 1-126, B sınıfı 128-191, C sınıfı 192-223 aralığında başlar."},
-    {"id":"u1-16","u":1,"s":"IPv4 ve IPv6 adreslerinin uzunlukları sırasıyla kaç bittir?","c":["32 ve 128","16 ve 64","32 ve 64","64 ve 128","8 ve 32"],"d":0,"a":"IPv4'te yaklaşık 4 milyar adres var. Adres yetersizliği nedeniyle IPv6'ya geçiliyor."},
-    {"id":"u1-17","u":1,"s":"Web ağına bağlı her sistemin veri alışverişi için kullandığı benzersiz numaralara ne ad verilir?","c":["İnternet protokolü (IP) adresi","Alan adı sistemi","Dosya transfer protokolü","İnternet servis sağlayıcısı","İletim kontrol sistemi"],"d":0,"a":"IP adresi kullanıcının ülkesini, şehrini ve servis sağlayıcısını belirlemeye de yarar."},
-    {"id":"u1-18","u":1,"s":"Türkiye'de IP adresleri ve alan adları konusunda yetkili kurum hangisidir?","c":["Orta Doğu Teknik Üniversitesi","BTK","TÜBİTAK","Türk Telekom","Anadolu Üniversitesi"],"d":0,"a":"Dünyada bu yönetim ICANN ve IANA'dadır."},
-    {"id":"u1-19","u":1,"s":"E-posta adreslerinde @ işaretini ilk kullanan ve 1971'de asenkron mesajlaşma sistemini geliştiren kişi kimdir?","c":["Ray Tomlinson","Tim Berners-Lee","Vint Cerf","Paul Mockapetris","Abhay Bhushan"],"d":0,"a":"Tomlinson, SNDMSG uygulamasını CYPNET protokolüyle birleştirmiştir."},
-    {"id":"u1-20","u":1,"s":"Farklı ağların birbirine bağlanmasını sağlayan TCP protokolünü 1974'te kimler yazmıştır?","c":["Vint Cerf ve Bob Kahn","Metcalfe ve Boggs","Berners-Lee ve Cailliau","Andreessen ve Clark","Licklider ve Roberts"],"d":0,"a":"TCP/IP 1982'de internetin standart protokolü oldu. Metcalfe ve Boggs ise Ethernet'i geliştirdi."},
-    {"id":"u1-21","u":1,"s":"Bilgisayar etkileşimini kolaylaştırmak için fareyi ilk kez kullanan ve NLS sistemini geliştiren kişi kimdir?","c":["Doug Engelbart","Ted Nelson","Vannevar Bush","Licklider","Kleinrock"],"d":0,"a":"NLS, Bush'un hipermetin öngörüsünün ilk başarılı uygulamasıdır."},
-    {"id":"u1-22","u":1,"s":"Hipermetin kavramını 1965'te ortaya koyan ve Xanadu sistemini tasarlayan kişi kimdir?","c":["Ted Nelson","Doug Engelbart","Vannevar Bush","Tim Berners-Lee","Larry Roberts"],"d":0,"a":"Xanadu tamamlanamadı ama World Wide Web'e ilham verdi."},
-    {"id":"u1-23","u":1,"s":"İnternetin açık ve herkes tarafından erişilebilir küresel bir kaynak olarak kalmasını sağlamak amacıyla kurulan yapı hangisidir?","c":["Mozilla Vakfı","Google Vakfı","Navigator Vakfı","Firefox Vakfı","Web Vakfı"],"d":0,"a":"Mozilla Vakfı 2002'de Firefox'u geliştirmiştir."},
-    {"id":"u1-24","u":1,"s":"I. ASP  II. PHP  III. CSS\nBunlardan hangileri dinamik web sayfaları oluşturmak için kullanılan programlama dillerindendir?","c":["I ve II","Yalnız I","Yalnız III","I ve III","I, II ve III"],"d":0,"a":"CSS bir biçimlendirme (stil) dilidir, programlama dili değildir. Dinamik sayfalar JavaScript, PHP ve ASP ile yapılır."},
-    {"id":"u1-25","u":1,"s":"İki resim ve bir animasyon içeren bir web sayfası toplam kaç dosyadan oluşur?","c":["4","3","2","1","5"],"d":0,"a":"HTML dosyası ve 3 nesne dosyası. Nesneler sayfaya gömülmez, URL ile tanımlanır."},
-    {"id":"u1-26","u":1,"s":"Tarayıcıya 'http://www.login.anadolu.edu.tr/login.html' yazıldığında tarayıcı sunucuyla hangi protokolle iletişim kurmak istediğini belirtir?","c":["HTTP","TCP","WWW","HTML","FTP"],"d":0,"a":"URL protokol, alan adı ve dosya yolundan oluşur. Başındaki 'http' protokoldür."},
-
-    {"id":"u2-01","u":2,"s":"HTML'de fazladan boşluk vermek için kullanılan özel karakter hangisidir?","c":["&nbsp;","&lt;","&gt;","&amp;","&quot;"],"d":0,"a":"&lt; < işaretini, &gt; > işaretini, &amp; & işaretini, &quot; çift tırnağı gösterir."},
-    {"id":"u2-02","u":2,"s":"HTML'de & (ve) karakterini doğru görüntülemek için kullanılan kod hangisidir?","c":["&amp;","&nbsp;","&lt;","&gt;","&quot;"],"d":0,"a":"amp, ampersand'ın kısaltmasıdır."},
-    {"id":"u2-03","u":2,"s":"HTML'de &lt; ve &gt; özel karakterleri neyi temsil eder?","c":["< ve >","Boşluk ve paragraf başı","' ve \"","/ ve //","Tarih ve saat"],"d":0,"a":"lt less than, gt greater than demektir."},
-    {"id":"u2-04","u":2,"s":"Metin özellikleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?","c":["<i> seçilen metni altı çizili yapar.","<b> seçilen metni koyu yapar.","<h> başlıkları belirlemede kullanılır.","<font> yazı rengini belirlemek için kullanılır.","<font> yazı büyüklüğünü belirlemek için kullanılır."],"d":0,"a":"<i> italik yapar, altı çizili için <u> kullanılır. Bu soru her yıl çıkıyor."},
-    {"id":"u2-05","u":2,"s":"Türkçe karakter sorunu yaşayan bir tasarımcı hangi etiket ve parametreyi kullanmalıdır?","c":["<meta charset=\"UTF-8\">","<body charset=\"UTF-8\">","<meta style=\"UTF-8\">","<body style=\"UTF-8\">","<title charset=\"turkish.css\">"],"d":0,"a":"windows-1254 de kullanılabilir. Meta etiketi <head> içine yazılır."},
-    {"id":"u2-06","u":2,"s":"<font> etiketiyle yazının tipi değiştirilmek istendiğinde hangi parametre kullanılır?","c":["face","color","size","charset","background"],"d":0,"a":"face yazı tipini, size büyüklüğü, color rengi belirler."},
-    {"id":"u2-07","u":2,"s":"Sayfanın genel arka plan rengini belirleyen bgcolor özelliği hangi etiket içinde kullanılır?","c":["<body>","<head>","<meta>","<article>","<footer>"],"d":0,"a":"Tüm sayfaya ait değişiklikler <body> etiketine parametre eklenerek yapılır."},
-    {"id":"u2-08","u":2,"s":"Bir web sayfasının hangi özelliği <head> </head> bölümünde tanımlanır?","c":["Sayfa başlığı, karakter seti ve meta verileri","Tablolar ve resimler","Form elemanları ve bağlantılar","Etkileşimli arayüz öğeleri","Paragraf metinleri"],"d":0,"a":"Görünen içerik <body> bölümünde yer alır."},
-    {"id":"u2-09","u":2,"s":"HTML'de alt satıra geçmeyi sağlayan ve kapatma etiketi olmayan etiket hangisidir?","c":["<br>","<p>","<hr>","<li>","<h1>"],"d":0,"a":"'Açılan etiket kapatılır' kuralı <br> için geçerli değildir."},
-    {"id":"u2-10","u":2,"s":"<p> etiketindeki align parametresinin alabileceği değerlerden biri değildir?","c":["middle","right","left","justify","center"],"d":0,"a":"align dört değer alır: right, left, justify ve center."},
-    {"id":"u2-11","u":2,"s":"HTML'de <li> etiketi ne işe yarar?","c":["Maddeleme","Bölümleme","Saydamlaştırma","Boyutlandırma","Çerçeveleme"],"d":0,"a":"<li> etiketi sıralı (<ol>) ve sırasız (<ul>) listelerde madde oluşturur."},
-    {"id":"u2-12","u":2,"s":"Sırasız listede (<ul>) type parametresinin alabileceği değerler hangileridir?","c":["disk, circle, square","A, a, 1, i, I","left, right, center","rect, circle, poly","odd, even"],"d":0,"a":"A, a, 1, i, I değerleri sıralı listenin (<ol>) type değerleridir."},
-    {"id":"u2-13","u":2,"s":"Madde işareti ve numarası görünmeyen tanım (kategorik) listelerinde hangi etiketler kullanılır?","c":["<dl>, <dt>, <dd>","<ol>, <li>","<ul>, <li>","<table>, <tr>, <td>","<map>, <area>"],"d":0,"a":"<dl> listeyi, <dt> kategoriyi, <dd> kategorinin içindeki seçeneği tanımlar."},
-    {"id":"u2-14","u":2,"s":"Sayfaya eklenmek istenen bağlantı adresi <a> etiketinin hangi özelliğine yazılır?","c":["href","target","style","url","blank"],"d":0,"a":"Örnek: <a href=\"anasayfa.html\">Ana Sayfaya Dön</a>"},
-    {"id":"u2-15","u":2,"s":"<a href=\"resimler/balik.jpg\">balıklar</a> kullanımıyla ilgili hangisi doğrudur?","c":["'balıklar' yazısına tıklanınca resimler klasöründeki balik.jpg açılır.","Resim sayfaya doğrudan gömülür.","balik.jpg dosyası silinir.","Bağlantı yalnızca HTML sayfalarına verilebilir.","Yazı ekranda görünmez."],"d":0,"a":"Bağlantı yalnızca sayfalara değil, resim, ses ve dosyalara da verilebilir."},
-    {"id":"u2-16","u":2,"s":"Stil kullanımında class seçici ve id seçici için sırasıyla hangi işaretler kullanılır?","c":[". ve #","# ve .","@ ve #","& ve %","* ve ."],"d":0,"a":"Etiketin içinde class=\"\" veya id=\"\" ile çağrılır."},
-    {"id":"u2-17","u":2,"s":"CSS'te bir id seçicisi tanımlanırken kullanılan işaret hangisidir?","c":["#",".","@","&","*"],"d":0,"a":"Örnek: #baslik { color: red; }"},
-    {"id":"u2-18","u":2,"s":"Kelime ya da cümle gibi özel seçimlere stil seçicisi atamak için hangi etiket kullanılır?","c":["<span>","<href>","<head>","<type>","<body>"],"d":0,"a":"<p> bütün paragrafı etkiler, <span> ise belirli bir aralığı seçer."},
-    {"id":"u2-19","u":2,"s":"<link rel=\"stylesheet\" type=\"text/css\" href=\"stil.css\" /> etiketi ne işe yarar?","c":["stil.css adlı harici CSS dosyasını sayfaya dahil eder.","Başka bir web sitesine yönlendirir.","stil.css dosyasını siler.","stil.css dosyasını salt okunur yapar.","stil.css dosyasına değiştirme özelliği katar."],"d":0,"a":"Harici CSS, <link> veya @import ile çağrılır."},
-    {"id":"u2-20","u":2,"s":"Stil tanımlamak için kullanılan ve hem tek sayfada hem de tüm sayfaları etkileyecek şekilde tanımlanabilen dil hangisidir?","c":["CSS","ASP","PHP","JavaScript","Python"],"d":0,"a":"CSS, Cascading Style Sheets (basamaklı stil sayfaları) demektir."},
-    {"id":"u2-21","u":2,"s":"I. color: blue;  II. font-family: 300px;  III. text-align: left;  IV. background-color: red;\nBu stil tanımlarından hangileri doğrudur?","c":["I, III ve IV","Yalnız I","I ve III","II, III ve IV","Yalnız II"],"d":0,"a":"font-family bir yazı tipi adı alır (örneğin Arial), piksel değeri almaz."},
-    {"id":"u2-22","u":2,"s":"Aşağıdaki CSS özelliklerinden hangisi \"#EE67FF\" gibi bir değer alabilir?","c":["background-color","border-radius","margin","height","padding"],"d":0,"a":"#EE67FF onaltılık bir renk kodudur. Renk alan özellikler color ve background-color'dır."},
-    {"id":"u2-23","u":2,"s":"Tüm <p> etiketlerinin biçimini tek seferde değiştirmek için stil nerede tanımlanmalıdır?","c":["<head> içindeki <style> etiketleri arasında (gömülü stil)","Her <p> etiketinin içinde tek tek","<body> etiketinin sonunda","<title> etiketinde","<br> etiketinde"],"d":0,"a":"Gömülü stil, tanımlandığı sayfadaki tüm ilgili etiketlere uygulanır."},
-    {"id":"u2-24","u":2,"s":"H<small>2</small>O yazımında <small> etiketi ne işe yarar?","c":["Alt simge oluşturur.","Üst simge oluşturur.","Metni koyu yapar.","Metni siler.","Satırı böler."],"d":0,"a":"Kitapta <small> alt simge, <big> üst simge olarak anlatılır."},
-
-    {"id":"u3-01","u":3,"s":"<img> etiketinin width parametresi resmin hangi özelliğini ayarlar?","c":["Genişliğini","Kalitesini","Kaynak adresini","Altındaki metni","Arka plan desenini"],"d":0,"a":"width genişliği, height yüksekliği piksel cinsinden belirler. Üç yıldır sınavda çıkıyor."},
-    {"id":"u3-02","u":3,"s":"Sayfaya eklenen bir resmi sağa ya da sola konumlandırmak için hangi özellik kullanılır?","c":["align","padding","margin","rect","alt"],"d":0,"a":"<img> etiketinin align parametresi yalnızca left ve right değerlerini alır. Ortalamak için <center> kullanılır."},
-    {"id":"u3-03","u":3,"s":"<img> etiketinde resim açılmadığında ya da üzerine gelindiğinde görünecek metni belirleyen parametre hangisidir?","c":["alt","src","border","usemap","title"],"d":0,"a":"border çerçeve kalınlığını belirler; 0 verilirse çerçeve olmaz."},
-    {"id":"u3-04","u":3,"s":"iletisim.html sayfasına eklenmek istenen logo.jpg dosyası 'resimler' adlı alt klasördeyse doğru src tanımı hangisidir?","c":["src=\"resimler/logo.jpg\"","src=\"logoresimler.jpg\"","src=\"/logo/resim.jpg\"","src=\"image/logo.jpg\"","src=\"../logo.jpg\""],"d":0,"a":"Dosya yolu HTML dosyasının bulunduğu yere göre yazılır."},
-    {"id":"u3-05","u":3,"s":"Resim haritası oluştururken <img> etiketiyle birlikte kullanılması gereken parametre hangisidir?","c":["usemap","mapuse","src","align","alt"],"d":0,"a":"usemap değeri yazılırken başına # konmalıdır. Alanlar <map> ve <area> ile tanımlanır."},
-    {"id":"u3-06","u":3,"s":"Resim haritasında çokgen tipinde bir alan tanımlamak için hangi shape değeri kullanılır?","c":["poly","circle","rect","cube","hexa"],"d":0,"a":"rect dikdörtgen, circle daire, poly çokgen alan tanımlar."},
-    {"id":"u3-07","u":3,"s":"I. circle  II. rect  III. curve\nBunlardan hangileri resim haritası için kullanılabilecek shape değerleridir?","c":["I ve II","Yalnız I","Yalnız II","I ve III","II ve III"],"d":0,"a":"shape değerleri rect, circle ve poly'dir. curve diye bir değer yoktur."},
-    {"id":"u3-08","u":3,"s":"shape=\"circle\" için coords parametresi hangi biçimde yazılır?","c":["x, y, r (merkez ve yarıçap)","x1, y1, x2, y2","İstenen sayıda x, y noktası","Yalnızca r","Genişlik ve yükseklik"],"d":0,"a":"rect için iki köşe noktası, poly için istenen sayıda nokta yazılır."},
-    {"id":"u3-09","u":3,"s":"HTML5'te video kontrollerini (başlat, durdur, ses) etkinleştiren parametre hangisidir?","c":["controls","autoplay","loop","manage","settings"],"d":0,"a":"controls oynatma, durdurma, ses ve tam ekran düğmelerini getirir."},
-    {"id":"u3-10","u":3,"s":"HTML5'te bir videonun sayfa yüklenir yüklenmez başlaması için hangi parametre kullanılır?","c":["autoplay","loop","poster","controls","width"],"d":0,"a":"poster kullanılacaksa autoplay kaldırılmalıdır."},
-    {"id":"u3-11","u":3,"s":"<audio> etiketiyle kullanılan loop parametresinin işlevi nedir?","c":["Ses dosyasının oynatımını otomatik olarak yeniden başlatır.","Kullanıcı denetim düğmelerini etkinleştirir.","Sesi orta seviyede başlatır.","Ses dosyasını görünmez yapar.","Ses dosyaları arasında geçiş sağlar."],"d":0,"a":"loop parametresi video ve seste döngüyü sağlar."},
-    {"id":"u3-12","u":3,"s":"Aşağıdakilerden hangisi <video> etiketinin parametrelerinden biri değildir?","c":["rel","controls","width","poster","autoplay"],"d":0,"a":"rel parametresi <link> etiketinde kullanılır (rel=\"stylesheet\")."},
-    {"id":"u3-13","u":3,"s":"Videonun oynatılmasından önce onu temsil eden bir resmin gösterilmesini sağlayan parametre hangisidir?","c":["poster","autoplay","loop","src","type"],"d":0,"a":"poster kullanılırken autoplay özelliği kaldırılır."},
-    {"id":"u3-14","u":3,"s":"HTML5'te <video> etiketinin desteklediği dosya formatları hangileridir?","c":["mp4, webM, ogg","mp3, wav, ogg","avi, wmv, flv","swf, gif, png","mov, mkv, 3gp"],"d":0,"a":"Ses için mp3, ogg ve wav desteklenir."},
-    {"id":"u3-15","u":3,"s":"Web sayfasına PDF dosyası eklemek isteyen tasarımcı hangi etiketi kullanmalıdır?","c":["<embed>","<include>","<usepdf>","<usemap>","<css>"],"d":0,"a":"<embed> ile Flash (.swf) animasyonları da eklenir. Her yıl sınavda çıkıyor."},
-    {"id":"u3-16","u":3,"s":"Önceden hazırlanmış bir Flash uygulamasını (.swf) sayfaya dahil etmek için en uygun etiket hangisidir?","c":["<embed>","<img>","<table>","<frame>","<video>"],"d":0,"a":"<embed> etiketi align, quality ve pluginspage parametrelerini alabilir."},
-    {"id":"u3-17","u":3,"s":"YouTube videolarının sayfaya eklenmesi için YouTube'un ürettiği entegrasyon kodu hangi etikete dayanır?","c":["<iframe>","<video>","<src>","<link>","<address>"],"d":0,"a":"YouTube'daki 'Ekle' düğmesine tıklanınca <iframe> ile başlayan kod verilir."},
-    {"id":"u3-18","u":3,"s":"Video etiketine uygulanan stil özellikleriyle işlevlerinden hangisi yanlış eşleştirilmiştir?","c":["Encoder – köşeleri yuvarlar","Background-color – zemin rengini ayarlar","Border – kenarlık ekler","Height – yüksekliği belirler","Box-shadow – gölge ekler"],"d":0,"a":"Köşeleri yuvarlayan özellik border-radius'tur. 'Encoder' diye bir stil özelliği yoktur."},
-    {"id":"u3-19","u":3,"s":"<figcaption> etiketinin işlevi nedir?","c":["<figure> ile belirtilen öğeye başlık ekler.","Resmi sağa hizalar.","Videoyu döngüye alır.","Resim haritası oluşturur.","Tablo başlığı oluşturur."],"d":0,"a":"<figure> resim, diyagram ve kod gibi öğeleri gruplar ve sayfa akışından bağımsızdır."},
-    {"id":"u3-20","u":3,"s":"Aşağıdakilerden hangisi HTML5'in getirdiği yeniliklerden biri değildir?","c":["Flash eklentisini zorunlu hale getirmesi","Ses ve video desteği","Canvas ile iki boyutlu çizim","Yeni input türleri","Daha gelişmiş hata kontrolü"],"d":0,"a":"HTML5 ses ve videoyu eklentiye gerek bırakmadan destekler."},
-    {"id":"u3-21","u":3,"s":"<embed> etiketinin quality parametresi hangi değerleri alır?","c":["high, medium, low","left, right","true, false","1, 2, 3","on, off"],"d":0,"a":"pluginspage parametresi, oynatıcı kurulu değilse kullanıcıyı gerekli siteye yönlendirir."},
-    {"id":"u3-22","u":3,"s":"Bir resmi 1 piksel kalınlığında gri bir çerçeve içine almak için hangi CSS tanımı kullanılır?","c":["border: 1px solid #ccc;","padding: 1px;","box-shadow: 1px;","margin: 1px gray;","outline-radius: 1px;"],"d":0,"a":"padding çerçeve ile resim arasındaki boşluğu, box-shadow gölgeyi belirler."},
-
-    {"id":"u4-01","u":4,"s":"Her tabloda bulunan temel bileşenler hangileridir?","c":["Satır, sütun, hücre, veri","Satır, form, çerçeve, veri","Hücre, div, başlık, stil","Tablo, sayfa, paragraf, satır","Sütun, link, resim, veri"],"d":0,"a":"Grafik bir tablo bileşeni değildir."},
-    {"id":"u4-02","u":4,"s":"Tablolarda içine veri yazılan kutucuklara ne ad verilir?","c":["Hücre","Satır","Sütun","Veri","Bütün"],"d":0,"a":"Her dikdörtgen kutucuk bir hücredir (cell)."},
-    {"id":"u4-03","u":4,"s":"Tablo genişliğinin web sayfasının tamamını kaplamasını sağlayan kod hangisidir?","c":["<table style=\"width:100%\">","<table width:full>","<table style=\"width:0.8%\">","table#t01 {width: seksen%;}","<table#t01 {width: 4/5%;}>"],"d":0,"a":"Genişlik değeri yüzde olarak verilir."},
-    {"id":"u4-04","u":4,"s":"HTML'de tabloya satır ekleyen etiket hangisidir?","c":["<tr>","<td>","<th>","<caption>","<col>"],"d":0,"a":"tr table row, td table data, th table heading demektir."},
-    {"id":"u4-05","u":4,"s":"Tabloda açılan bir başlık hücresi hangi etiketle kapatılır?","c":["</th>","</td>","</tr>","</table>","</br>"],"d":0,"a":"Başlık hücresi <th> ile açılır ve otomatik olarak koyu, ortalı görünür."},
-    {"id":"u4-06","u":4,"s":"Tablo başlığı olarak tanımlanan <th> hücresinin varsayılan biçimi nasıldır?","c":["Koyu ve ortalı","İtalik ve sola hizalı","Altı çizili ve sağa hizalı","Kırmızı ve küçük","Normal ve sola hizalı"],"d":0,"a":"Diğer hücreler (<td>) varsayılan olarak sola hizalıdır."},
-    {"id":"u4-07","u":4,"s":"Tablo kenarlığı ile hücredeki veri arasına 10 piksel boşluk eklemek için hangi CSS kodu kullanılır?","c":["padding: 10px;","border-spacing: 10px;","margin: 10px;","border-radius: 10px;","border: 10px;"],"d":0,"a":"padding kenarlık ile veri arasındaki boşluğu, border-spacing ise hücre kenarlıkları arasındaki boşluğu ayarlar."},
-    {"id":"u4-08","u":4,"s":"Hücre kenarlığı çizgileri arasındaki boşluğu ayarlayan CSS özelliği hangisidir?","c":["border-spacing","padding","text-align","border-collapse","width"],"d":0,"a":"Örnek: border-spacing: 5px;"},
-    {"id":"u4-09","u":4,"s":"border-collapse özelliği 'collapse' değerini aldığında ne olur?","c":["Tablo ve hücre kenarlıkları tek kenarlıkta birleşir.","Tablo kenarlığı tamamen kaldırılır.","Tablo genişliği sayfa genişliğine ayarlanır.","Tablo en küçük genişliğe iner.","Kenarlıklar kalınlaşır."],"d":0,"a":"Çift çizgi görünümü tek çizgiye düşer."},
-    {"id":"u4-10","u":4,"s":"I. rowspan  II. collapse  III. colspan\nBunlardan hangileri tablolardaki satır ve sütunları bölmek (birleştirmek) için kullanılır?","c":["I ve III","Yalnız I","Yalnız II","II ve III","I, II ve III"],"d":0,"a":"collapse bir kenarlık değeridir. Hemen her yıl sınavda çıkıyor."},
-    {"id":"u4-11","u":4,"s":"Tablo hücrelerini birden fazla sütun boyunca birleştirmek için hangi özellik kullanılır?","c":["colspan","rowspan","cellpadding","cellspacing","align"],"d":0,"a":"col sütun (column), row satır demektir."},
-    {"id":"u4-12","u":4,"s":"Bir hücrenin üstündeki ya da altındaki iki hücreyi kapsayacak yükseklikte olması için hangi ifade kullanılır?","c":["rowspan=\"2\"","colspan=\"2\"","cellspacing=\"2\"","cellpadding=\"2\"","border-collapse=\"2\""],"d":0,"a":"Dikey (alt alta) birleştirme rowspan ile yapılır."},
-    {"id":"u4-13","u":4,"s":"Tablolara kimlik verilerek istenen tablolara farklı özellikler eklenmesini sağlayan özellik hangisidir?","c":["id attribute","color attribute","href attribute","style attribute","title attribute"],"d":0,"a":"Örnek: table#t01 { width: 100%; }"},
-    {"id":"u4-14","u":4,"s":"\"th { background-color: red; color: white; }\" tanımı ne yapar?","c":["Başlık hücrelerinin arka planını kırmızı, yazısını beyaz yapar.","Başlık arka planını beyaz yapar.","Hücre yazısını beyaz yapar.","Başlık yazısını kırmızı yapar.","Tüm hücrelerin arka planını kırmızı yapar."],"d":0,"a":"background-color arka plan rengini, color yazı rengini belirler."},
-    {"id":"u4-15","u":4,"s":"Tablodaki başlık metnini sola yaslamak için hangisi kullanılır?","c":["th { text-align: left; }","tr { text-align: left; }","td { text-align: left; }","table { text-align: left; }","caption { text-align: left; }"],"d":0,"a":"Başlık hücreleri th'dir. caption ise tablonun üstündeki açıklama başlığıdır."},
-    {"id":"u4-16","u":4,"s":"table#t01 tr:nth-child(odd) seçicisi neyi hedefler?","c":["t01 kimlikli tablonun tek numaralı satırlarını","Çift numaralı satırlarını","Yalnızca başlık satırını","Son satırı","Tüm sütunları"],"d":0,"a":"Çift numaralı satırlar için even kullanılır."},
-    {"id":"u4-17","u":4,"s":"Tablonun üstünde görünen 'Tablo 1. Kişisel Bilgiler' gibi bir açıklama başlığı hangi etiketle eklenir?","c":["<caption>","<th>","<title>","<head>","<label>"],"d":0,"a":"<th> ise sütun başlığı hücresidir."},
-    {"id":"u4-18","u":4,"s":"Tablolarda standart bir biçim kullanılmasının nedenlerinden biri değildir?","c":["Tarayıcının sayfayı kendi inisiyatifiyle yorumlamasını sağlamak","Sayfanın yorumlanmasını tarayıcıya bırakmamak","Kolay yönetilebilirlik","Algılama kolaylığı","Gestalt benzerlik ilkesine uymak"],"d":0,"a":"Amaç, yorumu tarayıcının inisiyatifine BIRAKMAMAKTIR."},
-    {"id":"u4-19","u":4,"s":"Verinin hücre içinde sola, sağa ya da ortaya hizalanmasını sağlayan CSS özelliği hangisidir?","c":["text-align","padding","border-spacing","vertical-gap","font-face"],"d":0,"a":"Veri yerleşimi üç özellikle ayarlanır: border-spacing, padding ve text-align."},
-    {"id":"u4-20","u":4,"s":"<td> etiketinin açılımı ve görevi nedir?","c":["table data; satırda bir hücre oluşturup veriyi yazar.","table row; satır oluşturur.","table heading; başlık hücresi oluşturur.","table design; tasarım uygular.","table division; tabloyu böler."],"d":0,"a":"<td> etiketi daha önce <tr> ile açılmış bir satırın içinde kullanılır."},
-    {"id":"u4-21","u":4,"s":"<th colspan=\"2\">Telefon Numarası</th> ifadesi ne sağlar?","c":["'Telefon Numarası' başlığı iki sütunu kapsar.","Başlık iki satırı kapsar.","Başlık iki kez yazılır.","Hücre boşluğu 2 piksel olur.","Kenarlık 2 piksel olur."],"d":0,"a":"colspan yatayda birleştirir. Altındaki satırda iki ayrı telefon hücresi yer alır."},
-    {"id":"u4-22","u":4,"s":"Tablodaki sütun için 'sütun etiketi' olarak nitelendirilen ve verinin türünü belirten kısım genellikle hangisidir?","c":["İlk satır (tablo başlığı)","Son satır","İlk sütun","Son hücre","Caption"],"d":0,"a":"İlk satırdaki veri ilgili sütunu tanımladığı için <th> ile farklı biçimde yazılır."}
-  ]
+ "id": "wtk",
+ "ad": "Web Tabanlı Kodlama",
+ "kod": "WTK207U",
+ "sinav": "Ara sınav: 20 soru, Ünite 1-4",
+ "uniteler": [
+  {
+   "no": 1,
+   "ad": "Web Teknolojisinin Doğuşu ve Gelişimi",
+   "kartlar": [
+    [
+     "Öncüler",
+     "Vannevar Bush, 1945: 'As We May Think' makalesi ve Memex. Ted Nelson, 1965: hipermetin kavramı; 1967: Xanadu. Licklider, 1962: Intergalaktik Ağ (ARPA). Doug Engelbart: NLS sistemi ve fareyi ilk kullanan kişi. Leonard Kleinrock, 1961: paket anahtarlama."
+    ],
+    [
+     "ARPANET",
+     "1957'deki Sputnik'ten sonra ARPA kuruldu. ARPANET 1969'da doğdu; webin atasıdır. İlk paket anahtarlarına Arabirim Mesaj İşlemcileri (IMP) denir, bugünkü adları yönlendiricidir. İlk mesaj UCLA'ya gönderildi."
+    ],
+    [
+     "Protokollerin tarihi",
+     "1974: Vint Cerf ve Bob Kahn TCP'yi yazdı. 1978: IP, TCP'den ayrıldı. 1982: TCP/IP standart oldu. 1976: Metcalfe ve Boggs Ethernet'i geliştirdi. 1984: Paul Mockapetris DNS'i ortaya koydu."
+    ],
+    [
+     "Tim Berners-Lee (CERN)",
+     "1989'da öneriyi sundu. 1990'da webin 3 temel teknolojisini yazdı: HTTP, HTML, URI/URL. Ayrıca ilk tarayıcı WorldWideWeb'i (sonradan adı Nexus oldu) ve ilk sunucuyu kurdu. 1994'te W3C kuruldu."
+    ],
+    [
+     "Tarayıcılar",
+     "1993: Mosaic (Andreessen); ilk grafik arayüzlü ve platformlar arası tarayıcı. 1994: Netscape. 1995: Internet Explorer ile tarayıcı savaşı. 1996: Opera. 1998: Mozilla. 2002: Firefox. 2003: Safari. 2008: Chrome. 2012: Yandex."
+    ],
+    [
+     "Protokol eşleştirmeleri",
+     "HTTP: web sayfalarının iletimi. FTP: dosya iletimi (1971, Abhay Bhushan). SMTP: e-posta. TCP: paketlere bölerek iletim. DNS: IP adresini alan adıyla eşleştirir."
+    ],
+    [
+     "E-posta",
+     "1971'de Ray Tomlinson geliştirdi; @ işaretini ilk kullanan odur. Asenkron bir iletişim aracıdır. Adresin solu posta kutusu adı, sağı sunucu adıdır."
+    ],
+    [
+     "Sunucu türleri",
+     "Web, e-posta, DNS, FTP, proxy ve güvenlik sunucuları. 'Ethernet sunucusu' diye bir tür yoktur. Proxy, sayfaların kopyasını saklayarak erişimi hızlandırır. Sunucularda genellikle Linux kullanılır."
+    ],
+    [
+     "IP adresleri",
+     "IPv4 32 bittir (yaklaşık 4 milyar adres), IPv6 128 bittir. Sınıflar başlangıç değerine göre: A 1-126, B 128-191, C 192-223. Yönetim ICANN ve IANA'dadır; Türkiye'de yetkili kurum ODTÜ'dür. Kullanıcılara adresi İnternet Servis Sağlayıcısı (İSS) verir."
+    ],
+    [
+     "HTTP bağlantısı",
+     "Kalıcı bağlantıda tüm istekler tek bir TCP bağlantısından gider ve varsayılan budur. Kalıcı olmayan bağlantıda her istek için yeni bağlantı açılır."
+    ],
+    [
+     "Web sayfası",
+     "İki resim ve bir animasyon içeren bir sayfa 4 dosyadan oluşur (HTML + 3 nesne). Sabit içerikli ve değişken (dinamik) içerikli sayfalar vardır. Dinamik sayfalar JavaScript, PHP ve ASP ile yapılır; CSS programlama dili değildir. Dosya uzantısı .htm ya da .html'dir."
+    ],
+    [
+     "Mozilla Vakfı",
+     "İnternetin açık ve herkesin erişebildiği küresel bir kaynak olarak kalması amacıyla kuruldu. Firefox'u 2002'de geliştirdi."
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Metinlerin Biçimlendirilmesi",
+   "kartlar": [
+    [
+     "Temel yapı",
+     "Sayfa <html> ile başlar, </html> ile biter. <head>: başlık, karakter seti, meta verileri. <body>: görünen içerik. bgcolor özelliği <body> etiketinde kullanılır."
+    ],
+    [
+     "Türkçe karakter",
+     "<meta charset=\"UTF-8\"> veya windows-1254 kullanılır."
+    ],
+    [
+     "Metin etiketleri",
+     "<h1>…<h6> başlıktır. <b> koyu, <i> italik, <u> altı çizili yapar. <small> alt simge, <big> üst simge içindir. <font> etiketinin parametreleri: face (yazı tipi), size (büyüklük), color (renk)."
+    ],
+    [
+     "Paragraf",
+     "<br> alt satıra geçirir ve kapatılmaz. <p> paragraf açar. align parametresi right, left, justify, center değerlerini alır. Başlığı ortalamak için <center> kullanılır."
+    ],
+    [
+     "Özel karakterler",
+     "&nbsp; boşluk, &lt; <, &gt; >, &amp; &, &quot; çift tırnak."
+    ],
+    [
+     "Listeler",
+     "<ol> sıralı liste; type değerleri A, a, 1, i, I. <ul> sırasız liste; type değerleri disk, circle, square. Her madde <li> ile yazılır. Tanım listesi: <dl>, <dt>, <dd>."
+    ],
+    [
+     "Bağlantı",
+     "<a href=\"adres\">Metin</a>. Bağlantı adresi href özelliğine yazılır. Sayfalara olduğu kadar resim, ses ve dosyalara da bağlantı verilebilir."
+    ],
+    [
+     "Stil kullanım yerleri",
+     "Satır içi (inline, etiketin içinde style=\"\"). Gömülü (<head> içinde <style>). Dış CSS dosyası (.css). CSS: Cascading Style Sheets."
+    ],
+    [
+     "Seçiciler",
+     "Class seçici nokta (.) ile, id seçici diyez (#) ile tanımlanır. <span> kelime ya da cümle gibi özel seçimler için kullanılır."
+    ],
+    [
+     "Dış CSS çağırma",
+     "<link rel=\"stylesheet\" type=\"text/css\" href=\"stil.css\"> ya da @import ile çağrılır. Bu satır harici CSS dosyasını sayfaya dahil eder."
+    ],
+    [
+     "Stil değerleri",
+     "color: blue; text-align: left; background-color: red; doğru örneklerdir. font-family: 300px; yanlıştır (font-family yazı tipi adı alır). #EE67FF gibi renk kodları background-color'a verilir."
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Çokluortam Öğelerinin Sunumu",
+   "kartlar": [
+    [
+     "<img>",
+     "src (kaynak), width (genişlik), height (yükseklik), border (çerçeve), alt (resim açılmazsa görünen metin), align (yalnızca left ve right; ortalamak için <center>), usemap (resim haritası)."
+    ],
+    [
+     "Dosya yolu",
+     "Yol, HTML dosyasının bulunduğu yere göre yazılır. Resim alt klasördeyse src=\"resimler/foto.jpg\" yazılır."
+    ],
+    [
+     "Resim haritası",
+     "<img usemap=\"#ad\"> ile <map> ve <area> kullanılır. shape değerleri: rect (2 nokta: x1,y1,x2,y2), circle (merkez ve yarıçap: x,y,r), poly (çokgen, istenen sayıda nokta). href tıklanınca açılacak adresi belirtir."
+    ],
+    [
+     "HTML5",
+     "Ses, video ve canvas desteği getirdi, hata kontrolü gelişti, yeni input türleri eklendi. HTML4 1999'da çıktı."
+    ],
+    [
+     "<video>",
+     "Desteklenen formatlar mp4, webM, ogg. Parametreler: controls (oynat, durdur, ses kontrolü), loop (bitince yeniden başlat), autoplay (sayfa yüklenince başlat), poster (oynatılmadan önce gösterilen resim; kullanılacaksa autoplay kaldırılır), width. rel bir video parametresi değildir."
+    ],
+    [
+     "<audio>",
+     "Desteklenen formatlar mp3, ogg, wav. loop parametresi oynatımı otomatik olarak yeniden başlatır."
+    ],
+    [
+     "<figure> ve <figcaption>",
+     "<figure> resim, diyagram ya da kod gibi öğeleri gruplar ve sayfa akışından bağımsızdır. <figcaption> bu öğeye başlık ekler."
+    ],
+    [
+     "<embed>",
+     "Flash (.swf), PDF ve eski sürümlerde video eklemek için kullanılır. Parametreleri: align (left/right), quality (high/medium/low), pluginspage."
+    ],
+    [
+     "YouTube ve harita",
+     "YouTube'un 'Ekle' düğmesi <iframe> kodu üretir. Google Maps de aynı şekilde HTML kodu üretir, kopyalanıp sayfaya yapıştırılır."
+    ],
+    [
+     "Medya stilleri",
+     "border: 1px solid #ccc; padding: 15px; background-color; box-shadow (gölge); border-radius (köşeleri yuvarlar). 'Encoder' diye bir stil özelliği yoktur."
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Tablo Yapılarının Oluşturulması",
+   "kartlar": [
+    [
+     "4 temel bileşen",
+     "Satır (row), sütun (column), hücre (cell), veri (data)."
+    ],
+    [
+     "Tablo etiketleri",
+     "<table> tablo, <tr> satır (table row), <td> hücre (table data), <th> başlık hücresi (table heading; otomatik olarak koyu ve ortalı), <caption> tablo başlığı."
+    ],
+    [
+     "Tam genişlik",
+     "<table style=\"width:100%\"> tabloyu sayfa genişliğinde yapar."
+    ],
+    [
+     "Neden standart biçim?",
+     "Sayfanın yorumunu tarayıcıya bırakmamak, kolay yönetilebilirlik ve algılama kolaylığı (Gestalt benzerlik ilkesi)."
+    ],
+    [
+     "Veri yerleşimi",
+     "border-spacing: hücre kenarlıkları arasındaki boşluk. padding: kenarlık ile veri arasındaki boşluk. text-align: verinin hizalanması."
+    ],
+    [
+     "border-collapse",
+     "collapse değeri tablo ve hücre kenarlıklarını tek kenarlıkta birleştirir."
+    ],
+    [
+     "id attribute",
+     "table#t01 { … } ile tablolara kimlik verilir ve istenen tablolara farklı özellikler uygulanır."
+    ],
+    [
+     "Tek ve çift satırlar",
+     "tr:nth-child(odd) tek numaralı satırları, tr:nth-child(even) çift numaralı satırları seçer."
+    ],
+    [
+     "Bölme ve birleştirme",
+     "colspan sütun yönünde birleştirir (yan yana hücreler). rowspan satır yönünde birleştirir (alt alta hücreler)."
+    ],
+    [
+     "Örnek stiller",
+     "th { background-color: red; color: white; } başlık hücresinin arka planını kırmızı, yazısını beyaz yapar. Başlığı sola yaslamak için th { text-align: left; } yazılır."
+    ]
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "id": "u1-01",
+   "u": 1,
+   "s": "Web teknolojisinin atası sayılan ARPANET hangi yıl hayata geçmiştir?",
+   "c": [
+    "1969",
+    "1961",
+    "1962",
+    "1982",
+    "1990"
+   ],
+   "d": 0,
+   "a": "İlk mesaj 1969'un Ağustos ayında UCLA'ya gönderilmiştir."
+  },
+  {
+   "id": "u1-02",
+   "u": 1,
+   "s": "İnternet üzerinden dosyaların iletilmesi amacıyla kullanılan protokol hangisidir?",
+   "c": [
+    "FTP",
+    "HTTP",
+    "SMTP",
+    "TCP",
+    "DNS"
+   ],
+   "d": 0,
+   "a": "FTP 1971'de Abhay Bhushan tarafından yazılmıştır. Hemen her yıl sınavda çıkıyor."
+  },
+  {
+   "id": "u1-03",
+   "u": 1,
+   "s": "Web sayfalarının iletimini sağlamak için kullanılan protokol hangisidir?",
+   "c": [
+    "HTTP",
+    "SMTP",
+    "FTP",
+    "UDP",
+    "News"
+   ],
+   "d": 0,
+   "a": "HTTP, web sunucusu ile istemci arasındaki iletişimi tanımlar."
+  },
+  {
+   "id": "u1-04",
+   "u": 1,
+   "s": "Elektronik postaların gönderilmesi için kullanılan protokol hangisidir?",
+   "c": [
+    "SMTP",
+    "HTTP",
+    "FTP",
+    "ARP",
+    "URP"
+   ],
+   "d": 0,
+   "a": "Gönderici sunucudaki SMTP istemcisi, alıcı sunucuyla TCP üzerinden bağlantı kurar."
+  },
+  {
+   "id": "u1-05",
+   "u": 1,
+   "s": "Paket anahtarlama tekniği hangi araştırmacının çalışmaları sonucunda ortaya çıkmıştır?",
+   "c": [
+    "Leonard Kleinrock",
+    "Vannevar Bush",
+    "Doug Engelbart",
+    "Ted Nelson",
+    "Robert Metcalfe"
+   ],
+   "d": 0,
+   "a": "Kleinrock 1961'de çalışmaya başladı. Paket anahtarlama ARPANET'in temel yapı taşıdır."
+  },
+  {
+   "id": "u1-06",
+   "u": 1,
+   "s": "Tim Berners-Lee'nin 1990'da yazdığı ve webin üç temel teknolojisi kabul edilen teknolojiler hangileridir?",
+   "c": [
+    "HTTP, HTML, URL (URI)",
+    "DNS, IP, URL",
+    "TCP, FTP, HTTP",
+    "SMTP, HTML, FTP",
+    "WWW, IP, DNS"
+   ],
+   "d": 0,
+   "a": "Berners-Lee aynı yıl ilk tarayıcı WorldWideWeb'i yazmış ve ilk sunucuyu kurmuştur."
+  },
+  {
+   "id": "u1-07",
+   "u": 1,
+   "s": "1984 yılında ortaya konan ve IP adreslerini akılda kalıcı alan adlarıyla eşleştiren sistem hangisidir?",
+   "c": [
+    "Domain Name System (DNS)",
+    "File Transfer Protocol",
+    "Transmission Control Protocol",
+    "Interface Message Processors",
+    "World Wide Web"
+   ],
+   "d": 0,
+   "a": "DNS, Paul Mockapetris tarafından ortaya konmuştur."
+  },
+  {
+   "id": "u1-08",
+   "u": 1,
+   "s": "Kullanıcıların internete kendi altyapıları üzerinden bağlanmasını sağlayan ticari kuruluşlara ne ad verilir?",
+   "c": [
+    "İnternet servis sağlayıcıları",
+    "Web sunucuları",
+    "Proxy sunucuları",
+    "Web tarayıcı üreticileri",
+    "İnternet protokolü tanımlayıcıları"
+   ],
+   "d": 0,
+   "a": "İSS'ler IP adreslerini kullanıcılara tanımlar."
+  },
+  {
+   "id": "u1-09",
+   "u": 1,
+   "s": "Web ağına kesintisiz bağlı çalışan ve web sayfalarının dosyalarını barındırıp servis eden bilgisayarlara ne ad verilir?",
+   "c": [
+    "Web sunucusu",
+    "Web istemcisi",
+    "Ethernet",
+    "Arabirim mesaj işlemcisi",
+    "Network"
+   ],
+   "d": 0,
+   "a": "Web sunucusunun temel görevi barındırma (hosting) hizmeti vermektir."
+  },
+  {
+   "id": "u1-10",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi web teknolojisinin gelişimiyle birlikte kullanılmaya başlanan sunuculardan biri değildir?",
+   "c": [
+    "Ethernet sunucusu",
+    "Web sunucusu",
+    "Proxy sunucusu",
+    "FTP sunucusu",
+    "DNS sunucusu"
+   ],
+   "d": 0,
+   "a": "Ethernet bir yerel ağ teknolojisidir, bir sunucu türü değildir."
+  },
+  {
+   "id": "u1-11",
+   "u": 1,
+   "s": "Temel görevi internet trafiğini verimli kılmak ve aynı sayfayı isteyen kullanıcılara hızlı erişim sağlamak olan sunucu hangisidir?",
+   "c": [
+    "Proxy sunucusu",
+    "DNS sunucusu",
+    "FTP sunucusu",
+    "E-posta sunucusu",
+    "Web sunucusu"
+   ],
+   "d": 0,
+   "a": "Proxy, girilen sayfaların kopyasını kendi diskinde saklar ve tekrar istendiğinde oradan sunar."
+  },
+  {
+   "id": "u1-12",
+   "u": 1,
+   "s": "Web ağına bağlanan kullanıcıların sitelerle bağlantı kurmak için kullandıkları yazılıma ne ad verilir?",
+   "c": [
+    "Web tarayıcısı",
+    "Web sunucusu",
+    "Web sitesi",
+    "Web protokolü",
+    "Web sayfası"
+   ],
+   "d": 0,
+   "a": "Tarayıcı sunucudan HTML kodlarını alır ve görsel sayfaya dönüştürür."
+  },
+  {
+   "id": "u1-13",
+   "u": 1,
+   "s": "Tarayıcılar web sayfasını görüntülerken hangi dille oluşturulmuş dosyaları çözümler?",
+   "c": [
+    "HTML",
+    "ASP",
+    "PHP",
+    "Basic",
+    "Perl"
+   ],
+   "d": 0,
+   "a": "PHP ve ASP sunucu tarafında çalışır, tarayıcıya giden sonuç HTML'dir."
+  },
+  {
+   "id": "u1-14",
+   "u": 1,
+   "s": "Grafik arayüzlü ve platformlar arası çalışan ilk web tarayıcısı hangisidir?",
+   "c": [
+    "Mosaic",
+    "WorldWideWeb",
+    "Netscape",
+    "Internet Explorer",
+    "Opera"
+   ],
+   "d": 0,
+   "a": "Mosaic'i 1993'te Mark Andreessen NCSA'da geliştirdi. İlk tarayıcı WorldWideWeb'dir ama yalnızca NeXTStep'te çalışıyordu."
+  },
+  {
+   "id": "u1-15",
+   "u": 1,
+   "s": "192 ile 223 arasında bir değerle başlayan IP adresleri hangi sınıftadır?",
+   "c": [
+    "C sınıfı",
+    "A sınıfı",
+    "B sınıfı",
+    "D sınıfı",
+    "E sınıfı"
+   ],
+   "d": 0,
+   "a": "A sınıfı 1-126, B sınıfı 128-191, C sınıfı 192-223 aralığında başlar."
+  },
+  {
+   "id": "u1-16",
+   "u": 1,
+   "s": "IPv4 ve IPv6 adreslerinin uzunlukları sırasıyla kaç bittir?",
+   "c": [
+    "32 ve 128",
+    "16 ve 64",
+    "32 ve 64",
+    "64 ve 128",
+    "8 ve 32"
+   ],
+   "d": 0,
+   "a": "IPv4'te yaklaşık 4 milyar adres var. Adres yetersizliği nedeniyle IPv6'ya geçiliyor."
+  },
+  {
+   "id": "u1-17",
+   "u": 1,
+   "s": "Web ağına bağlı her sistemin veri alışverişi için kullandığı benzersiz numaralara ne ad verilir?",
+   "c": [
+    "İnternet protokolü (IP) adresi",
+    "Alan adı sistemi",
+    "Dosya transfer protokolü",
+    "İnternet servis sağlayıcısı",
+    "İletim kontrol sistemi"
+   ],
+   "d": 0,
+   "a": "IP adresi kullanıcının ülkesini, şehrini ve servis sağlayıcısını belirlemeye de yarar."
+  },
+  {
+   "id": "u1-18",
+   "u": 1,
+   "s": "Türkiye'de IP adresleri ve alan adları konusunda yetkili kurum hangisidir?",
+   "c": [
+    "Orta Doğu Teknik Üniversitesi",
+    "BTK",
+    "TÜBİTAK",
+    "Türk Telekom",
+    "Anadolu Üniversitesi"
+   ],
+   "d": 0,
+   "a": "Dünyada bu yönetim ICANN ve IANA'dadır."
+  },
+  {
+   "id": "u1-19",
+   "u": 1,
+   "s": "E-posta adreslerinde @ işaretini ilk kullanan ve 1971'de asenkron mesajlaşma sistemini geliştiren kişi kimdir?",
+   "c": [
+    "Ray Tomlinson",
+    "Tim Berners-Lee",
+    "Vint Cerf",
+    "Paul Mockapetris",
+    "Abhay Bhushan"
+   ],
+   "d": 0,
+   "a": "Tomlinson, SNDMSG uygulamasını CYPNET protokolüyle birleştirmiştir."
+  },
+  {
+   "id": "u1-20",
+   "u": 1,
+   "s": "Farklı ağların birbirine bağlanmasını sağlayan TCP protokolünü 1974'te kimler yazmıştır?",
+   "c": [
+    "Vint Cerf ve Bob Kahn",
+    "Metcalfe ve Boggs",
+    "Berners-Lee ve Cailliau",
+    "Andreessen ve Clark",
+    "Licklider ve Roberts"
+   ],
+   "d": 0,
+   "a": "TCP/IP 1982'de internetin standart protokolü oldu. Metcalfe ve Boggs ise Ethernet'i geliştirdi."
+  },
+  {
+   "id": "u1-21",
+   "u": 1,
+   "s": "Bilgisayar etkileşimini kolaylaştırmak için fareyi ilk kez kullanan ve NLS sistemini geliştiren kişi kimdir?",
+   "c": [
+    "Doug Engelbart",
+    "Ted Nelson",
+    "Vannevar Bush",
+    "Licklider",
+    "Kleinrock"
+   ],
+   "d": 0,
+   "a": "NLS, Bush'un hipermetin öngörüsünün ilk başarılı uygulamasıdır."
+  },
+  {
+   "id": "u1-22",
+   "u": 1,
+   "s": "Hipermetin kavramını 1965'te ortaya koyan ve Xanadu sistemini tasarlayan kişi kimdir?",
+   "c": [
+    "Ted Nelson",
+    "Doug Engelbart",
+    "Vannevar Bush",
+    "Tim Berners-Lee",
+    "Larry Roberts"
+   ],
+   "d": 0,
+   "a": "Xanadu tamamlanamadı ama World Wide Web'e ilham verdi."
+  },
+  {
+   "id": "u1-23",
+   "u": 1,
+   "s": "İnternetin açık ve herkes tarafından erişilebilir küresel bir kaynak olarak kalmasını sağlamak amacıyla kurulan yapı hangisidir?",
+   "c": [
+    "Mozilla Vakfı",
+    "Google Vakfı",
+    "Navigator Vakfı",
+    "Firefox Vakfı",
+    "Web Vakfı"
+   ],
+   "d": 0,
+   "a": "Mozilla Vakfı 2002'de Firefox'u geliştirmiştir."
+  },
+  {
+   "id": "u1-24",
+   "u": 1,
+   "s": "I. ASP  II. PHP  III. CSS\nBunlardan hangileri dinamik web sayfaları oluşturmak için kullanılan programlama dillerindendir?",
+   "c": [
+    "I ve II",
+    "Yalnız I",
+    "Yalnız III",
+    "I ve III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "a": "CSS bir biçimlendirme (stil) dilidir, programlama dili değildir. Dinamik sayfalar JavaScript, PHP ve ASP ile yapılır."
+  },
+  {
+   "id": "u1-25",
+   "u": 1,
+   "s": "İki resim ve bir animasyon içeren bir web sayfası toplam kaç dosyadan oluşur?",
+   "c": [
+    "4",
+    "3",
+    "2",
+    "1",
+    "5"
+   ],
+   "d": 0,
+   "a": "HTML dosyası ve 3 nesne dosyası. Nesneler sayfaya gömülmez, URL ile tanımlanır."
+  },
+  {
+   "id": "u1-26",
+   "u": 1,
+   "s": "Tarayıcıya 'http://www.login.anadolu.edu.tr/login.html' yazıldığında tarayıcı sunucuyla hangi protokolle iletişim kurmak istediğini belirtir?",
+   "c": [
+    "HTTP",
+    "TCP",
+    "WWW",
+    "HTML",
+    "FTP"
+   ],
+   "d": 0,
+   "a": "URL protokol, alan adı ve dosya yolundan oluşur. Başındaki 'http' protokoldür."
+  },
+  {
+   "id": "u2-01",
+   "u": 2,
+   "s": "HTML'de fazladan boşluk vermek için kullanılan özel karakter hangisidir?",
+   "c": [
+    "&nbsp;",
+    "&lt;",
+    "&gt;",
+    "&amp;",
+    "&quot;"
+   ],
+   "d": 0,
+   "a": "&lt; < işaretini, &gt; > işaretini, &amp; & işaretini, &quot; çift tırnağı gösterir."
+  },
+  {
+   "id": "u2-02",
+   "u": 2,
+   "s": "HTML'de & (ve) karakterini doğru görüntülemek için kullanılan kod hangisidir?",
+   "c": [
+    "&amp;",
+    "&nbsp;",
+    "&lt;",
+    "&gt;",
+    "&quot;"
+   ],
+   "d": 0,
+   "a": "amp, ampersand'ın kısaltmasıdır."
+  },
+  {
+   "id": "u2-03",
+   "u": 2,
+   "s": "HTML'de &lt; ve &gt; özel karakterleri neyi temsil eder?",
+   "c": [
+    "< ve >",
+    "Boşluk ve paragraf başı",
+    "' ve \"",
+    "/ ve //",
+    "Tarih ve saat"
+   ],
+   "d": 0,
+   "a": "lt less than, gt greater than demektir."
+  },
+  {
+   "id": "u2-04",
+   "u": 2,
+   "s": "Metin özellikleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+   "c": [
+    "<i> seçilen metni altı çizili yapar.",
+    "<b> seçilen metni koyu yapar.",
+    "<h> başlıkları belirlemede kullanılır.",
+    "<font> yazı rengini belirlemek için kullanılır.",
+    "<font> yazı büyüklüğünü belirlemek için kullanılır."
+   ],
+   "d": 0,
+   "a": "<i> italik yapar, altı çizili için <u> kullanılır. Bu soru her yıl çıkıyor."
+  },
+  {
+   "id": "u2-05",
+   "u": 2,
+   "s": "Türkçe karakter sorunu yaşayan bir tasarımcı hangi etiket ve parametreyi kullanmalıdır?",
+   "c": [
+    "<meta charset=\"UTF-8\">",
+    "<body charset=\"UTF-8\">",
+    "<meta style=\"UTF-8\">",
+    "<body style=\"UTF-8\">",
+    "<title charset=\"turkish.css\">"
+   ],
+   "d": 0,
+   "a": "windows-1254 de kullanılabilir. Meta etiketi <head> içine yazılır."
+  },
+  {
+   "id": "u2-06",
+   "u": 2,
+   "s": "<font> etiketiyle yazının tipi değiştirilmek istendiğinde hangi parametre kullanılır?",
+   "c": [
+    "face",
+    "color",
+    "size",
+    "charset",
+    "background"
+   ],
+   "d": 0,
+   "a": "face yazı tipini, size büyüklüğü, color rengi belirler."
+  },
+  {
+   "id": "u2-07",
+   "u": 2,
+   "s": "Sayfanın genel arka plan rengini belirleyen bgcolor özelliği hangi etiket içinde kullanılır?",
+   "c": [
+    "<body>",
+    "<head>",
+    "<meta>",
+    "<article>",
+    "<footer>"
+   ],
+   "d": 0,
+   "a": "Tüm sayfaya ait değişiklikler <body> etiketine parametre eklenerek yapılır."
+  },
+  {
+   "id": "u2-08",
+   "u": 2,
+   "s": "Bir web sayfasının hangi özelliği <head> </head> bölümünde tanımlanır?",
+   "c": [
+    "Sayfa başlığı, karakter seti ve meta verileri",
+    "Tablolar ve resimler",
+    "Form elemanları ve bağlantılar",
+    "Etkileşimli arayüz öğeleri",
+    "Paragraf metinleri"
+   ],
+   "d": 0,
+   "a": "Görünen içerik <body> bölümünde yer alır."
+  },
+  {
+   "id": "u2-09",
+   "u": 2,
+   "s": "HTML'de alt satıra geçmeyi sağlayan ve kapatma etiketi olmayan etiket hangisidir?",
+   "c": [
+    "<br>",
+    "<p>",
+    "<hr>",
+    "<li>",
+    "<h1>"
+   ],
+   "d": 0,
+   "a": "'Açılan etiket kapatılır' kuralı <br> için geçerli değildir."
+  },
+  {
+   "id": "u2-10",
+   "u": 2,
+   "s": "<p> etiketindeki align parametresinin alabileceği değerlerden biri değildir?",
+   "c": [
+    "middle",
+    "right",
+    "left",
+    "justify",
+    "center"
+   ],
+   "d": 0,
+   "a": "align dört değer alır: right, left, justify ve center."
+  },
+  {
+   "id": "u2-11",
+   "u": 2,
+   "s": "HTML'de <li> etiketi ne işe yarar?",
+   "c": [
+    "Maddeleme",
+    "Bölümleme",
+    "Saydamlaştırma",
+    "Boyutlandırma",
+    "Çerçeveleme"
+   ],
+   "d": 0,
+   "a": "<li> etiketi sıralı (<ol>) ve sırasız (<ul>) listelerde madde oluşturur."
+  },
+  {
+   "id": "u2-12",
+   "u": 2,
+   "s": "Sırasız listede (<ul>) type parametresinin alabileceği değerler hangileridir?",
+   "c": [
+    "disk, circle, square",
+    "A, a, 1, i, I",
+    "left, right, center",
+    "rect, circle, poly",
+    "odd, even"
+   ],
+   "d": 0,
+   "a": "A, a, 1, i, I değerleri sıralı listenin (<ol>) type değerleridir."
+  },
+  {
+   "id": "u2-13",
+   "u": 2,
+   "s": "Madde işareti ve numarası görünmeyen tanım (kategorik) listelerinde hangi etiketler kullanılır?",
+   "c": [
+    "<dl>, <dt>, <dd>",
+    "<ol>, <li>",
+    "<ul>, <li>",
+    "<table>, <tr>, <td>",
+    "<map>, <area>"
+   ],
+   "d": 0,
+   "a": "<dl> listeyi, <dt> kategoriyi, <dd> kategorinin içindeki seçeneği tanımlar."
+  },
+  {
+   "id": "u2-14",
+   "u": 2,
+   "s": "Sayfaya eklenmek istenen bağlantı adresi <a> etiketinin hangi özelliğine yazılır?",
+   "c": [
+    "href",
+    "target",
+    "style",
+    "url",
+    "blank"
+   ],
+   "d": 0,
+   "a": "Örnek: <a href=\"anasayfa.html\">Ana Sayfaya Dön</a>"
+  },
+  {
+   "id": "u2-15",
+   "u": 2,
+   "s": "<a href=\"resimler/balik.jpg\">balıklar</a> kullanımıyla ilgili hangisi doğrudur?",
+   "c": [
+    "'balıklar' yazısına tıklanınca resimler klasöründeki balik.jpg açılır.",
+    "Resim sayfaya doğrudan gömülür.",
+    "balik.jpg dosyası silinir.",
+    "Bağlantı yalnızca HTML sayfalarına verilebilir.",
+    "Yazı ekranda görünmez."
+   ],
+   "d": 0,
+   "a": "Bağlantı yalnızca sayfalara değil, resim, ses ve dosyalara da verilebilir."
+  },
+  {
+   "id": "u2-16",
+   "u": 2,
+   "s": "Stil kullanımında class seçici ve id seçici için sırasıyla hangi işaretler kullanılır?",
+   "c": [
+    ". ve #",
+    "# ve .",
+    "@ ve #",
+    "& ve %",
+    "* ve ."
+   ],
+   "d": 0,
+   "a": "Etiketin içinde class=\"\" veya id=\"\" ile çağrılır."
+  },
+  {
+   "id": "u2-17",
+   "u": 2,
+   "s": "CSS'te bir id seçicisi tanımlanırken kullanılan işaret hangisidir?",
+   "c": [
+    "#",
+    ".",
+    "@",
+    "&",
+    "*"
+   ],
+   "d": 0,
+   "a": "Örnek: #baslik { color: red; }"
+  },
+  {
+   "id": "u2-18",
+   "u": 2,
+   "s": "Kelime ya da cümle gibi özel seçimlere stil seçicisi atamak için hangi etiket kullanılır?",
+   "c": [
+    "<span>",
+    "<href>",
+    "<head>",
+    "<type>",
+    "<body>"
+   ],
+   "d": 0,
+   "a": "<p> bütün paragrafı etkiler, <span> ise belirli bir aralığı seçer."
+  },
+  {
+   "id": "u2-19",
+   "u": 2,
+   "s": "<link rel=\"stylesheet\" type=\"text/css\" href=\"stil.css\" /> etiketi ne işe yarar?",
+   "c": [
+    "stil.css adlı harici CSS dosyasını sayfaya dahil eder.",
+    "Başka bir web sitesine yönlendirir.",
+    "stil.css dosyasını siler.",
+    "stil.css dosyasını salt okunur yapar.",
+    "stil.css dosyasına değiştirme özelliği katar."
+   ],
+   "d": 0,
+   "a": "Harici CSS, <link> veya @import ile çağrılır."
+  },
+  {
+   "id": "u2-20",
+   "u": 2,
+   "s": "Stil tanımlamak için kullanılan ve hem tek sayfada hem de tüm sayfaları etkileyecek şekilde tanımlanabilen dil hangisidir?",
+   "c": [
+    "CSS",
+    "ASP",
+    "PHP",
+    "JavaScript",
+    "Python"
+   ],
+   "d": 0,
+   "a": "CSS, Cascading Style Sheets (basamaklı stil sayfaları) demektir."
+  },
+  {
+   "id": "u2-21",
+   "u": 2,
+   "s": "I. color: blue;  II. font-family: 300px;  III. text-align: left;  IV. background-color: red;\nBu stil tanımlarından hangileri doğrudur?",
+   "c": [
+    "I, III ve IV",
+    "Yalnız I",
+    "I ve III",
+    "II, III ve IV",
+    "Yalnız II"
+   ],
+   "d": 0,
+   "a": "font-family bir yazı tipi adı alır (örneğin Arial), piksel değeri almaz."
+  },
+  {
+   "id": "u2-22",
+   "u": 2,
+   "s": "Aşağıdaki CSS özelliklerinden hangisi \"#EE67FF\" gibi bir değer alabilir?",
+   "c": [
+    "background-color",
+    "border-radius",
+    "margin",
+    "height",
+    "padding"
+   ],
+   "d": 0,
+   "a": "#EE67FF onaltılık bir renk kodudur. Renk alan özellikler color ve background-color'dır."
+  },
+  {
+   "id": "u2-23",
+   "u": 2,
+   "s": "Tüm <p> etiketlerinin biçimini tek seferde değiştirmek için stil nerede tanımlanmalıdır?",
+   "c": [
+    "<head> içindeki <style> etiketleri arasında (gömülü stil)",
+    "Her <p> etiketinin içinde tek tek",
+    "<body> etiketinin sonunda",
+    "<title> etiketinde",
+    "<br> etiketinde"
+   ],
+   "d": 0,
+   "a": "Gömülü stil, tanımlandığı sayfadaki tüm ilgili etiketlere uygulanır."
+  },
+  {
+   "id": "u2-24",
+   "u": 2,
+   "s": "H<small>2</small>O yazımında <small> etiketi ne işe yarar?",
+   "c": [
+    "Alt simge oluşturur.",
+    "Üst simge oluşturur.",
+    "Metni koyu yapar.",
+    "Metni siler.",
+    "Satırı böler."
+   ],
+   "d": 0,
+   "a": "Kitapta <small> alt simge, <big> üst simge olarak anlatılır."
+  },
+  {
+   "id": "u3-01",
+   "u": 3,
+   "s": "<img> etiketinin width parametresi resmin hangi özelliğini ayarlar?",
+   "c": [
+    "Genişliğini",
+    "Kalitesini",
+    "Kaynak adresini",
+    "Altındaki metni",
+    "Arka plan desenini"
+   ],
+   "d": 0,
+   "a": "width genişliği, height yüksekliği piksel cinsinden belirler. Üç yıldır sınavda çıkıyor."
+  },
+  {
+   "id": "u3-02",
+   "u": 3,
+   "s": "Sayfaya eklenen bir resmi sağa ya da sola konumlandırmak için hangi özellik kullanılır?",
+   "c": [
+    "align",
+    "padding",
+    "margin",
+    "rect",
+    "alt"
+   ],
+   "d": 0,
+   "a": "<img> etiketinin align parametresi yalnızca left ve right değerlerini alır. Ortalamak için <center> kullanılır."
+  },
+  {
+   "id": "u3-03",
+   "u": 3,
+   "s": "<img> etiketinde resim açılmadığında ya da üzerine gelindiğinde görünecek metni belirleyen parametre hangisidir?",
+   "c": [
+    "alt",
+    "src",
+    "border",
+    "usemap",
+    "title"
+   ],
+   "d": 0,
+   "a": "border çerçeve kalınlığını belirler; 0 verilirse çerçeve olmaz."
+  },
+  {
+   "id": "u3-04",
+   "u": 3,
+   "s": "iletisim.html sayfasına eklenmek istenen logo.jpg dosyası 'resimler' adlı alt klasördeyse doğru src tanımı hangisidir?",
+   "c": [
+    "src=\"resimler/logo.jpg\"",
+    "src=\"logoresimler.jpg\"",
+    "src=\"/logo/resim.jpg\"",
+    "src=\"image/logo.jpg\"",
+    "src=\"../logo.jpg\""
+   ],
+   "d": 0,
+   "a": "Dosya yolu HTML dosyasının bulunduğu yere göre yazılır."
+  },
+  {
+   "id": "u3-05",
+   "u": 3,
+   "s": "Resim haritası oluştururken <img> etiketiyle birlikte kullanılması gereken parametre hangisidir?",
+   "c": [
+    "usemap",
+    "mapuse",
+    "src",
+    "align",
+    "alt"
+   ],
+   "d": 0,
+   "a": "usemap değeri yazılırken başına # konmalıdır. Alanlar <map> ve <area> ile tanımlanır."
+  },
+  {
+   "id": "u3-06",
+   "u": 3,
+   "s": "Resim haritasında çokgen tipinde bir alan tanımlamak için hangi shape değeri kullanılır?",
+   "c": [
+    "poly",
+    "circle",
+    "rect",
+    "cube",
+    "hexa"
+   ],
+   "d": 0,
+   "a": "rect dikdörtgen, circle daire, poly çokgen alan tanımlar."
+  },
+  {
+   "id": "u3-07",
+   "u": 3,
+   "s": "I. circle  II. rect  III. curve\nBunlardan hangileri resim haritası için kullanılabilecek shape değerleridir?",
+   "c": [
+    "I ve II",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III",
+    "II ve III"
+   ],
+   "d": 0,
+   "a": "shape değerleri rect, circle ve poly'dir. curve diye bir değer yoktur."
+  },
+  {
+   "id": "u3-08",
+   "u": 3,
+   "s": "shape=\"circle\" için coords parametresi hangi biçimde yazılır?",
+   "c": [
+    "x, y, r (merkez ve yarıçap)",
+    "x1, y1, x2, y2",
+    "İstenen sayıda x, y noktası",
+    "Yalnızca r",
+    "Genişlik ve yükseklik"
+   ],
+   "d": 0,
+   "a": "rect için iki köşe noktası, poly için istenen sayıda nokta yazılır."
+  },
+  {
+   "id": "u3-09",
+   "u": 3,
+   "s": "HTML5'te video kontrollerini (başlat, durdur, ses) etkinleştiren parametre hangisidir?",
+   "c": [
+    "controls",
+    "autoplay",
+    "loop",
+    "manage",
+    "settings"
+   ],
+   "d": 0,
+   "a": "controls oynatma, durdurma, ses ve tam ekran düğmelerini getirir."
+  },
+  {
+   "id": "u3-10",
+   "u": 3,
+   "s": "HTML5'te bir videonun sayfa yüklenir yüklenmez başlaması için hangi parametre kullanılır?",
+   "c": [
+    "autoplay",
+    "loop",
+    "poster",
+    "controls",
+    "width"
+   ],
+   "d": 0,
+   "a": "poster kullanılacaksa autoplay kaldırılmalıdır."
+  },
+  {
+   "id": "u3-11",
+   "u": 3,
+   "s": "<audio> etiketiyle kullanılan loop parametresinin işlevi nedir?",
+   "c": [
+    "Ses dosyasının oynatımını otomatik olarak yeniden başlatır.",
+    "Kullanıcı denetim düğmelerini etkinleştirir.",
+    "Sesi orta seviyede başlatır.",
+    "Ses dosyasını görünmez yapar.",
+    "Ses dosyaları arasında geçiş sağlar."
+   ],
+   "d": 0,
+   "a": "loop parametresi video ve seste döngüyü sağlar."
+  },
+  {
+   "id": "u3-12",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi <video> etiketinin parametrelerinden biri değildir?",
+   "c": [
+    "rel",
+    "controls",
+    "width",
+    "poster",
+    "autoplay"
+   ],
+   "d": 0,
+   "a": "rel parametresi <link> etiketinde kullanılır (rel=\"stylesheet\")."
+  },
+  {
+   "id": "u3-13",
+   "u": 3,
+   "s": "Videonun oynatılmasından önce onu temsil eden bir resmin gösterilmesini sağlayan parametre hangisidir?",
+   "c": [
+    "poster",
+    "autoplay",
+    "loop",
+    "src",
+    "type"
+   ],
+   "d": 0,
+   "a": "poster kullanılırken autoplay özelliği kaldırılır."
+  },
+  {
+   "id": "u3-14",
+   "u": 3,
+   "s": "HTML5'te <video> etiketinin desteklediği dosya formatları hangileridir?",
+   "c": [
+    "mp4, webM, ogg",
+    "mp3, wav, ogg",
+    "avi, wmv, flv",
+    "swf, gif, png",
+    "mov, mkv, 3gp"
+   ],
+   "d": 0,
+   "a": "Ses için mp3, ogg ve wav desteklenir."
+  },
+  {
+   "id": "u3-15",
+   "u": 3,
+   "s": "Web sayfasına PDF dosyası eklemek isteyen tasarımcı hangi etiketi kullanmalıdır?",
+   "c": [
+    "<embed>",
+    "<include>",
+    "<usepdf>",
+    "<usemap>",
+    "<css>"
+   ],
+   "d": 0,
+   "a": "<embed> ile Flash (.swf) animasyonları da eklenir. Her yıl sınavda çıkıyor."
+  },
+  {
+   "id": "u3-16",
+   "u": 3,
+   "s": "Önceden hazırlanmış bir Flash uygulamasını (.swf) sayfaya dahil etmek için en uygun etiket hangisidir?",
+   "c": [
+    "<embed>",
+    "<img>",
+    "<table>",
+    "<frame>",
+    "<video>"
+   ],
+   "d": 0,
+   "a": "<embed> etiketi align, quality ve pluginspage parametrelerini alabilir."
+  },
+  {
+   "id": "u3-17",
+   "u": 3,
+   "s": "YouTube videolarının sayfaya eklenmesi için YouTube'un ürettiği entegrasyon kodu hangi etikete dayanır?",
+   "c": [
+    "<iframe>",
+    "<video>",
+    "<src>",
+    "<link>",
+    "<address>"
+   ],
+   "d": 0,
+   "a": "YouTube'daki 'Ekle' düğmesine tıklanınca <iframe> ile başlayan kod verilir."
+  },
+  {
+   "id": "u3-18",
+   "u": 3,
+   "s": "Video etiketine uygulanan stil özellikleriyle işlevlerinden hangisi yanlış eşleştirilmiştir?",
+   "c": [
+    "Encoder – köşeleri yuvarlar",
+    "Background-color – zemin rengini ayarlar",
+    "Border – kenarlık ekler",
+    "Height – yüksekliği belirler",
+    "Box-shadow – gölge ekler"
+   ],
+   "d": 0,
+   "a": "Köşeleri yuvarlayan özellik border-radius'tur. 'Encoder' diye bir stil özelliği yoktur."
+  },
+  {
+   "id": "u3-19",
+   "u": 3,
+   "s": "<figcaption> etiketinin işlevi nedir?",
+   "c": [
+    "<figure> ile belirtilen öğeye başlık ekler.",
+    "Resmi sağa hizalar.",
+    "Videoyu döngüye alır.",
+    "Resim haritası oluşturur.",
+    "Tablo başlığı oluşturur."
+   ],
+   "d": 0,
+   "a": "<figure> resim, diyagram ve kod gibi öğeleri gruplar ve sayfa akışından bağımsızdır."
+  },
+  {
+   "id": "u3-20",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi HTML5'in getirdiği yeniliklerden biri değildir?",
+   "c": [
+    "Flash eklentisini zorunlu hale getirmesi",
+    "Ses ve video desteği",
+    "Canvas ile iki boyutlu çizim",
+    "Yeni input türleri",
+    "Daha gelişmiş hata kontrolü"
+   ],
+   "d": 0,
+   "a": "HTML5 ses ve videoyu eklentiye gerek bırakmadan destekler."
+  },
+  {
+   "id": "u3-21",
+   "u": 3,
+   "s": "<embed> etiketinin quality parametresi hangi değerleri alır?",
+   "c": [
+    "high, medium, low",
+    "left, right",
+    "true, false",
+    "1, 2, 3",
+    "on, off"
+   ],
+   "d": 0,
+   "a": "pluginspage parametresi, oynatıcı kurulu değilse kullanıcıyı gerekli siteye yönlendirir."
+  },
+  {
+   "id": "u3-22",
+   "u": 3,
+   "s": "Bir resmi 1 piksel kalınlığında gri bir çerçeve içine almak için hangi CSS tanımı kullanılır?",
+   "c": [
+    "border: 1px solid #ccc;",
+    "padding: 1px;",
+    "box-shadow: 1px;",
+    "margin: 1px gray;",
+    "outline-radius: 1px;"
+   ],
+   "d": 0,
+   "a": "padding çerçeve ile resim arasındaki boşluğu, box-shadow gölgeyi belirler."
+  },
+  {
+   "id": "u4-01",
+   "u": 4,
+   "s": "Her tabloda bulunan temel bileşenler hangileridir?",
+   "c": [
+    "Satır, sütun, hücre, veri",
+    "Satır, form, çerçeve, veri",
+    "Hücre, div, başlık, stil",
+    "Tablo, sayfa, paragraf, satır",
+    "Sütun, link, resim, veri"
+   ],
+   "d": 0,
+   "a": "Grafik bir tablo bileşeni değildir."
+  },
+  {
+   "id": "u4-02",
+   "u": 4,
+   "s": "Tablolarda içine veri yazılan kutucuklara ne ad verilir?",
+   "c": [
+    "Hücre",
+    "Satır",
+    "Sütun",
+    "Veri",
+    "Bütün"
+   ],
+   "d": 0,
+   "a": "Her dikdörtgen kutucuk bir hücredir (cell)."
+  },
+  {
+   "id": "u4-03",
+   "u": 4,
+   "s": "Tablo genişliğinin web sayfasının tamamını kaplamasını sağlayan kod hangisidir?",
+   "c": [
+    "<table style=\"width:100%\">",
+    "<table width:full>",
+    "<table style=\"width:0.8%\">",
+    "table#t01 {width: seksen%;}",
+    "<table#t01 {width: 4/5%;}>"
+   ],
+   "d": 0,
+   "a": "Genişlik değeri yüzde olarak verilir."
+  },
+  {
+   "id": "u4-04",
+   "u": 4,
+   "s": "HTML'de tabloya satır ekleyen etiket hangisidir?",
+   "c": [
+    "<tr>",
+    "<td>",
+    "<th>",
+    "<caption>",
+    "<col>"
+   ],
+   "d": 0,
+   "a": "tr table row, td table data, th table heading demektir."
+  },
+  {
+   "id": "u4-05",
+   "u": 4,
+   "s": "Tabloda açılan bir başlık hücresi hangi etiketle kapatılır?",
+   "c": [
+    "</th>",
+    "</td>",
+    "</tr>",
+    "</table>",
+    "</br>"
+   ],
+   "d": 0,
+   "a": "Başlık hücresi <th> ile açılır ve otomatik olarak koyu, ortalı görünür."
+  },
+  {
+   "id": "u4-06",
+   "u": 4,
+   "s": "Tablo başlığı olarak tanımlanan <th> hücresinin varsayılan biçimi nasıldır?",
+   "c": [
+    "Koyu ve ortalı",
+    "İtalik ve sola hizalı",
+    "Altı çizili ve sağa hizalı",
+    "Kırmızı ve küçük",
+    "Normal ve sola hizalı"
+   ],
+   "d": 0,
+   "a": "Diğer hücreler (<td>) varsayılan olarak sola hizalıdır."
+  },
+  {
+   "id": "u4-07",
+   "u": 4,
+   "s": "Tablo kenarlığı ile hücredeki veri arasına 10 piksel boşluk eklemek için hangi CSS kodu kullanılır?",
+   "c": [
+    "padding: 10px;",
+    "border-spacing: 10px;",
+    "margin: 10px;",
+    "border-radius: 10px;",
+    "border: 10px;"
+   ],
+   "d": 0,
+   "a": "padding kenarlık ile veri arasındaki boşluğu, border-spacing ise hücre kenarlıkları arasındaki boşluğu ayarlar."
+  },
+  {
+   "id": "u4-08",
+   "u": 4,
+   "s": "Hücre kenarlığı çizgileri arasındaki boşluğu ayarlayan CSS özelliği hangisidir?",
+   "c": [
+    "border-spacing",
+    "padding",
+    "text-align",
+    "border-collapse",
+    "width"
+   ],
+   "d": 0,
+   "a": "Örnek: border-spacing: 5px;"
+  },
+  {
+   "id": "u4-09",
+   "u": 4,
+   "s": "border-collapse özelliği 'collapse' değerini aldığında ne olur?",
+   "c": [
+    "Tablo ve hücre kenarlıkları tek kenarlıkta birleşir.",
+    "Tablo kenarlığı tamamen kaldırılır.",
+    "Tablo genişliği sayfa genişliğine ayarlanır.",
+    "Tablo en küçük genişliğe iner.",
+    "Kenarlıklar kalınlaşır."
+   ],
+   "d": 0,
+   "a": "Çift çizgi görünümü tek çizgiye düşer."
+  },
+  {
+   "id": "u4-10",
+   "u": 4,
+   "s": "I. rowspan  II. collapse  III. colspan\nBunlardan hangileri tablolardaki satır ve sütunları bölmek (birleştirmek) için kullanılır?",
+   "c": [
+    "I ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "a": "collapse bir kenarlık değeridir. Hemen her yıl sınavda çıkıyor."
+  },
+  {
+   "id": "u4-11",
+   "u": 4,
+   "s": "Tablo hücrelerini birden fazla sütun boyunca birleştirmek için hangi özellik kullanılır?",
+   "c": [
+    "colspan",
+    "rowspan",
+    "cellpadding",
+    "cellspacing",
+    "align"
+   ],
+   "d": 0,
+   "a": "col sütun (column), row satır demektir."
+  },
+  {
+   "id": "u4-12",
+   "u": 4,
+   "s": "Bir hücrenin üstündeki ya da altındaki iki hücreyi kapsayacak yükseklikte olması için hangi ifade kullanılır?",
+   "c": [
+    "rowspan=\"2\"",
+    "colspan=\"2\"",
+    "cellspacing=\"2\"",
+    "cellpadding=\"2\"",
+    "border-collapse=\"2\""
+   ],
+   "d": 0,
+   "a": "Dikey (alt alta) birleştirme rowspan ile yapılır."
+  },
+  {
+   "id": "u4-13",
+   "u": 4,
+   "s": "Tablolara kimlik verilerek istenen tablolara farklı özellikler eklenmesini sağlayan özellik hangisidir?",
+   "c": [
+    "id attribute",
+    "color attribute",
+    "href attribute",
+    "style attribute",
+    "title attribute"
+   ],
+   "d": 0,
+   "a": "Örnek: table#t01 { width: 100%; }"
+  },
+  {
+   "id": "u4-14",
+   "u": 4,
+   "s": "\"th { background-color: red; color: white; }\" tanımı ne yapar?",
+   "c": [
+    "Başlık hücrelerinin arka planını kırmızı, yazısını beyaz yapar.",
+    "Başlık arka planını beyaz yapar.",
+    "Hücre yazısını beyaz yapar.",
+    "Başlık yazısını kırmızı yapar.",
+    "Tüm hücrelerin arka planını kırmızı yapar."
+   ],
+   "d": 0,
+   "a": "background-color arka plan rengini, color yazı rengini belirler."
+  },
+  {
+   "id": "u4-15",
+   "u": 4,
+   "s": "Tablodaki başlık metnini sola yaslamak için hangisi kullanılır?",
+   "c": [
+    "th { text-align: left; }",
+    "tr { text-align: left; }",
+    "td { text-align: left; }",
+    "table { text-align: left; }",
+    "caption { text-align: left; }"
+   ],
+   "d": 0,
+   "a": "Başlık hücreleri th'dir. caption ise tablonun üstündeki açıklama başlığıdır."
+  },
+  {
+   "id": "u4-16",
+   "u": 4,
+   "s": "table#t01 tr:nth-child(odd) seçicisi neyi hedefler?",
+   "c": [
+    "t01 kimlikli tablonun tek numaralı satırlarını",
+    "Çift numaralı satırlarını",
+    "Yalnızca başlık satırını",
+    "Son satırı",
+    "Tüm sütunları"
+   ],
+   "d": 0,
+   "a": "Çift numaralı satırlar için even kullanılır."
+  },
+  {
+   "id": "u4-17",
+   "u": 4,
+   "s": "Tablonun üstünde görünen 'Tablo 1. Kişisel Bilgiler' gibi bir açıklama başlığı hangi etiketle eklenir?",
+   "c": [
+    "<caption>",
+    "<th>",
+    "<title>",
+    "<head>",
+    "<label>"
+   ],
+   "d": 0,
+   "a": "<th> ise sütun başlığı hücresidir."
+  },
+  {
+   "id": "u4-18",
+   "u": 4,
+   "s": "Tablolarda standart bir biçim kullanılmasının nedenlerinden biri değildir?",
+   "c": [
+    "Tarayıcının sayfayı kendi inisiyatifiyle yorumlamasını sağlamak",
+    "Sayfanın yorumlanmasını tarayıcıya bırakmamak",
+    "Kolay yönetilebilirlik",
+    "Algılama kolaylığı",
+    "Gestalt benzerlik ilkesine uymak"
+   ],
+   "d": 0,
+   "a": "Amaç, yorumu tarayıcının inisiyatifine BIRAKMAMAKTIR."
+  },
+  {
+   "id": "u4-19",
+   "u": 4,
+   "s": "Verinin hücre içinde sola, sağa ya da ortaya hizalanmasını sağlayan CSS özelliği hangisidir?",
+   "c": [
+    "text-align",
+    "padding",
+    "border-spacing",
+    "vertical-gap",
+    "font-face"
+   ],
+   "d": 0,
+   "a": "Veri yerleşimi üç özellikle ayarlanır: border-spacing, padding ve text-align."
+  },
+  {
+   "id": "u4-20",
+   "u": 4,
+   "s": "<td> etiketinin açılımı ve görevi nedir?",
+   "c": [
+    "table data; satırda bir hücre oluşturup veriyi yazar.",
+    "table row; satır oluşturur.",
+    "table heading; başlık hücresi oluşturur.",
+    "table design; tasarım uygular.",
+    "table division; tabloyu böler."
+   ],
+   "d": 0,
+   "a": "<td> etiketi daha önce <tr> ile açılmış bir satırın içinde kullanılır."
+  },
+  {
+   "id": "u4-21",
+   "u": 4,
+   "s": "<th colspan=\"2\">Telefon Numarası</th> ifadesi ne sağlar?",
+   "c": [
+    "'Telefon Numarası' başlığı iki sütunu kapsar.",
+    "Başlık iki satırı kapsar.",
+    "Başlık iki kez yazılır.",
+    "Hücre boşluğu 2 piksel olur.",
+    "Kenarlık 2 piksel olur."
+   ],
+   "d": 0,
+   "a": "colspan yatayda birleştirir. Altındaki satırda iki ayrı telefon hücresi yer alır."
+  },
+  {
+   "id": "u4-22",
+   "u": 4,
+   "s": "Tablodaki sütun için 'sütun etiketi' olarak nitelendirilen ve verinin türünü belirten kısım genellikle hangisidir?",
+   "c": [
+    "İlk satır (tablo başlığı)",
+    "Son satır",
+    "İlk sütun",
+    "Son hücre",
+    "Caption"
+   ],
+   "d": 0,
+   "a": "İlk satırdaki veri ilgili sütunu tanımladığı için <th> ile farklı biçimde yazılır."
+  },
+  {
+   "id": "r-001",
+   "u": 1,
+   "s": "Internet için standart haberleşme protokolü aşağıdakilerden hangisidir?",
+   "c": [
+    "TCP/IP",
+    "DNS",
+    "ARPANET",
+    "WWW",
+    "ISP"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-002",
+   "u": 1,
+   "s": "Web ağına bağlanan tüm sistemlere ait alan adları ve IP adresleri gibi benzersiz tanımlayıcılara ait standartların oluşturulmasında görev alan kurum aşağıdakilerden hangisidir?",
+   "c": [
+    "IANA",
+    "NCSA",
+    "CERN",
+    "ISP",
+    "NAP"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-003",
+   "u": 1,
+   "s": "İnternet trafiğinin daha verimli kullanılabilmesini ve aynı sayfayı görüntülemek isteyen kullanıcıların hızlı bir biçimde web sayfasına erişimini sağlayan hangi sunucudur?",
+   "c": [
+    "Proxy sunucuları",
+    "Web sunucuları",
+    "DNS sunucuları",
+    "FTP sunucuları",
+    "Güvenlik sunucuları"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-004",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi e-posta adresine göre mesajın iletileceği alıcı e-posta sunucusuyla güvenilir ve doğrudan bağlantı kurmayı sağlayan protokolün ismidir?",
+   "c": [
+    "SMTP",
+    "KMTP",
+    "BMPT",
+    "NTMP",
+    "SSTP"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-005",
+   "u": 1,
+   "s": "IP adresleri ile verilen bilgilerden hangisi yanlıştır?",
+   "c": [
+    "IP adresi olmayan sistemler web ağına erişim sağlayabilirler.",
+    "Web ağına bağlı her bir sistem için kullanılan benzersiz numaralardır.",
+    "IP adresleri IPv4 ve IPv6 olarak iki metotla oluşturulur.",
+    "IP adresleri dünya genelinde ICANN tarafından yapılmaktadır.",
+    "IP adresine bakarak kullanıcının hangi ülke ve şehirden bağlandığı bulunabilir."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-006",
+   "u": 1,
+   "s": "Bir web sayfasına ait HTML kodları (?) başlangıç tagı ile başlamakta ve (?) bitiş tagı ile sonlandırılmaktadır. (?) yerine hangileri gelmelidir?",
+   "c": [
+    "<html> - </html>",
+    "<body> - </body>",
+    "<table> - </table>",
+    "<p> - </p>",
+    "<head> - </head>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-007",
+   "u": 2,
+   "s": "Yazılan metin bir paragraf ise bu metin hangi etiket arasında yazılmalıdır?",
+   "c": [
+    "p",
+    "br",
+    "table",
+    "tr",
+    "ul"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-008",
+   "u": 2,
+   "s": "Html sayfasındaki stilin \"gömülü stil\" olarak adlandırılabilmesi için style etiketi hangi html etiketleri arasında yazılmadır?",
+   "c": [
+    "head",
+    "body",
+    "p",
+    "ul",
+    "span"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-009",
+   "u": 2,
+   "s": "HTML işaretleme dilinde metin içinde fazladan boşluk vermeye yarayan ve \"&\" karakteri ile \";\" karakteri arasına yazılan etiket aşağıdakilerden hangisidir?",
+   "c": [
+    "nbsp",
+    "gt",
+    "lt",
+    "amp",
+    "quot"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-010",
+   "u": 2,
+   "s": "Dışarıdan CSS dosyası kullanıldığında aşağıdakilerden hangisinin yapılması gerekir?",
+   "c": [
+    "CSS dosyasının link etiketi ile çağrılması",
+    "CSS dosyasının isminin değiştirilmesi",
+    "CSS dosyasının içerisine çağrılacağı sayfanın yazılması",
+    "CSS dosyasının tarayıcıda açılması",
+    "CSS dosyasındaki boşlukların silinmesi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-011",
+   "u": 2,
+   "s": "<link rel=\"stylesheet\" type=\"text/css\" href=\"stil.css\" /> kod bloğunun fonksiyonu nedir?",
+   "c": [
+    "Css dosyasını link etiketi ile çağırır.",
+    "Metin oluşturur.",
+    "Metne stil uygular.",
+    "Metne link verir.",
+    "Geçiş efekti uygular."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-012",
+   "u": 2,
+   "s": "Font etiketi ile aşağıdakilerden hangileri değiştirilebilir? I. yazının rengi II. yazının büyüklüğü III. yazının tipi",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "Yalnız III",
+    "Yalnız I ve II"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-013",
+   "u": 2,
+   "s": "HTML'de Türkçe karakter sorunu yaşanması durumunda aşağıdakilerden hangisi kullanılmaktadır?",
+   "c": [
+    "UTF-8",
+    "Windows-8",
+    "UTF-1254",
+    "Windows-1010",
+    "UTF-1010"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-014",
+   "u": 2,
+   "s": "Sıralı liste oluşturmak için aşağıdaki html etiketlerinden hangisi kullanılmalıdır?",
+   "c": [
+    "<ol>",
+    "<ul>",
+    "<li>",
+    "<pl>",
+    "<dl>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-015",
+   "u": 4,
+   "s": "Padding-left:4px ifadesi nasıl yorumlanır?",
+   "c": [
+    "Veriler sol kenarlık 4 pixel boşluk bırakılarak yazılır.",
+    "Veriler 4 pixel sola doğru hizalanmış olarak yazılır.",
+    "Tablo genişliği 4 pixel sol kenarlıktan oluşturulur.",
+    "Hücre kenarlıkları 4 pixel sola doğru tanımlanır.",
+    "Soldaki kenarlık çıkarılarak tek kenarlıklı tablo oluşturulur."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-016",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisinde tablonun tek numaralı satırları için zemin rengi tanımlanmıştır?",
+   "c": [
+    "table#t01 tr:nth-child(odd){ background-color: #9ACD32;}",
+    "table#t01 th { background-color: yellow;}",
+    "table#t01 tr {color:red;}",
+    "table#t01 tr:nth-child(even) { background-color: #F5DEB3;}",
+    "table#t01 td {color:black;}"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-017",
+   "u": 4,
+   "s": "Tablolarda hücre içerisindeki yazıyı hücreye ortadan hizalamak için hangisi kullanılır?",
+   "c": [
+    "td { text-align: center; }",
+    "td { text: center; }",
+    "th { centered: text; }",
+    "th { text-align: center; }",
+    "td { text-align: middle; }"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-018",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisinde rowspan kullanımı yanlıştır?",
+   "c": [
+    "<th>Özet</th rowspan=\"7\">",
+    "<th rowspan=\"2\">Adres</th>",
+    "<th rowspan=\"3\">Telefon</th>",
+    "<th rowspan=\"8\">E-Posta</th>",
+    "<th rowspan=\"1\">Kimlik No</th>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-019",
+   "u": 4,
+   "s": "Tabloya istenildiğinde kullanılmak üzere ek bir özellik tanımlanmasında kullanılacak parametre aşağıdakilerden hangisidir?",
+   "c": [
+    "table#01",
+    "align#01",
+    "collapse#01",
+    "border#01",
+    "background#01"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-020",
+   "u": 4,
+   "s": "Tablonun arka plan renginin belirlenmesini sağlayan parametre aşağıdakilerden hangisidir?",
+   "c": [
+    "background-color",
+    "table {color}",
+    "tr {color}",
+    "border-color",
+    "th {color}"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-021",
+   "u": 1,
+   "s": "Web sayfası kodlama sürecinde içeriği yapılandıracak kodlama dilleri arasında aşağıdakilerden hangisi yer almaz?",
+   "c": [
+    "W3C",
+    "VB Script",
+    "JavaScript",
+    "PHP",
+    "ASP"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-022",
+   "u": 1,
+   "s": "Webin atası olan ARPANET, kaç yılında hayata geçirilmiştir?",
+   "c": [
+    "1969",
+    "1965",
+    "1960",
+    "1963",
+    "1970"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-023",
+   "u": 1,
+   "s": "Web ağına kesintisiz bağlı olan ve 24 saat boyunca çalışan bilgisayarlara ne ad verilir?",
+   "c": [
+    "Sunucu",
+    "Ana bilgisayar",
+    "Yazıcı",
+    "Tarayıcı",
+    "Fotokopi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-024",
+   "u": 1,
+   "s": "ARPANET aşağıdakilerden hangisine bağlı kurumda geliştirilmiştir?",
+   "c": [
+    "Amerika Savunma Bakanlığı",
+    "CERN",
+    "Amerika Uzay Merkezi",
+    "Amerika Ulusal Bilim Vakfı",
+    "Amerika Havacılık Merkezi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-025",
+   "u": 1,
+   "s": "1984 yılında Paul Mockapetris tarafından ortaya konulan sistemin adı nedir?",
+   "c": [
+    "DNS",
+    "TCP",
+    "BITNET",
+    "CSNET",
+    "NSF"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-026",
+   "u": 2,
+   "s": "Bir HTML tasarımının başlangıç ve bitişinde kullanılan etiketlerin \"<\" ile \">\" karakterleri arasında yazılan bölümü aşağıdakilerden hangisidir?",
+   "c": [
+    "\"html\" ve \"/html\"",
+    "\"body\" ve \"/body\"",
+    "\"title\" ve \"/title\"",
+    "\"meta\"",
+    "\"head\" ve \"/head\""
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-027",
+   "u": 2,
+   "s": "I- Etiket içerisinde stil dosyası kullanımı II- Gömülü stil dosyası kullanımı III- Dışarıdan stil dosyası kullanımı. Yukarıdakilerden hangileri stil kullanımı yöntemidir?",
+   "c": [
+    "I, II, III",
+    "I",
+    "II",
+    "III",
+    "I, III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-028",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi kendi sunucumuzda bulunan bir web sayfasına bir bağlantı etiketidir?",
+   "c": [
+    "<a href=\"muzik.mp3\">muzik</a>",
+    "<a href=\"https://www.anadolu.edu.tr/muzik.mp3\">muzik</a>",
+    "<a herf=\"https://www.anadolu.edu.tr/keman/muzik.mp3\">muzik</a>",
+    "<a hrf=\"muzik.mp3\">muzik</a>",
+    "<a =\"https://www.anadolu.edu.tr/muzik.mp3\">muzik</a>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-029",
+   "u": 2,
+   "s": "HTML'de yazının büyüklüğünü değiştiren etiket hangisidir?",
+   "c": [
+    "<style=\"font-size:12px\">",
+    "<style=\"color:red\">",
+    "<style=\"font-family:verdana\">",
+    "<style=\"text-align:center\">",
+    "<style=\"background-color:red\">"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-030",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi web sayfasında \"birinci derece başlık\" için kullanılmaktadır?",
+   "c": [
+    "<h1>",
+    "<p>",
+    "<hr>",
+    "<title>",
+    "<u>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-031",
+   "u": 4,
+   "s": "Hangisi tablo başlığını tanımlamaktadır?",
+   "c": [
+    "<caption>Tablo 1. Cinsiyet</caption>",
+    "caption=Tablo 1. Cinsiyet",
+    "<caption>Tablo 1. Cinsiyet",
+    "Tablo 1. </caption>Cinsiyet=</caption>",
+    "caption:<caption>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-032",
+   "u": 4,
+   "s": "Bir tablonun tek numaralı satırlarının arka plan rengini mavi yapmak için hangisi kullanılmalıdır?",
+   "c": [
+    "table tr:nth-child(odd) { background-color: blue; }",
+    "table td:nth-child(odd) { background-color: blue; }",
+    "table tr { background: blue; }",
+    "table tr { background-color: blue; }",
+    "table tr:nth-child(even) { background-color: blue; }"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-033",
+   "u": 4,
+   "s": "Tablonun başlık alanının arka planı siyah ve yazı rengi beyaz olsun isteniyor; hangi style kodu eklenmelidir?",
+   "c": [
+    "th { background-color: black; color:white; }",
+    "th { border-color: black; color:white; }",
+    "tr { background-color: black; color:white; }",
+    "tr { background-color: white; color:black; }",
+    "th { background-color: white; color:black; }"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-034",
+   "u": 4,
+   "s": "Hangi bölümünde yapılan belirtimler ile tüm tablolara uygulanacak bir biçimlendirme tanımlanmış olur?",
+   "c": [
+    "Style",
+    "Head",
+    "link",
+    "title",
+    "body"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-035",
+   "u": 4,
+   "s": "I. Satır II. Sütun III. Hücre IV. Veri — Yukarıdakilerden hangileri bir tablonun temel bileşenlerindendir?",
+   "c": [
+    "I II III ve IV",
+    "I ve II",
+    "III ve IV",
+    "I II ve III",
+    "I II ve IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-036",
+   "u": 4,
+   "s": "Web sayfasını enine tamamını (yüzde yüzünü) kaplayacak bir tablo oluşturmak için gerekli kod hangisidir?",
+   "c": [
+    "table#t10 {width: 100%;}",
+    "table#t10 {width: 1%;}",
+    "tr {rowspan=100; td}",
+    "table { height:100px;}",
+    "\"width:10%\""
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-037",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisinde HTML'de biçim oluşturmada bir tablo başlığı tanımlanmaktadır?",
+   "c": [
+    "<caption>Tablo Başlığı</caption>",
+    "<tr>Tablo Başlığı</tr>",
+    "<table>Tablo Başlığı</table>",
+    "<td>Tablo Başlığı</td>",
+    "<th>Tablo Başlığı</th>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-038",
+   "u": 4,
+   "s": "Bir tablo hücresinde içerik ile kenar çizgisi arasındaki boşluğu ayarlamak için hangi CSS özelliği kullanılır?",
+   "c": [
+    "padding",
+    "margin",
+    "border",
+    "spacing",
+    "text-align"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-039",
+   "u": 3,
+   "s": "Web sayfalarında resimlerin görüntülenmesi için kullanılan html etiketi aşağıdakilerden hangisidir?",
+   "c": [
+    "img",
+    "loop",
+    "autoplay",
+    "repeat",
+    "controls"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-040",
+   "u": 3,
+   "s": "Resmin bir bölgesine resim haritalama yöntemiyle link verilecek. Şekil (shape) daire (circle) ise resim üzerindeki konumu belirlemek için hangi parametreler kullanılmalıdır?",
+   "c": [
+    "cords=X1,Y1,r",
+    "cords=r,X1,Y1,X2,Y2",
+    "cords=X1,Y1,X2,Y2,X3,Y3,X4,Y4",
+    "cords=X1,Y1,X2,Y2,r",
+    "cords=X1,Y1,X2,Y2"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-041",
+   "u": 1,
+   "s": "İnternet protokol adresini (IP) okunabilir internet adresleriyle eşleştirmek için kullanılan sistem hangisidir?",
+   "c": [
+    "DNS",
+    "HTTP",
+    "TCP",
+    "FTP",
+    "Proxy"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-042",
+   "u": 1,
+   "s": "Adres çubuğuna https://www.anadolu.edu.tr/acikogretim/acikogretim-akademik-takvim yazıldığında www.anadolu.edu.tr ifadesi neyi temsil eder?",
+   "c": [
+    "Sunucu ismi",
+    "HTML kodu",
+    "SMTP protokolü",
+    "TCP protokolü",
+    "WWW kütüphanesi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-043",
+   "u": 1,
+   "s": "Arabirim mesaj işlemcileri olarak bilinen ilk paket anahtarlarının kurulduğu kurumlar arasında hangisi yoktur?",
+   "c": [
+    "Massachusetts Teknoloji Üniversitesi",
+    "Stanford Araştırma Enstitüsü",
+    "Utah Üniversitesi",
+    "Kaliforniya Üniversitesi - Santa Barbara",
+    "Kaliforniya Üniversitesi - Los Angeles"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-044",
+   "u": 1,
+   "s": "I- Web sunucuları bir web sayfasına ait tüm verileri barındırır. II- Web sunucuları güçlü donanımsal özelliklere sahiptir. III- Web sunucuları kesintisiz olarak web ağına bağlı bilgisayarlardır. Hangileri doğrudur?",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "Yalnız III",
+    "I ve II",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-045",
+   "u": 1,
+   "s": "1971'de ARPANET bilgisayarları arasında e-postanın hangi bilgisayara ve kullanıcıya iletileceğini belirtmek için @ işaretini kim geliştirmiştir?",
+   "c": [
+    "Tomlinson",
+    "Bolt",
+    "Beranek",
+    "Newman",
+    "Metcalfe"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-046",
+   "u": 1,
+   "s": "ARPANET projesi aşağıdaki isimlerden hangisinin önderliğindeki ekip tarafından gerçekleştirilmiştir?",
+   "c": [
+    "Larry Roberts",
+    "Tim Berners Lee",
+    "Ted Nelson",
+    "Robert M. Metcalfe",
+    "Vint Cerf"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-047",
+   "u": 1,
+   "s": "2003 yılında Apple'ın yayınladığı kendi web tarayıcısı hangisidir?",
+   "c": [
+    "Safari",
+    "Internet Explorer",
+    "Edge",
+    "Google Chrome",
+    "Firefox"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-048",
+   "u": 2,
+   "s": "Hex kodu #000000 olan renk hangisidir?",
+   "c": [
+    "Siyah",
+    "Beyaz",
+    "Mavi",
+    "Kırmızı",
+    "Yeşil"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-049",
+   "u": 2,
+   "s": "I- Sıralı liste II- Sırasız liste III- Öncelikli liste IV- Kategorik liste. HTML'deki liste türleri hangi seçenekte doğru ve eksiksiz verilmiştir?",
+   "c": [
+    "I, II ve IV",
+    "I ve II",
+    "II ve III",
+    "I, III ve IV",
+    "I, II, III ve IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-050",
+   "u": 2,
+   "s": "HTML'de başlık etiketi aşağıdakilerden hangisidir?",
+   "c": [
+    "<h2>..</h2>",
+    "<b>..</b>",
+    "<u>..</u>",
+    "<a>..</a>",
+    "<p>..</p>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-051",
+   "u": 2,
+   "s": "<font x=\"tahoma\"> Yazı özellikleri </font> kodunda x yerine font etiketinin hangi özelliği gelmelidir?",
+   "c": [
+    "face",
+    "size",
+    "color",
+    "border",
+    "align"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-052",
+   "u": 2,
+   "s": "Style parametresinin \"text-decoration\" özelliğinin işlevi nedir?",
+   "c": [
+    "Altı çizili olma",
+    "Zemin rengi",
+    "Paragraf girintisi",
+    "Hizalama",
+    "Yazı büyüklüğü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-053",
+   "u": 4,
+   "s": "\"<\" ve \">\" arasında yazılan hangi etiket çifti, satırın tablo başlığı olduğunu belirterek metnin koyu ve hücrenin ortasında yazılmasını sağlar?",
+   "c": [
+    "\"th\" ve \"/th\"",
+    "\"tr\" ve \"/tr\"",
+    "\"br\" ve \"/br\"",
+    "\"td\" ve \"/td\"",
+    "\"ul\" ve \"/ul\""
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-054",
+   "u": 1,
+   "s": "HTML'de kullanılan renkler hangi sayı sistemi ile ifade edilmektedir?",
+   "c": [
+    "hegzadesimal (onaltılı)",
+    "binary (ikili)",
+    "quaternary (dörtlü)",
+    "oktal (sekizli)",
+    "oktogesimal (seksenli)"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-055",
+   "u": 4,
+   "s": "Aşağıdaki html etiketlerinden hangisi ile tabloda satır oluşturulur?",
+   "c": [
+    "<tr>…</tr>",
+    "<td>…</td>",
+    "<ts>…</ts>",
+    "<tt>…</tt>",
+    "<p>…</p>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-056",
+   "u": 3,
+   "s": "Web sitesine adres konum bilgisi (harita) eklemek için aşağıdaki parametrelerden hangisi kullanılmalıdır?",
+   "c": [
+    "iframe",
+    "img",
+    "map",
+    "usemap",
+    "area shape"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-057",
+   "u": 1,
+   "s": "Web ağı üzerindeki iki bilgisayarın WWW yapısına göre birbirleriyle iletişim kurmak için kullandığı temel protokol hangisidir?",
+   "c": [
+    "HTTP",
+    "IP",
+    "TCP",
+    "FTP",
+    "SMTP"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-058",
+   "u": 1,
+   "s": "Tim Berners-Lee tarafından yazılan ve ilk 1990 yılında yayınlanan web tarayıcısının adı nedir?",
+   "c": [
+    "WorldWideWeb",
+    "Firefox",
+    "Mosaic",
+    "Netscape",
+    "Samba"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-059",
+   "u": 1,
+   "s": "ftp://anadolu.edu.tr adresli sunucunun kullanım amacı hangisidir?",
+   "c": [
+    "Dosya paylaşımı",
+    "Yönlendirme",
+    "Barındırma",
+    "Güvenlik duvarı",
+    "E-posta"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-060",
+   "u": 1,
+   "s": "I- E-posta asenkron iletişime olanak sağlar. II- @ işaretini ilk Ray Tomlinson kullanmıştır. III- E-posta iletişimini bulan Tim Berners-Lee'dir. IV- SMTP e-posta iletimi için temel protokoldür. Doğru olanlar hangileridir?",
+   "c": [
+    "I, II ve IV",
+    "I ve II",
+    "I, II ve III",
+    "I, III ve IV",
+    "I, II, III ve IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-061",
+   "u": 2,
+   "s": "Bir web sayfasında seçici olarak id kullanılması durumunda stil isminin önüne hangi işaret konulur?",
+   "c": [
+    "#",
+    "@",
+    "&",
+    "%",
+    "?"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-062",
+   "u": 2,
+   "s": "Hangi kod bloğu ile liste oluşturulabilir?",
+   "c": [
+    "<ol>",
+    "<a>",
+    "<body>",
+    "<ref>",
+    "<div>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-063",
+   "u": 2,
+   "s": "Farklı metinleri farklı şekillerde göstermek için önceden harici veya dahili kurallar tanımlayıp kuralın ismine göre uygulama işlemine ne ad verilir?",
+   "c": [
+    "CSS - Stil şablonu kullanımı",
+    "Etiketleme",
+    "Link verme",
+    "Tanılama",
+    "CBS-Kılavuzlama"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-064",
+   "u": 2,
+   "s": "Sırasız liste oluşturmak için hangi html etiketi kullanılmalıdır?",
+   "c": [
+    "<ul>",
+    "<ol>",
+    "<dl>",
+    "<pl>",
+    "<li>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-065",
+   "u": 4,
+   "s": "Hangisi tablo verilerini tanımlamak için kullanılmaktadır?",
+   "c": [
+    "<td>",
+    "<tr>",
+    "<th>",
+    "<tb>",
+    "<tt>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-066",
+   "u": 4,
+   "s": "I. Hücre II. Satır III. Sütun IV. Taban — Hangileri HTML tablolarının temel bileşenlerindendir?",
+   "c": [
+    "I-II-III",
+    "Yalnız I",
+    "I-II",
+    "II-III-IV",
+    "I-II-III-IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-067",
+   "u": 4,
+   "s": "HTML tablolarına veri eklemek istenildiğinde hangi etiket kullanılmalıdır?",
+   "c": [
+    "<td></td>",
+    "<tr></tr>",
+    "<table></table>",
+    "<th></th>",
+    "<dt></dt>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-068",
+   "u": 4,
+   "s": "Hangi html etiketi hücrenin tablo başlığı olduğunu belirtir?",
+   "c": [
+    "<th>...</th>",
+    "<tr>...</tr>",
+    "<td>...</td>",
+    "<table>...</table>",
+    "<br>...</br>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-069",
+   "u": 4,
+   "s": "Tablonun birinci, üçüncü gibi tek sayılı satırlarını mavi yapmak için hangi stil kodu eklenmelidir?",
+   "c": [
+    "table#t01 tr:nth-child(odd){background-color:blue;}",
+    "table#t01 tr:nth-child(even){background-color:blue;}",
+    "table#t01 th:nth-child(even){background-color:blue;}",
+    "table#t01 th:nth-child(odd){background-color:blue;}",
+    "table#t01 td:nth-child(even){background-color:blue;}"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-070",
+   "u": 4,
+   "s": "Tablolarda kullanılan colspan parametresi ne işe yarar?",
+   "c": [
+    "Sütunların bölünmesi için kullanılır.",
+    "Satırların bölünmesi için kullanılır.",
+    "Başlık eklemek için kullanılır.",
+    "Yeni veri eklemek için kullanılır.",
+    "Yeni sütun oluşturmak için kullanılır."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-071",
+   "u": 4,
+   "s": "<td align=\"left\"> kod parçası ne işe yarar?",
+   "c": [
+    "Bir hücredeki veriyi hücrenin içinde sola yanaşık yazar.",
+    "Tablodaki bütün verileri hücrenin içinde sola yanaşık yazar.",
+    "Bütün tabloyu ekranın soluna yanaştırır.",
+    "Bütün satırı ekranın sağına yanaştırır.",
+    "Bir hücredeki veriyi hücrenin içinde sağa yanaşık yazar."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-072",
+   "u": 2,
+   "s": "HTML'de metin hizalama için hangi parametre kullanılır?",
+   "c": [
+    "align",
+    "br",
+    "color",
+    "body",
+    "h3"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-073",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi C sınıfı bir IP adresidir?",
+   "c": [
+    "192.140.180.1",
+    "190.140.180.2",
+    "191.143.182.4",
+    "128.140.170.3",
+    "124.168.170.40"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-074",
+   "u": 3,
+   "s": "Resim haritalarında işaretlenecek alanın genişliğini dairesel biçimde pixel olarak belirlemek için coords parametresi nasıl kodlanır?",
+   "c": [
+    "coords=X1,Y1,r",
+    "coords=X1,Y1,X2,Y2",
+    "coords=X1,Y1,X2,Y2,X3,Y3",
+    "coords=X1,Y1,X2,Y2,X3,Y3,X4,Y4",
+    "coords=X1,Y1,X2,Y2,X3,Y3,X4,Y4,X5,Y5"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-075",
+   "u": 1,
+   "s": "HTML ile birlikte farklı script dillerinin kullanılmasıyla oluşturulan, kullanıcı etkileşimli web sayfalarına ne ad verilir?",
+   "c": [
+    "Dinamik Web Sayfaları",
+    "Dosya Transfer Web Sayfaları",
+    "Kullanıcı Web Sayfaları",
+    "Statik Web Sayfaları",
+    "E-posta Web Sayfaları"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-076",
+   "u": 1,
+   "s": "İletim Kontrol Protokolü aşağıdakilerden hangisidir?",
+   "c": [
+    "TCP",
+    "DNS",
+    "NFS",
+    "WWW",
+    "UCLA"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-077",
+   "u": 1,
+   "s": "I. Notepad II. EditPlus III. Paint — Hangileri ile html dili kullanılarak web sayfası oluşturulabilir?",
+   "c": [
+    "I ve II",
+    "Yalnız I",
+    "Yalnız II",
+    "Yalnız III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-078",
+   "u": 2,
+   "s": "Türkçe karakter sorununun çözümünde meta etiketine charset parametresi olarak hangisi atanır?",
+   "c": [
+    "UTF-8 veya Windows-1254",
+    "UTF-3",
+    "UTF-5 veya Windows-1255",
+    "UTF-2",
+    "UTF-1"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-079",
+   "u": 2,
+   "s": "Link vermek için kullanılan etiket aşağıdakilerden hangisidir?",
+   "c": [
+    "<a href=\"...\">",
+    "<link rel=\"...\">",
+    "@import \"...\"",
+    "<a link=\"...\">",
+    "<style type=\"...\">"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-080",
+   "u": 2,
+   "s": "<a href=\"anasayfa.html\" style=\"background-color: #FFFF00; color: red;\"> kod bloğunun işlevi nedir?",
+   "c": [
+    "Link için renk düzenlemeleri",
+    "Link için geçiş efektleri",
+    "Metin için büyük küçük harf değişimi",
+    "Sayfa başlığı düzeni",
+    "Paragraf metin renkleri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-081",
+   "u": 2,
+   "s": "\"text-transform\" özelliğinin alabileceği değerler hangileridir? I. uppercase II. lowercase III. capitalize",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "Yalnız III",
+    "Yalnız I ve II"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-082",
+   "u": 2,
+   "s": "HTML'de romen rakamlarıyla listeleme hangi etiketle yapılır?",
+   "c": [
+    "<ol type=\"i\">",
+    "<ol type=\"a\">",
+    "<ol type=\"square\">",
+    "<ol type=\"circle\">",
+    "<ul>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-083",
+   "u": 2,
+   "s": "<a x=\"anasayfa.html\">Ana Sayfaya Dön</a> örneğinde x yerine \"a\" etiketinin hangi özelliği gelmelidir?",
+   "c": [
+    "href",
+    "border",
+    "name",
+    "face",
+    "target"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-084",
+   "u": 4,
+   "s": "Tablo hücrelerinin ortak bir kenar kullanması için hangi CSS komutu kullanılmalıdır?",
+   "c": [
+    "border-collapse:collapse",
+    "border: groove",
+    "border: solid black",
+    "border-bottom: double",
+    "border-collapse:separate"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-085",
+   "u": 4,
+   "s": "Hangi özellik hücre kenarlığı çizgileri arasında boşluk yaratmayı sağlar?",
+   "c": [
+    "border-spacing",
+    "border-radius",
+    "border-top",
+    "border: dashed",
+    "padding-top"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-086",
+   "u": 4,
+   "s": "Web sayfasının (soldan sağa) tamamını kaplayacak bir tablo için yazılması gereken etiket hangisidir?",
+   "c": [
+    "<table style=\"width:100%\">",
+    "<table style:\"width=100%\">",
+    "<table width:100%>",
+    "<table width=\"100%\">",
+    "<table style=\"100%>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-087",
+   "u": 4,
+   "s": "Tabloda yeni satır oluşturmak için kullanılan etiket hangisidir?",
+   "c": [
+    "<tr>",
+    "<th>",
+    "<td>",
+    "<table>",
+    "<h1>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-088",
+   "u": 4,
+   "s": "Hücredeki sütun sayısını 4 olarak belirleyen etiket hangisidir?",
+   "c": [
+    "<td colspan=\"4\"></td>",
+    "<tr rowspan=\"4\"></tr>",
+    "colspan=\"4\"",
+    "rowspan=4\"",
+    "<td>colspan=\"4\"</td>"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "c-001",
+   "u": 1,
+   "s": "İnternet üzerinden dosyaların iletilmesi amacıyla kullanılan protokol aşağıdakilerden hangisidir?",
+   "c": [
+    "Ftp",
+    "Http",
+    "Smtp",
+    "Tcp",
+    "Dnsp"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-002",
+   "u": 1,
+   "s": "Web tarayıcıları aracılığıyla herhangi bir web sayfası görüntülenmek istendiğinde, web tarayıcıları aşağıdaki dillerden hangisi ile oluşturulmuş dosyaları çözümlemektedir?",
+   "c": [
+    "Html",
+    "Asp",
+    "Basic",
+    "Php",
+    "Perl"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 2. soru."
+  },
+  {
+   "id": "c-003",
+   "u": 1,
+   "s": "Kullanıcıların internet ağına kendi altyapıları üzerinden bağlanmasını sağlayan ticari kuruluşlara ne ad verilir?",
+   "c": [
+    "İnternet servis sağlayıcıları",
+    "İnternet protokolü tanımlayıcıları",
+    "Web sunucuları",
+    "Web tarayıcı üreticileri",
+    "Proxy sunucuları"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-004",
+   "u": 1,
+   "s": "Web sayfalarının iletimini sağlamak için kullanılan protokol aşağıdakilerden hangisidir?",
+   "c": [
+    "Http",
+    "Html",
+    "News",
+    "Udp",
+    "Smtp"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 4. soru."
+  },
+  {
+   "id": "c-005",
+   "u": 1,
+   "s": "Web teknolojisinin atası olarak sayılan Arpanet, hangi yıl hayata geçmiştir?",
+   "c": [
+    "1969",
+    "1961",
+    "1962",
+    "1982",
+    "1990"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-006",
+   "u": 2,
+   "s": "HTML'de fazladan boşluk vermek için kullanılan karakter aşağıdakilerden hangisidir?",
+   "c": [
+    "&nbsp;",
+    "&lt;",
+    "&gt;",
+    "&amp;",
+    "&quot;"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-007",
+   "u": 2,
+   "s": "Metin özelliklerinin belirlenmesi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+   "c": [
+    "<i> seçilen metni altı çizili yapar.",
+    "<b> seçilen metni koyu yapar.",
+    "<h> başlıkları belirlemede kullanılır.",
+    "<font> yazı rengini belirlemek için kullanılır.",
+    "<font> yazı büyüklüğünü belirlemek için kullanılır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-008",
+   "u": 2,
+   "s": "I. color : blue; II. font-family: 300px; III. text-align: left; IV. background-color: red; Stil parametrelerinin alabileceği örnek değerler için yukarıdakilerden hangisi/hangileri doğrudur?",
+   "c": [
+    "I, III ve IV",
+    "Yanlız I",
+    "Yanlız II",
+    "I ve III",
+    "II, III ve IV"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-009",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi \"stil.css\" dosyasındaki özellikleri sayfaya dahil etmek için kullanılır?",
+   "c": [
+    "link rel=”stylesheet” type=”text/css” href=”stil.css”",
+    "import-stil.css",
+    "a href=”stil.css”",
+    "link href=”stil.css”",
+    "include rel=”stylesheet” type=”text/css” src=”stil.css”"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-010",
+   "u": 2,
+   "s": "HTML'de kullanılan \"<li>\" etiketi aşağıdakilerden hangisini gerçekleştirir?",
+   "c": [
+    "Maddeleme",
+    "Bölümleme",
+    "Saydamlaştırma",
+    "Boyutlandırma",
+    "Çerçeveleme"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-011",
+   "u": 3,
+   "s": "Web sayfasının içine entegre edilen bir ses dosyasının döngüsel olarak tekrarlaması için aşağıdaki parametrelerden hangisi kullanılır?",
+   "c": [
+    "loop",
+    "return",
+    "autoplay",
+    "controls",
+    "embed"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-012",
+   "u": 3,
+   "s": "Video etiketinin alabileceği stil özellikleri ile sahip olduğu işlevler aşağıdakilerin hangisinde yanlış eşleştirilmiştir?",
+   "c": [
+    "Encoder - video kenarlığının köşesini yuvarlar.",
+    "Background-color - zemin rengini ayarlar.",
+    "Border - videoya kenarlık ekler.",
+    "Height - video yüksekliğini belirler.",
+    "Box-shadow - çizilen kutuya gölge ekler."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-013",
+   "u": 3,
+   "s": "Önceden hazırlanmış bir flash uygulamasını web sayfasının içeriğine dahil etmek için aşağıdaki etiketlerden hangisi diğerlerine göre dahauygundur?",
+   "c": [
+    "embed",
+    "table",
+    "img",
+    "a",
+    "frame"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-014",
+   "u": 3,
+   "s": "I. Circle II. Rect III. Curve Yukarıdakilerden hangisi/hangileri resim haritalamak için kullanılabilecek parametrelerdendir?",
+   "c": [
+    "I ve II",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 14. soru."
+  },
+  {
+   "id": "c-015",
+   "u": 3,
+   "s": "<img> etiketinin alabileceği parametrelerden biri olan width resmin hangi özelliğini ayarlamaktadır?",
+   "c": [
+    "Genişliğini",
+    "Kaynak adresini",
+    "Kalitesini",
+    "Altındaki metni",
+    "Arka plan desenini"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-016",
+   "u": 4,
+   "s": "I. rowspan II. collapse III. colspan Yukarıdakilerden hangisi/hangileri tablolarda yer alan satır ve sütunların bölünmesi amacıyla kullanılır?",
+   "c": [
+    "I ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-017",
+   "u": 4,
+   "s": "Tablo içeriklerinin yer alabileceği kutucuklara ne ad verilir?",
+   "c": [
+    "Hücre",
+    "Bütün",
+    "Satır",
+    "Veri",
+    "Sütun"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-018",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi tablo genişliğinin web sayfasının tamamını kaplamasını sağlar?",
+   "c": [
+    "<table style=\"width:100%\">",
+    "<table#t01 {width: 4/5%;}>",
+    "table#t01 {width: seksen%;}",
+    "<table width:full>",
+    "<table style=\"width:0.8%\">"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-019",
+   "u": 4,
+   "s": "HTML'de tablolar için stil tanımlanırken kullanılabilecek olan border collapse ifadesi \"collapse\" değerini aldığında aşağıdakilerden hangisini gerçekleştirir?",
+   "c": [
+    "Tablo kenarlığını kaldırır.",
+    "Tablonun etrafındaki boşlukları kaldırır.",
+    "Tablo genişliğini sayfa genişliğine ayarlar.",
+    "Tablonun mininum genişlikte olmasını sağlar.",
+    "Tablo kenarlıklarını kalınlaştırır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-020",
+   "u": 4,
+   "s": "Aşağıdaki CSS tanımlamalarından hangisi hücre kenarlığı çizgileri arasındaki boşluğu ayarlamak için kullanılır?",
+   "c": [
+    "border-spacing",
+    "text-align",
+    "width",
+    "border-collapse",
+    "padding"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 20. soru."
+  },
+  {
+   "id": "c-021",
+   "u": 1,
+   "s": "Web ağına kesintisiz bağlı olarak çalışan ve web sayfalarına ait veri dosyalarını içerisinde barındırarak servis eden bilgisayarlara ne ad verilir?",
+   "c": [
+    "Web sunucu",
+    "Network",
+    "Arabirim mesaj işlemcisi",
+    "Ethernet",
+    "Web istemci"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 2. soru."
+  },
+  {
+   "id": "c-022",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi internetin açık ve herkes tarafından erişilebilir küresel bir kaynak olarak kalmasını sağlamak amacıyla kurulmuştur?",
+   "c": [
+    "Mozilla Vakfı",
+    "Google Vakfı",
+    "Navigator Vakfı",
+    "Firefox Vakfı",
+    "Web Vakfı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 4. soru."
+  },
+  {
+   "id": "c-023",
+   "u": 1,
+   "s": "I. ASP II. PHP III. CSS Yukarıdakilerden hangisi/hangileri dinamik web sayfaları oluşturmak için yararlanılan programlama dillerindendir?",
+   "c": [
+    "I ve II",
+    "Yalnız I",
+    "Yalnız II",
+    "Yalnız III",
+    "I ve III"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 5. soru."
+  },
+  {
+   "id": "c-024",
+   "u": 4,
+   "s": "HTML sayfasının genel arka plan rengini belirlemek için kullanılan \"bgcolor\" özelliği hangi etiket içinde kullanılırsa sayfanın tamamının arkaplan özelliğini etkiler?",
+   "c": [
+    "<body>",
+    "<head>",
+    "<article>",
+    "<footer>",
+    "<meta>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 6. soru."
+  },
+  {
+   "id": "c-025",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi HTML’de &lt; ve &gt; özel karakterlerini temsil eden gösterimlerdir?",
+   "c": [
+    "< ve >",
+    "Boşluk ve paragraf başı",
+    "‘ ve “",
+    "/ ve //",
+    "Tarih ve Saat"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 7. soru."
+  },
+  {
+   "id": "c-026",
+   "u": 2,
+   "s": "<link rel=”stylesheet” type=”text/css” href=”stil.css” /> etiketi ile aşağıdaki işlevlerden hangisi gerçekleştirilmektedir?",
+   "c": [
+    "''still.css'' adlı harici bir CSS dosyası çağrılmaktadır.",
+    "Başka bir web sitesine yönlendirme yapılmaktadır.",
+    "“stil.css” dosyasına değiştirilme özelliği katılmaktadır.",
+    "''still.css'' adlı dosya silinmektedir.",
+    "“stil.css” adlı dosya salt okunur yapılmaktadır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 8. soru."
+  },
+  {
+   "id": "c-027",
+   "u": 3,
+   "s": "HTML'de sayfaya eklenmek istenen link, <a> etiketinin hangi özelliğinin içerisine yazılır?",
+   "c": [
+    "href",
+    "target",
+    "style",
+    "blank",
+    "url"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 9. soru."
+  },
+  {
+   "id": "c-028",
+   "u": 2,
+   "s": "Türkçe'ye özgü karakter sorunu yaşayan bir web tasarımcı sayfa içerisinde aşağıdaki hangi etiket ve parametreyi kullanarak bu sorunu çözebilir?",
+   "c": [
+    "<meta charset=”UTF-8”>",
+    "<body charset=”UTF-8”>",
+    "<body style=”UTF-8”>",
+    "<meta style=”UTF-8”>",
+    "<title charset=”turkish.css”>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 10. soru."
+  },
+  {
+   "id": "c-029",
+   "u": 3,
+   "s": "HTML'de sayfaya eklenecek bir resmi sağa, sola ya da ortaya konumlandırmak için aşağıdaki özelliklerden hangisi kullanılır?",
+   "c": [
+    "align",
+    "padding",
+    "rect",
+    "margin",
+    "alt"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 11. soru."
+  },
+  {
+   "id": "c-030",
+   "u": 2,
+   "s": "Aşağıdaki CSS özelliklerinden hangisi \"#EE67FF\" değerini alabilir?",
+   "c": [
+    "background-color",
+    "border-radius",
+    "margin",
+    "height",
+    "padding"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 12. soru."
+  },
+  {
+   "id": "c-031",
+   "u": 3,
+   "s": "<Audio> etiketi ile birlikte kullanılan loop parametresi aşağıdaki işlevlerden hangisini yerine getirmektedir?",
+   "c": [
+    "Ses dosyasının oynatımını otomatik olarak tekrar başlatır.",
+    "Sesin seviyesini orta düzeyde başlatır.",
+    "Ses dosyasını sayfada görünmez yapar.",
+    "Ses dosyaları arasında geçişe olanak sağlar.",
+    "Kullanıcı denetim butonlarını aktifleştirir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 13. soru."
+  },
+  {
+   "id": "c-032",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi <video> etiketinin alabileceği parametrelerden biri değildir?",
+   "c": [
+    "rel",
+    "controls",
+    "width",
+    "poster",
+    "autoplay"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 14. soru."
+  },
+  {
+   "id": "c-033",
+   "u": 3,
+   "s": "Web sayfasında PDF formatlı bir dosyanın görüntülenmesi için aşağıdaki etiketlerden hangisi kullanılır?",
+   "c": [
+    "<embed>",
+    "<a>",
+    "<content>",
+    "<file>",
+    "<iframe>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 15. soru."
+  },
+  {
+   "id": "c-034",
+   "u": 4,
+   "s": "Bir HTML tablosunun genişliğinin sayfa genişliğinin tamamı kadar olması için <table> etiketi aşağıdaki özellik ve değerlerden hangisini almalıdır?",
+   "c": [
+    "style=\"width:100%\"",
+    "style=\"align:100%\"",
+    "style=\"border-radius:100%\"",
+    "style=\"height:100px\"",
+    "style=\"width:100\""
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 16. soru."
+  },
+  {
+   "id": "c-035",
+   "u": 4,
+   "s": "\"th { background-color: red; color: white; }\" ifadesi aşağıdakilerden hangisini gerçekleştirir?",
+   "c": [
+    "Tablo başlığının arka plan rengini kırmızı, yazı rengini beyaz yapar.",
+    "Tablo başlığının arka plan rengini beyaz yapar.",
+    "Tablo hücresinin yazı rengini beyaz yapar.",
+    "Tablo başlığının yazı rengini kırmızı yapar.",
+    "Tablo hücresinin arka plan rengini kırmızı, yazı rengini beyaz yapar."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 17. soru."
+  },
+  {
+   "id": "c-036",
+   "u": 4,
+   "s": "Bir tablo hücresinin üstündeki veya altındaki hücrelerden iki tanesini kapsayacak genişliğe sahip olması için aşağıdaki ifadelerden hangisinin kullanımı uygundur?",
+   "c": [
+    "rowspan=”2”",
+    "cellspacing=”2”",
+    "cellpadding=”2”",
+    "colspan=”2”",
+    "border-collapse=”2”"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 18. soru."
+  },
+  {
+   "id": "c-037",
+   "u": 4,
+   "s": "Tablo kenarlığı ile hücre arasına 10 pixel boşluk eklemek için kullanılan CSS kodu aşağıdakilerden hangisidir?",
+   "c": [
+    "border-spacing: 10px;",
+    "margin: 10px;",
+    "border-radius: 10px;",
+    "padding: 10px;",
+    "border: 10px;"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 19. soru."
+  },
+  {
+   "id": "c-038",
+   "u": 4,
+   "s": "HTML tablolarında açılan bir başlık hücresinin kapatılması hangi etiketle mümkündür?",
+   "c": [
+    "</th>",
+    "</table>",
+    "</br>",
+    "</td>",
+    "</tr>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 20. soru."
+  },
+  {
+   "id": "c-039",
+   "u": 1,
+   "s": "Aşağıdaki IP adresi sınıflarından hangisi, 192 ile 223 arasında bir octet(oktet) değeri ile başlar ?",
+   "c": [
+    "C Sınıfı",
+    "A Sınıfı",
+    "B Sınıfı",
+    "D Sınıfı",
+    "E Sınıfı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 1. soru."
+  },
+  {
+   "id": "c-040",
+   "u": 2,
+   "s": "Bir web sayfasının aşağıdaki özelliklerinden hangisi \"<head> </head>\" bölümünde tanımlanır?",
+   "c": [
+    "Web sayfasının başlığı, karakter seti, metaverileri",
+    "Sayfanın içeriğinde yer alan metinler, tablolar ve resimler",
+    "Form elemanları, bağlantılar ve multimedya öğeleri",
+    "Sayfanın kullanıcı arayüzü ve etkileşimli öğeleri",
+    "Sayfanın font tipi ve font boyutları"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 2. soru."
+  },
+  {
+   "id": "c-041",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi Web teknolojisinin gelişimiyle paralel olarak kullanılmaya başlayan sunuculardan biri değildir?",
+   "c": [
+    "Ethernet sunucusu",
+    "WEB sunucusu",
+    "Proxy sunucusu",
+    "FTP sunucusu",
+    "DNS sunucusu"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 4. soru."
+  },
+  {
+   "id": "c-042",
+   "u": 1,
+   "s": "Bir web tarayıcısının adres çubuğuna “http://www.login.anadolu.edu.tr/login.html” ifadesi yazılarak ilgili sayfa görüntülenmek istendiğinde, web tarayıcısı “anadolu.edu.tr” alan adına ait web sunucusuna hangi protokol ile iletişim kurmak istediğini belirtmektedir?",
+   "c": [
+    "HTTP",
+    "TCP",
+    "WWW",
+    "HTML",
+    "FTP"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 5. soru."
+  },
+  {
+   "id": "c-043",
+   "u": 3,
+   "s": "CSS'te bir id seçicisi tanımlanırken kullanılan işaret aşağıdakilerden hangisidir?",
+   "c": [
+    "#",
+    "@",
+    "//",
+    "*",
+    ";"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 6. soru."
+  },
+  {
+   "id": "c-044",
+   "u": 2,
+   "s": "HTML tasarımına fazladan boşluk vermek isteyen tasarımcı aşağıdaki özel ifadelerden hangisini kullanmalıdır?",
+   "c": [
+    "&nbsp;",
+    "&quot;",
+    "&lt;",
+    "&amp;",
+    "&gt;"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 7. soru."
+  },
+  {
+   "id": "c-045",
+   "u": 2,
+   "s": "<font> etiketi kullanılarak yazının tipi değiştirilmek istendiğinde kullanılması gereken parametre aşağıdakilerden hangisidir?",
+   "c": [
+    "face",
+    "color",
+    "charset",
+    "size",
+    "background"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 10. soru."
+  },
+  {
+   "id": "c-046",
+   "u": 3,
+   "s": "Youtube videolarının web sayfalarına kolaylıkla eklenmesi için youtube tarafından üretilen entegrasyon kodu aşağıdaki etiketlerden hangisine dayanır?",
+   "c": [
+    "<iframe>",
+    "<video>",
+    "<src>",
+    "<address>",
+    "<link>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 11. soru."
+  },
+  {
+   "id": "c-047",
+   "u": 3,
+   "s": "Videolar üzerinde kontrol sağlamak için HTML5 etiketi kullanılırken, video kontrolünü etkinleştirmek ve video üzerinde başlatma, durdurma, ses kontrolü gibi işlemleri gerçekleştirebilmek için kullanılan parametre aşağıdakilerden hangisidir?",
+   "c": [
+    "controls",
+    "autoplay",
+    "manage",
+    "loop",
+    "settings"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 12. soru."
+  },
+  {
+   "id": "c-048",
+   "u": 3,
+   "s": "Resim haritaları oluşturulurken <img> etiketiyle birlikte kullanılması gereken parametre aşağıdakilerden hangisidir?",
+   "c": [
+    "usemap",
+    "mapuse",
+    "src",
+    "align",
+    "alt"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 14. soru."
+  },
+  {
+   "id": "c-049",
+   "u": 3,
+   "s": "Bir pdf dosyasını web sayfasına eklemek isteyen tasarımcı aşağıdaki etiketlerden hangisini kullanmalıdır?",
+   "c": [
+    "<embed>",
+    "<css>",
+    "<usemap>",
+    "<include>",
+    "<usepdf>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 15. soru."
+  },
+  {
+   "id": "c-050",
+   "u": 4,
+   "s": "Aşağıdaki ifadelerden hangisi, tablo hücrelerini birden fazla sütun boyunca birleştirmek için kullanılan özelliği tanımlar?",
+   "c": [
+    "colspan",
+    "cellpadding",
+    "rowspan",
+    "cellspacing",
+    "align"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 17. soru."
+  },
+  {
+   "id": "c-051",
+   "u": 4,
+   "s": "Aşağıdaki özelliklerden hangisi sayesinde tablolara kimlik numarası verilerek istenilen tablolara farklı özellikler eklenir?",
+   "c": [
+    "id attribute",
+    "color attribute",
+    "href attribute",
+    "style attribute",
+    "title attribute"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 19. soru."
+  },
+  {
+   "id": "c-052",
+   "u": 4,
+   "s": "I. Satır II. Sütun III. Hücre IV.Grafik Yukarıdakilerden hangileri her tabloda bulunan temel bileşenlerdendir?",
+   "c": [
+    "I, II ve III",
+    "I ve II",
+    "I ve IV",
+    "II ve III",
+    "III ve IV"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 20. soru."
+  },
+  {
+   "id": "c-053",
+   "u": 1,
+   "s": "Web sitelerinde Stil tanımlamak için kullanılan ------- hem web sayfası içerisinde bağımsız olarak hem de tüm sayfaları etkileyecek biçimde bağlantılı olarak tanımlanabilmektedir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+   "c": [
+    "CSS",
+    "ASP",
+    "PHP",
+    "JavaScript",
+    "Python"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 1. soru."
+  },
+  {
+   "id": "c-054",
+   "u": 1,
+   "s": "İnternetin ortaya çıkış sürecinde geliştirilen paket anahtarlama tekniği, aşağıdaki araştırmacılardan hangisinin çalışmaları sonucunda ortaya çıkmıştır?",
+   "c": [
+    "Leonard Kleinrock",
+    "Vannevar Bush",
+    "Doug Engelbart",
+    "Ted Nelson",
+    "Robert Metcalfe"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 2. soru."
+  },
+  {
+   "id": "c-055",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi elektronik postaların gönderilmesi için oluşturulan protokoldür?",
+   "c": [
+    "SMTP",
+    "HTTP",
+    "URP",
+    "HTML",
+    "ARP"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 3. soru."
+  },
+  {
+   "id": "c-056",
+   "u": 1,
+   "s": "Tim Berners-Lee tarafından 1990 yılında yazılan ve günümüz webinin 3 temel teknolojisi kabul edilen teknolojiler aşağıdakilerden hangisidir?",
+   "c": [
+    "HTTP, HTML, URL",
+    "DNS, IP, URL",
+    "WWW, IP, DNS",
+    "TCP, FTP, HTTP",
+    "SMTP, HTML, FTP"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 4. soru."
+  },
+  {
+   "id": "c-057",
+   "u": 1,
+   "s": "Temel görevi internet trafiğinin daha verimli kullanılabilmesini ve aynı sayfayı görüntülemek isteyen kullanıcıların hızlı bir biçimde web sayfasına erişimini sağlamak olan sunucular aşağıdakilerden hangisidir?",
+   "c": [
+    "Proxy sunucusu",
+    "FTP sunucusu",
+    "DNS sunucusu",
+    "Web sunucusu",
+    "E-posta sunucusu"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 5. soru."
+  },
+  {
+   "id": "c-058",
+   "u": 2,
+   "s": "HTML'de &(ve) karakterini doğru bir şekilde görüntülemek için kullanılması gereken özel karakter kodu aşağıdakilerden hangisidir?",
+   "c": [
+    "&amp",
+    "&nbsp",
+    "&lt",
+    "&gt",
+    "&quot"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 7. soru."
+  },
+  {
+   "id": "c-059",
+   "u": 2,
+   "s": "Bir HTML belgesinde Türkçe karakter sorunu yaşanmaması için kullanılan meta etiketi aşağıdakilerden hangisidir?",
+   "c": [
+    "charset=\"UTF-8\"",
+    "refresh=\"10\"",
+    "type=\"windows\"",
+    "color=\"blue\"",
+    "author=\"Ahmet\""
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 8. soru."
+  },
+  {
+   "id": "c-060",
+   "u": 2,
+   "s": "Kelime veya cümle gibi özel seçimlerde stil kullanma amaçlı seçici atayabilmek için aşağıdaki etiketlerden hangisi kullanılır?",
+   "c": [
+    "<span>",
+    "<href>",
+    "<head>",
+    "<type>",
+    "<body>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 9. soru."
+  },
+  {
+   "id": "c-061",
+   "u": 3,
+   "s": "Bir web tasarımcısı “iletişim.html” sayfasına şirket logosu eklemek istiyor. Ancak resim görünmüyor. Dosya, “resimler” adlı alt klasörde bulunuyor. Bu durumda doğru src tanımlaması aşağıdakilerden hangisidir?",
+   "c": [
+    "src=\"resimler/logo.jpg\"",
+    "src=\"logoresimler.jpg\"",
+    "src=\"/logo/resim.jpg\"",
+    "src=\"image/logo.jpg\"",
+    "src=\"../logo.jpg\""
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 12. soru."
+  },
+  {
+   "id": "c-062",
+   "u": 3,
+   "s": "Html5 ile bir videonun sayfa yüklenir yüklenmez başlaması için kullanılan parametre aşağıdakilerden hangisidir?",
+   "c": [
+    "autoplay",
+    "loop",
+    "poster",
+    "controls",
+    "width"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 13. soru."
+  },
+  {
+   "id": "c-063",
+   "u": 3,
+   "s": "Resim haritası oluştururken çokgen tipinde bir alan tanımlamak için kullanılan shape seçeneği aşağıdakilerden hangisidir?",
+   "c": [
+    "poly",
+    "circle",
+    "rect",
+    "cube",
+    "hexa"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 15. soru."
+  },
+  {
+   "id": "c-064",
+   "u": 4,
+   "s": "Tablonun temel bileşenleri aşağıdakilerden hangisidir?",
+   "c": [
+    "Satır, sütun, hücre, veri",
+    "Satır, form, çerçeve, veri",
+    "Hücre, div, başlık, stil",
+    "Tablo, sayfa, paragraf, satır",
+    "Sütun, link, resim, veri"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 16. soru."
+  },
+  {
+   "id": "c-065",
+   "u": 4,
+   "s": "HTML tablolarında yapılacak hangi CSS tanımlaması tablodaki hücre kenarlığı çizgileri arasında 5 piksellik boşluk bırakılmasını sağlar?",
+   "c": [
+    "border-spacing:5px;",
+    "empty-border:5px;",
+    "border: 5px;",
+    "text-align:5px;",
+    "width:5px;"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 17. soru."
+  },
+  {
+   "id": "c-066",
+   "u": 4,
+   "s": "I. rowspan II. collapse III. colspan Yukarıdakilerden hangileri tablolarda yer alan satır ve sütunların bölünmesi amacıyla kullanılır?",
+   "c": [
+    "I ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 18. soru."
+  },
+  {
+   "id": "c-067",
+   "u": 4,
+   "s": "HTML'de hücre ve tablo kenarlıklarını tek kenarlıkta birleştirmek ve hücreler arası boşluğu ayarlamak için kullanılan özellik aşağıdakilerden hangisidir?",
+   "c": [
+    "border-collapse",
+    "padding",
+    "display",
+    "border-spacing",
+    "text-align"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 19. soru."
+  },
+  {
+   "id": "c-068",
+   "u": 2,
+   "s": "HTML tablo yapısında tablo başlık metnini sola yaslamak için aşağıdakilerden hangisi kullanılır?",
+   "c": [
+    "th { text-align: left; }",
+    "tr { text-align: left; }",
+    "td { text-align: left; }",
+    "table { text-align: left; }",
+    "caption { text-align: left; }"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 20. soru."
+  },
+  {
+   "id": "c-069",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi 1984 yılında ortaya konulan ve web ağına bağlı her sisteme ait internet protokol adreslerinin kolay ve akılda kalıcı internet adresleri ile eşleştirildiği sistemdir?",
+   "c": [
+    "Domain Name System",
+    "Transmission Control Protokol",
+    "Interface Message Processors",
+    "World Wide Web",
+    "File Transfer Protocol"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-070",
+   "u": 1,
+   "s": "Web ağına bağlanan kullanıcıların web üzerindeki sitelerle bağlantı kurmak için kullandıkları yazılımlara ne ad verilir?",
+   "c": [
+    "Web tarayıcısı",
+    "Web sayfası",
+    "Web sunucusu",
+    "Web sitesi",
+    "Web protokolü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-071",
+   "u": 2,
+   "s": "Stil kullanımında class seçici ve id seçici için sırasıyla aşağıdaki işaretlerden hangileri kullanılır?",
+   "c": [
+    ". (nokta) ve # (diyez)",
+    ". (nokta) ve $ (dolar)",
+    "% (yüzde) ve # (diyez)",
+    "% (yüzde) ve . (nokta)",
+    "? (soru işareti) ve ; (noktalı virgül)"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-072",
+   "u": 1,
+   "s": "Web ağına bağlı her bir sistemin birbirlerine veri gönderip almak için kullandıkları numaralara ne ad verilir?",
+   "c": [
+    "İnternet protokolü adresi",
+    "Dosya transfer protokolü",
+    "Alan adı sistemi",
+    "İnternet servis sağlayıcısı",
+    "İletim kontrol sistemi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-073",
+   "u": 2,
+   "s": "<a href=”resimler/balik.jpg”>balıklardır. </a> Yukarıdaki kullanım ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+   "c": [
+    "Sayfaya balık resmi eklenmiştir.",
+    "Bir link verme işlemi gerçekleştirilmiştir.",
+    "Alt klasörde bir tanımlama yapılmıştır.",
+    "Tasarımda metin gösterimi söz konusudur.",
+    "Özellik belirli bir kullanım sonrasında sonlandırılmıştır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-074",
+   "u": 2,
+   "s": "<font color= “#d73b3e” size=“14” face=“tahoma”> şeklindeki bir kullanım ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+   "c": [
+    "Yazı için başlık tanımlanmıştır.",
+    "Birden fazla özellik aynı anda değiştirilmiştir.",
+    "Yazının büyüklüğü tanımlanmıştır.",
+    "Yazı tipi ayarlanmıştır.",
+    "Renk tanımlaması yapılmıştır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-075",
+   "u": 3,
+   "s": "<video> </video> etiketi arasında tarayıcının belirtilen dosyayı desteklememesi durumunda diğer bir dosyayı açması için kullanılması gereken parametre aşağıdakilerden hangisidir?",
+   "c": [
+    "<source>",
+    "<otherwise>",
+    "<failure>",
+    "<else>",
+    "<use>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-076",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi tabloların temel bileşenlerinden biri değildir?",
+   "c": [
+    "Şema",
+    "Hücre",
+    "Satır",
+    "Sütun",
+    "Veri"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-077",
+   "u": 3,
+   "s": "Resim üzerinde farklı bölgeler oluşturmak için kullanılan etiket aşağıdakilerden hangisidir?",
+   "c": [
+    "<area>",
+    "<shape>",
+    "<source>",
+    "<src>",
+    "<embed>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-078",
+   "u": 4,
+   "s": "Tablonun oluşturulması sırasında kullanılan ''background-color: red;'' ifadesi aşağıdaki işlevlerden hangisini yerine getirmektedir?",
+   "c": [
+    "Tablonun arka-plan rengini kırmızı yapar.",
+    "Hücrelerdeki metin rengini kırmızı yapar.",
+    "Kenarlık rengini kırmızı yapar.",
+    "Tablonun arka-plan rengini mor yapar.",
+    "Hücreye başlık ekler."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 14. soru."
+  },
+  {
+   "id": "c-079",
+   "u": 3,
+   "s": "Resmin üzerine gelinmesi durumunda görüntülenmesi istenilen metin için kullanılacak <img> parametresi aşağıdakilerden hangisidir?",
+   "c": [
+    "alt",
+    "usemap",
+    "border",
+    "align",
+    "src"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-080",
+   "u": 3,
+   "s": "Bir siteye flash video eklemek isteyen tasarımcı için aşağıdaki kullanımlardan hangisi hatalı değildir?",
+   "c": [
+    "<embed src=”animasyonlar/devre.swf ” >",
+    "<include src=”animasyonlar/devre.swf ” >",
+    "<use src=”animasyonlar/devre.swf ” >",
+    "<video src=”animasyonlar/devre.swf ” >",
+    "<a href=”animasyonlar/devre.swf ” >"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-081",
+   "u": 4,
+   "s": "Aşağıdaki ifadelerden hangisi tablo genişliğinin web sayfasının tamamını kaplamasını sağlar?",
+   "c": [
+    "<table style=\"width:100%\">",
+    "<table width:full>",
+    "<table style=\"width:0.8%\">",
+    "<table#t01 {width: 4/5%;}>",
+    "table#t01 {width: seksen%;}"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-082",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi bir hücrenin sütun genişliğini beşe çıkartmaktadır?",
+   "c": [
+    "<th colspan=\"5\">Telefon Numarası</th>",
+    "td, th, tr {rowspan:#”;}",
+    "rowspan=üç;",
+    "<th rowspan=3> </th>",
+    "tr {rowspan=3; td}"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-083",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisinde stil tanımlaması yapılmaktadır?",
+   "c": [
+    "th { border: 2.5px dashed red;}",
+    "<td>Mahmut</td>",
+    "<table id=\"m07\">",
+    "<h1>2017 Yılı İllere Göre Yağış Dağılımları</h1>",
+    "</Style>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 20. soru."
+  }
+ ]
 }

@@ -1,164 +1,3531 @@
 {
-  "id": "iwp",
-  "ad": "İnternet ve Web Programlama",
-  "kod": "YBS405U",
-  "sinav": "Ara sınav: 20 soru, Ünite 1-4",
-  "uniteler": [
-    {"no":1,"ad":"İnternet","kartlar":[
-      ["Protokol","Ağ üzerinde iletilen verinin biçimini ve nasıl işleneceğini belirleyen kurallardır."],
-      ["ARPANet","ABD Savunma Bakanlığı'na bağlı ARPA kurdu (1972'den sonra adı DARPA oldu). İki amacı vardı: bilim insanlarının birlikte çalışması ve nükleer saldırıda bile ağın çalışması. 1969'da UCLA, SRI, Utah ve UCSB'yi bağladı. İlk mesaj 'lo' (29 Ekim 1969, Charley Kline). 1 Ocak 1983'te NCP'den TCP/IP'ye geçti, 1990'da sona erdi."],
-      ["Düğüm noktası","Ağ üzerinde adreslenebilir fiziksel bağlantı noktası."],
-      ["RFC","Açıklama isteği (Request for Comments). Telnet 1972'de, FTP 1973'te RFC olarak yayımlandı. Her protokolün bir RFC belgesi vardır."],
-      ["Topolojiler","Halka: her düğüm komşu iki düğüme bağlıdır, 3 baytlık jeton dolaşır. Ortak yol: herkes tek hattı paylaşır. Yıldız: merkezi bir aygıta bağlanılır; günümüzde en yaygın topolojidir."],
-      ["Geçityolu","Yerel alan ağı ile dış ağlar arasındaki iletişimi yönetir (gateway)."],
-      ["Anahtarlama","Devre anahtarlama: iki nokta arasında fiziksel bağlantı kurulur, hız sabittir, geleneksel telefon bu şekilde çalışır. Paket anahtarlama: veri küçük paketlere bölünür, paketler farklı yollardan gidebilir; bant genişliği daha yüksektir."],
-      ["TCP/IP'nin 4 katmanı","1) Ağ arayüz (veri bağlantı) katmanı: MAC adresi (48 bit; ilk 24 bit üreticiyi gösterir). 2) İnternet katmanı: IP, ARP. 3) Taşıma katmanı: TCP (paketine segment denir, iletimi garanti eder) ve UDP (paketine datagram denir, hızlıdır, ses ve oyunda kullanılır). 4) Uygulama katmanı: HTTP, POP3, IMAP. OSI modeli 7 katmanlıdır ve 1984'te yayımlandı."],
-      ["IP adresi","127.0.0.1 yerel makinedir (localhost). Statik IP sunucularda kullanılır, dinamik IP havuzdan atanır. IPv4 32 bit, IPv6 128 bittir (onaltılık tabanda 8 grup). ARP, IP adresini MAC adresine çözer."],
-      ["Portlar","Portlar 0-65535 arasıdır, 0-1023 standart hizmetlere ayrılmıştır. Telnet 23, SSH 22, FTP 20-21, HTTP 80, HTTPS 443, DNS 53, SMTP 587, SNMP 161. Soket = IP + port + protokol."],
-      ["E-posta","SMTP e-posta göndermek içindir. POP3 iletileri indirir ve sunucudan siler; tek kullanıcıyı destekler. IMAP önce yalnızca başlıkları getirir, içerik sunucuda kalır; çoklu erişim sağlar."],
-      ["Telnet ve FTP","Telnet uzak erişim sağlar ama verileri şifrelemez. FTP komutları: get (indir), put (yükle), mget ve mput (çoklu). Metin dosyaları için ascii, diğerleri için binary modu kullanılır."],
-      ["DNS","1984'te dağıtık yapıya geçildi (öncesinde hosts dosyası kullanılıyordu). Birincil, ikincil ve önbellekleyen sunucular vardır. En üstte kök bulunur. Uzantılar: .com ticari, .edu eğitim, .gov hükümet, .mil askeri, .org kuruluş."],
-      ["Yeni kavramlar","IoT: benzersiz kimlik, algılayıcı ve ağ bağlantısı gerekir. Büyük verinin 5V'si: çeşitlilik, hız, hacim, doğrulama, değer. Bulut bilişim: Altyapı, Platform, Yazılım. Sis bilişim: veriyi üretildiği yere yakın işler."]
-    ]},
-    {"no":2,"ad":"Web Mimarisi","kartlar":[
-      ["İnternet ile web","İnternet donanımsal bir altyapıdır. Web, internetin HTTP kullanan bir alt kümesidir."],
-      ["Hipermetin","Doğrusal olmayan biçimde okunabilen, bilgisayar temelli metindir. Parçalar arasında hiper bağlantılar kurulur. Hipermetin belgelerinin her biri bir web sayfasıdır, ilişkili sayfalar bir araya gelince web sitesi olur."],
-      ["Tarihçe","1989: Tim Berners-Lee (CERN) ilk öneriyi yazdı. Aralık 1990: Robert Cailliau öneriyi yeniden yazdı. İlk tarayıcı ve düzenleyici: theWorldWideWeb. 6 Ağustos 1991: web kamuoyuna duyuruldu. 30 Nisan 1993: CERN kodları serbest bıraktı."],
-      ["URL yapısı","protokol://altetkialani.etkialani/klasor/dosya#referans. Örnek: acikogretim.anadolu.edu.tr; burada 'acikogretim' alt etki alanıdır. mailto e-posta, file yerel dosya içindir. Sorgu dizisi ? ile başlar, değişkenler & ile ayrılır."],
-      ["Ana klasör ve varsayılan dosya","Linux: /var/www. Windows IIS: /inetpub/wwwroot. Varsayılan dosyalar index.html, index.php, Default.aspx. Varsayılan dosya .htaccess ile değiştirilebilir. Klasör listelemesi bir güvenlik açığıdır."],
-      ["İstek başlıkları","Host, User-Agent (işletim sistemi ve tarayıcı), Accept, Accept-Encoding, Connection, Cache-Control."],
-      ["Cevap başlıkları","Server, Last-Modified, Content-Length, Content-Type, Content-Encoding."],
-      ["İstek yöntemleri","GET: veriyi adres çubuğunda gönderir, varsayılan yöntemdir. POST: veriyi gövdede gönderir, daha güvenlidir. HEAD: yalnızca başlığı döndürür. PUT: kaynak oluşturur ya da günceller. DELETE: siler. OPTIONS: iletişim seçeneklerini sorar. TRACE: mesajı aynen geri döndürür."],
-      ["Cevap kodları","1XX bilgi (100 Continue). 2XX başarı (200 OK, 201 Created, 202 Accepted). 3XX yönlendirme (301 kalıcı taşındı, 304 değişmedi, 307 geçici). 4XX istemci hatası (400, 401 Unauthorized, 403 Forbidden, 404 Not Found, 410 Gone, 414 URI çok uzun). 5XX sunucu hatası (500 Internal Server Error, 503 Service Unavailable)."],
-      ["Ön yüz ve arka yüz","Ön yüz: HTML, CSS, JavaScript; çatıları jQuery, AJAX, AngularJS, Bootstrap. Node.js sunucu tarafındadır. Arka yüz dilleri ve çatıları: PHP (Laravel, Symfony), Java (Spring), Ruby (Rails), Python (Django, Flask)."],
-      ["4 katmanlı mimari","İstemci, web, iş, veritabanı katmanları. İstemci katmanı kullanıcı cihazındadır. En yaygın istemci tarayıcıdır. Oturum takibi çerez, gizli form alanı veya sorgu dizisiyle yapılır."],
-      ["Sunucular ve paketler","Web sunucuları: Apache, Tomcat, IIS. Uygulama sunucuları: Tomcat, WebLogic, WebSphere, Glassfish. Paketler: LAMP (Linux, Apache, MySQL, PHP), WAMP (Windows), LAPP (PostgreSQL), MAMP (Mac), XAMPP."],
-      ["Sayfa düzeni motorları","Trident: Internet Explorer. Gecko: Firefox. Blink: Chrome, Opera. WebKit: Safari. EdgeHTML: ilk Edge sürümleri."]
-    ]},
-    {"no":3,"ad":"Hipermetin İşaretleme Dili (HTML)","kartlar":[
-      ["HTML'in temeli","Berners-Lee önce ENQUIRE'ı önerdi. HTML bir programlama dili değildir. 'Hiper', Yunanca 'ötesinde' demektir. Standartları W3C belirler. HTML5'te belge tek bir <!DOCTYPE html> bildirimiyle başlar."],
-      ["Belge yapısı","Belge iki kısımdan oluşur: HEAD (tanımlar) ve BODY (içerik). BODY etiketi bir kez kullanılır. Etiketler küçük harfle yazılmalıdır; en son açılan etiket ilk kapatılır."],
-      ["HEAD içindeki etiketler","title (sayfa başlığı), link (dış dosya yolu), style, base (başlangıç adresi), meta (üst veri; name ve content), script (JavaScript)."],
-      ["Temel etiketler","br satır atlar. hr yatay çizgi çizer. center ortalar. div bölümlere ayırır (blok etiket). table, tr, td, th, caption, colgroup, col, thead. Etiketin davranışını belirten metne değişken (attribute) denir."],
-      ["Metin etiketleri","b ve strong kalın, i ve em italik yapar. big ve small. sub alt indis, sup üst indis. ins altı çizili, del üstü çizili."],
-      ["Renkler","Renkler RGB ve onaltılık (HEX) kodla yazılır, başına # konur. Tüm renkler %100 karışınca beyaz, %0 karışınca siyah elde edilir. Onaltılık sistemde 0-9 ve A-F kullanılır."],
-      ["HTML5 etiketleri","canvas (dinamik çizim), audio, video, source, progress, header, nav (gezinti bağlantıları), footer, section, aside, article, details ve summary, time, mark, figure ve figcaption, datalist (otomatik tamamlama), output (hesaplama sonucu)."],
-      ["Canvas ve SVG","Canvas çözünürlüğe bağımlıdır, olay işleyici desteklemez, oyunlara uygundur, çıktısı png veya jpg olur. SVG vektördür ve XML tabanlıdır, büyütülünce kalitesi düşmez, olay işleyici destekler, harita uygulamalarına uygundur."],
-      ["Form etiketleri","form, input (en önemli etiket), textarea (çok satırlı giriş), label, select ve option, button, fieldset, legend, optgroup. Input türleri: text (tek satır), radio, submit, ayrıca HTML5'in email, date, color, range, tel, url gibi yeni türleri. action bilgilerin gönderileceği adresi belirtir."],
-      ["Güvenlik terimleri","HTTPS = HTTP + SSL/TLS. Günümüzde SSL'in yerini TLS almıştır. RSS yeni içerikleri takip etmeyi sağlar."]
-    ]},
-    {"no":4,"ad":"Stil Şablonları (CSS)","kartlar":[
-      ["CSS","Cascading Style Sheets, Türkçesi Basamaklı Stil Şablonları. İlk öneri 1994-95'te Lie ve Bos'tan geldi. CSS1 17 Aralık 1996'da W3C tarafından yayımlandı. CSS3 ile medya sorguları geldi ve yapı modüler hale geldi."],
-      ["CSS yapısı","seçici { özellik: değer; }. Süslü parantezlerin arasına bildirim alanı (scope) denir. Yeni bir stilin adının başına nokta konur."],
-      ["CSS türleri","Yerel (satır içi, style özniteliği), genel/dahili (<head> içindeki <style>), harici (.css dosyası, <link> ile bağlanır). Normalize.css ve reset.css tarayıcıların varsayılan stillerini sıfırlar."],
-      ["Temel özellikler","background-color arka plan rengi, color yazı rengi (varsayılan siyah), font-family yazı tipi, font-size boyut, font-weight kalınlık, width ve height boyutlar."],
-      ["Kutu boşlukları","margin hücre dışı (dış) boşluk, padding hücre içi (iç) boşluk, border çerçeve (double değeri çift çizgi verir). Tek satırda yazımda sıra saat yönündedir: üst, sağ, alt, sol."],
-      ["Gölge ve köşe","text-shadow: yatay, dikey, bulanıklık, renk. box-shadow kutuya gölge verir. border-radius: 50% kutuyu daireye çevirir."],
-      ["Class ve ID","Class nokta (.) ile tanımlanır ve aynı sayfada birden çok kez kullanılabilir. ID diyez (#) ile tanımlanır ve sayfada yalnızca bir kez kullanılabilir."],
-      ["position","static ve relative kapsayıcıya göre konumlanır. absolute ve fixed tarayıcı penceresine göre konumlanır; absolute ögeyi normal akıştan çıkarır. sticky belirli bir noktada yapışır."],
-      ["Flexbox ve Grid","Flexbox tek boyutludur (menü, araç çubuğu): display: flex; justify-content ana eksende, align-items çapraz eksende hizalar. Grid iki boyutludur (sayfa iskeleti): display: grid; grid-template-columns, gap, place-items: center."],
-      ["Duyarlı tasarım","Viewport meta etiketi eklenir. Yüzde, fr, rem, vw, vh gibi esnek birimler kullanılır. Görseller için max-width: 100%. Medya sorgusu @media (min-width…) ile yazılır."],
-      ["Sözde sınıflar","Tek iki nokta (:) ile yazılır. Sıralama: link, visited, focus, hover, active. hover fare üzerine gelince, focus metin kutusuna odaklanınca, active basılı tutulurken uygulanır. Sözde elemanlar çift iki nokta (::) ile yazılır: first-letter, first-line."],
-      ["Geçiş ve dönüşüm","transition-property, transition-duration, transition-timing-function, transition-delay (başlama gecikmesi). transform fonksiyonları: translate (kaydırma), scale (boyut), rotate (döndürme), skew (eğme)."],
-      ["Animasyon","Önce @keyframes tanımlanır: from başlangıç, to bitiş karesidir; ara aşamalar yüzdeyle verilir. animation-name, animation-duration, animation-timing-function (linear, ease, steps), animation-iteration-count (tekrar sayısı veya infinite), animation-direction (normal, reverse, alternate), animation-fill-mode (forwards, backwards), animation-play-state (duraklat ya da çalıştır)."]
-    ]}
-  ],
-  "sorular": [
-    {"id":"u1-01","u":1,"s":"Ağ üzerinde iletilen verinin biçimini ve nasıl işleneceğini belirleyen kurallara ne ad verilir?","c":["Protokol","Topoloji","Port","Soket","Düğüm"],"d":0,"a":"Dünyadaki tüm aygıtlar belirli iletişim protokolleriyle haberleşir."},
-    {"id":"u1-02","u":1,"s":"Bulunduğu yerel alan ağı ile diğer ağlar arasındaki iletişimi yöneten yapı hangisidir?","c":["Geçityolu (gateway)","Düğüm noktası","Anahtar","Tekrarlayıcı","Jeton"],"d":0,"a":"Hemen her yıl sınavda çıkıyor."},
-    {"id":"u1-03","u":1,"s":"İnternetin çıkış noktası olan bilgisayar ağı projesi hangisidir?","c":["ARPANet","NSFNET","ALOHANET","CSNET","BITNET"],"d":0,"a":"ARPANet, ABD Savunma Bakanlığı'na bağlı ARPA'nın projesidir."},
-    {"id":"u1-04","u":1,"s":"Aşağıdakilerden hangisi ARPANet projesinin amaçlarından biridir?","c":["Nükleer saldırıda bile ağın çalışmaya devam etmesi","Ticari e-posta hizmeti sunmak","Sosyal medya oluşturmak","Telefon şebekesinin yerini almak","Uydu yayını yapmak"],"d":0,"a":"Diğer amacı bilim insanlarının projeler üzerinde birlikte çalışabilmesiydi."},
-    {"id":"u1-05","u":1,"s":"Bilgisayar ağında adreslenebilen fiziksel bağlantı noktalarına ne ad verilir?","c":["Düğüm noktası","Port","Geçityolu","Soket","Segment"],"d":0,"a":"İlk ARPANet ağı dört düğüm noktasından oluşuyordu."},
-    {"id":"u1-06","u":1,"s":"Her düğümün komşu iki düğümle bağlantılı olduğu ve iletim hakkı için hatta jeton dolaşan topoloji hangisidir?","c":["Halka","Yıldız","Ortak yol","Ağaç","Örgü"],"d":0,"a":"Günümüzde en yaygın kullanılan topoloji yıldızdır."},
-    {"id":"u1-07","u":1,"s":"İletişim kuracak iki düğüm arasında fiziksel bağlantı kurulan ve hattın iletişim boyunca korunduğu yöntem hangisidir?","c":["Devre anahtarlama","Paket anahtarlama","Mesaj anahtarlama","Jeton geçişi","Çoklu yayın"],"d":0,"a":"Geleneksel telefon şebekeleri devre anahtarlamayla çalışır. Veri aktarım hızı sabittir."},
-    {"id":"u1-08","u":1,"s":"Aşağıdakilerden hangisi TCP/IP modelinin katmanlarından biri değildir?","c":["Sunum katmanı","Ağ arayüz katmanı","İnternet katmanı","Taşıma katmanı","Uygulama katmanı"],"d":0,"a":"Sunum katmanı 7 katmanlı OSI modeline aittir. TCP/IP'de bu işlev uygulama katmanındadır."},
-    {"id":"u1-09","u":1,"s":"MAC adresi kaç bit uzunluğundadır ve ilk yarısı neyi tanımlar?","c":["48 bit; üreticiyi","32 bit; ağı","128 bit; ülkeyi","48 bit; kullanıcıyı","64 bit; ürünü"],"d":0,"a":"İlk 24 bit üreticiyi, kalan 24 bit ürünü tanımlar. Windows'ta ipconfig /all komutuyla görülür."},
-    {"id":"u1-10","u":1,"s":"IP adreslerini donanımın fiziksel MAC adresine çözümleyen protokol hangisidir?","c":["ARP","DNS","DHCP","UDP","ICMP"],"d":0,"a":"Cihazlar çözümleme süresini kısaltmak için ARP tablosu tutar."},
-    {"id":"u1-11","u":1,"s":"Yerel makineyi (localhost) temsil eden özel IP adresi hangisidir?","c":["127.0.0.1","192.168.0.1","0.0.0.0","255.255.255.255","10.0.0.1"],"d":0,"a":"Statik IP sabittir, dinamik IP ise her bağlantıda bir havuzdan atanır."},
-    {"id":"u1-12","u":1,"s":"Bağlantı kurmadan iletim yapan, paket kaybına açık ama çok hızlı olan ve oyunlarda kullanılan protokol hangisidir?","c":["UDP","TCP","FTP","HTTP","SMTP"],"d":0,"a":"TCP paketlerine segment, UDP paketlerine datagram denir."},
-    {"id":"u1-13","u":1,"s":"80 numaralı TCP portunu kullanan uygulama katmanı hizmeti hangisidir?","c":["HTTP","HTTPS","FTP","SSH","DNS"],"d":0,"a":"HTTPS 443, FTP 20-21, SSH 22, DNS 53 numaralı portu kullanır."},
-    {"id":"u1-14","u":1,"s":"Şifreli Hiper Metin Transfer Protokolü (HTTPS) varsayılan olarak hangi portu kullanır?","c":["443","80","21","23","53"],"d":0,"a":"HTTPS, HTTP'nin SSL/TLS ile birleştirilmiş güvenli biçimidir."},
-    {"id":"u1-15","u":1,"s":"E-postaların gönderilmesi için kullanılan protokol hangisidir?","c":["SMTP","POP3","IMAP","FTP","Telnet"],"d":0,"a":"POP3 ve IMAP e-postaları almak için kullanılır."},
-    {"id":"u1-16","u":1,"s":"Posta kutusuna erişimde e-postaları bilgisayara indirip sunucudan silen basit protokol hangisidir?","c":["POP3","IMAP","SMTP","SNMP","HTTP"],"d":0,"a":"IMAP ise içerikleri sunucuda tutar ve çoklu erişime izin verir."},
-    {"id":"u1-17","u":1,"s":"Uzak bir cihaza erişim sağlayan ancak verileri şifrelemeden gönderen protokol hangisidir?","c":["Telnet","SSH","HTTPS","SFTP","TLS"],"d":0,"a":"Telnet 23, SSH 22 numaralı portu kullanır."},
-    {"id":"u1-18","u":1,"s":"FTP'nin metin arayüzünde sunucudan dosya indirmek için hangi komut kullanılır?","c":["get","put","send","load","fetch"],"d":0,"a":"put dosya yükler. Çoklu dosya işlemleri için mget ve mput kullanılır."},
-    {"id":"u1-19","u":1,"s":"Hükümet ve hükümet bağlantılı kurumların kullandığı alan adı uzantısı hangisidir?","c":[".gov",".edu",".com",".org",".mil"],"d":0,"a":".edu eğitim, .com ticari, .mil askeri kurumlar içindir."},
-    {"id":"u1-20","u":1,"s":"Askeri site bağlantılarında kullanılan alan adı uzantısı hangisidir?","c":[".mil",".gov",".net",".org",".int"],"d":0,"a":".mil, military kelimesinin kısaltmasıdır."},
-    {"id":"u1-21","u":1,"s":"Büyük verinin 5V olarak bilinen bileşenleri arasında hangisi yer almaz?","c":["Görselleştirme","Çeşitlilik","Hız","Hacim","Değer"],"d":0,"a":"5V: çeşitlilik (variety), hız (velocity), hacim (volume), doğrulama (veracity), değer (value)."},
-    {"id":"u1-22","u":1,"s":"İşletim sistemi ve veritabanı içeren bir yürütme ortamının sağlandığı bulut bilişim modeli hangisidir?","c":["Platform","Altyapı","Yazılım","Sis","Hibrit"],"d":0,"a":"Altyapı modelinde sunucu kiralanır, Yazılım modelinde son kullanıcı uygulamaları sunulur."},
-    {"id":"u1-23","u":1,"s":"Verilerin merkezi sunucu yerine üretildiği yere yakın noktalarda işlenmesini sağlayan yaklaşım hangisidir?","c":["Sis bilişim","Bulut bilişim","Büyük veri","Sanal gerçeklik","IoT"],"d":0,"a":"Sis bilişim gecikmeyi azaltır ve bant genişliğini korur."},
-    {"id":"u1-24","u":1,"s":"Port numaraları hangi aralıkta yer alır ve standart sunucu hizmetlerine hangi aralık ayrılmıştır?","c":["0-65535; 0-1023","0-1023; 1024-2048","1-255; 1-100","0-9999; 0-80","0-32767; 0-1000"],"d":0,"a":"Port numaraları 16 bitlik değerlerdir."},
-
-    {"id":"u2-01","u":2,"s":"Doğrusal olmayan biçimde okunabilen bilgisayar temelli metne ne ad verilir?","c":["Hipermetin","Düz metin","Betik","Üst veri","Protokol"],"d":0,"a":"Hipermetin parçaları arasında hiper bağlantılar kurulur."},
-    {"id":"u2-02","u":2,"s":"Birbiriyle ilişkili web sayfaları bir araya gelerek neyi oluşturur?","c":["Web sitesini","Web sunucusunu","Web tarayıcısını","Protokolü","URL'yi"],"d":0,"a":"Web siteleri internete bağlı web sunucularında saklanır."},
-    {"id":"u2-03","u":2,"s":"Web mimarisinin temeli olan ilk öneriyi kim yazmıştır?","c":["Tim Berners-Lee","Robert Cailliau","Vint Cerf","Marc Andreessen","Ray Tomlinson"],"d":0,"a":"Öneri 1989'da yazıldı. Robert Cailliau Aralık 1990'da öneriyi yeniden kaleme aldı."},
-    {"id":"u2-04","u":2,"s":"Tekdüzen Kaynak Konumlayıcı için kullanılan kısaltma hangisidir?","c":["URL","URI","URN","HTTP","DNS"],"d":0,"a":"URL, URI standardının en yaygın biçimidir."},
-    {"id":"u2-05","u":2,"s":"http://acikogretim.anadolu.edu.tr adresinde 'acikogretim' hangi URL bileşenidir?","c":["Alt etki alanı","Protokol","Klasör adı","Dosya adı","Referans"],"d":0,"a":"Alt etki alanı, kapsanan bölgedeki farklı bir sunucuya erişir."},
-    {"id":"u2-06","u":2,"s":"Posta kutusuna erişim sağlayan URL örneği hangisidir?","c":["mailto:ad@ornek.com","file:///C:/a.txt","ftp://ornek.com","http://ornek.com","telnet://ornek.com"],"d":0,"a":"mailto e-posta için, file yerel dosyalar için kullanılır."},
-    {"id":"u2-07","u":2,"s":"HTTP'nin istemcisi olan yazılım hangisidir?","c":["Web tarayıcısı","Web sunucusu","Veritabanı","DNS sunucusu","Uygulama sunucusu"],"d":0,"a":"Tarayıcı istek gönderir, sunucu cevap verir."},
-    {"id":"u2-08","u":2,"s":"Web sayfalarından sunucuya veriyi adres çubuğunda görünmeden, istek gövdesinde gönderen ve daha güvenli olan yöntem hangisidir?","c":["POST","GET","HEAD","TRACE","OPTIONS"],"d":0,"a":"GET verileri adres çubuğuna sorgu olarak ekler."},
-    {"id":"u2-09","u":2,"s":"İstek-cevap döngüsünde mevcut iletişim seçenekleri hakkında bilgi edinmek için kullanılan yöntem hangisidir?","c":["OPTIONS","HEAD","PUT","TRACE","DELETE"],"d":0,"a":"HEAD yalnızca başlığı döndürür. Arama motorları yeniden indeksleme ihtiyacını HEAD ile anlar."},
-    {"id":"u2-10","u":2,"s":"503 kodlu HTTP cevabının adı nedir?","c":["Service Unavailable","Internal Server Error","Not Found","Forbidden","Bad Request"],"d":0,"a":"503, sunucunun aşırı yük veya bakım nedeniyle hizmet veremediğini gösterir."},
-    {"id":"u2-11","u":2,"s":"İstenen dosyanın sunucuda bulunamadığını belirten cevap kodu hangisidir?","c":["404","403","301","500","200"],"d":0,"a":"4XX kodları istemci kaynaklı hatalardır."},
-    {"id":"u2-12","u":2,"s":"Sayfanın kalıcı olarak yeni bir adrese taşındığını gösteren kod hangisidir?","c":["301 Moved Permanently","307 Temporary Redirect","304 Not Modified","410 Gone","201 Created"],"d":0,"a":"3XX kodları yönlendirme kodlarıdır."},
-    {"id":"u2-13","u":2,"s":"Aşağıdakilerden hangisi ön yüz teknolojisi çatılarından biri değildir?","c":["Django","jQuery","Bootstrap","AngularJS","AJAX"],"d":0,"a":"Django, Python'un arka yüz (sunucu tarafı) çatısıdır."},
-    {"id":"u2-14","u":2,"s":"Google Chrome'un kullandığı sayfa düzeni motoru hangisidir?","c":["Blink","Gecko","Trident","WebKit","EdgeHTML"],"d":0,"a":"Gecko Firefox'ta, WebKit Safari'de, Trident Internet Explorer'da kullanılır."},
-    {"id":"u2-15","u":2,"s":"Apache Tomcat, Oracle WebLogic, IBM WebSphere ve Glassfish hangi tür sunuculara örnektir?","c":["Uygulama sunucuları","Veritabanı sunucuları","Vekil sunucular","DNS sunucuları","E-posta sunucuları"],"d":0,"a":"Uygulama sunucuları web uygulaması ile veritabanı arasındaki iletişimi düzenler."},
-    {"id":"u2-16","u":2,"s":"Aşağıdakilerden hangisi web uygulama mimarisindeki dört katmandan biri değildir?","c":["Ağ katmanı","İstemci katmanı","Web katmanı","İş katmanı","Veritabanı katmanı"],"d":0,"a":"İstemci katmanı kullanıcı cihazında, diğer üç katman sunucudadır."},
-    {"id":"u2-17","u":2,"s":"Linux, Apache, MySQL ve PHP bileşenlerinden oluşan yaygın sunucu paketi hangisidir?","c":["LAMP","WAMP","MAMP","LAPP","XAMPP"],"d":0,"a":"WAMP Windows, MAMP Mac, LAPP PostgreSQL sürümüdür."},
-    {"id":"u2-18","u":2,"s":"HTTP durum bilgisi saklamadığı için oturum takibinde istemciye gönderilen, isim ve değerden oluşan küçük dosyalara ne ad verilir?","c":["Çerez","Önbellek","Soket","Sorgu","Başlık"],"d":0,"a":"Çerezleri kapatan kullanıcılar için gizli form alanları kullanılır."},
-    {"id":"u2-19","u":2,"s":"Windows IIS sunucularında varsayılan ana klasör hangisidir?","c":["/inetpub/wwwroot","/var/www","/home/public","/usr/html","/etc/www"],"d":0,"a":"Linux'ta ana klasör genellikle /var/www veya /var/public_html'dir."},
-    {"id":"u2-20","u":2,"s":"İstemcinin işletim sistemi ve tarayıcısı hakkında bilgi taşıyan HTTP istek başlığı hangisidir?","c":["User-Agent","Host","Accept","Server","Content-Type"],"d":0,"a":"Server ise sunucunun yazılımını bildiren cevap başlığıdır."},
-    {"id":"u2-21","u":2,"s":"Tüm sayfayı yenilemeden sunucudan veri alarak sayfayı kısmen güncelleyen teknoloji hangisidir?","c":["AJAX","Bootstrap","PHP","SVG","FTP"],"d":0,"a":"jQuery ise JavaScript'in farklı tarayıcılarda uyumlu çalışmasını kolaylaştırır."},
-    {"id":"u2-22","u":2,"s":"Web sunucusu, aksi belirtilmedikçe HTTP isteklerini hangi porttan dinler?","c":["80","443","8080","21","25"],"d":0,"a":"Farklı bir port kullanılıyorsa URL'de alan adından sonra belirtilir."},
-
-    {"id":"u3-01","u":3,"s":"HTML için aşağıdakilerden hangisi doğrudur?","c":["Bir programlama dili değil, işaretleme dilidir.","Bir programlama dilidir.","Yalnızca sunucuda çalışır.","Veritabanı sorgulama dilidir.","Derlenerek çalıştırılır."],"d":0,"a":"HTML etiketleriyle program yazılamaz."},
-    {"id":"u3-02","u":3,"s":"Bir HTML belgesi temel olarak hangi iki kısımdan oluşur?","c":["HEAD ve BODY","TITLE ve META","DIV ve SPAN","FORM ve INPUT","HEADER ve FOOTER"],"d":0,"a":"Sayfayı tanıtan her şey HEAD'de, görünen içerik BODY'de yer alır."},
-    {"id":"u3-03","u":3,"s":"Aşağıdakilerden hangisi HEAD içinde kullanılan etiketlerden biri değildir?","c":["textarea","title","meta","link","script"],"d":0,"a":"HEAD içinde title, link, style, base, meta ve script kullanılır."},
-    {"id":"u3-04","u":3,"s":"Sayfaya dışarıdan eklenecek dosyaların yolunu belirten HEAD etiketi hangisidir?","c":["link","base","meta","title","style"],"d":0,"a":"base ise sayfanın başlangıç adresini belirler."},
-    {"id":"u3-05","u":3,"s":"Tarayıcılara ve arama motorlarına üst veri (metadata) sağlayan etiket hangisidir?","c":["meta","title","script","link","base"],"d":0,"a":"name üst verinin türünü, content değerini belirtir."},
-    {"id":"u3-06","u":3,"s":"HTML kodlamada satır atlama işlevini gören etiket hangisidir?","c":["br","hr","p","div","center"],"d":0,"a":"hr sayfada yatay bir çizgi oluşturur."},
-    {"id":"u3-07","u":3,"s":"HTML etiketleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?","c":["Kapatma işleminde ilk açılan etiket ilk kapatılır.","Etiketler < ve > işaretleri arasına yazılır.","Kapatma etiketinde etiket adının önüne / konur.","W3C etiketlerin küçük harfle yazılmasını önerir.","Etiketler satır içi ve blok olarak gruplanır."],"d":0,"a":"En son açılan etiket ilk kapatılır."},
-    {"id":"u3-08","u":3,"s":"Bir etiketin nasıl davranacağı bilgisini içeren metne ne ad verilir?","c":["Değişken (attribute)","Seçici","Bildirim","Protokol","Betik"],"d":0,"a":"Örneğin <img src=\"…\"> etiketindeki src bir değişkendir."},
-    {"id":"u3-09","u":3,"s":"Aşağıdakilerden hangisi metin biçimlendirme etiketlerinden biri değildir?","c":["nav","strong","em","sub","del"],"d":0,"a":"nav, HTML5'in gezinti bağlantıları için kullanılan yapısal etiketidir."},
-    {"id":"u3-10","u":3,"s":"HTML5'te gezinti bağlantılarının yer aldığı etiket hangisidir?","c":["nav","aside","footer","section","article"],"d":0,"a":"aside kenar çubuğu, footer sayfanın alt kısmı, article bağımsız içerik içindir."},
-    {"id":"u3-11","u":3,"s":"Dinamik resim ya da animasyon çizimi için kullanılan HTML5 etiketi hangisidir?","c":["canvas","svg","figure","progress","embed"],"d":0,"a":"Canvas yalnızca bir tutucudur; çizim JavaScript ile yapılır (getContext, moveTo, lineTo, stroke)."},
-    {"id":"u3-12","u":3,"s":"Daire ve poligon gibi vektör temelli grafikleri XML formatında tanımlayan yapı hangisidir?","c":["SVG","Canvas","PNG","GIF","Flash"],"d":0,"a":"SVG büyütülse de kalitesi düşmez ve olay işleyicilerini destekler."},
-    {"id":"u3-13","u":3,"s":"Canvas ile SVG karşılaştırmasında hangisi doğrudur?","c":["Canvas çözünürlüğe bağımlıdır ve oyunlar için uygundur.","SVG çözünürlüğe bağımlıdır.","Canvas olay işleyicilerini destekler.","SVG oyunlar için en uygun yapıdır.","Canvas vektör tabanlıdır."],"d":0,"a":"SVG çözünürlükten bağımsızdır ve harita uygulamaları için uygundur."},
-    {"id":"u3-14","u":3,"s":"Çok satırlı metin girişi sağlayan form etiketi hangisidir?","c":["textarea","input","label","select","option"],"d":0,"a":"Tek satırlık metin girişi için input type=\"text\" kullanılır."},
-    {"id":"u3-15","u":3,"s":"HTML form etiketlerinde tek satırlık metin girişi tanımlayan yapı hangisidir?","c":["input type=\"text\"","textarea","input type=\"radio\"","select","fieldset"],"d":0,"a":"radio seçeneklerden birini seçtirir, submit formu gönderir."},
-    {"id":"u3-16","u":3,"s":"RGB renk uzayında her renk %0 oranında karıştırıldığında hangi renk elde edilir?","c":["Siyah","Beyaz","Gri","Kırmızı","Mavi"],"d":0,"a":"Tüm renkler %100 karışınca beyaz elde edilir."},
-    {"id":"u3-17","u":3,"s":"Bir hesaplamanın sonucunu gösteren HTML5 etiketi hangisidir?","c":["output","datalist","progress","mark","time"],"d":0,"a":"datalist otomatik tamamlama için önceden tanımlanmış seçenekler sunar."},
-    {"id":"u3-18","u":3,"s":"Aşağıdakilerden hangisi HTML5 ile gelen yeni input türlerinden biri değildir?","c":["textarea","email","date","range","color"],"d":0,"a":"textarea ayrı bir etikettir. Yeni input türleri arasında tel, url, week, month ve search da vardır."},
-    {"id":"u3-19","u":3,"s":"İstemci ile sunucu arasındaki iletişimi şifreleyen ve günümüzde SSL'in yerini alan protokol hangisidir?","c":["TLS","SSH","FTP","SNMP","ARP"],"d":0,"a":"HTTPS bağlantıları güvenlik için TLS kullanır."},
-    {"id":"u3-20","u":3,"s":"Tabloda hücre birleştirmede rowspan değişkeninin kullanım amacı nedir?","c":["Hücreyi satırlar boyunca (dikeyde) birleştirmek","Hücreyi sütunlar boyunca birleştirmek","Tablo genişliğini ayarlamak","Kenarlık eklemek","Başlık eklemek"],"d":0,"a":"colspan ise sütunlar boyunca (yatayda) birleştirir."},
-    {"id":"u3-21","u":3,"s":"YouTube videosunu sayfada göstermek için kullanılan etiket hangisidir?","c":["iframe","embed","object","source","link"],"d":0,"a":"Google Maps eklemek için JavaScript API ve bir API anahtarı gerekir."},
-    {"id":"u3-22","u":3,"s":"Mark etiketi ne işe yarar?","c":["Üzerinde özellikle durulan kelimeleri belirler.","Tarih ve saat verisini kapsar.","Menüleri içine alır.","Kenar çubuğunu oluşturur.","Ses dosyası oynatır."],"d":0,"a":"time tarih ve saat verilerini, aside kenar çubuğunu kapsar."},
-
-    {"id":"u4-01","u":4,"s":"CSS kısaltmasının Türkçe karşılığı nedir?","c":["Basamaklı Stil Şablonları","Merkezi Stil Sistemi","Kodlanmış Sayfa Şablonu","Renkli Stil Seti","Bilgisayar Stil Standardı"],"d":0,"a":"CSS, Cascading Style Sheets'in kısaltmasıdır."},
-    {"id":"u4-02","u":4,"s":"CSS yapısında { ve } işaretleri arasında kalan alana ne ad verilir?","c":["Bildirim alanı (scope)","Seçici","Değer","Etiket","Sınıf"],"d":0,"a":"Bildirim alanında özellik yazılır, ardından iki nokta ve değer gelir."},
-    {"id":"u4-03","u":4,"s":"Stil sınıflandırılırken stil adının başına hangi işaret konur?","c":["Nokta (.)","Diyez (#)","İki nokta (:)","Yıldız (*)","Et (@)"],"d":0,"a":"Sınıf stili HTML etiketine class=\"ad\" ile atanır."},
-    {"id":"u4-04","u":4,"s":"Sayfada yalnızca bir kez kullanılabilen ID tanımlanırken stil adının başına hangi işaret konur?","c":["Diyez (#)","Nokta (.)","İki nokta (:)","Dolar ($)","Ve (&)"],"d":0,"a":"ID tek bir öge içindir, class ise birden çok öge için kullanılabilir. Sık çıkan bir soru."},
-    {"id":"u4-05","u":4,"s":"Stillerde, aynı sayfada birden fazla etikete aynı özellikleri atama imkânı veren yapıya ne ad verilir?","c":["Sınıf (class)","Kimlik (ID)","Sözde eleman","Medya sorgusu","Anahtar kare"],"d":0,"a":"Sınıf olarak oluşturulan bir stil aynı sayfada defalarca kullanılabilir."},
-    {"id":"u4-06","u":4,"s":"Hücre dışı boşluk anlamına gelen CSS özelliği hangisidir?","c":["margin","padding","border","gap","spacing"],"d":0,"a":"padding iç boşluk, margin dış boşluktur."},
-    {"id":"u4-07","u":4,"s":"\"padding: 5px 10px 15px 20px;\" yazımında değerler sırasıyla hangi kenarlara uygulanır?","c":["Üst, sağ, alt, sol","Sol, üst, sağ, alt","Üst, alt, sol, sağ","Sağ, sol, üst, alt","Alt, sağ, üst, sol"],"d":0,"a":"Değerler saat yönünde, üstten başlayarak yazılır."},
-    {"id":"u4-08","u":4,"s":"Aşağıdakilerden hangisi CSS ile web sayfasında yapılabilecek işlemlerden biri değildir?","c":["Veritabanına kayıt eklemek","Arka plan rengi vermek","Kenarlık eklemek","Yazı tipini belirlemek","Bağlantı rengi efekti hazırlamak"],"d":0,"a":"Veritabanı işlemleri sunucu tarafı dillerle (PHP gibi) yapılır."},
-    {"id":"u4-09","u":4,"s":"Aşağıdakilerden hangisi CSS kullanımının faydalarından biri değildir?","c":["Kod hantallığını artırması","Tek noktadan yönetim","Sayfa kontrolünün kolaylaşması","Görsel efektlerin kolaylaşması","Şablonun tekrar kullanılabilmesi"],"d":0,"a":"CSS kod hantallığını azaltır."},
-    {"id":"u4-10","u":4,"s":"Fare imleci bir nesnenin üzerine geldiğinde tetiklenen sözde sınıf hangisidir?","c":[":hover",":active",":focus",":visited",":link"],"d":0,"a":"active basılı tutulurken, focus odaklanılınca, visited ziyaret edildikten sonra uygulanır. Her yıl sınavda çıkıyor."},
-    {"id":"u4-11","u":4,"s":"Sözde sınıfların sıralanmasında doğru sıra hangisidir?","c":["link, visited, focus, hover, active","hover, link, active, visited, focus","active, hover, focus, visited, link","visited, link, hover, focus, active","focus, link, visited, active, hover"],"d":0,"a":"Sözde sınıflar tek iki nokta (:) ile, sözde elemanlar çift iki nokta (::) ile yazılır."},
-    {"id":"u4-12","u":4,"s":"Bir animasyonda başlangıç ve bitiş kareleri hangi anahtar kelimelerle belirtilir?","c":["from ve to","start ve end","begin ve finish","first ve last","open ve close"],"d":0,"a":"Ara aşamalar yüzdeyle (%50 gibi) tanımlanır. Kareler @keyframes içinde yazılır."},
-    {"id":"u4-13","u":4,"s":"CSS3'te animasyonun kaç kez tekrar edeceğini belirleyen özellik hangisidir?","c":["animation-iteration-count","animation-duration","animation-direction","animation-fill-mode","animation-delay"],"d":0,"a":"Sayı veya infinite (sonsuz) değerini alır."},
-    {"id":"u4-14","u":4,"s":"Animasyonun bir olayla (örneğin fare üzerine gelince) durması ya da çalışmasını yöneten özellik hangisidir?","c":["animation-play-state","animation-name","animation-timing-function","animation-iteration-count","transition-property"],"d":0,"a":"Değerleri paused ve running'dir."},
-    {"id":"u4-15","u":4,"s":"CSS3 geçişlerinde 'delay' değerinin kullanım amacı nedir?","c":["Geçişin başlama gecikmesini ayarlamak","Geçiş süresini belirlemek","Hızlanma eğrisini belirlemek","Tekrar sayısını belirlemek","Geçişin uygulanacağı özelliği seçmek"],"d":0,"a":"transition-duration süreyi, transition-timing-function hızlanma eğrisini belirler."},
-    {"id":"u4-16","u":4,"s":"Nesneleri döndürmek için kullanılan CSS3 dönüşüm fonksiyonu hangisidir?","c":["rotate","scale","translate","skew","flip"],"d":0,"a":"translate kaydırır, scale boyutlandırır, skew eğer."},
-    {"id":"u4-17","u":4,"s":"Stil kullanarak nesneleri konumlandırmada tarayıcı penceresine göre konum alan position değerleri hangileridir?","c":["fixed ve absolute","static ve relative","sticky ve static","relative ve fixed","inherit ve initial"],"d":0,"a":"static ve relative ise kapsayıcı div'e göre konumlanır."},
-    {"id":"u4-18","u":4,"s":"Ögeleri tek bir satır ya da sütun boyunca esnek biçimde düzenlemek için hangisi kullanılır?","c":["display: flex","display: grid","position: absolute","float: left","resize: both"],"d":0,"a":"Grid iki boyutludur ve sayfa iskeleti için uygundur."},
-    {"id":"u4-19","u":4,"s":"Flexbox'ta ana eksendeki hizalamayı denetleyen özellik hangisidir?","c":["justify-content","align-items","flex-direction","place-items","gap"],"d":0,"a":"align-items çapraz eksende hizalar. flex-direction'ın varsayılan değeri row'dur."},
-    {"id":"u4-20","u":4,"s":"Duyarlı tasarımda sayfa genişliğinin cihaz ekranına uyarlanması için <head> bölümüne ne eklenmelidir?","c":["viewport meta bilgisi","charset meta bilgisi","keywords meta bilgisi","base etiketi","script etiketi"],"d":0,"a":"viewport eklenmezse mobil cihazlar sayfayı masaüstü genişliğinde, küçülterek gösterir."},
-    {"id":"u4-21","u":4,"s":"Belirli ekran koşulları sağlandığında farklı CSS kurallarını çalıştıran yapı hangisidir?","c":["Medya sorgusu (@media)","Anahtar kare (@keyframes)","Sözde sınıf","Kimlik seçici","Geçiş"],"d":0,"a":"min-width veya max-width koşullarıyla yazılır."},
-    {"id":"u4-22","u":4,"s":"Metinlere gölge vermek için kullanılan CSS3 özelliği hangisidir?","c":["text-shadow","box-shadow","font-shadow","border-shadow","shadow-text"],"d":0,"a":"Değerleri sırasıyla yatay konum, dikey konum, bulanıklık ve renktir."},
-    {"id":"u4-23","u":4,"s":"Bir kutuyu yuvarlak (daire) görünüme getirmek için hangi tanım kullanılır?","c":["border-radius: 50%;","border: double;","box-shadow: 50%;","resize: both;","overflow: auto;"],"d":0,"a":"Kullanıcının boyutlandırabildiği kutular için resize: both ve overflow: auto kullanılır."},
-    {"id":"u4-24","u":4,"s":"Animasyon bittiğinde son karedeki özelliklerin korunmasını sağlayan tanım hangisidir?","c":["animation-fill-mode: forwards","animation-direction: reverse","animation-fill-mode: backwards","animation-iteration-count: 1","animation-play-state: paused"],"d":0,"a":"backwards ise başlangıç değerlerini uygular."},
-    {"id":"u4-25","u":4,"s":"CSS1 standardı W3C tarafından ne zaman yayımlanmıştır?","c":["17 Aralık 1996","1989","2004","1993","2011"],"d":0,"a":"İlk öneri 1994-95'te Lie ve Bos'tan geldi. CSS3 ile modüler yapıya geçildi."}
-  ]
+ "id": "iwp",
+ "ad": "İnternet ve Web Programlama",
+ "kod": "YBS405U",
+ "sinav": "Ara sınav: 20 soru, Ünite 1-4",
+ "uniteler": [
+  {
+   "no": 1,
+   "ad": "İnternet",
+   "kartlar": [
+    [
+     "Protokol",
+     "Ağ üzerinde iletilen verinin biçimini ve nasıl işleneceğini belirleyen kurallardır."
+    ],
+    [
+     "ARPANet",
+     "ABD Savunma Bakanlığı'na bağlı ARPA kurdu (1972'den sonra adı DARPA oldu). İki amacı vardı: bilim insanlarının birlikte çalışması ve nükleer saldırıda bile ağın çalışması. 1969'da UCLA, SRI, Utah ve UCSB'yi bağladı. İlk mesaj 'lo' (29 Ekim 1969, Charley Kline). 1 Ocak 1983'te NCP'den TCP/IP'ye geçti, 1990'da sona erdi."
+    ],
+    [
+     "Düğüm noktası",
+     "Ağ üzerinde adreslenebilir fiziksel bağlantı noktası."
+    ],
+    [
+     "RFC",
+     "Açıklama isteği (Request for Comments). Telnet 1972'de, FTP 1973'te RFC olarak yayımlandı. Her protokolün bir RFC belgesi vardır."
+    ],
+    [
+     "Topolojiler",
+     "Halka: her düğüm komşu iki düğüme bağlıdır, 3 baytlık jeton dolaşır. Ortak yol: herkes tek hattı paylaşır. Yıldız: merkezi bir aygıta bağlanılır; günümüzde en yaygın topolojidir."
+    ],
+    [
+     "Geçityolu",
+     "Yerel alan ağı ile dış ağlar arasındaki iletişimi yönetir (gateway)."
+    ],
+    [
+     "Anahtarlama",
+     "Devre anahtarlama: iki nokta arasında fiziksel bağlantı kurulur, hız sabittir, geleneksel telefon bu şekilde çalışır. Paket anahtarlama: veri küçük paketlere bölünür, paketler farklı yollardan gidebilir; bant genişliği daha yüksektir."
+    ],
+    [
+     "TCP/IP'nin 4 katmanı",
+     "1) Ağ arayüz (veri bağlantı) katmanı: MAC adresi (48 bit; ilk 24 bit üreticiyi gösterir). 2) İnternet katmanı: IP, ARP. 3) Taşıma katmanı: TCP (paketine segment denir, iletimi garanti eder) ve UDP (paketine datagram denir, hızlıdır, ses ve oyunda kullanılır). 4) Uygulama katmanı: HTTP, POP3, IMAP. OSI modeli 7 katmanlıdır ve 1984'te yayımlandı."
+    ],
+    [
+     "IP adresi",
+     "127.0.0.1 yerel makinedir (localhost). Statik IP sunucularda kullanılır, dinamik IP havuzdan atanır. IPv4 32 bit, IPv6 128 bittir (onaltılık tabanda 8 grup). ARP, IP adresini MAC adresine çözer."
+    ],
+    [
+     "Portlar",
+     "Portlar 0-65535 arasıdır, 0-1023 standart hizmetlere ayrılmıştır. Telnet 23, SSH 22, FTP 20-21, HTTP 80, HTTPS 443, DNS 53, SMTP 587, SNMP 161. Soket = IP + port + protokol."
+    ],
+    [
+     "E-posta",
+     "SMTP e-posta göndermek içindir. POP3 iletileri indirir ve sunucudan siler; tek kullanıcıyı destekler. IMAP önce yalnızca başlıkları getirir, içerik sunucuda kalır; çoklu erişim sağlar."
+    ],
+    [
+     "Telnet ve FTP",
+     "Telnet uzak erişim sağlar ama verileri şifrelemez. FTP komutları: get (indir), put (yükle), mget ve mput (çoklu). Metin dosyaları için ascii, diğerleri için binary modu kullanılır."
+    ],
+    [
+     "DNS",
+     "1984'te dağıtık yapıya geçildi (öncesinde hosts dosyası kullanılıyordu). Birincil, ikincil ve önbellekleyen sunucular vardır. En üstte kök bulunur. Uzantılar: .com ticari, .edu eğitim, .gov hükümet, .mil askeri, .org kuruluş."
+    ],
+    [
+     "Yeni kavramlar",
+     "IoT: benzersiz kimlik, algılayıcı ve ağ bağlantısı gerekir. Büyük verinin 5V'si: çeşitlilik, hız, hacim, doğrulama, değer. Bulut bilişim: Altyapı, Platform, Yazılım. Sis bilişim: veriyi üretildiği yere yakın işler."
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Web Mimarisi",
+   "kartlar": [
+    [
+     "İnternet ile web",
+     "İnternet donanımsal bir altyapıdır. Web, internetin HTTP kullanan bir alt kümesidir."
+    ],
+    [
+     "Hipermetin",
+     "Doğrusal olmayan biçimde okunabilen, bilgisayar temelli metindir. Parçalar arasında hiper bağlantılar kurulur. Hipermetin belgelerinin her biri bir web sayfasıdır, ilişkili sayfalar bir araya gelince web sitesi olur."
+    ],
+    [
+     "Tarihçe",
+     "1989: Tim Berners-Lee (CERN) ilk öneriyi yazdı. Aralık 1990: Robert Cailliau öneriyi yeniden yazdı. İlk tarayıcı ve düzenleyici: theWorldWideWeb. 6 Ağustos 1991: web kamuoyuna duyuruldu. 30 Nisan 1993: CERN kodları serbest bıraktı."
+    ],
+    [
+     "URL yapısı",
+     "protokol://altetkialani.etkialani/klasor/dosya#referans. Örnek: acikogretim.anadolu.edu.tr; burada 'acikogretim' alt etki alanıdır. mailto e-posta, file yerel dosya içindir. Sorgu dizisi ? ile başlar, değişkenler & ile ayrılır."
+    ],
+    [
+     "Ana klasör ve varsayılan dosya",
+     "Linux: /var/www. Windows IIS: /inetpub/wwwroot. Varsayılan dosyalar index.html, index.php, Default.aspx. Varsayılan dosya .htaccess ile değiştirilebilir. Klasör listelemesi bir güvenlik açığıdır."
+    ],
+    [
+     "İstek başlıkları",
+     "Host, User-Agent (işletim sistemi ve tarayıcı), Accept, Accept-Encoding, Connection, Cache-Control."
+    ],
+    [
+     "Cevap başlıkları",
+     "Server, Last-Modified, Content-Length, Content-Type, Content-Encoding."
+    ],
+    [
+     "İstek yöntemleri",
+     "GET: veriyi adres çubuğunda gönderir, varsayılan yöntemdir. POST: veriyi gövdede gönderir, daha güvenlidir. HEAD: yalnızca başlığı döndürür. PUT: kaynak oluşturur ya da günceller. DELETE: siler. OPTIONS: iletişim seçeneklerini sorar. TRACE: mesajı aynen geri döndürür."
+    ],
+    [
+     "Cevap kodları",
+     "1XX bilgi (100 Continue). 2XX başarı (200 OK, 201 Created, 202 Accepted). 3XX yönlendirme (301 kalıcı taşındı, 304 değişmedi, 307 geçici). 4XX istemci hatası (400, 401 Unauthorized, 403 Forbidden, 404 Not Found, 410 Gone, 414 URI çok uzun). 5XX sunucu hatası (500 Internal Server Error, 503 Service Unavailable)."
+    ],
+    [
+     "Ön yüz ve arka yüz",
+     "Ön yüz: HTML, CSS, JavaScript; çatıları jQuery, AJAX, AngularJS, Bootstrap. Node.js sunucu tarafındadır. Arka yüz dilleri ve çatıları: PHP (Laravel, Symfony), Java (Spring), Ruby (Rails), Python (Django, Flask)."
+    ],
+    [
+     "4 katmanlı mimari",
+     "İstemci, web, iş, veritabanı katmanları. İstemci katmanı kullanıcı cihazındadır. En yaygın istemci tarayıcıdır. Oturum takibi çerez, gizli form alanı veya sorgu dizisiyle yapılır."
+    ],
+    [
+     "Sunucular ve paketler",
+     "Web sunucuları: Apache, Tomcat, IIS. Uygulama sunucuları: Tomcat, WebLogic, WebSphere, Glassfish. Paketler: LAMP (Linux, Apache, MySQL, PHP), WAMP (Windows), LAPP (PostgreSQL), MAMP (Mac), XAMPP."
+    ],
+    [
+     "Sayfa düzeni motorları",
+     "Trident: Internet Explorer. Gecko: Firefox. Blink: Chrome, Opera. WebKit: Safari. EdgeHTML: ilk Edge sürümleri."
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Hipermetin İşaretleme Dili (HTML)",
+   "kartlar": [
+    [
+     "HTML'in temeli",
+     "Berners-Lee önce ENQUIRE'ı önerdi. HTML bir programlama dili değildir. 'Hiper', Yunanca 'ötesinde' demektir. Standartları W3C belirler. HTML5'te belge tek bir <!DOCTYPE html> bildirimiyle başlar."
+    ],
+    [
+     "Belge yapısı",
+     "Belge iki kısımdan oluşur: HEAD (tanımlar) ve BODY (içerik). BODY etiketi bir kez kullanılır. Etiketler küçük harfle yazılmalıdır; en son açılan etiket ilk kapatılır."
+    ],
+    [
+     "HEAD içindeki etiketler",
+     "title (sayfa başlığı), link (dış dosya yolu), style, base (başlangıç adresi), meta (üst veri; name ve content), script (JavaScript)."
+    ],
+    [
+     "Temel etiketler",
+     "br satır atlar. hr yatay çizgi çizer. center ortalar. div bölümlere ayırır (blok etiket). table, tr, td, th, caption, colgroup, col, thead. Etiketin davranışını belirten metne değişken (attribute) denir."
+    ],
+    [
+     "Metin etiketleri",
+     "b ve strong kalın, i ve em italik yapar. big ve small. sub alt indis, sup üst indis. ins altı çizili, del üstü çizili."
+    ],
+    [
+     "Renkler",
+     "Renkler RGB ve onaltılık (HEX) kodla yazılır, başına # konur. Tüm renkler %100 karışınca beyaz, %0 karışınca siyah elde edilir. Onaltılık sistemde 0-9 ve A-F kullanılır."
+    ],
+    [
+     "HTML5 etiketleri",
+     "canvas (dinamik çizim), audio, video, source, progress, header, nav (gezinti bağlantıları), footer, section, aside, article, details ve summary, time, mark, figure ve figcaption, datalist (otomatik tamamlama), output (hesaplama sonucu)."
+    ],
+    [
+     "Canvas ve SVG",
+     "Canvas çözünürlüğe bağımlıdır, olay işleyici desteklemez, oyunlara uygundur, çıktısı png veya jpg olur. SVG vektördür ve XML tabanlıdır, büyütülünce kalitesi düşmez, olay işleyici destekler, harita uygulamalarına uygundur."
+    ],
+    [
+     "Form etiketleri",
+     "form, input (en önemli etiket), textarea (çok satırlı giriş), label, select ve option, button, fieldset, legend, optgroup. Input türleri: text (tek satır), radio, submit, ayrıca HTML5'in email, date, color, range, tel, url gibi yeni türleri. action bilgilerin gönderileceği adresi belirtir."
+    ],
+    [
+     "Güvenlik terimleri",
+     "HTTPS = HTTP + SSL/TLS. Günümüzde SSL'in yerini TLS almıştır. RSS yeni içerikleri takip etmeyi sağlar."
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Stil Şablonları (CSS)",
+   "kartlar": [
+    [
+     "CSS",
+     "Cascading Style Sheets, Türkçesi Basamaklı Stil Şablonları. İlk öneri 1994-95'te Lie ve Bos'tan geldi. CSS1 17 Aralık 1996'da W3C tarafından yayımlandı. CSS3 ile medya sorguları geldi ve yapı modüler hale geldi."
+    ],
+    [
+     "CSS yapısı",
+     "seçici { özellik: değer; }. Süslü parantezlerin arasına bildirim alanı (scope) denir. Yeni bir stilin adının başına nokta konur."
+    ],
+    [
+     "CSS türleri",
+     "Yerel (satır içi, style özniteliği), genel/dahili (<head> içindeki <style>), harici (.css dosyası, <link> ile bağlanır). Normalize.css ve reset.css tarayıcıların varsayılan stillerini sıfırlar."
+    ],
+    [
+     "Temel özellikler",
+     "background-color arka plan rengi, color yazı rengi (varsayılan siyah), font-family yazı tipi, font-size boyut, font-weight kalınlık, width ve height boyutlar."
+    ],
+    [
+     "Kutu boşlukları",
+     "margin hücre dışı (dış) boşluk, padding hücre içi (iç) boşluk, border çerçeve (double değeri çift çizgi verir). Tek satırda yazımda sıra saat yönündedir: üst, sağ, alt, sol."
+    ],
+    [
+     "Gölge ve köşe",
+     "text-shadow: yatay, dikey, bulanıklık, renk. box-shadow kutuya gölge verir. border-radius: 50% kutuyu daireye çevirir."
+    ],
+    [
+     "Class ve ID",
+     "Class nokta (.) ile tanımlanır ve aynı sayfada birden çok kez kullanılabilir. ID diyez (#) ile tanımlanır ve sayfada yalnızca bir kez kullanılabilir."
+    ],
+    [
+     "position",
+     "static ve relative kapsayıcıya göre konumlanır. absolute ve fixed tarayıcı penceresine göre konumlanır; absolute ögeyi normal akıştan çıkarır. sticky belirli bir noktada yapışır."
+    ],
+    [
+     "Flexbox ve Grid",
+     "Flexbox tek boyutludur (menü, araç çubuğu): display: flex; justify-content ana eksende, align-items çapraz eksende hizalar. Grid iki boyutludur (sayfa iskeleti): display: grid; grid-template-columns, gap, place-items: center."
+    ],
+    [
+     "Duyarlı tasarım",
+     "Viewport meta etiketi eklenir. Yüzde, fr, rem, vw, vh gibi esnek birimler kullanılır. Görseller için max-width: 100%. Medya sorgusu @media (min-width…) ile yazılır."
+    ],
+    [
+     "Sözde sınıflar",
+     "Tek iki nokta (:) ile yazılır. Sıralama: link, visited, focus, hover, active. hover fare üzerine gelince, focus metin kutusuna odaklanınca, active basılı tutulurken uygulanır. Sözde elemanlar çift iki nokta (::) ile yazılır: first-letter, first-line."
+    ],
+    [
+     "Geçiş ve dönüşüm",
+     "transition-property, transition-duration, transition-timing-function, transition-delay (başlama gecikmesi). transform fonksiyonları: translate (kaydırma), scale (boyut), rotate (döndürme), skew (eğme)."
+    ],
+    [
+     "Animasyon",
+     "Önce @keyframes tanımlanır: from başlangıç, to bitiş karesidir; ara aşamalar yüzdeyle verilir. animation-name, animation-duration, animation-timing-function (linear, ease, steps), animation-iteration-count (tekrar sayısı veya infinite), animation-direction (normal, reverse, alternate), animation-fill-mode (forwards, backwards), animation-play-state (duraklat ya da çalıştır)."
+    ]
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "id": "u1-01",
+   "u": 1,
+   "s": "Ağ üzerinde iletilen verinin biçimini ve nasıl işleneceğini belirleyen kurallara ne ad verilir?",
+   "c": [
+    "Protokol",
+    "Topoloji",
+    "Port",
+    "Soket",
+    "Düğüm"
+   ],
+   "d": 0,
+   "a": "Dünyadaki tüm aygıtlar belirli iletişim protokolleriyle haberleşir."
+  },
+  {
+   "id": "u1-02",
+   "u": 1,
+   "s": "Bulunduğu yerel alan ağı ile diğer ağlar arasındaki iletişimi yöneten yapı hangisidir?",
+   "c": [
+    "Geçityolu (gateway)",
+    "Düğüm noktası",
+    "Anahtar",
+    "Tekrarlayıcı",
+    "Jeton"
+   ],
+   "d": 0,
+   "a": "Hemen her yıl sınavda çıkıyor."
+  },
+  {
+   "id": "u1-03",
+   "u": 1,
+   "s": "İnternetin çıkış noktası olan bilgisayar ağı projesi hangisidir?",
+   "c": [
+    "ARPANet",
+    "NSFNET",
+    "ALOHANET",
+    "CSNET",
+    "BITNET"
+   ],
+   "d": 0,
+   "a": "ARPANet, ABD Savunma Bakanlığı'na bağlı ARPA'nın projesidir."
+  },
+  {
+   "id": "u1-04",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi ARPANet projesinin amaçlarından biridir?",
+   "c": [
+    "Nükleer saldırıda bile ağın çalışmaya devam etmesi",
+    "Ticari e-posta hizmeti sunmak",
+    "Sosyal medya oluşturmak",
+    "Telefon şebekesinin yerini almak",
+    "Uydu yayını yapmak"
+   ],
+   "d": 0,
+   "a": "Diğer amacı bilim insanlarının projeler üzerinde birlikte çalışabilmesiydi."
+  },
+  {
+   "id": "u1-05",
+   "u": 1,
+   "s": "Bilgisayar ağında adreslenebilen fiziksel bağlantı noktalarına ne ad verilir?",
+   "c": [
+    "Düğüm noktası",
+    "Port",
+    "Geçityolu",
+    "Soket",
+    "Segment"
+   ],
+   "d": 0,
+   "a": "İlk ARPANet ağı dört düğüm noktasından oluşuyordu."
+  },
+  {
+   "id": "u1-06",
+   "u": 1,
+   "s": "Her düğümün komşu iki düğümle bağlantılı olduğu ve iletim hakkı için hatta jeton dolaşan topoloji hangisidir?",
+   "c": [
+    "Halka",
+    "Yıldız",
+    "Ortak yol",
+    "Ağaç",
+    "Örgü"
+   ],
+   "d": 0,
+   "a": "Günümüzde en yaygın kullanılan topoloji yıldızdır."
+  },
+  {
+   "id": "u1-07",
+   "u": 1,
+   "s": "İletişim kuracak iki düğüm arasında fiziksel bağlantı kurulan ve hattın iletişim boyunca korunduğu yöntem hangisidir?",
+   "c": [
+    "Devre anahtarlama",
+    "Paket anahtarlama",
+    "Mesaj anahtarlama",
+    "Jeton geçişi",
+    "Çoklu yayın"
+   ],
+   "d": 0,
+   "a": "Geleneksel telefon şebekeleri devre anahtarlamayla çalışır. Veri aktarım hızı sabittir."
+  },
+  {
+   "id": "u1-08",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi TCP/IP modelinin katmanlarından biri değildir?",
+   "c": [
+    "Sunum katmanı",
+    "Ağ arayüz katmanı",
+    "İnternet katmanı",
+    "Taşıma katmanı",
+    "Uygulama katmanı"
+   ],
+   "d": 0,
+   "a": "Sunum katmanı 7 katmanlı OSI modeline aittir. TCP/IP'de bu işlev uygulama katmanındadır."
+  },
+  {
+   "id": "u1-09",
+   "u": 1,
+   "s": "MAC adresi kaç bit uzunluğundadır ve ilk yarısı neyi tanımlar?",
+   "c": [
+    "48 bit; üreticiyi",
+    "32 bit; ağı",
+    "128 bit; ülkeyi",
+    "48 bit; kullanıcıyı",
+    "64 bit; ürünü"
+   ],
+   "d": 0,
+   "a": "İlk 24 bit üreticiyi, kalan 24 bit ürünü tanımlar. Windows'ta ipconfig /all komutuyla görülür."
+  },
+  {
+   "id": "u1-10",
+   "u": 1,
+   "s": "IP adreslerini donanımın fiziksel MAC adresine çözümleyen protokol hangisidir?",
+   "c": [
+    "ARP",
+    "DNS",
+    "DHCP",
+    "UDP",
+    "ICMP"
+   ],
+   "d": 0,
+   "a": "Cihazlar çözümleme süresini kısaltmak için ARP tablosu tutar."
+  },
+  {
+   "id": "u1-11",
+   "u": 1,
+   "s": "Yerel makineyi (localhost) temsil eden özel IP adresi hangisidir?",
+   "c": [
+    "127.0.0.1",
+    "192.168.0.1",
+    "0.0.0.0",
+    "255.255.255.255",
+    "10.0.0.1"
+   ],
+   "d": 0,
+   "a": "Statik IP sabittir, dinamik IP ise her bağlantıda bir havuzdan atanır."
+  },
+  {
+   "id": "u1-12",
+   "u": 1,
+   "s": "Bağlantı kurmadan iletim yapan, paket kaybına açık ama çok hızlı olan ve oyunlarda kullanılan protokol hangisidir?",
+   "c": [
+    "UDP",
+    "TCP",
+    "FTP",
+    "HTTP",
+    "SMTP"
+   ],
+   "d": 0,
+   "a": "TCP paketlerine segment, UDP paketlerine datagram denir."
+  },
+  {
+   "id": "u1-13",
+   "u": 1,
+   "s": "80 numaralı TCP portunu kullanan uygulama katmanı hizmeti hangisidir?",
+   "c": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SSH",
+    "DNS"
+   ],
+   "d": 0,
+   "a": "HTTPS 443, FTP 20-21, SSH 22, DNS 53 numaralı portu kullanır."
+  },
+  {
+   "id": "u1-14",
+   "u": 1,
+   "s": "Şifreli Hiper Metin Transfer Protokolü (HTTPS) varsayılan olarak hangi portu kullanır?",
+   "c": [
+    "443",
+    "80",
+    "21",
+    "23",
+    "53"
+   ],
+   "d": 0,
+   "a": "HTTPS, HTTP'nin SSL/TLS ile birleştirilmiş güvenli biçimidir."
+  },
+  {
+   "id": "u1-15",
+   "u": 1,
+   "s": "E-postaların gönderilmesi için kullanılan protokol hangisidir?",
+   "c": [
+    "SMTP",
+    "POP3",
+    "IMAP",
+    "FTP",
+    "Telnet"
+   ],
+   "d": 0,
+   "a": "POP3 ve IMAP e-postaları almak için kullanılır."
+  },
+  {
+   "id": "u1-16",
+   "u": 1,
+   "s": "Posta kutusuna erişimde e-postaları bilgisayara indirip sunucudan silen basit protokol hangisidir?",
+   "c": [
+    "POP3",
+    "IMAP",
+    "SMTP",
+    "SNMP",
+    "HTTP"
+   ],
+   "d": 0,
+   "a": "IMAP ise içerikleri sunucuda tutar ve çoklu erişime izin verir."
+  },
+  {
+   "id": "u1-17",
+   "u": 1,
+   "s": "Uzak bir cihaza erişim sağlayan ancak verileri şifrelemeden gönderen protokol hangisidir?",
+   "c": [
+    "Telnet",
+    "SSH",
+    "HTTPS",
+    "SFTP",
+    "TLS"
+   ],
+   "d": 0,
+   "a": "Telnet 23, SSH 22 numaralı portu kullanır."
+  },
+  {
+   "id": "u1-18",
+   "u": 1,
+   "s": "FTP'nin metin arayüzünde sunucudan dosya indirmek için hangi komut kullanılır?",
+   "c": [
+    "get",
+    "put",
+    "send",
+    "load",
+    "fetch"
+   ],
+   "d": 0,
+   "a": "put dosya yükler. Çoklu dosya işlemleri için mget ve mput kullanılır."
+  },
+  {
+   "id": "u1-19",
+   "u": 1,
+   "s": "Hükümet ve hükümet bağlantılı kurumların kullandığı alan adı uzantısı hangisidir?",
+   "c": [
+    ".gov",
+    ".edu",
+    ".com",
+    ".org",
+    ".mil"
+   ],
+   "d": 0,
+   "a": ".edu eğitim, .com ticari, .mil askeri kurumlar içindir."
+  },
+  {
+   "id": "u1-20",
+   "u": 1,
+   "s": "Askeri site bağlantılarında kullanılan alan adı uzantısı hangisidir?",
+   "c": [
+    ".mil",
+    ".gov",
+    ".net",
+    ".org",
+    ".int"
+   ],
+   "d": 0,
+   "a": ".mil, military kelimesinin kısaltmasıdır."
+  },
+  {
+   "id": "u1-21",
+   "u": 1,
+   "s": "Büyük verinin 5V olarak bilinen bileşenleri arasında hangisi yer almaz?",
+   "c": [
+    "Görselleştirme",
+    "Çeşitlilik",
+    "Hız",
+    "Hacim",
+    "Değer"
+   ],
+   "d": 0,
+   "a": "5V: çeşitlilik (variety), hız (velocity), hacim (volume), doğrulama (veracity), değer (value)."
+  },
+  {
+   "id": "u1-22",
+   "u": 1,
+   "s": "İşletim sistemi ve veritabanı içeren bir yürütme ortamının sağlandığı bulut bilişim modeli hangisidir?",
+   "c": [
+    "Platform",
+    "Altyapı",
+    "Yazılım",
+    "Sis",
+    "Hibrit"
+   ],
+   "d": 0,
+   "a": "Altyapı modelinde sunucu kiralanır, Yazılım modelinde son kullanıcı uygulamaları sunulur."
+  },
+  {
+   "id": "u1-23",
+   "u": 1,
+   "s": "Verilerin merkezi sunucu yerine üretildiği yere yakın noktalarda işlenmesini sağlayan yaklaşım hangisidir?",
+   "c": [
+    "Sis bilişim",
+    "Bulut bilişim",
+    "Büyük veri",
+    "Sanal gerçeklik",
+    "IoT"
+   ],
+   "d": 0,
+   "a": "Sis bilişim gecikmeyi azaltır ve bant genişliğini korur."
+  },
+  {
+   "id": "u1-24",
+   "u": 1,
+   "s": "Port numaraları hangi aralıkta yer alır ve standart sunucu hizmetlerine hangi aralık ayrılmıştır?",
+   "c": [
+    "0-65535; 0-1023",
+    "0-1023; 1024-2048",
+    "1-255; 1-100",
+    "0-9999; 0-80",
+    "0-32767; 0-1000"
+   ],
+   "d": 0,
+   "a": "Port numaraları 16 bitlik değerlerdir."
+  },
+  {
+   "id": "u2-01",
+   "u": 2,
+   "s": "Doğrusal olmayan biçimde okunabilen bilgisayar temelli metne ne ad verilir?",
+   "c": [
+    "Hipermetin",
+    "Düz metin",
+    "Betik",
+    "Üst veri",
+    "Protokol"
+   ],
+   "d": 0,
+   "a": "Hipermetin parçaları arasında hiper bağlantılar kurulur."
+  },
+  {
+   "id": "u2-02",
+   "u": 2,
+   "s": "Birbiriyle ilişkili web sayfaları bir araya gelerek neyi oluşturur?",
+   "c": [
+    "Web sitesini",
+    "Web sunucusunu",
+    "Web tarayıcısını",
+    "Protokolü",
+    "URL'yi"
+   ],
+   "d": 0,
+   "a": "Web siteleri internete bağlı web sunucularında saklanır."
+  },
+  {
+   "id": "u2-03",
+   "u": 2,
+   "s": "Web mimarisinin temeli olan ilk öneriyi kim yazmıştır?",
+   "c": [
+    "Tim Berners-Lee",
+    "Robert Cailliau",
+    "Vint Cerf",
+    "Marc Andreessen",
+    "Ray Tomlinson"
+   ],
+   "d": 0,
+   "a": "Öneri 1989'da yazıldı. Robert Cailliau Aralık 1990'da öneriyi yeniden kaleme aldı."
+  },
+  {
+   "id": "u2-04",
+   "u": 2,
+   "s": "Tekdüzen Kaynak Konumlayıcı için kullanılan kısaltma hangisidir?",
+   "c": [
+    "URL",
+    "URI",
+    "URN",
+    "HTTP",
+    "DNS"
+   ],
+   "d": 0,
+   "a": "URL, URI standardının en yaygın biçimidir."
+  },
+  {
+   "id": "u2-05",
+   "u": 2,
+   "s": "http://acikogretim.anadolu.edu.tr adresinde 'acikogretim' hangi URL bileşenidir?",
+   "c": [
+    "Alt etki alanı",
+    "Protokol",
+    "Klasör adı",
+    "Dosya adı",
+    "Referans"
+   ],
+   "d": 0,
+   "a": "Alt etki alanı, kapsanan bölgedeki farklı bir sunucuya erişir."
+  },
+  {
+   "id": "u2-06",
+   "u": 2,
+   "s": "Posta kutusuna erişim sağlayan URL örneği hangisidir?",
+   "c": [
+    "mailto:ad@ornek.com",
+    "file:///C:/a.txt",
+    "ftp://ornek.com",
+    "http://ornek.com",
+    "telnet://ornek.com"
+   ],
+   "d": 0,
+   "a": "mailto e-posta için, file yerel dosyalar için kullanılır."
+  },
+  {
+   "id": "u2-07",
+   "u": 2,
+   "s": "HTTP'nin istemcisi olan yazılım hangisidir?",
+   "c": [
+    "Web tarayıcısı",
+    "Web sunucusu",
+    "Veritabanı",
+    "DNS sunucusu",
+    "Uygulama sunucusu"
+   ],
+   "d": 0,
+   "a": "Tarayıcı istek gönderir, sunucu cevap verir."
+  },
+  {
+   "id": "u2-08",
+   "u": 2,
+   "s": "Web sayfalarından sunucuya veriyi adres çubuğunda görünmeden, istek gövdesinde gönderen ve daha güvenli olan yöntem hangisidir?",
+   "c": [
+    "POST",
+    "GET",
+    "HEAD",
+    "TRACE",
+    "OPTIONS"
+   ],
+   "d": 0,
+   "a": "GET verileri adres çubuğuna sorgu olarak ekler."
+  },
+  {
+   "id": "u2-09",
+   "u": 2,
+   "s": "İstek-cevap döngüsünde mevcut iletişim seçenekleri hakkında bilgi edinmek için kullanılan yöntem hangisidir?",
+   "c": [
+    "OPTIONS",
+    "HEAD",
+    "PUT",
+    "TRACE",
+    "DELETE"
+   ],
+   "d": 0,
+   "a": "HEAD yalnızca başlığı döndürür. Arama motorları yeniden indeksleme ihtiyacını HEAD ile anlar."
+  },
+  {
+   "id": "u2-10",
+   "u": 2,
+   "s": "503 kodlu HTTP cevabının adı nedir?",
+   "c": [
+    "Service Unavailable",
+    "Internal Server Error",
+    "Not Found",
+    "Forbidden",
+    "Bad Request"
+   ],
+   "d": 0,
+   "a": "503, sunucunun aşırı yük veya bakım nedeniyle hizmet veremediğini gösterir."
+  },
+  {
+   "id": "u2-11",
+   "u": 2,
+   "s": "İstenen dosyanın sunucuda bulunamadığını belirten cevap kodu hangisidir?",
+   "c": [
+    "404",
+    "403",
+    "301",
+    "500",
+    "200"
+   ],
+   "d": 0,
+   "a": "4XX kodları istemci kaynaklı hatalardır."
+  },
+  {
+   "id": "u2-12",
+   "u": 2,
+   "s": "Sayfanın kalıcı olarak yeni bir adrese taşındığını gösteren kod hangisidir?",
+   "c": [
+    "301 Moved Permanently",
+    "307 Temporary Redirect",
+    "304 Not Modified",
+    "410 Gone",
+    "201 Created"
+   ],
+   "d": 0,
+   "a": "3XX kodları yönlendirme kodlarıdır."
+  },
+  {
+   "id": "u2-13",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi ön yüz teknolojisi çatılarından biri değildir?",
+   "c": [
+    "Django",
+    "jQuery",
+    "Bootstrap",
+    "AngularJS",
+    "AJAX"
+   ],
+   "d": 0,
+   "a": "Django, Python'un arka yüz (sunucu tarafı) çatısıdır."
+  },
+  {
+   "id": "u2-14",
+   "u": 2,
+   "s": "Google Chrome'un kullandığı sayfa düzeni motoru hangisidir?",
+   "c": [
+    "Blink",
+    "Gecko",
+    "Trident",
+    "WebKit",
+    "EdgeHTML"
+   ],
+   "d": 0,
+   "a": "Gecko Firefox'ta, WebKit Safari'de, Trident Internet Explorer'da kullanılır."
+  },
+  {
+   "id": "u2-15",
+   "u": 2,
+   "s": "Apache Tomcat, Oracle WebLogic, IBM WebSphere ve Glassfish hangi tür sunuculara örnektir?",
+   "c": [
+    "Uygulama sunucuları",
+    "Veritabanı sunucuları",
+    "Vekil sunucular",
+    "DNS sunucuları",
+    "E-posta sunucuları"
+   ],
+   "d": 0,
+   "a": "Uygulama sunucuları web uygulaması ile veritabanı arasındaki iletişimi düzenler."
+  },
+  {
+   "id": "u2-16",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi web uygulama mimarisindeki dört katmandan biri değildir?",
+   "c": [
+    "Ağ katmanı",
+    "İstemci katmanı",
+    "Web katmanı",
+    "İş katmanı",
+    "Veritabanı katmanı"
+   ],
+   "d": 0,
+   "a": "İstemci katmanı kullanıcı cihazında, diğer üç katman sunucudadır."
+  },
+  {
+   "id": "u2-17",
+   "u": 2,
+   "s": "Linux, Apache, MySQL ve PHP bileşenlerinden oluşan yaygın sunucu paketi hangisidir?",
+   "c": [
+    "LAMP",
+    "WAMP",
+    "MAMP",
+    "LAPP",
+    "XAMPP"
+   ],
+   "d": 0,
+   "a": "WAMP Windows, MAMP Mac, LAPP PostgreSQL sürümüdür."
+  },
+  {
+   "id": "u2-18",
+   "u": 2,
+   "s": "HTTP durum bilgisi saklamadığı için oturum takibinde istemciye gönderilen, isim ve değerden oluşan küçük dosyalara ne ad verilir?",
+   "c": [
+    "Çerez",
+    "Önbellek",
+    "Soket",
+    "Sorgu",
+    "Başlık"
+   ],
+   "d": 0,
+   "a": "Çerezleri kapatan kullanıcılar için gizli form alanları kullanılır."
+  },
+  {
+   "id": "u2-19",
+   "u": 2,
+   "s": "Windows IIS sunucularında varsayılan ana klasör hangisidir?",
+   "c": [
+    "/inetpub/wwwroot",
+    "/var/www",
+    "/home/public",
+    "/usr/html",
+    "/etc/www"
+   ],
+   "d": 0,
+   "a": "Linux'ta ana klasör genellikle /var/www veya /var/public_html'dir."
+  },
+  {
+   "id": "u2-20",
+   "u": 2,
+   "s": "İstemcinin işletim sistemi ve tarayıcısı hakkında bilgi taşıyan HTTP istek başlığı hangisidir?",
+   "c": [
+    "User-Agent",
+    "Host",
+    "Accept",
+    "Server",
+    "Content-Type"
+   ],
+   "d": 0,
+   "a": "Server ise sunucunun yazılımını bildiren cevap başlığıdır."
+  },
+  {
+   "id": "u2-21",
+   "u": 2,
+   "s": "Tüm sayfayı yenilemeden sunucudan veri alarak sayfayı kısmen güncelleyen teknoloji hangisidir?",
+   "c": [
+    "AJAX",
+    "Bootstrap",
+    "PHP",
+    "SVG",
+    "FTP"
+   ],
+   "d": 0,
+   "a": "jQuery ise JavaScript'in farklı tarayıcılarda uyumlu çalışmasını kolaylaştırır."
+  },
+  {
+   "id": "u2-22",
+   "u": 2,
+   "s": "Web sunucusu, aksi belirtilmedikçe HTTP isteklerini hangi porttan dinler?",
+   "c": [
+    "80",
+    "443",
+    "8080",
+    "21",
+    "25"
+   ],
+   "d": 0,
+   "a": "Farklı bir port kullanılıyorsa URL'de alan adından sonra belirtilir."
+  },
+  {
+   "id": "u3-01",
+   "u": 3,
+   "s": "HTML için aşağıdakilerden hangisi doğrudur?",
+   "c": [
+    "Bir programlama dili değil, işaretleme dilidir.",
+    "Bir programlama dilidir.",
+    "Yalnızca sunucuda çalışır.",
+    "Veritabanı sorgulama dilidir.",
+    "Derlenerek çalıştırılır."
+   ],
+   "d": 0,
+   "a": "HTML etiketleriyle program yazılamaz."
+  },
+  {
+   "id": "u3-02",
+   "u": 3,
+   "s": "Bir HTML belgesi temel olarak hangi iki kısımdan oluşur?",
+   "c": [
+    "HEAD ve BODY",
+    "TITLE ve META",
+    "DIV ve SPAN",
+    "FORM ve INPUT",
+    "HEADER ve FOOTER"
+   ],
+   "d": 0,
+   "a": "Sayfayı tanıtan her şey HEAD'de, görünen içerik BODY'de yer alır."
+  },
+  {
+   "id": "u3-03",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi HEAD içinde kullanılan etiketlerden biri değildir?",
+   "c": [
+    "textarea",
+    "title",
+    "meta",
+    "link",
+    "script"
+   ],
+   "d": 0,
+   "a": "HEAD içinde title, link, style, base, meta ve script kullanılır."
+  },
+  {
+   "id": "u3-04",
+   "u": 3,
+   "s": "Sayfaya dışarıdan eklenecek dosyaların yolunu belirten HEAD etiketi hangisidir?",
+   "c": [
+    "link",
+    "base",
+    "meta",
+    "title",
+    "style"
+   ],
+   "d": 0,
+   "a": "base ise sayfanın başlangıç adresini belirler."
+  },
+  {
+   "id": "u3-05",
+   "u": 3,
+   "s": "Tarayıcılara ve arama motorlarına üst veri (metadata) sağlayan etiket hangisidir?",
+   "c": [
+    "meta",
+    "title",
+    "script",
+    "link",
+    "base"
+   ],
+   "d": 0,
+   "a": "name üst verinin türünü, content değerini belirtir."
+  },
+  {
+   "id": "u3-06",
+   "u": 3,
+   "s": "HTML kodlamada satır atlama işlevini gören etiket hangisidir?",
+   "c": [
+    "br",
+    "hr",
+    "p",
+    "div",
+    "center"
+   ],
+   "d": 0,
+   "a": "hr sayfada yatay bir çizgi oluşturur."
+  },
+  {
+   "id": "u3-07",
+   "u": 3,
+   "s": "HTML etiketleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+   "c": [
+    "Kapatma işleminde ilk açılan etiket ilk kapatılır.",
+    "Etiketler < ve > işaretleri arasına yazılır.",
+    "Kapatma etiketinde etiket adının önüne / konur.",
+    "W3C etiketlerin küçük harfle yazılmasını önerir.",
+    "Etiketler satır içi ve blok olarak gruplanır."
+   ],
+   "d": 0,
+   "a": "En son açılan etiket ilk kapatılır."
+  },
+  {
+   "id": "u3-08",
+   "u": 3,
+   "s": "Bir etiketin nasıl davranacağı bilgisini içeren metne ne ad verilir?",
+   "c": [
+    "Değişken (attribute)",
+    "Seçici",
+    "Bildirim",
+    "Protokol",
+    "Betik"
+   ],
+   "d": 0,
+   "a": "Örneğin <img src=\"…\"> etiketindeki src bir değişkendir."
+  },
+  {
+   "id": "u3-09",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi metin biçimlendirme etiketlerinden biri değildir?",
+   "c": [
+    "nav",
+    "strong",
+    "em",
+    "sub",
+    "del"
+   ],
+   "d": 0,
+   "a": "nav, HTML5'in gezinti bağlantıları için kullanılan yapısal etiketidir."
+  },
+  {
+   "id": "u3-10",
+   "u": 3,
+   "s": "HTML5'te gezinti bağlantılarının yer aldığı etiket hangisidir?",
+   "c": [
+    "nav",
+    "aside",
+    "footer",
+    "section",
+    "article"
+   ],
+   "d": 0,
+   "a": "aside kenar çubuğu, footer sayfanın alt kısmı, article bağımsız içerik içindir."
+  },
+  {
+   "id": "u3-11",
+   "u": 3,
+   "s": "Dinamik resim ya da animasyon çizimi için kullanılan HTML5 etiketi hangisidir?",
+   "c": [
+    "canvas",
+    "svg",
+    "figure",
+    "progress",
+    "embed"
+   ],
+   "d": 0,
+   "a": "Canvas yalnızca bir tutucudur; çizim JavaScript ile yapılır (getContext, moveTo, lineTo, stroke)."
+  },
+  {
+   "id": "u3-12",
+   "u": 3,
+   "s": "Daire ve poligon gibi vektör temelli grafikleri XML formatında tanımlayan yapı hangisidir?",
+   "c": [
+    "SVG",
+    "Canvas",
+    "PNG",
+    "GIF",
+    "Flash"
+   ],
+   "d": 0,
+   "a": "SVG büyütülse de kalitesi düşmez ve olay işleyicilerini destekler."
+  },
+  {
+   "id": "u3-13",
+   "u": 3,
+   "s": "Canvas ile SVG karşılaştırmasında hangisi doğrudur?",
+   "c": [
+    "Canvas çözünürlüğe bağımlıdır ve oyunlar için uygundur.",
+    "SVG çözünürlüğe bağımlıdır.",
+    "Canvas olay işleyicilerini destekler.",
+    "SVG oyunlar için en uygun yapıdır.",
+    "Canvas vektör tabanlıdır."
+   ],
+   "d": 0,
+   "a": "SVG çözünürlükten bağımsızdır ve harita uygulamaları için uygundur."
+  },
+  {
+   "id": "u3-14",
+   "u": 3,
+   "s": "Çok satırlı metin girişi sağlayan form etiketi hangisidir?",
+   "c": [
+    "textarea",
+    "input",
+    "label",
+    "select",
+    "option"
+   ],
+   "d": 0,
+   "a": "Tek satırlık metin girişi için input type=\"text\" kullanılır."
+  },
+  {
+   "id": "u3-15",
+   "u": 3,
+   "s": "HTML form etiketlerinde tek satırlık metin girişi tanımlayan yapı hangisidir?",
+   "c": [
+    "input type=\"text\"",
+    "textarea",
+    "input type=\"radio\"",
+    "select",
+    "fieldset"
+   ],
+   "d": 0,
+   "a": "radio seçeneklerden birini seçtirir, submit formu gönderir."
+  },
+  {
+   "id": "u3-16",
+   "u": 3,
+   "s": "RGB renk uzayında her renk %0 oranında karıştırıldığında hangi renk elde edilir?",
+   "c": [
+    "Siyah",
+    "Beyaz",
+    "Gri",
+    "Kırmızı",
+    "Mavi"
+   ],
+   "d": 0,
+   "a": "Tüm renkler %100 karışınca beyaz elde edilir."
+  },
+  {
+   "id": "u3-17",
+   "u": 3,
+   "s": "Bir hesaplamanın sonucunu gösteren HTML5 etiketi hangisidir?",
+   "c": [
+    "output",
+    "datalist",
+    "progress",
+    "mark",
+    "time"
+   ],
+   "d": 0,
+   "a": "datalist otomatik tamamlama için önceden tanımlanmış seçenekler sunar."
+  },
+  {
+   "id": "u3-18",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi HTML5 ile gelen yeni input türlerinden biri değildir?",
+   "c": [
+    "textarea",
+    "email",
+    "date",
+    "range",
+    "color"
+   ],
+   "d": 0,
+   "a": "textarea ayrı bir etikettir. Yeni input türleri arasında tel, url, week, month ve search da vardır."
+  },
+  {
+   "id": "u3-19",
+   "u": 3,
+   "s": "İstemci ile sunucu arasındaki iletişimi şifreleyen ve günümüzde SSL'in yerini alan protokol hangisidir?",
+   "c": [
+    "TLS",
+    "SSH",
+    "FTP",
+    "SNMP",
+    "ARP"
+   ],
+   "d": 0,
+   "a": "HTTPS bağlantıları güvenlik için TLS kullanır."
+  },
+  {
+   "id": "u3-20",
+   "u": 3,
+   "s": "Tabloda hücre birleştirmede rowspan değişkeninin kullanım amacı nedir?",
+   "c": [
+    "Hücreyi satırlar boyunca (dikeyde) birleştirmek",
+    "Hücreyi sütunlar boyunca birleştirmek",
+    "Tablo genişliğini ayarlamak",
+    "Kenarlık eklemek",
+    "Başlık eklemek"
+   ],
+   "d": 0,
+   "a": "colspan ise sütunlar boyunca (yatayda) birleştirir."
+  },
+  {
+   "id": "u3-21",
+   "u": 3,
+   "s": "YouTube videosunu sayfada göstermek için kullanılan etiket hangisidir?",
+   "c": [
+    "iframe",
+    "embed",
+    "object",
+    "source",
+    "link"
+   ],
+   "d": 0,
+   "a": "Google Maps eklemek için JavaScript API ve bir API anahtarı gerekir."
+  },
+  {
+   "id": "u3-22",
+   "u": 3,
+   "s": "Mark etiketi ne işe yarar?",
+   "c": [
+    "Üzerinde özellikle durulan kelimeleri belirler.",
+    "Tarih ve saat verisini kapsar.",
+    "Menüleri içine alır.",
+    "Kenar çubuğunu oluşturur.",
+    "Ses dosyası oynatır."
+   ],
+   "d": 0,
+   "a": "time tarih ve saat verilerini, aside kenar çubuğunu kapsar."
+  },
+  {
+   "id": "u4-01",
+   "u": 4,
+   "s": "CSS kısaltmasının Türkçe karşılığı nedir?",
+   "c": [
+    "Basamaklı Stil Şablonları",
+    "Merkezi Stil Sistemi",
+    "Kodlanmış Sayfa Şablonu",
+    "Renkli Stil Seti",
+    "Bilgisayar Stil Standardı"
+   ],
+   "d": 0,
+   "a": "CSS, Cascading Style Sheets'in kısaltmasıdır."
+  },
+  {
+   "id": "u4-02",
+   "u": 4,
+   "s": "CSS yapısında { ve } işaretleri arasında kalan alana ne ad verilir?",
+   "c": [
+    "Bildirim alanı (scope)",
+    "Seçici",
+    "Değer",
+    "Etiket",
+    "Sınıf"
+   ],
+   "d": 0,
+   "a": "Bildirim alanında özellik yazılır, ardından iki nokta ve değer gelir."
+  },
+  {
+   "id": "u4-03",
+   "u": 4,
+   "s": "Stil sınıflandırılırken stil adının başına hangi işaret konur?",
+   "c": [
+    "Nokta (.)",
+    "Diyez (#)",
+    "İki nokta (:)",
+    "Yıldız (*)",
+    "Et (@)"
+   ],
+   "d": 0,
+   "a": "Sınıf stili HTML etiketine class=\"ad\" ile atanır."
+  },
+  {
+   "id": "u4-04",
+   "u": 4,
+   "s": "Sayfada yalnızca bir kez kullanılabilen ID tanımlanırken stil adının başına hangi işaret konur?",
+   "c": [
+    "Diyez (#)",
+    "Nokta (.)",
+    "İki nokta (:)",
+    "Dolar ($)",
+    "Ve (&)"
+   ],
+   "d": 0,
+   "a": "ID tek bir öge içindir, class ise birden çok öge için kullanılabilir. Sık çıkan bir soru."
+  },
+  {
+   "id": "u4-05",
+   "u": 4,
+   "s": "Stillerde, aynı sayfada birden fazla etikete aynı özellikleri atama imkânı veren yapıya ne ad verilir?",
+   "c": [
+    "Sınıf (class)",
+    "Kimlik (ID)",
+    "Sözde eleman",
+    "Medya sorgusu",
+    "Anahtar kare"
+   ],
+   "d": 0,
+   "a": "Sınıf olarak oluşturulan bir stil aynı sayfada defalarca kullanılabilir."
+  },
+  {
+   "id": "u4-06",
+   "u": 4,
+   "s": "Hücre dışı boşluk anlamına gelen CSS özelliği hangisidir?",
+   "c": [
+    "margin",
+    "padding",
+    "border",
+    "gap",
+    "spacing"
+   ],
+   "d": 0,
+   "a": "padding iç boşluk, margin dış boşluktur."
+  },
+  {
+   "id": "u4-07",
+   "u": 4,
+   "s": "\"padding: 5px 10px 15px 20px;\" yazımında değerler sırasıyla hangi kenarlara uygulanır?",
+   "c": [
+    "Üst, sağ, alt, sol",
+    "Sol, üst, sağ, alt",
+    "Üst, alt, sol, sağ",
+    "Sağ, sol, üst, alt",
+    "Alt, sağ, üst, sol"
+   ],
+   "d": 0,
+   "a": "Değerler saat yönünde, üstten başlayarak yazılır."
+  },
+  {
+   "id": "u4-08",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi CSS ile web sayfasında yapılabilecek işlemlerden biri değildir?",
+   "c": [
+    "Veritabanına kayıt eklemek",
+    "Arka plan rengi vermek",
+    "Kenarlık eklemek",
+    "Yazı tipini belirlemek",
+    "Bağlantı rengi efekti hazırlamak"
+   ],
+   "d": 0,
+   "a": "Veritabanı işlemleri sunucu tarafı dillerle (PHP gibi) yapılır."
+  },
+  {
+   "id": "u4-09",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi CSS kullanımının faydalarından biri değildir?",
+   "c": [
+    "Kod hantallığını artırması",
+    "Tek noktadan yönetim",
+    "Sayfa kontrolünün kolaylaşması",
+    "Görsel efektlerin kolaylaşması",
+    "Şablonun tekrar kullanılabilmesi"
+   ],
+   "d": 0,
+   "a": "CSS kod hantallığını azaltır."
+  },
+  {
+   "id": "u4-10",
+   "u": 4,
+   "s": "Fare imleci bir nesnenin üzerine geldiğinde tetiklenen sözde sınıf hangisidir?",
+   "c": [
+    ":hover",
+    ":active",
+    ":focus",
+    ":visited",
+    ":link"
+   ],
+   "d": 0,
+   "a": "active basılı tutulurken, focus odaklanılınca, visited ziyaret edildikten sonra uygulanır. Her yıl sınavda çıkıyor."
+  },
+  {
+   "id": "u4-11",
+   "u": 4,
+   "s": "Sözde sınıfların sıralanmasında doğru sıra hangisidir?",
+   "c": [
+    "link, visited, focus, hover, active",
+    "hover, link, active, visited, focus",
+    "active, hover, focus, visited, link",
+    "visited, link, hover, focus, active",
+    "focus, link, visited, active, hover"
+   ],
+   "d": 0,
+   "a": "Sözde sınıflar tek iki nokta (:) ile, sözde elemanlar çift iki nokta (::) ile yazılır."
+  },
+  {
+   "id": "u4-12",
+   "u": 4,
+   "s": "Bir animasyonda başlangıç ve bitiş kareleri hangi anahtar kelimelerle belirtilir?",
+   "c": [
+    "from ve to",
+    "start ve end",
+    "begin ve finish",
+    "first ve last",
+    "open ve close"
+   ],
+   "d": 0,
+   "a": "Ara aşamalar yüzdeyle (%50 gibi) tanımlanır. Kareler @keyframes içinde yazılır."
+  },
+  {
+   "id": "u4-13",
+   "u": 4,
+   "s": "CSS3'te animasyonun kaç kez tekrar edeceğini belirleyen özellik hangisidir?",
+   "c": [
+    "animation-iteration-count",
+    "animation-duration",
+    "animation-direction",
+    "animation-fill-mode",
+    "animation-delay"
+   ],
+   "d": 0,
+   "a": "Sayı veya infinite (sonsuz) değerini alır."
+  },
+  {
+   "id": "u4-14",
+   "u": 4,
+   "s": "Animasyonun bir olayla (örneğin fare üzerine gelince) durması ya da çalışmasını yöneten özellik hangisidir?",
+   "c": [
+    "animation-play-state",
+    "animation-name",
+    "animation-timing-function",
+    "animation-iteration-count",
+    "transition-property"
+   ],
+   "d": 0,
+   "a": "Değerleri paused ve running'dir."
+  },
+  {
+   "id": "u4-15",
+   "u": 4,
+   "s": "CSS3 geçişlerinde 'delay' değerinin kullanım amacı nedir?",
+   "c": [
+    "Geçişin başlama gecikmesini ayarlamak",
+    "Geçiş süresini belirlemek",
+    "Hızlanma eğrisini belirlemek",
+    "Tekrar sayısını belirlemek",
+    "Geçişin uygulanacağı özelliği seçmek"
+   ],
+   "d": 0,
+   "a": "transition-duration süreyi, transition-timing-function hızlanma eğrisini belirler."
+  },
+  {
+   "id": "u4-16",
+   "u": 4,
+   "s": "Nesneleri döndürmek için kullanılan CSS3 dönüşüm fonksiyonu hangisidir?",
+   "c": [
+    "rotate",
+    "scale",
+    "translate",
+    "skew",
+    "flip"
+   ],
+   "d": 0,
+   "a": "translate kaydırır, scale boyutlandırır, skew eğer."
+  },
+  {
+   "id": "u4-17",
+   "u": 4,
+   "s": "Stil kullanarak nesneleri konumlandırmada tarayıcı penceresine göre konum alan position değerleri hangileridir?",
+   "c": [
+    "fixed ve absolute",
+    "static ve relative",
+    "sticky ve static",
+    "relative ve fixed",
+    "inherit ve initial"
+   ],
+   "d": 0,
+   "a": "static ve relative ise kapsayıcı div'e göre konumlanır."
+  },
+  {
+   "id": "u4-18",
+   "u": 4,
+   "s": "Ögeleri tek bir satır ya da sütun boyunca esnek biçimde düzenlemek için hangisi kullanılır?",
+   "c": [
+    "display: flex",
+    "display: grid",
+    "position: absolute",
+    "float: left",
+    "resize: both"
+   ],
+   "d": 0,
+   "a": "Grid iki boyutludur ve sayfa iskeleti için uygundur."
+  },
+  {
+   "id": "u4-19",
+   "u": 4,
+   "s": "Flexbox'ta ana eksendeki hizalamayı denetleyen özellik hangisidir?",
+   "c": [
+    "justify-content",
+    "align-items",
+    "flex-direction",
+    "place-items",
+    "gap"
+   ],
+   "d": 0,
+   "a": "align-items çapraz eksende hizalar. flex-direction'ın varsayılan değeri row'dur."
+  },
+  {
+   "id": "u4-20",
+   "u": 4,
+   "s": "Duyarlı tasarımda sayfa genişliğinin cihaz ekranına uyarlanması için <head> bölümüne ne eklenmelidir?",
+   "c": [
+    "viewport meta bilgisi",
+    "charset meta bilgisi",
+    "keywords meta bilgisi",
+    "base etiketi",
+    "script etiketi"
+   ],
+   "d": 0,
+   "a": "viewport eklenmezse mobil cihazlar sayfayı masaüstü genişliğinde, küçülterek gösterir."
+  },
+  {
+   "id": "u4-21",
+   "u": 4,
+   "s": "Belirli ekran koşulları sağlandığında farklı CSS kurallarını çalıştıran yapı hangisidir?",
+   "c": [
+    "Medya sorgusu (@media)",
+    "Anahtar kare (@keyframes)",
+    "Sözde sınıf",
+    "Kimlik seçici",
+    "Geçiş"
+   ],
+   "d": 0,
+   "a": "min-width veya max-width koşullarıyla yazılır."
+  },
+  {
+   "id": "u4-22",
+   "u": 4,
+   "s": "Metinlere gölge vermek için kullanılan CSS3 özelliği hangisidir?",
+   "c": [
+    "text-shadow",
+    "box-shadow",
+    "font-shadow",
+    "border-shadow",
+    "shadow-text"
+   ],
+   "d": 0,
+   "a": "Değerleri sırasıyla yatay konum, dikey konum, bulanıklık ve renktir."
+  },
+  {
+   "id": "u4-23",
+   "u": 4,
+   "s": "Bir kutuyu yuvarlak (daire) görünüme getirmek için hangi tanım kullanılır?",
+   "c": [
+    "border-radius: 50%;",
+    "border: double;",
+    "box-shadow: 50%;",
+    "resize: both;",
+    "overflow: auto;"
+   ],
+   "d": 0,
+   "a": "Kullanıcının boyutlandırabildiği kutular için resize: both ve overflow: auto kullanılır."
+  },
+  {
+   "id": "u4-24",
+   "u": 4,
+   "s": "Animasyon bittiğinde son karedeki özelliklerin korunmasını sağlayan tanım hangisidir?",
+   "c": [
+    "animation-fill-mode: forwards",
+    "animation-direction: reverse",
+    "animation-fill-mode: backwards",
+    "animation-iteration-count: 1",
+    "animation-play-state: paused"
+   ],
+   "d": 0,
+   "a": "backwards ise başlangıç değerlerini uygular."
+  },
+  {
+   "id": "u4-25",
+   "u": 4,
+   "s": "CSS1 standardı W3C tarafından ne zaman yayımlanmıştır?",
+   "c": [
+    "17 Aralık 1996",
+    "1989",
+    "2004",
+    "1993",
+    "2011"
+   ],
+   "d": 0,
+   "a": "İlk öneri 1994-95'te Lie ve Bos'tan geldi. CSS3 ile modüler yapıya geçildi."
+  },
+  {
+   "id": "r-001",
+   "u": 1,
+   "s": "mput komutu hangi işlem için kullanılır?",
+   "c": [
+    "Bağlanılan bilgisayara çoklu dosya yüklemek için",
+    "Klasör değiştirmek için",
+    "Yetki varsa bağlanılan bilgisayarda dosya silmek için",
+    "İçinde bulunulan klasörün adını göstermek için",
+    "Bağlanılan bilgisayardan dosya indirmek için"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-002",
+   "u": 1,
+   "s": "E-posta protokolünü 1972'de ARPANet ağına uyarlayan ve ilk @ işaretini kullanan hangisidir?",
+   "c": [
+    "Ray Tomlinson",
+    "Stanford Araştırma Enstitüsü",
+    "Los Angeles Kaliforniya Üniversitesi",
+    "Charley S. Kline",
+    "Utah Üniversitesi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-003",
+   "u": 1,
+   "s": "Hangisi TCP/IP model katmanlarından biri değildir?",
+   "c": [
+    "Veri tabanı",
+    "Uygulama",
+    "Taşıma",
+    "İnternet",
+    "Ağ arayüz"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-004",
+   "u": 1,
+   "s": "Verinin bir düğüm noktasından diğerine iletilmesi sırasında bir hattan başka bir hatta aktarıldığı bağlantı noktaları hangisidir?",
+   "c": [
+    "Anahtarlama Noktaları",
+    "Geniş alan ağı",
+    "Yıldız topoloji",
+    "Yerel alan ağı",
+    "Halka topolojisi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-005",
+   "u": 1,
+   "s": "ARPAnet hangi üniversite bilgisayarlarının birbirine bağlanmasıyla oluşmuştur?",
+   "c": [
+    "UCLA, Stanford Araştırma Enstitüsü (SRC), Utah Üniversitesi ve UC Santa Barbara",
+    "SRC, Utah ve UC Santa Barbara",
+    "UCLA, Utah ve UC Santa Barbara",
+    "UCLA, SRC ve UC Santa Barbara",
+    "UCLA ve UC Santa Barbara"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-006",
+   "u": 2,
+   "s": "Hangi protokol ve URL örneği eşleşmesi yanlıştır?",
+   "c": [
+    "dosya - mailto:ybs-info@anadolu.edu.tr",
+    "http - http://www.anadolu.edu.tr/ybs/ybs.html",
+    "https - https://www.anadolu.edu.tr/ogrenci/profil.html",
+    "ftp - ftp://anadolu.edu.tr/kitap/ybs.pdf",
+    "telnet - telnet://aof.anadolu.edu.tr"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-007",
+   "u": 2,
+   "s": "Web tarayıcısı ve sayfa düzeni motoru eşleştirmelerinden hangisi yanlıştır?",
+   "c": [
+    "Gecko - Safari",
+    "Trident - Microsoft Internet Explorer",
+    "Trident - Maxthon",
+    "Gecko - Mozilla Firefox",
+    "EdgeHTML - Microsoft Edge"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-008",
+   "u": 2,
+   "s": "Hangisi \"Web tarayıcı yazılımı\"nın fonksiyonunu ifade eder?",
+   "c": [
+    "URL'ler yardımıyla http isteklerinde bulunur ve web sunucusundan gönderilen html sayfaları görüntüler.",
+    "HTTP isteklere cevap veren bir yazılımdır.",
+    "Web kaynaklarının benzersiz konumlandırılmasını sağlayan açık standarttır.",
+    "İstek ve cevapların nasıl işleneceğini belirler.",
+    "Web sayfalarını oluşturmak ve bağlantı sağlamak için kullanılır."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-009",
+   "u": 2,
+   "s": "İstek başlığı altında bulunan \"host\"un özelliği hangisidir?",
+   "c": [
+    "URL ile belirtilen ve istekte bulunulacak kaynakların internete bağlı ana makine (sunucu) adresini ve port numarasını belirtir.",
+    "İstemcinin işletim sistemi ve tarayıcısı hakkında bilgi içeren karakter dizisidir.",
+    "İstemcinin hangi dosya türlerini cevap olarak alabileceğini bildirir.",
+    "Bağlantının açık/kapalı tutulmasını belirtir.",
+    "İstemciye önbellekleme mekanizmasını kontrol imkânı tanır."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-010",
+   "u": 2,
+   "s": "Arka plandan yazı tipine kadar tüm görsel ve işitsel sayfa bileşenlerinin nasıl görüntüleneceği hangisi ile belirlenir?",
+   "c": [
+    "CSS",
+    "Javascript",
+    "Ajax",
+    "Ruby",
+    "Python"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-011",
+   "u": 2,
+   "s": "Sunucu hakkında istemciye bilgi veren alanın adı nedir?",
+   "c": [
+    "Server",
+    "Content-Type",
+    "Content-Encoding",
+    "Last-Modified",
+    "Content-Length"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-012",
+   "u": 2,
+   "s": "URL yapısı ile gerçekleşen istemci ve sunucu arasındaki bilgi alışverişi hangi döngü adıyla anılır?",
+   "c": [
+    "İstek-cevap",
+    "Sunucu-istemci",
+    "Soru-cevap",
+    "Alt etki-alan adı",
+    "Etki-alan adı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-013",
+   "u": 3,
+   "s": "İkamet ili bilgisinin alınması için web formunda seçilebilecek en doğru form etiketi hangisidir?",
+   "c": [
+    "select",
+    "fieldset",
+    "buton",
+    "label",
+    "legend"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-014",
+   "u": 4,
+   "s": "Animasyon süresini belirlemeyi sağlayan css özelliği hangisidir?",
+   "c": [
+    "animation-duration",
+    "animation-time",
+    "animation-delay",
+    "animation-start",
+    "animation-direction"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-015",
+   "u": 4,
+   "s": "Hangisi position özelliği değerlerinden biri değildir?",
+   "c": [
+    "Border",
+    "Static",
+    "Relative",
+    "Fixed",
+    "Absolute"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-016",
+   "u": 4,
+   "s": "CSS ile body etiketi altına yazılabilecek temel özellikler hangileridir? I. background-color II. font-size III. height",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "Yalnız III",
+    "I ve II"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-017",
+   "u": 4,
+   "s": "Hangisi CSS'in faydalarından biri değildir?",
+   "c": [
+    "Her tarayıcıda aynı şekilde algılanır.",
+    "Görsel efektler yaratılabilir.",
+    "Görsel konumlandırmalarda kolaylık sağlar",
+    "Formlar oluşturulabilir.",
+    "Daha iyi ve kolay sayfa kontrolü yapılabilir"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-018",
+   "u": 4,
+   "s": "Hangisi \"transition\" özelliğinin alt özelliklerinden biri değildir?",
+   "c": [
+    "efect",
+    "property",
+    "duration",
+    "delay",
+    "timing-function"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-019",
+   "u": 4,
+   "s": "I. Sayfa düzenini belirleme II. Menüler hazırlama III. Buton yapma. CSS ile hangileri yapılabilir?",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-020",
+   "u": 4,
+   "s": "CSS3 ile yeniden boyutlandırılabilir kutu yapmak için hangi özellik kullanılır?",
+   "c": [
+    "Resize",
+    "Padding",
+    "Position",
+    "Overflow",
+    "Multisize"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-021",
+   "u": 1,
+   "s": "I- Ortak yol (bus) II- Halka (ring) III- Yıldız (star). Yerel alan ağlarında hangi topolojiler kullanılır?",
+   "c": [
+    "I, II ve III",
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "Yalnız II"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-022",
+   "u": 1,
+   "s": "Aynı ağ iletişim kurallarını kullanan iki bilgisayar ağı arasında veri paketlerinin iletimini sağlayan ağ donanımı hangisidir?",
+   "c": [
+    "Yönlendirici (Router)",
+    "İletici (Transmitter)",
+    "Sağlayıcı (Supplier)",
+    "Biçimlendirici (Formatter)",
+    "Dönüştürücü (Converter)"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-023",
+   "u": 1,
+   "s": "İsteyen kişi veya kurumun kayıt olabildiği, genellikle ticari amaçlı kullanılan alan kodu hangisidir?",
+   "c": [
+    ".com",
+    ".gov",
+    ".net",
+    ".org",
+    ".mil"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-024",
+   "u": 1,
+   "s": "I. Uygulama II. Taşıma III. İnternet IV. Ağ arayüz katmanı — hangileri TCP/IP protokol yapısına ait katmanlardandır?",
+   "c": [
+    "I, II, III ve IV",
+    "I ve III",
+    "I, II ve IV",
+    "II, III ve IV",
+    "II ve IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-025",
+   "u": 2,
+   "s": "Sunucunun istenen kaynakla ilgili herhangi bir nesne bulamadığını belirten HTTP cevap kodu hangisidir?",
+   "c": [
+    "404",
+    "100",
+    "202",
+    "307",
+    "500"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-026",
+   "u": 2,
+   "s": "Duyarlı web tasarımlı uygulamaları hızlı geliştirmek için HTML, CSS ve JavaScript'i birleştiren ön-yüz uygulama çatısı hangisidir?",
+   "c": [
+    "Bootstrap",
+    "Node.js",
+    "AJAX",
+    "JQuery",
+    "AngularJS"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-027",
+   "u": 4,
+   "s": "CERN'deki ilk web sitesi olan www'nun açılımı nedir?",
+   "c": [
+    "World Wide Web",
+    "Where World Wide",
+    "World Where Wide",
+    "Where were world",
+    "Web Where World"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-028",
+   "u": 2,
+   "s": "Hangisi URL adreslerini oluşturan temel bileşenler arasında değildir?",
+   "c": [
+    "Tepki alan adı",
+    "Protokol",
+    "Alt etki alan adı",
+    "Klasör adı",
+    "Dosya adı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-029",
+   "u": 2,
+   "s": "URL ile ilgili hangisi yanlış bilgi içerir?",
+   "c": [
+    "https: Hiper metin türündeki web kaynaklarına erişim sağlanabilir",
+    "ftp: Bir dosya sunucusundaki dosyaya erişim sağlanabilir",
+    "telnet: Bir telnet sunucusuna erişim sağlanabilir",
+    "e-posta (mailto): Posta kutusuna erişim sağlanabilir",
+    "dosya: URL'nin işlendiği bilgisayardaki bir dosyaya erişim sağlanabilir"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından. Doğrusu: güvenli/şifreli bağlantı üzerinden"
+  },
+  {
+   "id": "r-030",
+   "u": 2,
+   "s": "Web ile ilgili ilk öneri kim tarafından yazılmıştır?",
+   "c": [
+    "Tim Berners-Lee",
+    "Robert Cailliau",
+    "Mark Zuckerberg",
+    "Steve Jobs",
+    "Ronald Wayne"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-031",
+   "u": 2,
+   "s": "Web üzerindeki kaynakların benzersiz şekilde konumlandırılmasını sağlayan açık standart hangisidir?",
+   "c": [
+    "Tekdüzen kaynak konumlayıcı (URL)",
+    "Web sunucu yazılımı",
+    "Web tarayıcı yazılımı",
+    "HTTP",
+    "HTML"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-032",
+   "u": 3,
+   "s": "\"&nbsp;\" özel karakter katarı HTML'de neyi ifade eder?",
+   "c": [
+    "Boşluk",
+    "Form",
+    "Satır sonu",
+    "Satır başı",
+    "Paragraf başı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-033",
+   "u": 4,
+   "s": "Metin yazı tipini belirlemek için hangi CSS özelliği kullanılır?",
+   "c": [
+    "font-family",
+    "font-size",
+    "font-weight",
+    "font-title",
+    "font-heading"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-034",
+   "u": 4,
+   "s": "HTML'de hücre içi boşluk oluşturmak için kullanılan özellik hangisidir?",
+   "c": [
+    "padding",
+    "margin",
+    "border",
+    "height",
+    "width"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-035",
+   "u": 4,
+   "s": "I. scale II. rotate III. skew — hangileri dönüşüm (transform) komutu ile stil oluşturulurken kullanılabilir?",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-036",
+   "u": 4,
+   "s": "CSS ile body etiketi altına yazılabilecek temel özellikler: I. background-color II. font-size III. height",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "Yalnız III",
+    "I ve II"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-037",
+   "u": 4,
+   "s": "Buton üzerine fare ile gelindiğinde arka plan renginin değişmesi için hangi pseudo sınıf kullanılır?",
+   "c": [
+    ":hover",
+    ":focus",
+    ":active",
+    ":first-line",
+    ":last-child"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-038",
+   "u": 4,
+   "s": "Hangisi CSS ile web sayfalarında yapılabilecek işlemlerden biri değildir?",
+   "c": [
+    "Hyperlink metinleri oluşturma",
+    "Arka plan renklendirme, resim ekleme",
+    "Sayfa düzenini belirleme",
+    "Menüler hazırlama",
+    "Buton yapma"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-039",
+   "u": 1,
+   "s": "Verinin iletilmeden önce paketlere ayrılmasını ve hedefte yeniden sıralı birleştirilmesini sağlayan üst katman nedir?",
+   "c": [
+    "İletim denetimi protokolü",
+    "Komut istemi",
+    "Adres çözümleme protokolü",
+    "İnternet servis sağlayıcısı",
+    "Kullanıcı veri bloğu protokolü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından. TCP"
+  },
+  {
+   "id": "r-040",
+   "u": 1,
+   "s": "Üst etki alan adlarından biri hangisinde doğru verilmiştir?",
+   "c": [
+    "com",
+    "google.com",
+    "anadolu.edu.tr",
+    "microsoft.com",
+    "tubitak.gov.tr"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-041",
+   "u": 1,
+   "s": "Hangisi 1969'da ABD'de işlevsel hale gelen ARPANet'e dahil olan kurumlardan biri değildir?",
+   "c": [
+    "Michigan Eyalet Üniversitesi",
+    "UCLA",
+    "Stanford Araştırma Enstitüsü",
+    "Utah Üniversitesi",
+    "Santa Barbara Kaliforniya Üniversitesi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-042",
+   "u": 3,
+   "s": "Bir içeriğin metin, görüntü, grafik, çizim, ses, video gibi farklı biçimlerde bulunmasına ne ad verilir?",
+   "c": [
+    "Çoklu ortam",
+    "HTML",
+    "URI",
+    "URL",
+    "HTTP"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-043",
+   "u": 2,
+   "s": "I. İnternet ve web eş anlamlıdır II. Doğrusal olmayan biçimde okunabilen bilgisayar temelli metinlere e-posta denir III. Web üzerinden bilgi paylaşımı hiper metin belgeleriyle olur IV. Hiper metin oluşturulurken metin önce farklı uzunlukta alt başlıklara bölünür. Hangileri doğru değildir?",
+   "c": [
+    "I ve II",
+    "Yalnız I",
+    "Yalnız II",
+    "Yalnız IV",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-044",
+   "u": 1,
+   "s": "Web tarayıcıları ve sunucuları aralarında veri iletişimi için hangi protokolü kullanır?",
+   "c": [
+    "Http",
+    "Web sayfası",
+    "www",
+    "Html",
+    "Ftp"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-045",
+   "u": 2,
+   "s": "Hangisi URL adreslerini oluşturan temel bileşenlerden biri değildir?",
+   "c": [
+    "Görsel adı",
+    "Protokol",
+    "Alt etki alan adı",
+    "Etki alan adı",
+    "Klasör adı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-046",
+   "u": 2,
+   "s": "İstek başlığı alanlarından \"Host\"un fonksiyonu hangisidir?",
+   "c": [
+    "İstekte bulunulacak kaynağın internete bağlı ana makine (sunucu) adresini ve port numarasını belirtir",
+    "İstemcideki işletim sistemi ve tarayıcı hakkında bilgi içerir (User-Agent)",
+    "İstemcinin hangi dosya türlerini alabileceğini bildirir (Accept)",
+    "Veriye iletilmeden önce uygulanabilecek değişiklikleri bildirir",
+    "İstemciye önbellekleme mekanizmasını kontrol imkânı tanır (Cache-Control)"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-047",
+   "u": 2,
+   "s": "İstemciden gönderilen verilerle sunucuda yeni bir kaynak (dosya) yaratılacaksa hangi istek yöntemi kullanılır?",
+   "c": [
+    "PUT",
+    "GET",
+    "POST",
+    "HEAD",
+    "OPTIONS"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-048",
+   "u": 2,
+   "s": "Web üzerinde hiper metin olarak düzenlenmiş elektronik belgelerin her birine ne ad verilir?",
+   "c": [
+    "Web sayfası",
+    "Hiper metin",
+    "E-posta",
+    "FTP",
+    "WWW"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-049",
+   "u": 3,
+   "s": "HTML'de CSS ile uyumlu, bölümlendirme işlevine sahip blok etiketi hangisidir?",
+   "c": [
+    "Div",
+    "BR",
+    "HR",
+    "Center",
+    "Table"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-050",
+   "u": 4,
+   "s": "<link href=\"../css/style.css\" rel=\"stylesheet\" /> kodu ne tür bir CSS içindir?",
+   "c": [
+    "Harici",
+    "Yerel",
+    "Standart",
+    "Genel",
+    "Dahili"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-051",
+   "u": 4,
+   "s": "Fare ile bir metin/resim/nesne üzerine gelindiğinde oluşacak değişikliği belirten sınıf hangisidir?",
+   "c": [
+    ":hover",
+    ":focus",
+    ":nth-of-type",
+    ":active",
+    ":nth-child"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-052",
+   "u": 4,
+   "s": "position özelliğinde nesneleri tarayıcıya göre konumlandıran iki değer hangisidir?",
+   "c": [
+    "Fixed ve absolute",
+    "Static ve relative",
+    "Static ve absolute",
+    "Fixed ve static",
+    "Fixed ve relative"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "c-001",
+   "u": 1,
+   "s": "-------, bulunduğu yerel alan ağı ile diğer ağlar arasında gerçekleşen tüm iletişimin idaresinden sorumludur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerin hangisi doğru şekilde tamamlar?",
+   "c": [
+    "Geçityolu (gateway)",
+    "Ortak yol (BUS)",
+    "Jeton (token)",
+    "Yerel alan ağı (LAN)",
+    "Geniş alan ağı (WAN)"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-002",
+   "u": 1,
+   "s": "Ağ üzerinde bulunan temel kaynaktaki yazılım ve bilgilerin paylaşımının sağlanması ve mevcut bilişim hizmetinin bilgisayarlar ve diğer ağ bağlantılı aygıtlar tarafından internet üzerinden kullanılmasıdır. Yukarıdaki cümlede tanımlanan yeni internet teknolojisi aşağıdakilerden hangisidir?",
+   "c": [
+    "Bulut bilişim",
+    "Artırılmış gerçeklik",
+    "Sanal gerçeklik",
+    "Büyük veri",
+    "Nesnelerin interneti"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 2. soru."
+  },
+  {
+   "id": "c-003",
+   "u": 1,
+   "s": "Askeri site bağlantılarının uzantısı olarak kullanılan basit düzey etki alanı kodu aşağıdakilerden hangisidir?",
+   "c": [
+    ".mil",
+    ".arp",
+    ".edu",
+    ".net",
+    ".org"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-004",
+   "u": 1,
+   "s": "80 numaralı TCP portunu kullanan uygulama katmanı hizmeti aşağıdakilerden hangisidir?",
+   "c": [
+    "HTTP",
+    "FTP",
+    "Telnet",
+    "SMTP",
+    "SSH"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 4. soru."
+  },
+  {
+   "id": "c-005",
+   "u": 1,
+   "s": "OSI modelinde, TCP/UDP protokolleri aşağıdaki katmanlardan hangisinde yer alır?",
+   "c": [
+    "Taşıma",
+    "Oturum",
+    "Fiziksel",
+    "Sunum",
+    "Uygulama"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-006",
+   "u": 2,
+   "s": "Doğrusal olmayan bir şekilde okunabilen ve farklı biçimlerde düzenlenebilen bilgisayar temelli metine ne ad verilir?",
+   "c": [
+    "Hiper metin",
+    "Web",
+    "URL",
+    "İnternet",
+    "e-Posta"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-007",
+   "u": 2,
+   "s": "Web sunucu yazılımının yapılandırılmasından bağımsız olarak klasör ve dosya yönetimi yapılmasına izin veren, klasör seviyesindeki yapılandırma dosyası aşağıdakilerden hangisidir?",
+   "c": [
+    ".htaccess",
+    "index.aspx",
+    "wwwroot",
+    "index.html",
+    "public_html"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-008",
+   "u": 2,
+   "s": "Apache Tomcat, Oracle WebLogic, IBM Websphere ve Glassfish aşağıdaki sunuculardan hangisineörnektirler?",
+   "c": [
+    "Uygulama sunucusu",
+    "Veritabanı sunucusu",
+    "Vekil sunucu",
+    "Dosya sunucusu",
+    "e-Posta sunucusu"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-009",
+   "u": 2,
+   "s": "Arka plan düzenlemesinden yazı tipine kadar Web sitesinde yer alan tüm görsel ve işitsel sayfa bileşenlerinin nasıl görüntüleneceğini belirlemek amacıyla kullanılan ön-yüz Web teknolojisi türü aşağıdakilerden hangisidir?",
+   "c": [
+    "CSS",
+    "HTML",
+    "AJAX",
+    "JavaScript",
+    "PHP"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-010",
+   "u": 2,
+   "s": "İstemci bilgisayarda kullanılan işletim sistemi ve Web tarayıcısı hakkında bilgi içeren bir karakter dizisi olan istek başlık alanı aşağıdakilerden hangisidir?",
+   "c": [
+    "User-Agent",
+    "Content-Encoding",
+    "Server",
+    "Host",
+    "Connection"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-011",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi metin biçimlendirme etiketlerinden biri değildir?",
+   "c": [
+    "SVG etiketi",
+    "Strong etiketi",
+    "Font etiketi",
+    "B etiketi",
+    "I ve Em etiketleri"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-012",
+   "u": 3,
+   "s": "Sayfaya dışarıdan eklenecek özelliklere ait dosyaların yolunun belirtildiği html etiketi aşağıdakilerden hangisidir?",
+   "c": [
+    "LINK",
+    "SCRİPT",
+    "BASE",
+    "STYLE",
+    "META"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-013",
+   "u": 3,
+   "s": "Tarayıcıya sayfanın standardını yani HTML’nin hangi versiyonu kullanıldığını tanımlayan etiket aşağıdakilerden hangisidir?",
+   "c": [
+    "DOCTYPE",
+    "BODY",
+    "META",
+    "TITLE",
+    "HEAD"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-014",
+   "u": 3,
+   "s": "HTML etiketleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+   "c": [
+    "Kapatma işleminde en son açılan etiket en son kapatılır.",
+    "Tasarımcının HTML dışında programlama dillerinden en az birinde çalışıyor olması dinamik Web sayfaları hazırlamasını sağlar.",
+    "HTML sayfaları <HTML> etiketi ile başlar ve </HTML> etiketi ile biter.",
+    "HTML komutları, küçük ve büyük “< …. >” işaretleri arasına yazılır.",
+    "Bir Web geliştiricisinin tasarım ve kodlama konularında bilgi sahibi olması gerekir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 14. soru."
+  },
+  {
+   "id": "c-015",
+   "u": 3,
+   "s": "Web sayfasında kullanıcıların giriş yaptığı bilgi ve seçimlerinin başka bir sayfaya gönderilmesinde kullanılan etiket aşağıdakilerden hangisidir?",
+   "c": [
+    "<action>",
+    "<keygen>",
+    "<button>",
+    "<output>",
+    "<datalist>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-016",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi metin gölgelendirmede kullanılan text-shadow özelliğiyle yapılan işlemlerden biridir?",
+   "c": [
+    "Metne eklenen gölgenin konumunu ve rengini değiştirmek",
+    "Stile gölge eklemek",
+    "Kutuya gölge eklemek",
+    "Stile eklenen gölgenin boyutunu ve konumunu değiştirmek",
+    "Kutuya eklenen gölgenin konumunu ve rengini değiştirmek"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-017",
+   "u": 4,
+   "s": "Sayfada yalnızca bir kere kullanılabilen ID için stil adının başına eklenmesi gereken işaret aşağıdakilerden hangisidir?",
+   "c": [
+    "#",
+    "@",
+    "%",
+    "&",
+    "é"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-018",
+   "u": 4,
+   "s": "CSS3 ile animasyonun kaç kez tekrar edileceğini belirleyen animasyon özelliği aşağıdakilerden hangisidir?",
+   "c": [
+    "animation-iteration-count",
+    "animation-play-state",
+    "animation-duration",
+    "animation-timing-function",
+    "animation-direction"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-019",
+   "u": 4,
+   "s": "Daha çok veri girişi için kullanılan form etiketlerinde, fare ile sayfadaki bir nesnenin üzerine gelindiğinde ve tıklandığında meydana gelecek değişikliği belirleyen sözde sınıf etiketi aşağıdakilerden hangisidir?",
+   "c": [
+    ":focus",
+    ":hover",
+    ":first-line",
+    ":first-child",
+    ":active"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-020",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi CSS ile Web sayfalarında yapılabilecek düzenlemelerden biri değildir?",
+   "c": [
+    "Sayfaya hangi protokol ile bağlanılacağını belirleme",
+    "Sayfa düzenini belirleme",
+    "Arkaplanı renklendirme, arkaplana resim ekleme",
+    "Resimlere/Nesnelere kenarlık ekleme, renk ve boyutlarını düzenleme",
+    "Metin fontlarını belirleme, renklendirme"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 20. soru."
+  },
+  {
+   "id": "c-021",
+   "u": 1,
+   "s": "Hükümet ve hükümet bağlantılı resmî kurumların kullandığı etki alanı kodu aşağıdakilerden hangisidir?",
+   "c": [
+    ".gov",
+    ".com",
+    ".edu",
+    ".mil",
+    ".org"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 1. soru."
+  },
+  {
+   "id": "c-022",
+   "u": 1,
+   "s": "İnternetin çıkış noktası olan bilgisayar ağı projesi aşağıdakilerden hangisidir?",
+   "c": [
+    "ARPANet",
+    "FTP",
+    "Telnet",
+    "LAN",
+    "UCLANet"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 2. soru."
+  },
+  {
+   "id": "c-023",
+   "u": 2,
+   "s": "Hiper Metin Transfer Protokolünün (HTTP) kullandığı port numarası aşağıdakilerden hangisidir?",
+   "c": [
+    "80",
+    "21",
+    "53",
+    "110",
+    "587"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 3. soru."
+  },
+  {
+   "id": "c-024",
+   "u": 1,
+   "s": "\"Altyapı olarak hizmet (IaaS) modeli\" aşağıdaki kavramlardan hangisinin bir alt modelidir?",
+   "c": [
+    "Bulut bilişim",
+    "Nesnelerin interneti",
+    "Büyük veri",
+    "Yapay zekâ",
+    "Sanal gerçeklik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 4. soru."
+  },
+  {
+   "id": "c-025",
+   "u": 2,
+   "s": "Tekdüzen Kaynak Konumlayıcı için kullanılan kısaltma aşağıdakilerden hangisidir?",
+   "c": [
+    "URL",
+    "DNS",
+    "HTTP",
+    "FRP",
+    "TRA"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 6. soru."
+  },
+  {
+   "id": "c-026",
+   "u": 2,
+   "s": "503 kod numarasını kullanan HTTP cevap kod adı aşağıdakilerden hangisidir?",
+   "c": [
+    "Service Unavailable",
+    "Forbidden",
+    "Not Found",
+    "Accepted",
+    "Internal Server Error"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 7. soru."
+  },
+  {
+   "id": "c-027",
+   "u": 2,
+   "s": "Birbirleriyle ilişkili web sayfaları bir araya gelerek ------- meydana getirirler ve ------- saklanırlar. Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerin hangileri sırasıyla doğru şekilde tamamlar?",
+   "c": [
+    "web sitelerini – web sunucularında",
+    "e-postaları – posta kutusunda",
+    "düğüm noktalarını – hiper metinlerde",
+    "tarayıcıları – arama motorunda",
+    "interneti - tarayıcılarda"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 8. soru."
+  },
+  {
+   "id": "c-028",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi ön-yüz teknolojileri içinde yaygın kullanıma sahip uygulama çatısı teknolojilerinden biri değildir?",
+   "c": [
+    "Java",
+    "AJAX",
+    "Node.js",
+    "Bootstrap",
+    "JQuery"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 9. soru."
+  },
+  {
+   "id": "c-029",
+   "u": 2,
+   "s": "Google Chrome tarafından kullanılan Web sayfa düzeni motoru aşağıdakilerden hangisidir?",
+   "c": [
+    "Blink",
+    "Trident",
+    "WebKit",
+    "Gecko",
+    "EdgeHTML"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 10. soru."
+  },
+  {
+   "id": "c-030",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi HTML kodlarının \"<Head> ...... </Head>\" kodunun arasında kullanılan etiketlerden biri değildir?",
+   "c": [
+    "<declare>",
+    "<title>",
+    "<link>",
+    "<meta>",
+    "<style>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 11. soru."
+  },
+  {
+   "id": "c-031",
+   "u": 3,
+   "s": "I. Farklı renk alanları oluşturmak için kullanılabilir. II. Div etiketi bir blok etiketidir. III. CSS kullanımı ile uyumludur. IV. Satır atlama işlevini görür. Div etiketiyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+   "c": [
+    "I, II ve III",
+    "I ve II",
+    "III ve IV",
+    "I, II ve IV",
+    "I, II, III ve IV"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 12. soru."
+  },
+  {
+   "id": "c-032",
+   "u": 3,
+   "s": "Çok satırlı metin girişi yapılmasını sağlayan form etiketi aşağıdakilerden hangisidir?",
+   "c": [
+    "<textarea>",
+    "<option>",
+    "<legend>",
+    "<button>",
+    "<select>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 13. soru."
+  },
+  {
+   "id": "c-033",
+   "u": 3,
+   "s": "Hazırlanan web sayfasının standardını tanımlayan HTML etiketi aşağıdakilerden hangisidir?",
+   "c": [
+    "DOCTYPE",
+    "HEAD",
+    "METATYPE",
+    "BODY",
+    "TITLE"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 14. soru."
+  },
+  {
+   "id": "c-034",
+   "u": 3,
+   "s": "HTML5’de gezinti linklerinin bulunduğu bölümü tanımlayan ve sadece ana blokta bulunan bağlantılar için tasarlanan etiket aşağıdakilerden hangisidir?",
+   "c": [
+    "Nav etiketi",
+    "Aside etiketi",
+    "Audio etiketi",
+    "Source etiketi",
+    "Article etiketi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 15. soru."
+  },
+  {
+   "id": "c-035",
+   "u": 4,
+   "s": "Fare ile sayfadaki bir nesnenin üzerine gelindiğinde ve tıklandığında meydana gelecek değişikleri tanımlamak için kullanılan sözde sınıf aşağıdakilerden hangisidir?",
+   "c": [
+    ":focus",
+    ":nth-of-type(n)",
+    ":active",
+    ":hover",
+    ":last-child"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 16. soru."
+  },
+  {
+   "id": "c-036",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi CSS kullanımının uygulayıcılara sağladığı faydalardan biri değildir?",
+   "c": [
+    "Veritabanlarının kolayca oluşturulabilmesi",
+    "Kenar boşluklarının, nesne düzenlerinin tanımlanması ve denetiminin kolayca yapılabilmesi",
+    "Daha iyi ve kolay sayfa kontrolü",
+    "Metin, boyut, renk gibi özelliklerin kolay yönetilebilmesi ve değiştirilmesi",
+    "Görsel konumlandırmalarda kolaylık sağlaması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 17. soru."
+  },
+  {
+   "id": "c-037",
+   "u": 4,
+   "s": "Stillerde, aynı sayfada birden fazla etiket için aynı CSS özelliği belirleyip atama işlemine ne ad verilir?",
+   "c": [
+    "Sınıflama",
+    "Kodlama",
+    "Tasarımlama",
+    "Biçimlendirme",
+    "Stilleme"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 18. soru."
+  },
+  {
+   "id": "c-038",
+   "u": 4,
+   "s": "Nesneleri döndürmek için kullanılan CSS3 stil dönüşüm etiketi aşağıdakilerden hangisidir?",
+   "c": [
+    "Rotate",
+    "Skew",
+    "Spin",
+    "Pivot",
+    "Space"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 19. soru."
+  },
+  {
+   "id": "c-039",
+   "u": 4,
+   "s": "Bir animasyon için başlangıç ve bitiş karesini temsil eden komutlar aşağıdakilerin hangisinde birlikte ve doğru olarak verilmiştir?",
+   "c": [
+    "from - to",
+    "if - else",
+    "format - to",
+    "where - to",
+    "start - finish"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 20. soru."
+  },
+  {
+   "id": "c-040",
+   "u": 1,
+   "s": "Şifreli Hiper Metin Transfer protokolünü (HTTPS) temsil eden TCP port numarası aşağıdakilerden hangisidir?",
+   "c": [
+    "443",
+    "21",
+    "23",
+    "80",
+    "194"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 1. soru."
+  },
+  {
+   "id": "c-041",
+   "u": 1,
+   "s": "Etki alanı adları içerisinde yer alan bilgisayar ve diğer ağ aygıtlarının isimleri ile IP adresleri arasında dönüşüm gerçekleştiren sistem aşağıdakilerden hangisidir?",
+   "c": [
+    "DNS",
+    "POP3",
+    "SMTP",
+    "HTTP",
+    "FTP"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 2. soru."
+  },
+  {
+   "id": "c-042",
+   "u": 1,
+   "s": "Bilgisayar ağında bulunan adreslenebilir bağlantı noktalarına ne ad verilir?",
+   "c": [
+    "Düğüm noktası",
+    "İnternet",
+    "Yönlendirici",
+    "Protokol",
+    "Topoloji"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 3. soru."
+  },
+  {
+   "id": "c-043",
+   "u": 1,
+   "s": "Her düğüm noktası komşu iki düğüm ile bağlanarak oluşturulan ağ topolojisi aşağıdakilerden hangisidir?",
+   "c": [
+    "Halka",
+    "Yıldız",
+    "Komşu",
+    "Daire",
+    "Ortak yol"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 4. soru."
+  },
+  {
+   "id": "c-044",
+   "u": 1,
+   "s": "e-Postaların gönderilmesi için kullanılan protokol aşağıdakilerden hangisidir?",
+   "c": [
+    "SMTP",
+    "FTP",
+    "TCP",
+    "UDP",
+    "HTTP"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 5. soru."
+  },
+  {
+   "id": "c-045",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi web uygulama mimarisindeki katmanlardan biri değildir?",
+   "c": [
+    "Program katmanı",
+    "Web katmanı",
+    "İstemci katmanı",
+    "İş katmanı",
+    "Veritabanı katmanı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 6. soru."
+  },
+  {
+   "id": "c-046",
+   "u": 2,
+   "s": "İstek-Cevap döngüsü içinde mevcut iletişim seçenekleri hakkında bilgi sahibi olmak için kullanılan yöntem aşağıdakilerden hangisidir?",
+   "c": [
+    "OPTIONS",
+    "TRANCE",
+    "DELETE",
+    "HEAD",
+    "POST"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 7. soru."
+  },
+  {
+   "id": "c-047",
+   "u": 2,
+   "s": "Web mimarisinin temeli olan ilk öneriyi yazan bilgisayar programcısı aşağıdakilerden hangisidir?",
+   "c": [
+    "Tim Berners-Lee",
+    "Bill Gates",
+    "Elon Musk",
+    "Steve Jobs",
+    "Jeff Bezos"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 9. soru."
+  },
+  {
+   "id": "c-048",
+   "u": 2,
+   "s": "Posta kutusuna erişim sağlanabilen URL örneği aşağıdakilerden hangisidir?",
+   "c": [
+    "mailto:ybs-info@anadolu.edu.tr",
+    "http://www.anadolu.edu.tr/ogrenci/profil.html",
+    "http://www.anadolu.edu.tr/ybs/ybs.html",
+    "ftp://anadolu.edu.tr/kitap/ybs.pdf",
+    "File:///C:/temp/hosts.txt"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 10. soru."
+  },
+  {
+   "id": "c-049",
+   "u": 3,
+   "s": "Web sayfalarının sunucu ve son kullanıcı bilgisayar arasında nasıl aktarılacağını düzenleyen ve kontrolü sağlayan sistem aşağıdakilerden hangisidir?",
+   "c": [
+    "HTTP",
+    "ISBN",
+    "HTML",
+    "ASP",
+    "CSS"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 11. soru."
+  },
+  {
+   "id": "c-050",
+   "u": 3,
+   "s": "HTML form etiketlerinde yapılan bir hesaplamanın sonucunu gösteren etiket aşağıdakilerden hangisidir?",
+   "c": [
+    "Output etiketi",
+    "Solve etiketi",
+    "Result etiketi",
+    "Action etiketi",
+    "Print etiketi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 12. soru."
+  },
+  {
+   "id": "c-051",
+   "u": 3,
+   "s": "Table etiketlerinden \"rowspan\" değişkeninin kullanım amacı aşağıdakilerden hangisidir?",
+   "c": [
+    "Satır hücre birleştirmek",
+    "Yeni bir satıra geçmek",
+    "Ekranı iki kısma bölmek",
+    "İfadeleri kalın yazmak",
+    "Yazılan ifadeleri ortalamak"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 13. soru."
+  },
+  {
+   "id": "c-052",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi BODY etiketi içerisinde kullanılan değişkenlerden biridir?",
+   "c": [
+    "bgcolor",
+    "id",
+    "style",
+    "lang",
+    "href"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 14. soru."
+  },
+  {
+   "id": "c-053",
+   "u": 3,
+   "s": "Dinamik bir resim ya da animasyon çizimi için kullanılan HTML5 işlevi aşağıdakilerden hangisidir?",
+   "c": [
+    "canvas",
+    "audio",
+    "keygen",
+    "video",
+    "embed"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 15. soru."
+  },
+  {
+   "id": "c-054",
+   "u": 4,
+   "s": "Stil sınıflandırılırken, stil adının başına ilk karakter olarak koyulan işaret aşağıdakilerden hangisidir?",
+   "c": [
+    ".",
+    "!",
+    ";",
+    "%",
+    "/"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 16. soru."
+  },
+  {
+   "id": "c-055",
+   "u": 4,
+   "s": "Animasyonun belirli bir olayla durması ve başlamasını sağlayan CSS3'ün animasyon özelliği aşağıdakilerden hangisidir?",
+   "c": [
+    "animation-play-state",
+    "animation-stoper",
+    "animation-duration",
+    "animation-delay",
+    "animation-starter"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 17. soru."
+  },
+  {
+   "id": "c-056",
+   "u": 4,
+   "s": "CSS3'te “delay” değerinin kullanım amacı aşağıdakilerden hangisidir?",
+   "c": [
+    "Geçiş efektinin gecikmesini belirlemek",
+    "2 boyutlu ya da 3 boyutlu dönüşümler yapmak",
+    "Geçiş için süre belirlemek",
+    "Nesneyi döndürmek",
+    "Nesnenin şeffaflığını değiştirmek"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 18. soru."
+  },
+  {
+   "id": "c-057",
+   "u": 4,
+   "s": "CSS yapısında { ve } işaretlerinin arasında kalan alana ne ad verilir?",
+   "c": [
+    "Bildirim alanı",
+    "Açıklama alanı",
+    "Biçim alanı",
+    "Gösterge alanı",
+    "Font alanı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 19. soru."
+  },
+  {
+   "id": "c-058",
+   "u": 4,
+   "s": "\":hover\" sözde sınıfıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+   "c": [
+    "Fare ile bir metin/resim/nesne üzerine gelindiğinde meydana gelecek değişikliği belirtir.",
+    "Bir link(köprü)'e tıklandığında meydana gelecek değişimi ifade eder.",
+    "Belirtilen metnin ilk satırının özelliklerini belirlemek için kullanılır.",
+    "Bir div içinde belirtilen formülü sağlayan nesnenin özelliklerinibelirlemede kullanılır.",
+    "Belirtilen metindeki ilk harfin özelliklerini belirlemede kullanılır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 20. soru."
+  },
+  {
+   "id": "c-059",
+   "u": 1,
+   "s": "İletişimde bulunacak iki düğüm noktası arasında bir bağlantı hattının kurulduğu, bağlantı hattı üzerinde kaynak ayrıldığı ve veri aktarımı olsun ya da olmasın tüm veri iletimi süresince kurulu kaldığı anahtarlama yöntemi aşağıdakilerden hangisidir?",
+   "c": [
+    "Devre anahtarlama",
+    "Yıldız anahtarlama",
+    "Halka anahtarlama",
+    "Paket anahtarlama",
+    "Hat anahtarlama"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 2. soru."
+  },
+  {
+   "id": "c-060",
+   "u": 1,
+   "s": "Ağ üzerinde iletilen verinin biçimini ve nasıl işleneceğinin tanımlandığı kurallar kümesine ne ad verilir?",
+   "c": [
+    "Protokol",
+    "Topoloji",
+    "İnternet",
+    "Yönlendirici",
+    "Düğüm noktası"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 3. soru."
+  },
+  {
+   "id": "c-061",
+   "u": 1,
+   "s": "Posta kutularına erişimde basit indirme ve silme işlemlerini gerçekleştiren, mesajların tüm içeriğini istemci bilgisayara indiren ve aynı posta kutusunda aynı anda tek kullanıcıya erişim hakkı tanıyan e-posta iletişiminde kullanılan protokol aşağıdakilerden hangisidir?",
+   "c": [
+    "POP3",
+    "IMAP",
+    "FTP",
+    "HTTP",
+    "SMTP"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 4. soru."
+  },
+  {
+   "id": "c-062",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi TCP/IP protokolünün katmanlarından biri değildir?",
+   "c": [
+    "Oturum Katmanı",
+    "Ağ Arayüz Katmanı",
+    "Uygulama Katmanı",
+    "Taşıma Katmanı",
+    "İnternet Katmanı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 5. soru."
+  },
+  {
+   "id": "c-063",
+   "u": 2,
+   "s": "http://acikogretim.anadolu.edu.tr/yonetim-bili sim-sistemleri.html#dersler adresinde “acikogretim” ifadesine karşılık gelen URL bileşeni aşağıdakilerden hangisidir?",
+   "c": [
+    "Alt etki alan adı",
+    "Etki alan adı",
+    "Dosya adı",
+    "Klasör adı",
+    "Referans"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 6. soru."
+  },
+  {
+   "id": "c-064",
+   "u": 2,
+   "s": "Web üzerinde yer alan, metin, grafik, ses, video gibi görsel ve işitsel bileşenlere sahip olabilen ve hiper metin olarak düzenlenmiş elektronik belgelerin her birine ne ad verilir?",
+   "c": [
+    "Web sayfası",
+    "Web portalı",
+    "Hiper bağlantı",
+    "Web sunucusu",
+    "Hiper metin"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 7. soru."
+  },
+  {
+   "id": "c-065",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi yaygın kullanıma sahip uygulama sunucularından biri değildir?",
+   "c": [
+    "MySQL",
+    "Oracle WebLogic",
+    "IBM Websphere",
+    "Glassfish",
+    "Apache Tomcat"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 9. soru."
+  },
+  {
+   "id": "c-066",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi ön-yüz web teknolojilerinden biridir?",
+   "c": [
+    "CSS",
+    "Ruby",
+    "PHP",
+    "Java",
+    "Python"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 10. soru."
+  },
+  {
+   "id": "c-067",
+   "u": 3,
+   "s": "HTML form etiketlerinde tek satırlık bir metin girişi alanı tanımlayan komut aşağıdakilerden hangisidir?",
+   "c": [
+    "<Input type = “text”>",
+    "<Input type = “radio”>",
+    "<Input type = “submit”>",
+    "<textarea>",
+    "<select>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 11. soru."
+  },
+  {
+   "id": "c-068",
+   "u": 3,
+   "s": "HTML kodlamada satır atlama işlevi gören etiket aşağıdakilerden hangisidir?",
+   "c": [
+    "<br>",
+    "<center>",
+    "<p>",
+    "<hr>",
+    "<div>"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 12. soru."
+  },
+  {
+   "id": "c-069",
+   "u": 3,
+   "s": "Vektör temelli daire, poligon gibi grafikler çizilebilmek için kullanılan etiket aşağıdakilerden hangisidir?",
+   "c": [
+    "SVG",
+    "JPEG",
+    "UL",
+    "WEBM",
+    "TR"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 13. soru."
+  },
+  {
+   "id": "c-070",
+   "u": 3,
+   "s": "RGB renk uzayında, her renk %0 oranında karıştırıldığında aşağıdaki hangi renk elde edilir?",
+   "c": [
+    "Siyah",
+    "Yeşil",
+    "Kırmızı",
+    "Beyaz",
+    "Mavi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 14. soru."
+  },
+  {
+   "id": "c-071",
+   "u": 3,
+   "s": "Bir HTML belgesi temel olarak iki kısımdan oluşmaktadır. Bu kısımlar, ------- ve ------- olarak isimlendirilirler. Yukarıdaki parçada boş bırakılan yerleri aşağıdakilerin hangileri doğru şekilde tamamlar?",
+   "c": [
+    "baş - gövde",
+    "baş - başlık",
+    "fontlar - scriptler",
+    "baş - scriptler",
+    "başlık - stiller"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 15. soru."
+  },
+  {
+   "id": "c-072",
+   "u": 4,
+   "s": "Stil kullanarak nesneleri konumlandırmada, konumlamayı tarayıcıya göre mutlak olarak yapan değerler aşağıdakilerden hangisinde birlikte ve doğru olarak verilmiştir?",
+   "c": [
+    "Fixed ve Absolute",
+    "Static ve Relative",
+    "Static ve Fixed",
+    "Relative ve Absolute",
+    "Relative ve Fixed"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 16. soru."
+  },
+  {
+   "id": "c-073",
+   "u": 4,
+   "s": "Fare ile bir metin/resim/nesne üzerine gelindiğinde meydana gelecek değişikliği belirten sözde sınıf aşağıdakilerden hangisidir?",
+   "c": [
+    ":hover",
+    ":top",
+    ":left",
+    ":margin",
+    ":link"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 18. soru."
+  },
+  {
+   "id": "c-074",
+   "u": 4,
+   "s": "Animasyonda başlangıç karesinden itibaren belirtilen kare miktarı kadar atlamayı sağlayan zamanlama fonksiyonu değeri aşağıdakilerden hangisidir?",
+   "c": [
+    "steps",
+    "linear",
+    "infinite",
+    "normal",
+    "ease-in"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 19. soru."
+  },
+  {
+   "id": "c-075",
+   "u": 1,
+   "s": "Hiper Metin Transfer Protokolünün (HTTP) kullandığı port numarası adresi aşağıdakilerden hangisidir?",
+   "c": [
+    "80",
+    "21",
+    "53",
+    "110",
+    "587"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-076",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi TCP/IP protokol katmanlarından biri değildir?",
+   "c": [
+    "Komut",
+    "Uygulama",
+    "İnternet",
+    "Taşıma",
+    "Ağ Arayüz"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-077",
+   "u": 2,
+   "s": "Web sayfalarından web sunucularına veri iletilmesi gerektiğinde tercih edilen istek yöntemi aşağıdakilerden hangisidir?",
+   "c": [
+    "POST",
+    "PUT",
+    "GET",
+    "HEAD",
+    "TRACE"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-078",
+   "u": 3,
+   "s": "Bir içeriğin metin, görüntü, grafik, çizim, ses, video vb. farklı biçimlerde bulunmasına ne ad verilir?",
+   "c": [
+    "Çoklu ortam",
+    "Etkileşimli ortam",
+    "Hiper metin",
+    "Zenginleştirilmiş ortam",
+    "Sanal ortam"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-079",
+   "u": 3,
+   "s": "Bir etiketin nasıl davranması gerektiği hakkında bilgi içeren etiketin içindeki metne ------- denir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "değişken",
+    "istemci",
+    "router",
+    "dağıtık",
+    "arayüz"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 14. soru."
+  },
+  {
+   "id": "c-080",
+   "u": 4,
+   "s": "CSS yapısında { ve } işaretlerinin arasında kalan alan aşağıdakilerden hangisidir?",
+   "c": [
+    "Bildirim alanı",
+    "Kodlama alanı",
+    "Gösterge alanı",
+    "Açıklama alanı",
+    "Biçim alanı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-081",
+   "u": 4,
+   "s": "Hücre dışı boşluk anlamındaki CSS özelliği aşağıdakilerden hangisidir?",
+   "c": [
+    "margin",
+    "border",
+    "height",
+    "padding",
+    "width"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 19. soru."
+  }
+ ]
 }

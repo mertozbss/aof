@@ -1,112 +1,2908 @@
 {
-  "id": "ya",
-  "ad": "Yöneylem Araştırması",
-  "kod": "YBS401U",
-  "sinav": "Ara sınav: 20 soru, Ünite 1-4",
-  "uniteler": [
-    {"no":1,"ad":"Yöneylem Araştırmasına Giriş","kartlar":[
-      ["Tarihçe","Yöneylem araştırması bilim dalı olarak ilk kez İkinci Dünya Savaşı'nda (önce İngiltere, sonra ABD) sistemli biçimde uygulandı; ilk kullanım alanı savaştır. 1937: Von Neumann, 1939: Kantoroviç doğrusal modeller önerdi. 1947: George Dantzig simpleks yöntemini geliştirdi. Aynı yıl Pentagon temelli SCOOP projesi başladı. Kantoroviç 1975'te Nobel Ekonomi Ödülü'nü aldı."],
-      ["Tanım","Kısıtlı kaynaklarla belirlenen amaçlara ulaşmak ve verimliliği artırmak için gereken eylemleri araştıran ve uygulayan bilimdir. Matematiksel programlamadaki 'programlama' kelimesi bilgisayar programı anlamına gelmez; eylemlerin planlanması demektir."],
-      ["Doğrusal programlama","Amaç fonksiyonu ve tüm kısıtları doğrusal ifadelerle yazılan matematiksel programlamadır. Genel biçimi: Ax ≤ b, x ≥ 0 kısıtları altında en büyükle ya da en küçükle."],
-      ["Problem türleri","En kısa yol: iki nokta arasındaki en kısa ya da en ucuz rotayı bulmak. En küçük kapsayan ağaç: doğalgaz, su, internet şebekesini en düşük maliyetle kurmak. Atama: işleri kişilere toplam maliyeti en küçük olacak şekilde dağıtmak; her iş yapılmalı ve her birime iş atanmalıdır. Ulaştırma: toplam arz toplam talebe eşit olmalıdır."],
-      ["Tam sayılı programlama","Karar değişkenleri yalnızca tam sayı değer alır. 0-1 değişkenleri evet ya da hayır kararlarını gösterir; örneğin x + y = 1 'iki üründen yalnızca biri üretilir' anlamına gelir."],
-      ["Doğru orantı","Doğrusal yapıda miktar k katına çıkarsa sonuç da k katına çıkar. Örnek: 1 ton taşıma 1000 TL ise 10 ton taşıma 10.000 TL olur."]
-    ]},
-    {"no":2,"ad":"Doğrusal Programlama: Grafik Çözüm","kartlar":[
-      ["Uygun ve en iyi çözüm","Tüm kısıtları sağlayan çözümlere uygun çözüm denir. Bunların içinde amaç fonksiyonuna en iyi değeri verene en iyi çözüm denir. Uygun çözüm yoksa problemin çözümü yoktur. Tek bir uygun çözüm varsa ortada bir karar problemi yoktur."],
-      ["DP'nin 4 varsayımı","Orantılılık. Toplanabilirlik: toplam kâr ax + by'dir. Bölünebilirlik: değişkenler küsuratlı değer de alabilir. Belirlilik: tüm parametreler bilinen sabitlerdir."],
-      ["Model bileşenleri","Parametreler (veriler), karar değişkenleri (bulunmak istenenler), kısıtlar (eşitlik ya da eşitsizlik şeklinde koşullar), amaç fonksiyonu (en büyüklenecek ya da en küçüklenecek ifade)."],
-      ["Kısıt kurma örneği","A ürünü 4, B ürünü 1 makine saati harcıyor ve en çok 60 makine saati var: 4x₁ + x₂ ≤ 60. Tereyağı 5 L, peynir 4 L süt istiyor ve en çok 60 L süt var: 5x + 4y ≤ 60."],
-      ["Grafik yöntem","Uygun çözüm alanı çizilir. Kazanç probleminde amaç doğrusu (a,b) yönünde, maliyet probleminde ters yönde kaydırılır. Doğrunun alanı en son terk ettiği nokta en iyi çözümdür. Doğru alanı hiç terk etmiyorsa amaç sınırsızdır ve en iyi çözüm yoktur."],
-      ["Uç noktalar","DP probleminin en iyi çözümü her zaman uç nokta uygun (UNU) çözümler arasındadır. Amaç doğrusu bir kısıta paralelse iki uç nokta ve aradaki doğru parçası aynı değeri verir; bu duruma alternatif en iyi çözüm denir."]
-    ]},
-    {"no":3,"ad":"Simpleks Yöntem","kartlar":[
-      ["Simpleks","1947'de G. Dantzig geliştirdi. Doğrusal programlama problemlerinin çözümü için iteratif bir yöntemdir. Yalnızca uç noktaları dolaşır, genellikle (0,0)'dan başlar ve komşu uç noktalara geçer."],
-      ["Kanonik şekil","Tüm değişkenler negatif olmamalı, kısıtlar eşitlik şeklinde olmalı, sağ taraf sabitleri negatif olmamalı. Her kısıtta +1 katsayılı ve amaç fonksiyonunda katsayısı 0 olan bir temel değişken bulunmalı."],
-      ["Temel uygun çözüm","Temel değişkenler sağ taraf sabitlerine, temel dışı değişkenler sıfıra eşitlenir."],
-      ["En iyilik kriteri (en büyükleme)","Temel dışı değişkenlerin amaç fonksiyonundaki katsayılarının hepsi negatifse eldeki çözüm en iyi çözümdür."],
-      ["Temele giren ve çıkan değişken","Amaç fonksiyonundaki pozitif katsayılardan en büyüğüne sahip değişken temele girer. En küçük oran kriteri: sağ taraf / pozitif katsayı oranı en küçük olan kısıt pivot satırdır ve o satırdaki temel değişken temelden çıkar."],
-      ["Alternatif çözüm","Temel dışı bir değişkenin katsayısı 0 ise ve hiç pozitif katsayı yoksa alternatif en iyi çözümler vardır. İki çözümü birleştiren doğru parçası üzerindeki tüm noktalar en iyidir."],
-      ["Geometrik en iyilik kriteri","Bir uç nokta, komşu uç noktaların hepsinden iyiyse en iyi çözümdür. Örnek: max z = 2x₁ + x₂ probleminde (0,0) → (3,0) z=6 → (2,3) z=7 en iyidir."]
-    ]},
-    {"no":4,"ad":"Ulaştırma Problemleri","kartlar":[
-      ["Ulaştırma problemi","Tek bir ürünün arz (kaynak) noktalarından talep (hedef) noktalarına en düşük toplam maliyetle nasıl taşınacağını araştırır. Amaç toplam ulaştırma maliyetini en küçüklemektir."],
-      ["Varsayımlar","Arz ve talep belirli ve sabittir. Birim taşıma maliyeti cij belirli ve sabittir. Toplam arz toplam talebe eşittir. Tedarik noktalarında özdeş ürünler üretilir."],
-      ["Model boyutu","m arz ve n talep noktası için m × n karar değişkeni ve m + n kısıt vardır (m kapasite kısıtı, n talep kısıtı). Katsayılar matrisi yalnızca 0 ve 1'den oluşur."],
-      ["Ulaştırma tablosu","Satırlar arz noktaları, sütunlar talep noktalarıdır. Hücrenin sol üstüne cij yazılır, satır sonuna si, sütun sonuna dj."],
-      ["Dengesiz problem","Toplam arz ve talep eşit değilse farkı kapatmak için sanal (hayali) bir nokta eklenir. Sanal noktaya olan birim taşıma maliyetleri 0 alınır."],
-      ["Kuzeybatı köşe yöntemi","Sol üst (1,1) hücresinden başlanır: x11 = enk{s1, d1}. Hızlıdır ama maliyetleri tamamen göz ardı eder."],
-      ["En küçük maliyet yöntemi","Maliyeti en düşük hücreye mümkün olan en büyük atama yapılır. Maliyetleri dikkate alan yöntemlerin en yaygınıdır. Başlangıç yöntemleri en iyi çözümü garanti etmez."]
-    ]}
-  ],
-  "sorular": [
-    {"id":"u1-01","u":1,"s":"Yöneylem araştırmasının tarihte sistemli olarak kullanıldığı ilk alan hangisidir?","c":["Savaş (askerî operasyonlar)","Tekstil","İnşaat","Gıda","Eğitim"],"d":0,"a":"İkinci Dünya Savaşı'nda önce İngiltere, sonra ABD sınırlı kaynakları etkin kullanmak için bilim insanlarını bir araya getirdi."},
-    {"id":"u1-02","u":1,"s":"Doğrusal programlama problemlerinin çözümü için simpleks yöntemini geliştiren kişi kimdir?","c":["George B. Dantzig","Leonid V. Kantorovich","Tjalling C. Koopmans","Marshall Wood","Von Neumann"],"d":0,"a":"Simpleks yöntemi 1947'de geliştirildi. Her yıl sınavda çıkıyor."},
-    {"id":"u1-03","u":1,"s":"Simpleks algoritma hangi yılda bulunmuştur?","c":["1947","1937","1957","1967","1977"],"d":0,"a":"1937'de Von Neumann, 1939'da Kantoroviç doğrusal modeller önerdi."},
-    {"id":"u1-04","u":1,"s":"Yöneylem araştırmasındaki çalışmaları nedeniyle 1975'te Nobel Ekonomi Ödülü'nü alan bilim insanı aşağıdakilerden hangisidir?","c":["L. V. Kantoroviç","George Dantzig","Minkovski","Von Neumann","Marshall K. Wood"],"d":0,"a":"Kantoroviç, ekonomi problemleri için 1939'da doğrusal modeller önermişti."},
-    {"id":"u1-05","u":1,"s":"1947'de oluşturulan, Pentagon temelli 'Optimal Programların Bilimsel Yöntemlerle Hesaplanması' projesinin adı nedir?","c":["SCOOP","ARPANET","SIMPLEX","MANHATTAN","LINDO"],"d":0,"a":"SCOOP: Scientific Computation of Optimal Programs."},
-    {"id":"u1-06","u":1,"s":"Matematiksel programlamadaki 'programlama' kelimesi neyi ifade eder?","c":["Bir amaca ulaşmak için gerekli adımların ve eylemlerin planlanmasını","Bilgisayar kodu yazmayı","Yazılım geliştirmeyi","Veri tabanı tasarımını","Algoritma derlemeyi"],"d":0,"a":"Bilgisayar programlamadaki 'program' kelimesiyle karıştırılmamalıdır."},
-    {"id":"u1-07","u":1,"s":"Bir bal üreticisi balını A köyünden X şehrindeki pazara, farklı merkezlerden geçen pek çok seçenek arasından olabilecek en kısa yoldan ulaştırmak istiyor. Problemin türü nedir?","c":["En kısa yol problemi","Ulaştırma problemi","En küçük kapsayan ağaç problemi","Atama problemi","En yüksek kâr problemi"],"d":0,"a":"Tek bir başlangıç ve tek bir varış noktası arasında en kısa rota aranıyor. İki yıl sınavda çıktı."},
-    {"id":"u1-08","u":1,"s":"Bir fabrikanın 4 üretim yerinden 12 dükkâna, yakıt en düşük olacak şekilde gönderim planı hazırlanacaktır. Problemin türü nedir?","c":["Ulaştırma","Atama","Simpleks","Tam sayılı programlama","Hedef programlama"],"d":0,"a":"Birden fazla arz noktasından birden fazla talep noktasına en düşük maliyetli gönderim, bir ulaştırma problemidir."},
-    {"id":"u1-09","u":1,"s":"Doğalgaz, su veya internet şebekesinin en kapsayıcı şekilde ve en düşük maliyetle kurulması hangi problem türüdür?","c":["En küçük kapsayan ağaç","En kısa yol","Atama","Ulaştırma","Hedef programlama"],"d":0,"a":"En kısa yol problemi ise iki nokta arasındaki rotayla ilgilidir."},
-    {"id":"u1-10","u":1,"s":"İşleri farklı verimlilikteki kişilere toplam maliyeti en küçükleyecek şekilde dağıtma problemi hangisidir?","c":["Atama problemi","Ulaştırma problemi","En kısa yol problemi","Kapsayan ağaç problemi","Tam sayılı problem"],"d":0,"a":"Atama probleminde her iş yapılmalı ve işi yapabilen her birime bir iş atanmalıdır."},
-    {"id":"u1-11","u":1,"s":"Bir mandıracı 1 kg tereyağı için 10 L, 1 kg yoğurt için 1 L süt kullanıyor. 10 kg tereyağı ve 10 kg yoğurt için toplam kaç litre süt gerekir?","c":["110","150","50","32","11"],"d":0,"a":"10·10 + 10·1 = 100 + 10 = 110 litre."},
-    {"id":"u1-12","u":1,"s":"Bir çiftçi 1 kg peynir için 16 L, 1 kg krema için 8 L süt kullanıyor. 8 kg peynir ve 12 kg krema için toplam kaç litre süt gerekir?","c":["224","216","236","248","254"],"d":0,"a":"8·16 + 12·8 = 128 + 96 = 224 litre."},
-    {"id":"u1-13","u":1,"s":"1 ton ürünü taşımak için 1000 TL isteniyor, indirim yapılmıyor ve problem doğrusaldır. 10 ton için ne kadar ödenir?","c":["10.000","2000","1000","20","10"],"d":0,"a":"Doğrusallık ve orantılılık gereği miktar 10 katına çıkınca maliyet de 10 katına çıkar."},
-    {"id":"u1-14","u":1,"s":"Aşağıdakilerden hangisi doğru orantılı bir bağlantıyı tarif eder?","c":["50 km'yi 1 saatte giden araba 200 km'yi 4 saatte gider.","60 km'yi 1 saatte giden araba 120 km'yi 3 saatte gider.","1 kg krema için 5 kg süt kullanan biri 5 kg krema için 30 kg kullanır.","1 kg tereyağı için 6 kg süt kullanan biri 5 kg için 35 kg kullanır.","80 km'yi 1 saatte giden araba 240 km'yi 4 saatte gider."],"d":0,"a":"Saatte 50 km sabit kaldığı için 200 / 50 = 4 saat. Diğerlerinde oran bozuluyor."},
-    {"id":"u1-15","u":1,"s":"Motivasyonu %70 olan personel 10 görevden 7'sini, %90 olan 9'unu tamamlıyor. Bu durumda hangisi doğrudur?","c":["Motivasyon ile verimlilik doğru orantılıdır.","Motivasyon ile verimlilik ters orantılıdır.","Görev sayısı ile motivasyon ters orantılıdır.","Motivasyon ile personel sayısı doğru orantılıdır.","Personel sayısı ile verimlilik doğru orantılıdır."],"d":0,"a":"Motivasyon arttıkça tamamlanan görev sayısı da aynı oranda artıyor."},
-    {"id":"u1-16","u":1,"s":"Tereyağı (x) ve peynirden (y) yalnızca birinin üretilmesi gerektiği kısıtı 0-1 değişkenleriyle nasıl modellenir?","c":["x + y = 1","x + y ≤ 2","x − y = 0","x · y = 1","x + y ≥ 2"],"d":0,"a":"x = 1 ürünün üretileceğini, x = 0 üretilmeyeceğini gösterir. Bu bir tam sayılı programlama örneğidir."},
-    {"id":"u1-17","u":1,"s":"Doğrusal programlama için hangisi doğrudur?","c":["Amaç fonksiyonu ve tüm kısıtlar doğrusal ifadelerle yazılır.","Kısıtlar mutlaka doğrusal olmayan ifadelerdir.","Yalnızca tam sayı değerleri kabul eder.","Amaç fonksiyonu yoktur.","Yalnızca askerî problemlerde kullanılır."],"d":0,"a":"Genel biçimi: Ax ≤ b, x ≥ 0 kısıtları altında en büyükle ya da en küçükle."},
-    {"id":"u1-18","u":1,"s":"Ulaştırma problemlerinde temel koşullardan biri nedir?","c":["Toplam arz kapasitesinin toplam talebe eşit olması","Tek bir talep noktası olması","Taşıma maliyetlerinin sıfır olması","Ürünlerin farklı olması","Arzın her zaman talepten fazla olması"],"d":0,"a":"Eşitlik yoksa sanal bir nokta eklenerek problem dengeli hale getirilir."},
-
-    {"id":"u2-01","u":2,"s":"Bir doğrusal karar modelinde karar değişkenlerinin her türlü tam ve küsuratlı değeri alabilmesine ne ad verilir?","c":["Bölünebilirlik","Toplanabilirlik","Eklenebilirlik","Belirlilik","Yüzdelik"],"d":0,"a":"DP'nin dört varsayımı: orantılılık, toplanabilirlik, bölünebilirlik ve belirlilik."},
-    {"id":"u2-02","u":2,"s":"Toplam kârın, ürünlerin her birinden elde edilen kârların toplamına (ax + by) eşit olması hangi varsayımdır?","c":["Toplanabilirlik","Orantılılık","Bölünebilirlik","Belirlilik","Doğrusallık dışı"],"d":0,"a":"Orantılılık ise bir ürünün tamamından elde edilen kârın ax olmasıdır."},
-    {"id":"u2-03","u":2,"s":"Problemde tanımlanan tüm parametrelerin değerlerinin bilinen sabitler olması hangi varsayımdır?","c":["Belirlilik","Bölünebilirlik","Toplanabilirlik","Orantılılık","Negatif olmama"],"d":0,"a":"Örneğin birim kâr ve kapasite gibi değerler kesin olarak bilinmelidir."},
-    {"id":"u2-04","u":2,"s":"5x + 4y ≤ 60, x ≤ 8, x ≥ 0, y ≥ 0 kısıtları altında 'En büyükle 25x + 20y' modelinde amaç fonksiyonu hangisidir?","c":["En büyükle 25x + 20y","5x + 4y ≤ 60","x ≤ 8","x ≥ 0","y ≥ 0"],"d":0,"a":"Diğerleri kısıtlardır. İki yıl sınavda çıktı."},
-    {"id":"u2-05","u":2,"s":"Aynı problemde (5x + 4y ≤ 60, x ≤ 8, x,y ≥ 0; max 25x + 20y) en iyi çözüm için hangisi doğrudur?","c":["Amaç doğrusu 5x + 4y = 60 kısıtına paralel olduğundan alternatif en iyi çözümler vardır (z = 300).","Tek en iyi çözüm (8,0) noktasıdır.","Problemin uygun çözümü yoktur.","Amaç fonksiyonu sınırsızdır.","En iyi değer 200'dür."],"d":0,"a":"(8,5) ve (0,15) noktalarının ikisi de z = 300 verir. Aradaki doğru parçasının tamamı en iyi çözümdür."},
-    {"id":"u2-06","u":2,"s":"Tereyağı (x) 5 L, peynir (y) 4 L süt istiyor ve günde en fazla 60 L süt kullanılabiliyor. Süt kısıtı hangisidir?","c":["5x + 4y ≤ 60","4x + 5y ≥ 60","5x + 4y ≥ 60","x + y ≤ 60","2x + y ≤ 60"],"d":0,"a":"'En fazla' ifadesi ≤ yönünde bir kısıt gerektirir."},
-    {"id":"u2-07","u":2,"s":"Bir birim A için 3 işgücü saati ve 4 makine saati, bir birim B için 2 işgücü saati ve 1 makine saati gerekiyor. Günlük en çok 40 işgücü ve 60 makine saati var. Makine saati kısıtı hangisidir?","c":["4x₁ + x₂ ≤ 60","3x₁ + 2x₂ ≤ 40","4x₁ + x₂ ≥ 60","3x₁ + 4x₂ ≤ 60","x₁ + 4x₂ ≤ 60"],"d":0,"a":"İşgücü kısıtı ise 3x₁ + 2x₂ ≤ 40'tır."},
-    {"id":"u2-08","u":2,"s":"Yoğurt (x₁) 4 L, peynir (x₂) 6 L süt istiyor ve günde en fazla 52 L süt var. Kaynak kısıtı hangisidir?","c":["4x₁ + 6x₂ ≤ 52","8x₁ + 15x₂ ≤ 52","4x₁ + 6x₂ ≥ 52","6x₁ + 4x₂ ≤ 52","x₁ + x₂ ≤ 52"],"d":0,"a":"Kâr katsayıları (8 ve 15) amaç fonksiyonunda yer alır, kaynak kısıtında yer almaz."},
-    {"id":"u2-09","u":2,"s":"Bir matematiksel programlama probleminin tüm kısıtlarını sağlayan seçeneklere ne ad verilir?","c":["Uygun çözümler","En iyi çözümler","Temel dışı değişkenler","Parametreler","Amaç fonksiyonu"],"d":0,"a":"Uygun çözümler içinde amaç fonksiyonuna en iyi değeri verene en iyi çözüm denir."},
-    {"id":"u2-10","u":2,"s":"Problemin koşullarının karar değişkenleri ve parametrelerle eşitlik ya da eşitsizlik olarak yazılmış hâline ne ad verilir?","c":["Kısıtlar","Amaç fonksiyonu","Uygun çözüm","Parametre tablosu","Karar değişkeni"],"d":0,"a":"Kısıtlar makine, ham madde, iş gücü, depo alanı gibi sınırları gösterir."},
-    {"id":"u2-11","u":2,"s":"Bir problemde yalnızca tek bir uygun çözüm varsa hangisi söylenebilir?","c":["Ortada bir karar problemi yoktur.","Problem sınırsızdır.","Alternatif çözümler vardır.","Problem doğrusal değildir.","Simpleks uygulanamaz."],"d":0,"a":"Uygun çözüm hiç yoksa problemin çözümü yoktur."},
-    {"id":"u2-12","u":2,"s":"Grafik yöntemde en büyükleme probleminin en iyi çözümü nasıl bulunur?","c":["Amaç doğrusu (a,b) yönünde kaydırılır; uygun alanı en son terk ettiği nokta en iyi çözümdür.","Amaç doğrusu (a,b)'nin ters yönünde kaydırılır.","Uygun alanın ağırlık merkezi alınır.","Orijin her zaman en iyi çözümdür.","Kısıtların kesişimi ortalanır."],"d":0,"a":"En küçükleme probleminde doğru ters yönde kaydırılır."},
-    {"id":"u2-13","u":2,"s":"Amaç doğrusu sınırsızca kaydırıldığında uygun çözüm alanını terk etmiyorsa ne olur?","c":["Amaç fonksiyonu sınırsızdır ve en iyi çözüm yoktur.","Alternatif en iyi çözümler vardır.","Orijin en iyi çözümdür.","Problemin tek bir uygun çözümü vardır.","Problem dejeneredir."],"d":0,"a":"Uygun alan o yönde açık olduğu için amaç fonksiyonu sürekli artırılabilir."},
-    {"id":"u2-14","u":2,"s":"Doğrusal programlama problemlerinin en iyi çözümü için hangisi doğrudur?","c":["Her zaman uç nokta uygun (UNU) çözümler arasındadır.","Her zaman uygun alanın içindedir.","Her zaman orijindedir.","Uygun alanın dışında olabilir.","Hiçbir zaman köşe noktası değildir."],"d":0,"a":"Bu yüzden simpleks yöntemi uç noktaları dolaşır."},
-    {"id":"u2-15","u":2,"s":"Yöneylem araştırmasında modelleme süreci neyle başlar?","c":["Problemi 'hissetme', yani yöneticileri dinleyip problemi ve verileri anlama","Doğrudan simpleks tablosu kurma","Rastgele çözüm deneme","Bilgisayar kodu yazma","Grafik çizme"],"d":0,"a":"Sonra parametreler, karar değişkenleri, kısıtlar ve amaç belirlenir."},
-    {"id":"u2-16","u":2,"s":"Bir karar probleminde 'neyin bulunmak istendiği' sorusunun cevabı hangi model bileşenine götürür?","c":["Karar değişkenlerine","Parametrelere","Sağ taraf sabitlerine","Uygun çözüm alanına","Alternatif çözümlere"],"d":0,"a":"Örneğin her üründen ne kadar üretileceği karar değişkenidir."},
-
-    {"id":"u3-01","u":3,"s":"Simpleks yöntemi ile ilgili hangisi doğrudur?","c":["Doğrusal programlama problemlerinin çözümü için geliştirilmiş iteratif bir yöntemdir.","Yapay sinir ağlarında kullanılır.","Doğrusal olmayan problemler için geliştirilmiştir.","Küme problemleri içindir.","Yalnızca basit problemler içindir."],"d":0,"a":"Simpleks, uç noktalar arasında adım adım ilerler."},
-    {"id":"u3-02","u":3,"s":"Kanonik şekildeki bir problemde temel uygun çözüm nasıl bulunur?","c":["Temel değişkenler sağ taraf sabitlerine, temel dışı değişkenler sıfıra eşitlenir.","Tüm değişkenler sıfıra eşitlenir.","Temel değişkenler sıfıra eşitlenir.","Tüm değişkenler 1 alınır.","Amaç katsayıları sağ tarafa yazılır."],"d":0,"a":"Örnek: x₁ = 5, x₂ = 0, x₃ = 3, x₄ = 0."},
-    {"id":"u3-03","u":3,"s":"Kanonik şekildeki bir en büyükleme probleminde temel uygun çözümün en iyi olması için hangi koşul gerekir?","c":["Temel dışı değişkenlerin amaç fonksiyonu katsayılarının hepsi negatif olmalıdır.","Tüm katsayılar pozitif olmalıdır.","Sağ taraf sabitleri negatif olmalıdır.","Temel değişkenler sıfır olmalıdır.","En az bir katsayı pozitif olmalıdır."],"d":0,"a":"Pozitif katsayılı bir temel dışı değişken varsa çözüm hâlâ iyileştirilebilir."},
-    {"id":"u3-04","u":3,"s":"Amaç fonksiyonunda birden fazla temel dışı değişken pozitif katsayıya sahipse hangisi temele girer?","c":["Katsayısı en büyük olan","Katsayısı en küçük olan","İlk sıradaki","Sağ taraf sabiti en büyük olan","Rastgele biri"],"d":0,"a":"En büyük katsayılı değişken genellikle amaca en büyük katkıyı sağlar."},
-    {"id":"u3-05","u":3,"s":"Simpleks yönteminde temelden çıkacak değişken nasıl belirlenir?","c":["En küçük oran kriteriyle: sağ taraf / pozitif katsayı oranı en küçük olan satırın temel değişkeni çıkar.","En büyük oranlı satırdaki değişken çıkar.","Katsayısı negatif olan değişken çıkar.","Amaç satırındaki en küçük katsayı çıkar.","İlk satırdaki değişken çıkar."],"d":0,"a":"Bu satıra pivot satır denir."},
-    {"id":"u3-06","u":3,"s":"Temel dışı bir değişkenin katsayısı 0 iken hiç pozitif katsayı yoksa hangi durum söz konusudur?","c":["Alternatif en iyi çözümler vardır.","Problem sınırsızdır.","Uygun çözüm yoktur.","Çözüm iyileştirilmelidir.","Yöntem başarısız olmuştur."],"d":0,"a":"Bu değişken temele alınırsa amaç değeri değişmeden yeni bir en iyi çözüm bulunur."},
-    {"id":"u3-07","u":3,"s":"−x₁ + x₂ ≤ 3, 3x₁ + x₂ ≤ 9, x₁ + x₂ ≤ 5, x ≥ 0 kısıtları altında max z = 2x₁ + x₂ probleminin en iyi çözümü ve değeri nedir?","c":["(2, 3); z = 7","(3, 0); z = 6","(1, 4); z = 6","(0, 3); z = 3","(0, 0); z = 0"],"d":0,"a":"Simpleks sırasıyla (0,0) z=0 → (3,0) z=6 → (2,3) z=7 noktalarına gider. Komşu noktalar daha iyi değil."},
-    {"id":"u3-08","u":3,"s":"Simpleks algoritmanın özelliklerinden biri değildir?","c":["Uygun çözüm alanının iç noktalarını tarar.","Yalnızca uygun uç noktalara odaklanır.","İteratiftir.","Genelde (0,0)'dan başlar.","Komşu uç noktaları karşılaştırır."],"d":0,"a":"Simpleks yalnızca uç noktalar arasında dolaşır."},
-    {"id":"u3-09","u":3,"s":"Geometrik en iyilik kriterine göre bir uç nokta ne zaman en iyi çözümdür?","c":["Komşu uç noktaların hepsinden daha iyi (ya da eşit) değer verdiğinde","Orijinde olduğunda","En çok kısıtın kesiştiği noktada olduğunda","Sağ taraf sabitleri eşit olduğunda","Temel değişken sayısı en fazla olduğunda"],"d":0,"a":"Cebirsel kriter ise amaç fonksiyonundaki katsayıların işaretine bakar."},
-    {"id":"u3-10","u":3,"s":"Aşağıdakilerden hangisi bir DP probleminin kanonik şekilde olma koşullarından biri değildir?","c":["Sağ taraf sabitlerinin negatif olması","Tüm değişkenlerin negatif olmaması","Fonksiyonel kısıtların eşitlik şeklinde olması","Her kısıtta +1 katsayılı bir temel değişken bulunması","Temel değişkenlerin amaç fonksiyonundaki katsayısının 0 olması"],"d":0,"a":"Sağ taraf sabitleri negatif OLMAMALIDIR."},
-    {"id":"u3-11","u":3,"s":"x₁ − 2x₂ + x₄ = 5, −x₂ + x₃ + x₄ = 3 kısıtları ve max z = −2x₂ − 3x₄ amacı olan kanonik problemde temel değişkenler hangileridir?","c":["x₁ ve x₃","x₂ ve x₄","x₁ ve x₄","x₃ ve x₄","x₁ ve x₂"],"d":0,"a":"x₄ iki kısıtta da +1 katsayılıdır ama amaçtaki katsayısı 0 olmadığı için temel değişken olamaz."},
-    {"id":"u3-12","u":3,"s":"Aynı problemde (temel dışı değişkenler x₂ ve x₄, amaç katsayıları −2 ve −3) temel uygun çözüm için hangisi doğrudur?","c":["En iyilik kriterini sağlar, en iyi çözümdür.","İyileştirilmesi gerekir.","Uygun değildir.","Sınırsızdır.","Alternatif çözümü vardır."],"d":0,"a":"Temel dışı değişkenlerin katsayılarının hepsi negatif olduğu için çözüm en iyidir."},
-    {"id":"u3-13","u":3,"s":"Simpleks yönteminin tablo şekli hangi bilgileri içerir?","c":["Değişkenlerin katsayılarını, sağ taraf sabitlerini ve temele giren ya da çıkan değişkenleri","Yalnızca grafik çizimini","Yalnızca amaç değerini","Karar ağacını","Strateji tablosunu"],"d":0,"a":"Tablo şekli, cebirsel algoritmanın yalnızca önemli bilgilerini içerir."},
-    {"id":"u3-14","u":3,"s":"İki alternatif en iyi çözüm noktasını birleştiren doğru parçası için hangisi doğrudur?","c":["Üzerindeki tüm noktalar en iyi çözümdür.","Hiçbir nokta uygun değildir.","Yalnızca orta nokta en iyidir.","Amaç değeri sürekli artar.","Noktaların hepsi orijindir."],"d":0,"a":"Bu noktaların hepsi amaç fonksiyonuna aynı değeri sağlar."},
-
-    {"id":"u4-01","u":4,"s":"Ulaştırma problemlerinin amacı nedir?","c":["Toplam ulaştırma maliyetini en küçüklemek","Toplam kârı en büyüklemek","Talep noktası sayısını artırmak","Arzı azaltmak","Rota sayısını en büyüklemek"],"d":0,"a":"Hangi arz noktasından hangi talep noktasına ne kadar gönderileceği araştırılır."},
-    {"id":"u4-02","u":4,"s":"m arz ve n talep noktalı bir ulaştırma probleminde kaç karar değişkeni vardır?","c":["m × n","m + n","m − n","m + n − 1","2(m + n)"],"d":0,"a":"Her (i, j) hücresi için bir xij değişkeni vardır."},
-    {"id":"u4-03","u":4,"s":"m arz ve n talep noktalı bir ulaştırma probleminde toplam kaç kısıt vardır?","c":["m + n","m × n","m","n","m + n + 1"],"d":0,"a":"m kapasite kısıtı ve n talep kısıtı vardır."},
-    {"id":"u4-04","u":4,"s":"3 fabrika ve 4 müşterili bir ulaştırma probleminde karar değişkeni sayısı kaçtır?","c":["12","7","6","3","4"],"d":0,"a":"3 × 4 = 12. Kısıt sayısı ise 3 + 4 = 7'dir."},
-    {"id":"u4-05","u":4,"s":"Ulaştırma problemi modelindeki kısıt katsayılar matrisi hangi değerlerden oluşur?","c":["Yalnızca 0 ve 1","Yalnızca birim maliyetler","Negatif sayılar","Kesirli olasılıklar","Arz miktarları"],"d":0,"a":"Bu özel yapı nedeniyle karar değişkenlerini negatif olmayan sürekli değişkenler olarak tanımlamak yeterlidir."},
-    {"id":"u4-06","u":4,"s":"Aşağıdakilerden hangisi ulaştırma problemlerinin varsayımlarından biri değildir?","c":["Birim taşıma maliyeti gönderilen miktara göre azalır.","Arz miktarı belirli ve sabittir.","Talep miktarı belirli ve sabittir.","Toplam arz toplam talebe eşittir.","Tedarik noktalarında özdeş ürünler üretilir."],"d":0,"a":"Birim maliyet cij, miktardan bağımsız olarak sabittir."},
-    {"id":"u4-07","u":4,"s":"Toplam arz ile toplam talep eşit değilse ne yapılır?","c":["Fark kadar arz ya da talebi olan sanal bir nokta eklenir; birim maliyetleri 0 alınır.","Problem çözülemez.","Fazla arz yok sayılır.","Maliyetler iki katına çıkarılır.","Talep noktaları silinir."],"d":0,"a":"Sanal nokta yalnızca çözüm yöntemlerinin uygulanabilmesi için eklenir."},
-    {"id":"u4-08","u":4,"s":"Ulaştırma tablosunun sol üst köşesinden başlayan ve maliyetleri tamamen göz ardı eden başlangıç çözüm yöntemi hangisidir?","c":["Kuzeybatı köşe yöntemi","En küçük maliyet yöntemi","Simpleks yöntemi","Macar yöntemi","Grafik yöntem"],"d":0,"a":"x11 = enk{s1, d1} ile başlanır. Hızlıdır ama maliyeti dikkate almaz."},
-    {"id":"u4-09","u":4,"s":"Maliyetleri dikkate alan başlangıç çözüm yöntemlerinden en yaygın kullanılanı hangisidir?","c":["En küçük maliyet yöntemi","Kuzeybatı köşe yöntemi","Grafik yöntem","Rastgele atama","Simpleks yöntemi"],"d":0,"a":"Maliyeti en düşük hücreye mümkün olan en büyük atama yapılır."},
-    {"id":"u4-10","u":4,"s":"Arz: S1 = 30, S2 = 40, S3 = 30. Talep: D1 = 20, D2 = 50, D3 = 30. Kuzeybatı köşe yöntemiyle x11 ve x12 kaçtır?","c":["x11 = 20, x12 = 10","x11 = 30, x12 = 0","x11 = 20, x12 = 30","x11 = 10, x12 = 20","x11 = 30, x12 = 20"],"d":0,"a":"x11 = enk{30, 20} = 20. S1'de 10 birim kalır, bu yüzden x12 = enk{10, 50} = 10."},
-    {"id":"u4-11","u":4,"s":"Aynı problemde kuzeybatı köşe yöntemine devam edilirse x22 kaç olur?","c":["40","50","30","10","20"],"d":0,"a":"D2'nin 50 birimlik talebinin 40'ı karşılanmamış durumda, S2'nin kapasitesi 40. Bu yüzden x22 = 40, sonra x33 = 30 olur."},
-    {"id":"u4-12","u":4,"s":"Birim maliyetler: S1 (4, 6, 8), S2 (5, 3, 7), S3 (6, 9, 2). En küçük maliyet yönteminde ilk atama hangi hücreye yapılır?","c":["(S3, D3); maliyeti 2","(S2, D2); maliyeti 3","(S1, D1); maliyeti 4","(S1, D3); maliyeti 8","(S3, D2); maliyeti 9"],"d":0,"a":"En düşük birim maliyet 2'dir ve oraya mümkün olan en büyük miktar atanır."},
-    {"id":"u4-13","u":4,"s":"Başlangıç temel uygun çözüm yöntemleri (kuzeybatı köşe, en küçük maliyet) için hangisi doğrudur?","c":["Tüm kısıtları sağlar ama en iyi çözümü garanti etmez.","Her zaman en iyi çözümü verir.","Kısıtları sağlamaz.","Yalnızca dengesiz problemlerde kullanılır.","Maliyeti her zaman sıfırlar."],"d":0,"a":"Bu yöntemler yalnızca başlangıç için uygun bir çözüm üretir."},
-    {"id":"u4-14","u":4,"s":"Ulaştırma tablosunda her hücrenin sol üst köşesinde ne yazılır?","c":["Birim taşıma maliyeti (cij)","Arz miktarı (si)","Talep miktarı (dj)","Toplam maliyet","Karar değişkeni sayısı"],"d":0,"a":"Satır sonlarına arz miktarları, sütun sonlarına talep miktarları yazılır."},
-    {"id":"u4-15","u":4,"s":"Toplam arzın toplam talepten fazla olması durumunda ne olur?","c":["Tüm talepler karşılanır ama en az bir tedarik noktasında ürün kalır.","Talepler karşılanamaz.","Problem dengelidir.","Ceza maliyeti oluşur.","Sanal talep noktası gerekmez."],"d":0,"a":"Tersi durumda (talep fazla ise) talebin bir kısmı karşılanamaz ve ceza maliyeti oluşabilir."},
-    {"id":"u4-16","u":4,"s":"Ulaştırma problemleri genel olarak hangi problem sınıfında yer alır?","c":["Doğrusal programlama","Doğrusal olmayan programlama","Karar ağacı","Oyun teorisi","Kuyruk teorisi"],"d":0,"a":"Simpleks yöntemiyle de çözülebilirler, ama problemin özel yapısını kullanan sadeleştirilmiş yöntemler geliştirilmiştir."},
-    {"id":"u4-17","u":4,"s":"Ulaştırma problemlerinde arz noktaları literatürde başka hangi adla anılır?","c":["Tedarik veya kaynak noktaları","Hedef noktaları","Talep noktaları","Sanal noktalar","Düğüm noktaları"],"d":0,"a":"Talep noktaları da hedef noktaları olarak adlandırılır."}
-  ]
+ "id": "ya",
+ "ad": "Yöneylem Araştırması",
+ "kod": "YBS401U",
+ "sinav": "Ara sınav: 20 soru, Ünite 1-4",
+ "uniteler": [
+  {
+   "no": 1,
+   "ad": "Yöneylem Araştırmasına Giriş",
+   "kartlar": [
+    [
+     "Tarihçe",
+     "Yöneylem araştırması bilim dalı olarak ilk kez İkinci Dünya Savaşı'nda (önce İngiltere, sonra ABD) sistemli biçimde uygulandı; ilk kullanım alanı savaştır. 1937: Von Neumann, 1939: Kantoroviç doğrusal modeller önerdi. 1947: George Dantzig simpleks yöntemini geliştirdi. Aynı yıl Pentagon temelli SCOOP projesi başladı. Kantoroviç 1975'te Nobel Ekonomi Ödülü'nü aldı."
+    ],
+    [
+     "Tanım",
+     "Kısıtlı kaynaklarla belirlenen amaçlara ulaşmak ve verimliliği artırmak için gereken eylemleri araştıran ve uygulayan bilimdir. Matematiksel programlamadaki 'programlama' kelimesi bilgisayar programı anlamına gelmez; eylemlerin planlanması demektir."
+    ],
+    [
+     "Doğrusal programlama",
+     "Amaç fonksiyonu ve tüm kısıtları doğrusal ifadelerle yazılan matematiksel programlamadır. Genel biçimi: Ax ≤ b, x ≥ 0 kısıtları altında en büyükle ya da en küçükle."
+    ],
+    [
+     "Problem türleri",
+     "En kısa yol: iki nokta arasındaki en kısa ya da en ucuz rotayı bulmak. En küçük kapsayan ağaç: doğalgaz, su, internet şebekesini en düşük maliyetle kurmak. Atama: işleri kişilere toplam maliyeti en küçük olacak şekilde dağıtmak; her iş yapılmalı ve her birime iş atanmalıdır. Ulaştırma: toplam arz toplam talebe eşit olmalıdır."
+    ],
+    [
+     "Tam sayılı programlama",
+     "Karar değişkenleri yalnızca tam sayı değer alır. 0-1 değişkenleri evet ya da hayır kararlarını gösterir; örneğin x + y = 1 'iki üründen yalnızca biri üretilir' anlamına gelir."
+    ],
+    [
+     "Doğru orantı",
+     "Doğrusal yapıda miktar k katına çıkarsa sonuç da k katına çıkar. Örnek: 1 ton taşıma 1000 TL ise 10 ton taşıma 10.000 TL olur."
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Doğrusal Programlama: Grafik Çözüm",
+   "kartlar": [
+    [
+     "Uygun ve en iyi çözüm",
+     "Tüm kısıtları sağlayan çözümlere uygun çözüm denir. Bunların içinde amaç fonksiyonuna en iyi değeri verene en iyi çözüm denir. Uygun çözüm yoksa problemin çözümü yoktur. Tek bir uygun çözüm varsa ortada bir karar problemi yoktur."
+    ],
+    [
+     "DP'nin 4 varsayımı",
+     "Orantılılık. Toplanabilirlik: toplam kâr ax + by'dir. Bölünebilirlik: değişkenler küsuratlı değer de alabilir. Belirlilik: tüm parametreler bilinen sabitlerdir."
+    ],
+    [
+     "Model bileşenleri",
+     "Parametreler (veriler), karar değişkenleri (bulunmak istenenler), kısıtlar (eşitlik ya da eşitsizlik şeklinde koşullar), amaç fonksiyonu (en büyüklenecek ya da en küçüklenecek ifade)."
+    ],
+    [
+     "Kısıt kurma örneği",
+     "A ürünü 4, B ürünü 1 makine saati harcıyor ve en çok 60 makine saati var: 4x₁ + x₂ ≤ 60. Tereyağı 5 L, peynir 4 L süt istiyor ve en çok 60 L süt var: 5x + 4y ≤ 60."
+    ],
+    [
+     "Grafik yöntem",
+     "Uygun çözüm alanı çizilir. Kazanç probleminde amaç doğrusu (a,b) yönünde, maliyet probleminde ters yönde kaydırılır. Doğrunun alanı en son terk ettiği nokta en iyi çözümdür. Doğru alanı hiç terk etmiyorsa amaç sınırsızdır ve en iyi çözüm yoktur."
+    ],
+    [
+     "Uç noktalar",
+     "DP probleminin en iyi çözümü her zaman uç nokta uygun (UNU) çözümler arasındadır. Amaç doğrusu bir kısıta paralelse iki uç nokta ve aradaki doğru parçası aynı değeri verir; bu duruma alternatif en iyi çözüm denir."
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Simpleks Yöntem",
+   "kartlar": [
+    [
+     "Simpleks",
+     "1947'de G. Dantzig geliştirdi. Doğrusal programlama problemlerinin çözümü için iteratif bir yöntemdir. Yalnızca uç noktaları dolaşır, genellikle (0,0)'dan başlar ve komşu uç noktalara geçer."
+    ],
+    [
+     "Kanonik şekil",
+     "Tüm değişkenler negatif olmamalı, kısıtlar eşitlik şeklinde olmalı, sağ taraf sabitleri negatif olmamalı. Her kısıtta +1 katsayılı ve amaç fonksiyonunda katsayısı 0 olan bir temel değişken bulunmalı."
+    ],
+    [
+     "Temel uygun çözüm",
+     "Temel değişkenler sağ taraf sabitlerine, temel dışı değişkenler sıfıra eşitlenir."
+    ],
+    [
+     "En iyilik kriteri (en büyükleme)",
+     "Temel dışı değişkenlerin amaç fonksiyonundaki katsayılarının hepsi negatifse eldeki çözüm en iyi çözümdür."
+    ],
+    [
+     "Temele giren ve çıkan değişken",
+     "Amaç fonksiyonundaki pozitif katsayılardan en büyüğüne sahip değişken temele girer. En küçük oran kriteri: sağ taraf / pozitif katsayı oranı en küçük olan kısıt pivot satırdır ve o satırdaki temel değişken temelden çıkar."
+    ],
+    [
+     "Alternatif çözüm",
+     "Temel dışı bir değişkenin katsayısı 0 ise ve hiç pozitif katsayı yoksa alternatif en iyi çözümler vardır. İki çözümü birleştiren doğru parçası üzerindeki tüm noktalar en iyidir."
+    ],
+    [
+     "Geometrik en iyilik kriteri",
+     "Bir uç nokta, komşu uç noktaların hepsinden iyiyse en iyi çözümdür. Örnek: max z = 2x₁ + x₂ probleminde (0,0) → (3,0) z=6 → (2,3) z=7 en iyidir."
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Ulaştırma Problemleri",
+   "kartlar": [
+    [
+     "Ulaştırma problemi",
+     "Tek bir ürünün arz (kaynak) noktalarından talep (hedef) noktalarına en düşük toplam maliyetle nasıl taşınacağını araştırır. Amaç toplam ulaştırma maliyetini en küçüklemektir."
+    ],
+    [
+     "Varsayımlar",
+     "Arz ve talep belirli ve sabittir. Birim taşıma maliyeti cij belirli ve sabittir. Toplam arz toplam talebe eşittir. Tedarik noktalarında özdeş ürünler üretilir."
+    ],
+    [
+     "Model boyutu",
+     "m arz ve n talep noktası için m × n karar değişkeni ve m + n kısıt vardır (m kapasite kısıtı, n talep kısıtı). Katsayılar matrisi yalnızca 0 ve 1'den oluşur."
+    ],
+    [
+     "Ulaştırma tablosu",
+     "Satırlar arz noktaları, sütunlar talep noktalarıdır. Hücrenin sol üstüne cij yazılır, satır sonuna si, sütun sonuna dj."
+    ],
+    [
+     "Dengesiz problem",
+     "Toplam arz ve talep eşit değilse farkı kapatmak için sanal (hayali) bir nokta eklenir. Sanal noktaya olan birim taşıma maliyetleri 0 alınır."
+    ],
+    [
+     "Kuzeybatı köşe yöntemi",
+     "Sol üst (1,1) hücresinden başlanır: x11 = enk{s1, d1}. Hızlıdır ama maliyetleri tamamen göz ardı eder."
+    ],
+    [
+     "En küçük maliyet yöntemi",
+     "Maliyeti en düşük hücreye mümkün olan en büyük atama yapılır. Maliyetleri dikkate alan yöntemlerin en yaygınıdır. Başlangıç yöntemleri en iyi çözümü garanti etmez."
+    ]
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "id": "u1-01",
+   "u": 1,
+   "s": "Yöneylem araştırmasının tarihte sistemli olarak kullanıldığı ilk alan hangisidir?",
+   "c": [
+    "Savaş (askerî operasyonlar)",
+    "Tekstil",
+    "İnşaat",
+    "Gıda",
+    "Eğitim"
+   ],
+   "d": 0,
+   "a": "İkinci Dünya Savaşı'nda önce İngiltere, sonra ABD sınırlı kaynakları etkin kullanmak için bilim insanlarını bir araya getirdi."
+  },
+  {
+   "id": "u1-02",
+   "u": 1,
+   "s": "Doğrusal programlama problemlerinin çözümü için simpleks yöntemini geliştiren kişi kimdir?",
+   "c": [
+    "George B. Dantzig",
+    "Leonid V. Kantorovich",
+    "Tjalling C. Koopmans",
+    "Marshall Wood",
+    "Von Neumann"
+   ],
+   "d": 0,
+   "a": "Simpleks yöntemi 1947'de geliştirildi. Her yıl sınavda çıkıyor."
+  },
+  {
+   "id": "u1-03",
+   "u": 1,
+   "s": "Simpleks algoritma hangi yılda bulunmuştur?",
+   "c": [
+    "1947",
+    "1937",
+    "1957",
+    "1967",
+    "1977"
+   ],
+   "d": 0,
+   "a": "1937'de Von Neumann, 1939'da Kantoroviç doğrusal modeller önerdi."
+  },
+  {
+   "id": "u1-04",
+   "u": 1,
+   "s": "Yöneylem araştırmasındaki çalışmaları nedeniyle 1975'te Nobel Ekonomi Ödülü'nü alan bilim insanı aşağıdakilerden hangisidir?",
+   "c": [
+    "L. V. Kantoroviç",
+    "George Dantzig",
+    "Minkovski",
+    "Von Neumann",
+    "Marshall K. Wood"
+   ],
+   "d": 0,
+   "a": "Kantoroviç, ekonomi problemleri için 1939'da doğrusal modeller önermişti."
+  },
+  {
+   "id": "u1-05",
+   "u": 1,
+   "s": "1947'de oluşturulan, Pentagon temelli 'Optimal Programların Bilimsel Yöntemlerle Hesaplanması' projesinin adı nedir?",
+   "c": [
+    "SCOOP",
+    "ARPANET",
+    "SIMPLEX",
+    "MANHATTAN",
+    "LINDO"
+   ],
+   "d": 0,
+   "a": "SCOOP: Scientific Computation of Optimal Programs."
+  },
+  {
+   "id": "u1-06",
+   "u": 1,
+   "s": "Matematiksel programlamadaki 'programlama' kelimesi neyi ifade eder?",
+   "c": [
+    "Bir amaca ulaşmak için gerekli adımların ve eylemlerin planlanmasını",
+    "Bilgisayar kodu yazmayı",
+    "Yazılım geliştirmeyi",
+    "Veri tabanı tasarımını",
+    "Algoritma derlemeyi"
+   ],
+   "d": 0,
+   "a": "Bilgisayar programlamadaki 'program' kelimesiyle karıştırılmamalıdır."
+  },
+  {
+   "id": "u1-07",
+   "u": 1,
+   "s": "Bir bal üreticisi balını A köyünden X şehrindeki pazara, farklı merkezlerden geçen pek çok seçenek arasından olabilecek en kısa yoldan ulaştırmak istiyor. Problemin türü nedir?",
+   "c": [
+    "En kısa yol problemi",
+    "Ulaştırma problemi",
+    "En küçük kapsayan ağaç problemi",
+    "Atama problemi",
+    "En yüksek kâr problemi"
+   ],
+   "d": 0,
+   "a": "Tek bir başlangıç ve tek bir varış noktası arasında en kısa rota aranıyor. İki yıl sınavda çıktı."
+  },
+  {
+   "id": "u1-08",
+   "u": 1,
+   "s": "Bir fabrikanın 4 üretim yerinden 12 dükkâna, yakıt en düşük olacak şekilde gönderim planı hazırlanacaktır. Problemin türü nedir?",
+   "c": [
+    "Ulaştırma",
+    "Atama",
+    "Simpleks",
+    "Tam sayılı programlama",
+    "Hedef programlama"
+   ],
+   "d": 0,
+   "a": "Birden fazla arz noktasından birden fazla talep noktasına en düşük maliyetli gönderim, bir ulaştırma problemidir."
+  },
+  {
+   "id": "u1-09",
+   "u": 1,
+   "s": "Doğalgaz, su veya internet şebekesinin en kapsayıcı şekilde ve en düşük maliyetle kurulması hangi problem türüdür?",
+   "c": [
+    "En küçük kapsayan ağaç",
+    "En kısa yol",
+    "Atama",
+    "Ulaştırma",
+    "Hedef programlama"
+   ],
+   "d": 0,
+   "a": "En kısa yol problemi ise iki nokta arasındaki rotayla ilgilidir."
+  },
+  {
+   "id": "u1-10",
+   "u": 1,
+   "s": "İşleri farklı verimlilikteki kişilere toplam maliyeti en küçükleyecek şekilde dağıtma problemi hangisidir?",
+   "c": [
+    "Atama problemi",
+    "Ulaştırma problemi",
+    "En kısa yol problemi",
+    "Kapsayan ağaç problemi",
+    "Tam sayılı problem"
+   ],
+   "d": 0,
+   "a": "Atama probleminde her iş yapılmalı ve işi yapabilen her birime bir iş atanmalıdır."
+  },
+  {
+   "id": "u1-11",
+   "u": 1,
+   "s": "Bir mandıracı 1 kg tereyağı için 10 L, 1 kg yoğurt için 1 L süt kullanıyor. 10 kg tereyağı ve 10 kg yoğurt için toplam kaç litre süt gerekir?",
+   "c": [
+    "110",
+    "150",
+    "50",
+    "32",
+    "11"
+   ],
+   "d": 0,
+   "a": "10·10 + 10·1 = 100 + 10 = 110 litre."
+  },
+  {
+   "id": "u1-12",
+   "u": 1,
+   "s": "Bir çiftçi 1 kg peynir için 16 L, 1 kg krema için 8 L süt kullanıyor. 8 kg peynir ve 12 kg krema için toplam kaç litre süt gerekir?",
+   "c": [
+    "224",
+    "216",
+    "236",
+    "248",
+    "254"
+   ],
+   "d": 0,
+   "a": "8·16 + 12·8 = 128 + 96 = 224 litre."
+  },
+  {
+   "id": "u1-13",
+   "u": 1,
+   "s": "1 ton ürünü taşımak için 1000 TL isteniyor, indirim yapılmıyor ve problem doğrusaldır. 10 ton için ne kadar ödenir?",
+   "c": [
+    "10.000",
+    "2000",
+    "1000",
+    "20",
+    "10"
+   ],
+   "d": 0,
+   "a": "Doğrusallık ve orantılılık gereği miktar 10 katına çıkınca maliyet de 10 katına çıkar."
+  },
+  {
+   "id": "u1-14",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi doğru orantılı bir bağlantıyı tarif eder?",
+   "c": [
+    "50 km'yi 1 saatte giden araba 200 km'yi 4 saatte gider.",
+    "60 km'yi 1 saatte giden araba 120 km'yi 3 saatte gider.",
+    "1 kg krema için 5 kg süt kullanan biri 5 kg krema için 30 kg kullanır.",
+    "1 kg tereyağı için 6 kg süt kullanan biri 5 kg için 35 kg kullanır.",
+    "80 km'yi 1 saatte giden araba 240 km'yi 4 saatte gider."
+   ],
+   "d": 0,
+   "a": "Saatte 50 km sabit kaldığı için 200 / 50 = 4 saat. Diğerlerinde oran bozuluyor."
+  },
+  {
+   "id": "u1-15",
+   "u": 1,
+   "s": "Motivasyonu %70 olan personel 10 görevden 7'sini, %90 olan 9'unu tamamlıyor. Bu durumda hangisi doğrudur?",
+   "c": [
+    "Motivasyon ile verimlilik doğru orantılıdır.",
+    "Motivasyon ile verimlilik ters orantılıdır.",
+    "Görev sayısı ile motivasyon ters orantılıdır.",
+    "Motivasyon ile personel sayısı doğru orantılıdır.",
+    "Personel sayısı ile verimlilik doğru orantılıdır."
+   ],
+   "d": 0,
+   "a": "Motivasyon arttıkça tamamlanan görev sayısı da aynı oranda artıyor."
+  },
+  {
+   "id": "u1-16",
+   "u": 1,
+   "s": "Tereyağı (x) ve peynirden (y) yalnızca birinin üretilmesi gerektiği kısıtı 0-1 değişkenleriyle nasıl modellenir?",
+   "c": [
+    "x + y = 1",
+    "x + y ≤ 2",
+    "x − y = 0",
+    "x · y = 1",
+    "x + y ≥ 2"
+   ],
+   "d": 0,
+   "a": "x = 1 ürünün üretileceğini, x = 0 üretilmeyeceğini gösterir. Bu bir tam sayılı programlama örneğidir."
+  },
+  {
+   "id": "u1-17",
+   "u": 1,
+   "s": "Doğrusal programlama için hangisi doğrudur?",
+   "c": [
+    "Amaç fonksiyonu ve tüm kısıtlar doğrusal ifadelerle yazılır.",
+    "Kısıtlar mutlaka doğrusal olmayan ifadelerdir.",
+    "Yalnızca tam sayı değerleri kabul eder.",
+    "Amaç fonksiyonu yoktur.",
+    "Yalnızca askerî problemlerde kullanılır."
+   ],
+   "d": 0,
+   "a": "Genel biçimi: Ax ≤ b, x ≥ 0 kısıtları altında en büyükle ya da en küçükle."
+  },
+  {
+   "id": "u1-18",
+   "u": 1,
+   "s": "Ulaştırma problemlerinde temel koşullardan biri nedir?",
+   "c": [
+    "Toplam arz kapasitesinin toplam talebe eşit olması",
+    "Tek bir talep noktası olması",
+    "Taşıma maliyetlerinin sıfır olması",
+    "Ürünlerin farklı olması",
+    "Arzın her zaman talepten fazla olması"
+   ],
+   "d": 0,
+   "a": "Eşitlik yoksa sanal bir nokta eklenerek problem dengeli hale getirilir."
+  },
+  {
+   "id": "u2-01",
+   "u": 2,
+   "s": "Bir doğrusal karar modelinde karar değişkenlerinin her türlü tam ve küsuratlı değeri alabilmesine ne ad verilir?",
+   "c": [
+    "Bölünebilirlik",
+    "Toplanabilirlik",
+    "Eklenebilirlik",
+    "Belirlilik",
+    "Yüzdelik"
+   ],
+   "d": 0,
+   "a": "DP'nin dört varsayımı: orantılılık, toplanabilirlik, bölünebilirlik ve belirlilik."
+  },
+  {
+   "id": "u2-02",
+   "u": 2,
+   "s": "Toplam kârın, ürünlerin her birinden elde edilen kârların toplamına (ax + by) eşit olması hangi varsayımdır?",
+   "c": [
+    "Toplanabilirlik",
+    "Orantılılık",
+    "Bölünebilirlik",
+    "Belirlilik",
+    "Doğrusallık dışı"
+   ],
+   "d": 0,
+   "a": "Orantılılık ise bir ürünün tamamından elde edilen kârın ax olmasıdır."
+  },
+  {
+   "id": "u2-03",
+   "u": 2,
+   "s": "Problemde tanımlanan tüm parametrelerin değerlerinin bilinen sabitler olması hangi varsayımdır?",
+   "c": [
+    "Belirlilik",
+    "Bölünebilirlik",
+    "Toplanabilirlik",
+    "Orantılılık",
+    "Negatif olmama"
+   ],
+   "d": 0,
+   "a": "Örneğin birim kâr ve kapasite gibi değerler kesin olarak bilinmelidir."
+  },
+  {
+   "id": "u2-04",
+   "u": 2,
+   "s": "5x + 4y ≤ 60, x ≤ 8, x ≥ 0, y ≥ 0 kısıtları altında 'En büyükle 25x + 20y' modelinde amaç fonksiyonu hangisidir?",
+   "c": [
+    "En büyükle 25x + 20y",
+    "5x + 4y ≤ 60",
+    "x ≤ 8",
+    "x ≥ 0",
+    "y ≥ 0"
+   ],
+   "d": 0,
+   "a": "Diğerleri kısıtlardır. İki yıl sınavda çıktı."
+  },
+  {
+   "id": "u2-05",
+   "u": 2,
+   "s": "Aynı problemde (5x + 4y ≤ 60, x ≤ 8, x,y ≥ 0; max 25x + 20y) en iyi çözüm için hangisi doğrudur?",
+   "c": [
+    "Amaç doğrusu 5x + 4y = 60 kısıtına paralel olduğundan alternatif en iyi çözümler vardır (z = 300).",
+    "Tek en iyi çözüm (8,0) noktasıdır.",
+    "Problemin uygun çözümü yoktur.",
+    "Amaç fonksiyonu sınırsızdır.",
+    "En iyi değer 200'dür."
+   ],
+   "d": 0,
+   "a": "(8,5) ve (0,15) noktalarının ikisi de z = 300 verir. Aradaki doğru parçasının tamamı en iyi çözümdür."
+  },
+  {
+   "id": "u2-06",
+   "u": 2,
+   "s": "Tereyağı (x) 5 L, peynir (y) 4 L süt istiyor ve günde en fazla 60 L süt kullanılabiliyor. Süt kısıtı hangisidir?",
+   "c": [
+    "5x + 4y ≤ 60",
+    "4x + 5y ≥ 60",
+    "5x + 4y ≥ 60",
+    "x + y ≤ 60",
+    "2x + y ≤ 60"
+   ],
+   "d": 0,
+   "a": "'En fazla' ifadesi ≤ yönünde bir kısıt gerektirir."
+  },
+  {
+   "id": "u2-07",
+   "u": 2,
+   "s": "Bir birim A için 3 işgücü saati ve 4 makine saati, bir birim B için 2 işgücü saati ve 1 makine saati gerekiyor. Günlük en çok 40 işgücü ve 60 makine saati var. Makine saati kısıtı hangisidir?",
+   "c": [
+    "4x₁ + x₂ ≤ 60",
+    "3x₁ + 2x₂ ≤ 40",
+    "4x₁ + x₂ ≥ 60",
+    "3x₁ + 4x₂ ≤ 60",
+    "x₁ + 4x₂ ≤ 60"
+   ],
+   "d": 0,
+   "a": "İşgücü kısıtı ise 3x₁ + 2x₂ ≤ 40'tır."
+  },
+  {
+   "id": "u2-08",
+   "u": 2,
+   "s": "Yoğurt (x₁) 4 L, peynir (x₂) 6 L süt istiyor ve günde en fazla 52 L süt var. Kaynak kısıtı hangisidir?",
+   "c": [
+    "4x₁ + 6x₂ ≤ 52",
+    "8x₁ + 15x₂ ≤ 52",
+    "4x₁ + 6x₂ ≥ 52",
+    "6x₁ + 4x₂ ≤ 52",
+    "x₁ + x₂ ≤ 52"
+   ],
+   "d": 0,
+   "a": "Kâr katsayıları (8 ve 15) amaç fonksiyonunda yer alır, kaynak kısıtında yer almaz."
+  },
+  {
+   "id": "u2-09",
+   "u": 2,
+   "s": "Bir matematiksel programlama probleminin tüm kısıtlarını sağlayan seçeneklere ne ad verilir?",
+   "c": [
+    "Uygun çözümler",
+    "En iyi çözümler",
+    "Temel dışı değişkenler",
+    "Parametreler",
+    "Amaç fonksiyonu"
+   ],
+   "d": 0,
+   "a": "Uygun çözümler içinde amaç fonksiyonuna en iyi değeri verene en iyi çözüm denir."
+  },
+  {
+   "id": "u2-10",
+   "u": 2,
+   "s": "Problemin koşullarının karar değişkenleri ve parametrelerle eşitlik ya da eşitsizlik olarak yazılmış hâline ne ad verilir?",
+   "c": [
+    "Kısıtlar",
+    "Amaç fonksiyonu",
+    "Uygun çözüm",
+    "Parametre tablosu",
+    "Karar değişkeni"
+   ],
+   "d": 0,
+   "a": "Kısıtlar makine, ham madde, iş gücü, depo alanı gibi sınırları gösterir."
+  },
+  {
+   "id": "u2-11",
+   "u": 2,
+   "s": "Bir problemde yalnızca tek bir uygun çözüm varsa hangisi söylenebilir?",
+   "c": [
+    "Ortada bir karar problemi yoktur.",
+    "Problem sınırsızdır.",
+    "Alternatif çözümler vardır.",
+    "Problem doğrusal değildir.",
+    "Simpleks uygulanamaz."
+   ],
+   "d": 0,
+   "a": "Uygun çözüm hiç yoksa problemin çözümü yoktur."
+  },
+  {
+   "id": "u2-12",
+   "u": 2,
+   "s": "Grafik yöntemde en büyükleme probleminin en iyi çözümü nasıl bulunur?",
+   "c": [
+    "Amaç doğrusu (a,b) yönünde kaydırılır; uygun alanı en son terk ettiği nokta en iyi çözümdür.",
+    "Amaç doğrusu (a,b)'nin ters yönünde kaydırılır.",
+    "Uygun alanın ağırlık merkezi alınır.",
+    "Orijin her zaman en iyi çözümdür.",
+    "Kısıtların kesişimi ortalanır."
+   ],
+   "d": 0,
+   "a": "En küçükleme probleminde doğru ters yönde kaydırılır."
+  },
+  {
+   "id": "u2-13",
+   "u": 2,
+   "s": "Amaç doğrusu sınırsızca kaydırıldığında uygun çözüm alanını terk etmiyorsa ne olur?",
+   "c": [
+    "Amaç fonksiyonu sınırsızdır ve en iyi çözüm yoktur.",
+    "Alternatif en iyi çözümler vardır.",
+    "Orijin en iyi çözümdür.",
+    "Problemin tek bir uygun çözümü vardır.",
+    "Problem dejeneredir."
+   ],
+   "d": 0,
+   "a": "Uygun alan o yönde açık olduğu için amaç fonksiyonu sürekli artırılabilir."
+  },
+  {
+   "id": "u2-14",
+   "u": 2,
+   "s": "Doğrusal programlama problemlerinin en iyi çözümü için hangisi doğrudur?",
+   "c": [
+    "Her zaman uç nokta uygun (UNU) çözümler arasındadır.",
+    "Her zaman uygun alanın içindedir.",
+    "Her zaman orijindedir.",
+    "Uygun alanın dışında olabilir.",
+    "Hiçbir zaman köşe noktası değildir."
+   ],
+   "d": 0,
+   "a": "Bu yüzden simpleks yöntemi uç noktaları dolaşır."
+  },
+  {
+   "id": "u2-15",
+   "u": 2,
+   "s": "Yöneylem araştırmasında modelleme süreci neyle başlar?",
+   "c": [
+    "Problemi 'hissetme', yani yöneticileri dinleyip problemi ve verileri anlama",
+    "Doğrudan simpleks tablosu kurma",
+    "Rastgele çözüm deneme",
+    "Bilgisayar kodu yazma",
+    "Grafik çizme"
+   ],
+   "d": 0,
+   "a": "Sonra parametreler, karar değişkenleri, kısıtlar ve amaç belirlenir."
+  },
+  {
+   "id": "u2-16",
+   "u": 2,
+   "s": "Bir karar probleminde 'neyin bulunmak istendiği' sorusunun cevabı hangi model bileşenine götürür?",
+   "c": [
+    "Karar değişkenlerine",
+    "Parametrelere",
+    "Sağ taraf sabitlerine",
+    "Uygun çözüm alanına",
+    "Alternatif çözümlere"
+   ],
+   "d": 0,
+   "a": "Örneğin her üründen ne kadar üretileceği karar değişkenidir."
+  },
+  {
+   "id": "u3-01",
+   "u": 3,
+   "s": "Simpleks yöntemi ile ilgili hangisi doğrudur?",
+   "c": [
+    "Doğrusal programlama problemlerinin çözümü için geliştirilmiş iteratif bir yöntemdir.",
+    "Yapay sinir ağlarında kullanılır.",
+    "Doğrusal olmayan problemler için geliştirilmiştir.",
+    "Küme problemleri içindir.",
+    "Yalnızca basit problemler içindir."
+   ],
+   "d": 0,
+   "a": "Simpleks, uç noktalar arasında adım adım ilerler."
+  },
+  {
+   "id": "u3-02",
+   "u": 3,
+   "s": "Kanonik şekildeki bir problemde temel uygun çözüm nasıl bulunur?",
+   "c": [
+    "Temel değişkenler sağ taraf sabitlerine, temel dışı değişkenler sıfıra eşitlenir.",
+    "Tüm değişkenler sıfıra eşitlenir.",
+    "Temel değişkenler sıfıra eşitlenir.",
+    "Tüm değişkenler 1 alınır.",
+    "Amaç katsayıları sağ tarafa yazılır."
+   ],
+   "d": 0,
+   "a": "Örnek: x₁ = 5, x₂ = 0, x₃ = 3, x₄ = 0."
+  },
+  {
+   "id": "u3-03",
+   "u": 3,
+   "s": "Kanonik şekildeki bir en büyükleme probleminde temel uygun çözümün en iyi olması için hangi koşul gerekir?",
+   "c": [
+    "Temel dışı değişkenlerin amaç fonksiyonu katsayılarının hepsi negatif olmalıdır.",
+    "Tüm katsayılar pozitif olmalıdır.",
+    "Sağ taraf sabitleri negatif olmalıdır.",
+    "Temel değişkenler sıfır olmalıdır.",
+    "En az bir katsayı pozitif olmalıdır."
+   ],
+   "d": 0,
+   "a": "Pozitif katsayılı bir temel dışı değişken varsa çözüm hâlâ iyileştirilebilir."
+  },
+  {
+   "id": "u3-04",
+   "u": 3,
+   "s": "Amaç fonksiyonunda birden fazla temel dışı değişken pozitif katsayıya sahipse hangisi temele girer?",
+   "c": [
+    "Katsayısı en büyük olan",
+    "Katsayısı en küçük olan",
+    "İlk sıradaki",
+    "Sağ taraf sabiti en büyük olan",
+    "Rastgele biri"
+   ],
+   "d": 0,
+   "a": "En büyük katsayılı değişken genellikle amaca en büyük katkıyı sağlar."
+  },
+  {
+   "id": "u3-05",
+   "u": 3,
+   "s": "Simpleks yönteminde temelden çıkacak değişken nasıl belirlenir?",
+   "c": [
+    "En küçük oran kriteriyle: sağ taraf / pozitif katsayı oranı en küçük olan satırın temel değişkeni çıkar.",
+    "En büyük oranlı satırdaki değişken çıkar.",
+    "Katsayısı negatif olan değişken çıkar.",
+    "Amaç satırındaki en küçük katsayı çıkar.",
+    "İlk satırdaki değişken çıkar."
+   ],
+   "d": 0,
+   "a": "Bu satıra pivot satır denir."
+  },
+  {
+   "id": "u3-06",
+   "u": 3,
+   "s": "Temel dışı bir değişkenin katsayısı 0 iken hiç pozitif katsayı yoksa hangi durum söz konusudur?",
+   "c": [
+    "Alternatif en iyi çözümler vardır.",
+    "Problem sınırsızdır.",
+    "Uygun çözüm yoktur.",
+    "Çözüm iyileştirilmelidir.",
+    "Yöntem başarısız olmuştur."
+   ],
+   "d": 0,
+   "a": "Bu değişken temele alınırsa amaç değeri değişmeden yeni bir en iyi çözüm bulunur."
+  },
+  {
+   "id": "u3-07",
+   "u": 3,
+   "s": "−x₁ + x₂ ≤ 3, 3x₁ + x₂ ≤ 9, x₁ + x₂ ≤ 5, x ≥ 0 kısıtları altında max z = 2x₁ + x₂ probleminin en iyi çözümü ve değeri nedir?",
+   "c": [
+    "(2, 3); z = 7",
+    "(3, 0); z = 6",
+    "(1, 4); z = 6",
+    "(0, 3); z = 3",
+    "(0, 0); z = 0"
+   ],
+   "d": 0,
+   "a": "Simpleks sırasıyla (0,0) z=0 → (3,0) z=6 → (2,3) z=7 noktalarına gider. Komşu noktalar daha iyi değil."
+  },
+  {
+   "id": "u3-08",
+   "u": 3,
+   "s": "Simpleks algoritmanın özelliklerinden biri değildir?",
+   "c": [
+    "Uygun çözüm alanının iç noktalarını tarar.",
+    "Yalnızca uygun uç noktalara odaklanır.",
+    "İteratiftir.",
+    "Genelde (0,0)'dan başlar.",
+    "Komşu uç noktaları karşılaştırır."
+   ],
+   "d": 0,
+   "a": "Simpleks yalnızca uç noktalar arasında dolaşır."
+  },
+  {
+   "id": "u3-09",
+   "u": 3,
+   "s": "Geometrik en iyilik kriterine göre bir uç nokta ne zaman en iyi çözümdür?",
+   "c": [
+    "Komşu uç noktaların hepsinden daha iyi (ya da eşit) değer verdiğinde",
+    "Orijinde olduğunda",
+    "En çok kısıtın kesiştiği noktada olduğunda",
+    "Sağ taraf sabitleri eşit olduğunda",
+    "Temel değişken sayısı en fazla olduğunda"
+   ],
+   "d": 0,
+   "a": "Cebirsel kriter ise amaç fonksiyonundaki katsayıların işaretine bakar."
+  },
+  {
+   "id": "u3-10",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi bir DP probleminin kanonik şekilde olma koşullarından biri değildir?",
+   "c": [
+    "Sağ taraf sabitlerinin negatif olması",
+    "Tüm değişkenlerin negatif olmaması",
+    "Fonksiyonel kısıtların eşitlik şeklinde olması",
+    "Her kısıtta +1 katsayılı bir temel değişken bulunması",
+    "Temel değişkenlerin amaç fonksiyonundaki katsayısının 0 olması"
+   ],
+   "d": 0,
+   "a": "Sağ taraf sabitleri negatif OLMAMALIDIR."
+  },
+  {
+   "id": "u3-11",
+   "u": 3,
+   "s": "x₁ − 2x₂ + x₄ = 5, −x₂ + x₃ + x₄ = 3 kısıtları ve max z = −2x₂ − 3x₄ amacı olan kanonik problemde temel değişkenler hangileridir?",
+   "c": [
+    "x₁ ve x₃",
+    "x₂ ve x₄",
+    "x₁ ve x₄",
+    "x₃ ve x₄",
+    "x₁ ve x₂"
+   ],
+   "d": 0,
+   "a": "x₄ iki kısıtta da +1 katsayılıdır ama amaçtaki katsayısı 0 olmadığı için temel değişken olamaz."
+  },
+  {
+   "id": "u3-12",
+   "u": 3,
+   "s": "Aynı problemde (temel dışı değişkenler x₂ ve x₄, amaç katsayıları −2 ve −3) temel uygun çözüm için hangisi doğrudur?",
+   "c": [
+    "En iyilik kriterini sağlar, en iyi çözümdür.",
+    "İyileştirilmesi gerekir.",
+    "Uygun değildir.",
+    "Sınırsızdır.",
+    "Alternatif çözümü vardır."
+   ],
+   "d": 0,
+   "a": "Temel dışı değişkenlerin katsayılarının hepsi negatif olduğu için çözüm en iyidir."
+  },
+  {
+   "id": "u3-13",
+   "u": 3,
+   "s": "Simpleks yönteminin tablo şekli hangi bilgileri içerir?",
+   "c": [
+    "Değişkenlerin katsayılarını, sağ taraf sabitlerini ve temele giren ya da çıkan değişkenleri",
+    "Yalnızca grafik çizimini",
+    "Yalnızca amaç değerini",
+    "Karar ağacını",
+    "Strateji tablosunu"
+   ],
+   "d": 0,
+   "a": "Tablo şekli, cebirsel algoritmanın yalnızca önemli bilgilerini içerir."
+  },
+  {
+   "id": "u3-14",
+   "u": 3,
+   "s": "İki alternatif en iyi çözüm noktasını birleştiren doğru parçası için hangisi doğrudur?",
+   "c": [
+    "Üzerindeki tüm noktalar en iyi çözümdür.",
+    "Hiçbir nokta uygun değildir.",
+    "Yalnızca orta nokta en iyidir.",
+    "Amaç değeri sürekli artar.",
+    "Noktaların hepsi orijindir."
+   ],
+   "d": 0,
+   "a": "Bu noktaların hepsi amaç fonksiyonuna aynı değeri sağlar."
+  },
+  {
+   "id": "u4-01",
+   "u": 4,
+   "s": "Ulaştırma problemlerinin amacı nedir?",
+   "c": [
+    "Toplam ulaştırma maliyetini en küçüklemek",
+    "Toplam kârı en büyüklemek",
+    "Talep noktası sayısını artırmak",
+    "Arzı azaltmak",
+    "Rota sayısını en büyüklemek"
+   ],
+   "d": 0,
+   "a": "Hangi arz noktasından hangi talep noktasına ne kadar gönderileceği araştırılır."
+  },
+  {
+   "id": "u4-02",
+   "u": 4,
+   "s": "m arz ve n talep noktalı bir ulaştırma probleminde kaç karar değişkeni vardır?",
+   "c": [
+    "m × n",
+    "m + n",
+    "m − n",
+    "m + n − 1",
+    "2(m + n)"
+   ],
+   "d": 0,
+   "a": "Her (i, j) hücresi için bir xij değişkeni vardır."
+  },
+  {
+   "id": "u4-03",
+   "u": 4,
+   "s": "m arz ve n talep noktalı bir ulaştırma probleminde toplam kaç kısıt vardır?",
+   "c": [
+    "m + n",
+    "m × n",
+    "m",
+    "n",
+    "m + n + 1"
+   ],
+   "d": 0,
+   "a": "m kapasite kısıtı ve n talep kısıtı vardır."
+  },
+  {
+   "id": "u4-04",
+   "u": 4,
+   "s": "3 fabrika ve 4 müşterili bir ulaştırma probleminde karar değişkeni sayısı kaçtır?",
+   "c": [
+    "12",
+    "7",
+    "6",
+    "3",
+    "4"
+   ],
+   "d": 0,
+   "a": "3 × 4 = 12. Kısıt sayısı ise 3 + 4 = 7'dir."
+  },
+  {
+   "id": "u4-05",
+   "u": 4,
+   "s": "Ulaştırma problemi modelindeki kısıt katsayılar matrisi hangi değerlerden oluşur?",
+   "c": [
+    "Yalnızca 0 ve 1",
+    "Yalnızca birim maliyetler",
+    "Negatif sayılar",
+    "Kesirli olasılıklar",
+    "Arz miktarları"
+   ],
+   "d": 0,
+   "a": "Bu özel yapı nedeniyle karar değişkenlerini negatif olmayan sürekli değişkenler olarak tanımlamak yeterlidir."
+  },
+  {
+   "id": "u4-06",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi ulaştırma problemlerinin varsayımlarından biri değildir?",
+   "c": [
+    "Birim taşıma maliyeti gönderilen miktara göre azalır.",
+    "Arz miktarı belirli ve sabittir.",
+    "Talep miktarı belirli ve sabittir.",
+    "Toplam arz toplam talebe eşittir.",
+    "Tedarik noktalarında özdeş ürünler üretilir."
+   ],
+   "d": 0,
+   "a": "Birim maliyet cij, miktardan bağımsız olarak sabittir."
+  },
+  {
+   "id": "u4-07",
+   "u": 4,
+   "s": "Toplam arz ile toplam talep eşit değilse ne yapılır?",
+   "c": [
+    "Fark kadar arz ya da talebi olan sanal bir nokta eklenir; birim maliyetleri 0 alınır.",
+    "Problem çözülemez.",
+    "Fazla arz yok sayılır.",
+    "Maliyetler iki katına çıkarılır.",
+    "Talep noktaları silinir."
+   ],
+   "d": 0,
+   "a": "Sanal nokta yalnızca çözüm yöntemlerinin uygulanabilmesi için eklenir."
+  },
+  {
+   "id": "u4-08",
+   "u": 4,
+   "s": "Ulaştırma tablosunun sol üst köşesinden başlayan ve maliyetleri tamamen göz ardı eden başlangıç çözüm yöntemi hangisidir?",
+   "c": [
+    "Kuzeybatı köşe yöntemi",
+    "En küçük maliyet yöntemi",
+    "Simpleks yöntemi",
+    "Macar yöntemi",
+    "Grafik yöntem"
+   ],
+   "d": 0,
+   "a": "x11 = enk{s1, d1} ile başlanır. Hızlıdır ama maliyeti dikkate almaz."
+  },
+  {
+   "id": "u4-09",
+   "u": 4,
+   "s": "Maliyetleri dikkate alan başlangıç çözüm yöntemlerinden en yaygın kullanılanı hangisidir?",
+   "c": [
+    "En küçük maliyet yöntemi",
+    "Kuzeybatı köşe yöntemi",
+    "Grafik yöntem",
+    "Rastgele atama",
+    "Simpleks yöntemi"
+   ],
+   "d": 0,
+   "a": "Maliyeti en düşük hücreye mümkün olan en büyük atama yapılır."
+  },
+  {
+   "id": "u4-10",
+   "u": 4,
+   "s": "Arz: S1 = 30, S2 = 40, S3 = 30. Talep: D1 = 20, D2 = 50, D3 = 30. Kuzeybatı köşe yöntemiyle x11 ve x12 kaçtır?",
+   "c": [
+    "x11 = 20, x12 = 10",
+    "x11 = 30, x12 = 0",
+    "x11 = 20, x12 = 30",
+    "x11 = 10, x12 = 20",
+    "x11 = 30, x12 = 20"
+   ],
+   "d": 0,
+   "a": "x11 = enk{30, 20} = 20. S1'de 10 birim kalır, bu yüzden x12 = enk{10, 50} = 10."
+  },
+  {
+   "id": "u4-11",
+   "u": 4,
+   "s": "Aynı problemde kuzeybatı köşe yöntemine devam edilirse x22 kaç olur?",
+   "c": [
+    "40",
+    "50",
+    "30",
+    "10",
+    "20"
+   ],
+   "d": 0,
+   "a": "D2'nin 50 birimlik talebinin 40'ı karşılanmamış durumda, S2'nin kapasitesi 40. Bu yüzden x22 = 40, sonra x33 = 30 olur."
+  },
+  {
+   "id": "u4-12",
+   "u": 4,
+   "s": "Birim maliyetler: S1 (4, 6, 8), S2 (5, 3, 7), S3 (6, 9, 2). En küçük maliyet yönteminde ilk atama hangi hücreye yapılır?",
+   "c": [
+    "(S3, D3); maliyeti 2",
+    "(S2, D2); maliyeti 3",
+    "(S1, D1); maliyeti 4",
+    "(S1, D3); maliyeti 8",
+    "(S3, D2); maliyeti 9"
+   ],
+   "d": 0,
+   "a": "En düşük birim maliyet 2'dir ve oraya mümkün olan en büyük miktar atanır."
+  },
+  {
+   "id": "u4-13",
+   "u": 4,
+   "s": "Başlangıç temel uygun çözüm yöntemleri (kuzeybatı köşe, en küçük maliyet) için hangisi doğrudur?",
+   "c": [
+    "Tüm kısıtları sağlar ama en iyi çözümü garanti etmez.",
+    "Her zaman en iyi çözümü verir.",
+    "Kısıtları sağlamaz.",
+    "Yalnızca dengesiz problemlerde kullanılır.",
+    "Maliyeti her zaman sıfırlar."
+   ],
+   "d": 0,
+   "a": "Bu yöntemler yalnızca başlangıç için uygun bir çözüm üretir."
+  },
+  {
+   "id": "u4-14",
+   "u": 4,
+   "s": "Ulaştırma tablosunda her hücrenin sol üst köşesinde ne yazılır?",
+   "c": [
+    "Birim taşıma maliyeti (cij)",
+    "Arz miktarı (si)",
+    "Talep miktarı (dj)",
+    "Toplam maliyet",
+    "Karar değişkeni sayısı"
+   ],
+   "d": 0,
+   "a": "Satır sonlarına arz miktarları, sütun sonlarına talep miktarları yazılır."
+  },
+  {
+   "id": "u4-15",
+   "u": 4,
+   "s": "Toplam arzın toplam talepten fazla olması durumunda ne olur?",
+   "c": [
+    "Tüm talepler karşılanır ama en az bir tedarik noktasında ürün kalır.",
+    "Talepler karşılanamaz.",
+    "Problem dengelidir.",
+    "Ceza maliyeti oluşur.",
+    "Sanal talep noktası gerekmez."
+   ],
+   "d": 0,
+   "a": "Tersi durumda (talep fazla ise) talebin bir kısmı karşılanamaz ve ceza maliyeti oluşabilir."
+  },
+  {
+   "id": "u4-16",
+   "u": 4,
+   "s": "Ulaştırma problemleri genel olarak hangi problem sınıfında yer alır?",
+   "c": [
+    "Doğrusal programlama",
+    "Doğrusal olmayan programlama",
+    "Karar ağacı",
+    "Oyun teorisi",
+    "Kuyruk teorisi"
+   ],
+   "d": 0,
+   "a": "Simpleks yöntemiyle de çözülebilirler, ama problemin özel yapısını kullanan sadeleştirilmiş yöntemler geliştirilmiştir."
+  },
+  {
+   "id": "u4-17",
+   "u": 4,
+   "s": "Ulaştırma problemlerinde arz noktaları literatürde başka hangi adla anılır?",
+   "c": [
+    "Tedarik veya kaynak noktaları",
+    "Hedef noktaları",
+    "Talep noktaları",
+    "Sanal noktalar",
+    "Düğüm noktaları"
+   ],
+   "d": 0,
+   "a": "Talep noktaları da hedef noktaları olarak adlandırılır."
+  },
+  {
+   "id": "r-001",
+   "u": 1,
+   "s": "Tarihsel gelişim içerisinde bir bilim dalı olarak yöneylem araştırmasının gelişmesine hangisinin katkısı olmuştur?",
+   "c": [
+    "Savaşlardaki askeri operasyonlar",
+    "Stok planlamaları",
+    "Üretim planlamaları",
+    "Depoların dizaynı",
+    "Ürün sevkiyatları"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-002",
+   "u": 1,
+   "s": "Doğrusal problemlerin temel özelliği aşağıdakilerden hangisidir?",
+   "c": [
+    "Doğrusal problemlerin doğrusal eşitsizliklerle ifade edilebilmesidir.",
+    "Doğrusal problemlerin birden fazla kısıta sahip olmasıdır.",
+    "Doğrusal problemlerin çok amaçlı olarak formüle edilmesidir.",
+    "Doğrusal problemlerde karar değişkenlerinin belirsiz olmasıdır.",
+    "Doğrusal problemlerde amaç fonksiyonunun belirsiz olmasıdır."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-003",
+   "u": 1,
+   "s": "Bir kömür işletmesi iki farklı madenden 4 farklı şehirdeki satış yerlerine kömür taşımak istemektedir; masrafları en küçükleyecek şekilde hangi madenden hangi dükkana nakliyat yapacağına karar verecektir. Karşı karşıya olunan problem türü hangisidir?",
+   "c": [
+    "Ulaştırma Problemi",
+    "En Kapsayan Ağaç Problemi",
+    "Atama Problemi",
+    "Hedef Programlama Problemi",
+    "Ağ Problemi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-004",
+   "u": 1,
+   "s": "Domates üreticisi A ve B tarlalarından aldığı domatesten salça ve domates suyu üretiyor; toplam kârı en büyüklemek için karar değişkenleri nasıl belirlenmelidir?",
+   "c": [
+    "Üreticinin A tarlasından aldığı domatesin toplam miktarı x kg, B tarlasından aldığı domatesin toplam miktarı y kg",
+    "Üreticinin A tarlasından aldığı domatesin 1 kg fiyatı x TL, B'den aldığınınki y TL",
+    "Üreticinin 1 kg salçadan kârı x TL, 1 kg domates suyundan kârı y TL",
+    "Salça üretimi için kullanılan toplam domates x kg, domates suyu için y kg",
+    "Üretilmesi gereken toplam salça x kg, toplam domates suyu y kg"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-005",
+   "u": 4,
+   "s": "Aynı domates problemi (A'dan 1 kg → 0,2 kg salça + 0,8 kg su; B'den 1 kg → 0,3 kg salça + 0,7 kg su; günde en fazla 2 kg salça satılabilir). Salça üretimini sınırlayan kısıt hangisidir?",
+   "c": [
+    "0,2x + 0,3y ≤ 2",
+    "0,8x + 0,7y ≤ 1,5",
+    "0,2x + 0,8y ≤ 3,5",
+    "0,3x + 0,2y ≤ 2",
+    "0,3x + 0,7y ≤ 3"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-006",
+   "u": 1,
+   "s": "Aynı domates problemi (A'dan 1 kg domatesin ürünlerinden 3,5 TL, B'den 3 TL kâr). Amaç fonksiyonu hangisidir?",
+   "c": [
+    "Enb z = 3,5x + 3y",
+    "Enb z = x + y ≤ 6,5",
+    "Enb z = 2x + 1,5y",
+    "Enb z = 0,2x + 0,8y",
+    "Enb z = 0,3 + 0,7y"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-007",
+   "u": 2,
+   "s": "Motor gücü 130 beygirin üzerinde, yakıt tüketimi 4,5 lt/100 km altında ve motor hacmi 1.6 litrenin altında olmasını tercih eden biri için en iyi seçenek hangisidir?",
+   "c": [
+    "140 bg, 3,5 lt, 1.5 lt B arabası",
+    "125 bg, 4 lt, 1.3 lt A arabası",
+    "120 bg, 5,5 lt, 1.7 lt C arabası",
+    "130 bg, 5 lt, 1.2 lt D arabası",
+    "120 bg, 6 lt, 1.6 lt E arabası"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-008",
+   "u": 2,
+   "s": "Karar problemi incelendiğinde problemin ortaya çıktığı sistem YA ekibince analiz edilir; bu aşamada, yani ...... aşamasında, problemi oluşturan parametrelerin değerleri belirlenir. Boşluk?",
+   "c": [
+    "Sistem analizi",
+    "Matematiksel model",
+    "Doğrusal programlama",
+    "Problemin çözümü",
+    "Çözüm analizi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-009",
+   "u": 2,
+   "s": "I. Neyin yapılmak istendiği II. Hangi hedefin/amacın tutturulmak istendiği III. Sistemin sahip olduğu imkanlar IV. Kapasite ve ham madde bilgileri V. Birim üründen elde edilecek kâr. Hangileri sistem analizi aşamasında analiz edilir?",
+   "c": [
+    "I, II, III, IV ve V",
+    "I ve V",
+    "V",
+    "III ve IV",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-010",
+   "u": 2,
+   "s": "\"Karar değişkenleri, kısıtları sağlayan tam sayı ve tam olmayan sayılar dahil her türlü reel sayı değerini alabilir\" şeklinde ifade edilen DP varsayımı hangisidir?",
+   "c": [
+    "Bölünebilirlik",
+    "Toplanabilirlik",
+    "Belirsizlik",
+    "Orantılılık",
+    "Belirlilik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-011",
+   "u": 3,
+   "s": "Her fonksiyonel kısıtta sadece bir karar değişkeni +1 katsayısına sahip, başka kısıtta bulunmuyor ve amaç fonksiyonundaki katsayısı sıfır. Bu değişkenlere ne ad verilir?",
+   "c": [
+    "İzole edilmiş değişkenler",
+    "Bağımlı Değişkenler",
+    "Bağımsız Değişkenler",
+    "Uç Değişkenler",
+    "İçsel Değişkenler"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-012",
+   "u": 3,
+   "s": "Kanonik en büyükleme probleminde temel dışı bir değişkenin amaç katsayısı pozitif, tüm fonksiyonel kısıtlardaki katsayıları sıfır veya negatif ise amaç fonksiyonu üstten sınırsızdır. Bu tanım hangisine aittir?",
+   "c": [
+    "Sınırsızlık Kriteri",
+    "Fiziksel En İyilik Kriteri",
+    "Cebirsel En İyilik Kriteri",
+    "Sınırlılık Kriteri",
+    "Sonsuzluk Kriteri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-013",
+   "u": 3,
+   "s": "Amaç katsayısı sıfır olan temel dışı değişkenin temele alınmasıyla amaç değeri değişmeyen yeni bir optimal çözüm türetilir; bunlara alternatif çözüm denir. Metin hangi kritere aittir?",
+   "c": [
+    "Alternatif Çözüm Kriteri",
+    "Cebirsel En İyilik Kriteri",
+    "Sınırsızlık Kriteri",
+    "Uygun Çözümün İyileştirilmesi Kriteri",
+    "Pivot ve En Küçük Oran Kriteri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-014",
+   "u": 4,
+   "s": "Dengeli ulaştırma problemini elde etmek için eklenen sanal noktanın talep miktarı ile ilgili hangisi doğrudur?",
+   "c": [
+    "Toplam tedarik ile toplam talep arasındaki fark kadardır",
+    "Toplam tedarik ile toplam talebin toplamı kadardır",
+    "Tedarik ve talep miktarlarının bölümleri kadardır",
+    "Toplamlarının bölümleri kadardır",
+    "Çarpımları kadardır"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-015",
+   "u": 4,
+   "s": "Toplam arz miktarının toplam talep miktarına eşit olduğu ulaştırma problemi hangisidir?",
+   "c": [
+    "Dengeli ulaştırma problemi",
+    "Ulaştırma problemi",
+    "Ağ modeli",
+    "Ulaştırma tablosu",
+    "Doğrusal programlama modeli"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-016",
+   "u": 4,
+   "s": "Bir malın satın alınma isteği hangisi ile tanımlanır?",
+   "c": [
+    "Talep",
+    "Arz",
+    "Tedarik",
+    "Üretim",
+    "İhtiyaç"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-017",
+   "u": 4,
+   "s": "Döngü ile ilgili hangisi doğrudur?",
+   "c": [
+    "Belirli koşulları sağlayan en az dört farklı hücreden oluşması gerekmektedir.",
+    "Ardışık dört hücre aynı satırda veya sütunda yer almalıdır.",
+    "Aynı satır veya sütunda ardışık üç hücre olmalıdır.",
+    "Son hücrenin ilk hücre ile ortak satırı/sütunu olmamalıdır.",
+    "Temel çözüm için döngü oluşturmaya gerek yoktur."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-018",
+   "u": 4,
+   "s": "Ulaştırma problemine ait genel DP modeline göre amaç fonksiyonu hangisidir?",
+   "c": [
+    "Toplam ulaştırma maliyetlerinin en küçüklenmesi",
+    "Talep noktasına yapılan gönderi miktarı",
+    "Tedarik noktasının kapasitesi",
+    "Talep noktasının talebi",
+    "Tedarik noktasından talep noktasına gönderi maliyeti"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-019",
+   "u": 4,
+   "s": "Bir ulaştırma probleminin modelinde toplam kısıt sayısı nedir?",
+   "c": [
+    "m+n",
+    "x+y",
+    "a+b",
+    "c+x",
+    "m+c"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-020",
+   "u": 4,
+   "s": "Ulaştırma problemlerinde maliyeti dikkate alan ve en sık kullanılan yöntem hangisidir?",
+   "c": [
+    "En küçük maliyet yöntemi",
+    "Kuzeybatı köşe yöntemi",
+    "Kuzeydoğu köşe yöntemi",
+    "En büyük maliyet yöntemi",
+    "Orta düzey maliyet yöntemi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-021",
+   "u": 1,
+   "s": "\"------: eldeki kısıtlı kaynakların, var olan kıstaslar gözetilerek belirlenen amaçlara ulaşılması veya verimliliğin artırılması için gerekli bilimsel eylemlerin araştırılması ve uygulanması bilimidir.\" Tanımı verilen bilim dalı hangisidir?",
+   "c": [
+    "Yöneylem Araştırması",
+    "Matematik",
+    "Matematiksel Programlama",
+    "Bilgisayar Programlama",
+    "Doğrusal Programlama"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-022",
+   "u": 1,
+   "s": "Aşağıdaki fonksiyonlardan doğrusal yapıya sahip olan hangisi(leri)dir? I. 3X1 + 5X2 ≤ 25 II. 10X1 = 100 III. 3X1·X2 ≥ 150",
+   "c": [
+    "I, II",
+    "I",
+    "II",
+    "I, III",
+    "II, III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-023",
+   "u": 2,
+   "s": "COŞKUN Elektrik A ve B tipi çip üretiyor; kapasite en fazla 4000 çip. Pazarlama A çipinden en az 100 adet, B çipinden en fazla 1000 adet istiyor. Modelin pazarlama kısıt(lar)ı nedir?",
+   "c": [
+    "XA ≥ 100, XB ≤ 1000",
+    "XA + XB ≤ 1100",
+    "XA ≤ 100, XB ≥ 1000",
+    "XA ≥ 100, XB ≥ 1000",
+    "XA ≤ 100, XB ≤ 1000"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-024",
+   "u": 1,
+   "s": "I- YA ilk defa İkinci Dünya Savaşı sırasında sistemli uygulanmıştır. II- Sınırlı kaynakların askeri operasyonlarda etkin kullanımı için kullanılmıştır. III- 1939'da Kantoroviç ekonomi problemleri için doğrusal modeller önermiştir. IV- 1947'de Koopmans simpleks yöntemini geliştirmiştir. V- Dantzig 1975'te Nobel Ekonomi Ödülü almıştır. Hangileri doğrudur?",
+   "c": [
+    "I, II ve III",
+    "I, III ve IV",
+    "II, III ve IV",
+    "II, IV ve V",
+    "III, IV ve V"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-025",
+   "u": 1,
+   "s": "\"..........çok amaçlı doğrusal programlama problemlerinin özel bir türü olup belirlenmiş hedeflerin tutturulamaması durumunda ceza uygulaması yapılan problemlerdir.\" Boşluk?",
+   "c": [
+    "Hedef programlama problemi",
+    "En kısa yol problemi",
+    "En küçük kapsayan ağaç problemi",
+    "Atama problemi",
+    "Verimlilik problemi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-026",
+   "u": 1,
+   "s": "Mandıracı tereyağını 3 dükkâna (D1 ≥40 t, D2 ≥60 t, D3 ≥35 t) K1 ve K2 türü kamyonlarla, en fazla 60.000 TL harcayarak taşıtacak; her kamyon türünden kaç tane kullanılacağı belirlenecek. Karar değişkeni nedir?",
+   "c": [
+    "Kullanılacak K1 ve K2 kamyon sayısı",
+    "Ulaştırılacak ürün miktarı",
+    "Harcanacak toplam para",
+    "Ürün gönderilecek dükkan kapasitesi",
+    "Kamyonlara ödenecek kira bedeli"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-027",
+   "u": 2,
+   "s": "Değişkenlerin birbiriyle çarpma/bölme içermediği, sadece sabitle çarpma ve toplama ile oluşturulan kısıtlara ne ad verilir?",
+   "c": [
+    "Doğrusal kısıtlar",
+    "Matematiksel model",
+    "Grafik çözüm",
+    "Amaç fonksiyonu",
+    "İşaret kısıtları"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-028",
+   "u": 4,
+   "s": "2x + y ≤ 10, x − 2y ≥ 0, x,y ≥ 0 kısıtları altında Enb z = 3x + y probleminin kısıtlarından yararlanarak bulunacak x ve y değerleri hangisidir?",
+   "c": [
+    "x = 4; y = 2",
+    "x = 10; y = 0",
+    "x = 1; y = 8",
+    "x = 4; y = 6",
+    "x = 0; y = 3"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-029",
+   "u": 3,
+   "s": "Amaç fonksiyonuna en iyi (en büyük veya en küçük) değeri sağlayan uygun çözüme ne denir?",
+   "c": [
+    "Problemin en iyi çözümü",
+    "Problemin amaçsal çözümü",
+    "Problemin fonksiyonel çözümü",
+    "Problemin uygun çözümü",
+    "Problemin doğrusal çözümü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-030",
+   "u": 3,
+   "s": "\"Kanonik en büyükleme probleminin temel dışı değişkenlerinin tamamının amaç fonksiyonundaki işaretleri negatif ise temel uygun çözüm en iyi çözümdür.\" Bu ifade nedir?",
+   "c": [
+    "cebirsel en iyilik kriteri",
+    "matematiksel aciliyet",
+    "işlemsel meşguliyet",
+    "acil açıklama sistemi",
+    "kaza eseri tespit optimalliği"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-031",
+   "u": 1,
+   "s": "\"Simplex Yöntem\" kim tarafından geliştirilmiştir?",
+   "c": [
+    "Dantzig",
+    "Einstein",
+    "Marx",
+    "Faraday",
+    "Spielberg"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-032",
+   "u": 3,
+   "s": "Pivot satırdaki sağ taraf sabiti sıfırsa yeni temel değişkenin değeri de sıfır olur, yeni çözüm üretilmez ve amaç değeri değişmez. Bu tip çözümlere ne ad verilir?",
+   "c": [
+    "Dejenere çözümler",
+    "Geometrik çözümler",
+    "Mantıksal çözümler",
+    "Sıralı çözümler",
+    "Sıradan çözümler"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-033",
+   "u": 4,
+   "s": "YA'da Ağ Modeli kavramının tanımı hangisinde doğru yapılmıştır?",
+   "c": [
+    "Düğüm ve bağlantılardan oluşan bir şebeke hâlinde tanımlanan problem türü",
+    "Ağ ve ağın kollarından oluşan bir şebeke hâlinde tanımlanan olgu türü",
+    "İç içe geçmiş sorunlardan oluşan kavram türü",
+    "Karmaşık yapıya sahip şebeke hâlinde problem türü",
+    "Şebeke ve kollarından oluşan karmaşık problem türü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-034",
+   "u": 4,
+   "s": "Ulaştırma problemlerinde müşterilerin adlandırılma biçimi hangisidir?",
+   "c": [
+    "Talep noktası",
+    "Tedarik noktası",
+    "Tedarik miktarı",
+    "Üretim noktası",
+    "Tedarik zinciri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-035",
+   "u": 4,
+   "s": "Ulaştırma problemlerine ait matematiksel modelde kısıtlara ilişkin katsayılar matrisi hangi elemanlardan oluşur?",
+   "c": [
+    "0-1",
+    "1-2",
+    "0-2",
+    "4-5",
+    "0-3"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-036",
+   "u": 4,
+   "s": "Ulaştırma problemlerine ait varsayımlardan hangisi doğrudur?",
+   "c": [
+    "Toplam arz miktarı toplam talep miktarına eşittir",
+    "Arz miktarı değişkendir.",
+    "Talep miktarı sabit değildir.",
+    "Tedarik noktalarında farklı ürünün özdeş birimleri üretilir.",
+    "Bir birim ürün taşıma maliyeti değişkenlik gösterir."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından. fabrikaların toplam kapasitesi müşterilerin toplam talebine eşittir)."
+  },
+  {
+   "id": "r-037",
+   "u": 4,
+   "s": "Hangisi ulaştırma problemlerinde dengeyi bozan durumlardan biridir?",
+   "c": [
+    "Toplam tedarik miktarı toplam talep miktarından fazla",
+    "Tedarikçi sayısı talep edenlerin sayısından az",
+    "Toplam talep miktarı toplam tedarikten az",
+    "Toplam maliyet düşük",
+    "Toplam maliyet yüksek"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-038",
+   "u": 4,
+   "s": "Üç fabrikası ve dört müşterisi olan firmanın tablosunda ikinci fabrikadan dördüncü müşteriye gönderi hangi hücre ile gösterilir?",
+   "c": [
+    "2.4",
+    "4.1",
+    "4.2",
+    "4.0",
+    "4.3"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-039",
+   "u": 4,
+   "s": "Ulaştırma tablosunda \"cij\" neyi temsil eder?",
+   "c": [
+    "Taşıma maliyetleri",
+    "Tedarik noktasının kapasitesi",
+    "Talep miktarı",
+    "Taşıma miktarı",
+    "Ücret"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-040",
+   "u": 4,
+   "s": "ATLAS firması iki tip makine parçası üretiyor. Ürün I: boyama 3 saat, montaj 5 saat, kâr 2600 TL; Ürün II: boyama 3 saat, montaj 3 saat, kâr 2400 TL. Firma haftada en az 120 saat boyama ve en fazla 150 saat montaj yapabiliyor. Boyama kısıtı nedir?",
+   "c": [
+    "3X1 + 3X2 ≥ 120",
+    "3X1 + 3X2 ≤ 120",
+    "3X1 + 3X2 = 120",
+    "X1 + X2 ≥ 120",
+    "X1 + X2 ≤ 120"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-041",
+   "u": 4,
+   "s": "ATLAS iki tip çip üretiyor. A çipi: maliyet 60 TL, satış 90 TL; B çipi: maliyet 50 TL, satış 60 TL. Kârı en büyükleyecek amaç fonksiyonu nedir?",
+   "c": [
+    "Enb Z = 30XA + 10XB",
+    "Enb Z = 60XA + 50XB",
+    "Enb Z = 90XA + 60XB",
+    "Enb Z = 30XA + 60XB",
+    "Enb Z = 90XA + 10XB"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-042",
+   "u": 4,
+   "s": "I- 3x − 4y = 5 II- 2xy + 4x = 3 III- 4x + 5y = 8 IV- 3x(x+y) = 6. Hangileri doğrusaldır?",
+   "c": [
+    "I,III",
+    "I",
+    "I,IV",
+    "I,II",
+    "I,II,IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-043",
+   "u": 1,
+   "s": "Birden fazla amacın en iyilenmesi gereken DP problemlerinin özel bir türünün adı nedir?",
+   "c": [
+    "Hedef programlama problemleri",
+    "Ulaştırma problemleri",
+    "Tam sayılı programlama problemleri",
+    "Atama problemleri",
+    "Ağ problemleri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-044",
+   "u": 1,
+   "s": "Hangisi bir doğrusal programlama probleminin sağlaması gereken özelliklerden biri değildir?",
+   "c": [
+    "Çarpılabilirlik",
+    "Orantılılık",
+    "Toplanabilirlik",
+    "Bölünebilirlik",
+    "Belirlilik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-045",
+   "u": 1,
+   "s": "Domates problemi (A'dan 1 kg → 0,2 kg salça + 0,8 kg su; B'den 1 kg → 0,3 kg salça + 0,7 kg su; günde en fazla 2 kg salça ve 1,5 kg domates suyu satılabilir). Domates suyu üretimini sınırlayan kısıt hangisidir?",
+   "c": [
+    "0,8x + 0,7y ≤ 1,5",
+    "0,8x + 0,7y ≤ 2",
+    "0,3x + 0,7y ≤ 3,5",
+    "0,2x + 0,3y ≤ 1,5",
+    "0,7x + 0,8y ≤ 1,5"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-046",
+   "u": 2,
+   "s": "0,2x + 0,3y ≤ 3; 0,3x + 0,5y ≤ 4,8; x,y ≥ 0 altında Enb z = 2x + 3y probleminin grafik yöntemle en iyi çözümü hangisidir?",
+   "c": [
+    "x = 6; y = 6",
+    "x = 3; y = 8",
+    "x = 10; y = 5",
+    "x = 4; y = 7",
+    "x = 12; y = 2"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-047",
+   "u": 3,
+   "s": "İki komşu uç noktayı birbirine bağlayan doğru parçasına uygun çözüm alanının ne ad verilir?",
+   "c": [
+    "kenarı",
+    "yansıması",
+    "büyütmesi",
+    "kesişimi",
+    "türevi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-048",
+   "u": 1,
+   "s": "Simpleks yöntem kaç yılında geliştirilmiştir?",
+   "c": [
+    "1947",
+    "1948",
+    "1949",
+    "1950",
+    "1951"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-049",
+   "u": 3,
+   "s": "Pivot kısıtın seçilmesi yöntemine ne ad verilir?",
+   "c": [
+    "En küçük oranlar yöntemi",
+    "En küçük kareler yöntemi",
+    "En küçük toplamlar yöntemi",
+    "Maksimum olabilirlik yöntemi",
+    "Kısıtlı optimizasyon yöntemi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-050",
+   "u": 3,
+   "s": "Simpleks yöntemde eldeki çözüm en iyilik kriterini sağlıyorsa araştırmacı ne yapmalıdır?",
+   "c": [
+    "Eldeki çözüm optimal: Dur",
+    "Eldeki çözüm optimal değil: Devam et",
+    "Optimal değil: Yeni yöntem bul",
+    "Bir önceki aşamaya dön",
+    "En başa dön"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-051",
+   "u": 3,
+   "s": "\"Bir uç-nokta uygun çözüm, komşu uç-nokta uygun çözümler arasında amaç fonksiyonuna en iyi değeri sağlıyorsa problemin de en iyi çözümüdür.\" Bu hangi kriterdir?",
+   "c": [
+    "Geometrik En İyilik Kriteri",
+    "Sınırsızlık Kriteri",
+    "Uygun Çözümün İyileştirilmesi Kriteri",
+    "Pivot ve En Küçük Oran Kriteri",
+    "Alternatif Çözüm Kriteri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-052",
+   "u": 4,
+   "s": "Maliyetleri dikkate alan ve en yaygın kullanılan çözüm bulma yöntemi hangisidir?",
+   "c": [
+    "En küçük maliyet yöntemi",
+    "Kuzeybatı köşe yöntemi",
+    "Vam yöntemi",
+    "Sıra ve satır en küçüğü yöntemi",
+    "Dengeli ulaştırma yöntemi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-053",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi doğru orantılı bir bağlantıya örnek olarak verilebilir?",
+   "c": [
+    "Bir oduncu her 1 saatte 3 ton odun kesmektedir.",
+    "Bir balıkçı her saatte önceki saatte tuttuğunun karekökü kadar balık tutmaktadır.",
+    "Bir atlet her 100 metreyi önceki 100 metredekinin karesi kadar hızda koşmaktadır.",
+    "Fındıkların her tonundan önceki tondan elde edilen kremanın logaritması kadar krema elde edilmektedir.",
+    "Bir araba her 100 km'de önceki 100 km'de yaktığının yarısı kadar yakıt tüketmektedir."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-054",
+   "u": 1,
+   "s": "Doğrusal programlama problemlerinin çözümü için \"simpleks yöntemi\" kaç yılında geliştirildi?",
+   "c": [
+    "1947",
+    "1945",
+    "1946",
+    "1948",
+    "1949"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-055",
+   "u": 2,
+   "s": "Üretim planlama, Optimizasyon, Yönetim bilişim sistemleri, Yatırım planlama, İnsan gücü planlaması — kaç tanesi YA'nın uygulama alanları arasında yer alır?",
+   "c": [
+    "5",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-056",
+   "u": 1,
+   "s": "Bir işletme için doğalgaz, su, internet veya telefon şebekelerinin en kapsayıcı şekilde ve en düşük masrafla yapılması problemi hangi tür problemdir?",
+   "c": [
+    "En küçük kapsayan ağaç problemi",
+    "En büyük kapsayan ağaç problemi",
+    "Atama problemi",
+    "En kısa yol problemi",
+    "Verimlilik problemi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-057",
+   "u": 1,
+   "s": "I- İşe en kısa yoldan ulaşmak II- İşe kimlerle gideceği III- Hangi günler gideceği IV- Hangi araçla gideceği V- En ucuz nasıl gideceği. Hangileri programlama probleminin boyutlarını oluşturur?",
+   "c": [
+    "I, IV ve V",
+    "I, II ve III",
+    "II, III ve IV",
+    "II, IV ve V",
+    "III, IV ve V"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-058",
+   "u": 1,
+   "s": "Hangisi matematiksel modellerin temelini oluşturan bir anlayışı ifade eder?",
+   "c": [
+    "Hiçbir hipotezin, matematiksel modeli oluşturulmadan inandırıcı olamayacağı fikri.",
+    "Her probleme matematiksel model geliştirilebileceği anlayışı.",
+    "Modellerin doğrusal denklemlerle ifade edilebileceği düşüncesi.",
+    "Her modelin en az iki çözüm yolu ortaya koyduğu tezi.",
+    "Problemlerin en iyi çözüm yolunun model kurmak olduğu inancı."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-059",
+   "u": 2,
+   "s": "Bir matematiksel programlama probleminin tüm kısıtlarını sağlayan seçeneklere ne denir?",
+   "c": [
+    "Uygun çözümler",
+    "En küçüklenmesi",
+    "En büyüklenmesi",
+    "Tek çözüm",
+    "Karar çözümü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-060",
+   "u": 2,
+   "s": "Problemin kıstas, koşul, amaç ve hedeflerinin matematiksel semboller, eşitlikler ve eşitsizliklerle ifadesine problemin ........ denir.",
+   "c": [
+    "Matematiksel modeli",
+    "Stratejik model",
+    "Sistem modeli",
+    "Doğrusal model",
+    "Fonksiyonel model"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-061",
+   "u": 3,
+   "s": "Pivot işlemi lineer cebirde yaygın olarak kullanılan hangi yöntemle kolayca yapılabilir?",
+   "c": [
+    "Gauss-Jordan yöntemi",
+    "Dejenerasyon yöntemi",
+    "Alternatif çözüm yöntemi",
+    "Kanonik yöntem",
+    "Resimleme yöntemi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-062",
+   "u": 3,
+   "s": "Pozitif katsayılı kısıtlarda sağ taraf / katsayı oranı en küçük olan kısıt pivot kısıt olur; amaçta en büyük pozitif katsayılı değişken temele girer. Bu hangi kriterdir?",
+   "c": [
+    "Pivot ve En Küçük Oran Kriteri",
+    "Cebirsel En İyilik Kriteri",
+    "Sınırsızlık Kriteri",
+    "Uygun Çözümün İyileştirilmesi Kriteri",
+    "Alternatif Çözüm Kriteri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-063",
+   "u": 4,
+   "s": "Bir tablonun kuzeybatı köşesi tablonun hangi köşesidir?",
+   "c": [
+    "Sol-üst",
+    "Sağ-üst",
+    "Sağ-alt",
+    "Sol-alt",
+    "Yan-sağ"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-064",
+   "u": 2,
+   "s": "\"Bir doğrusal karar probleminin veya DP probleminin amaç ve kısıtlarını ifade eden bütün eşitlik ve eşitsizlikler .......... tanımlanmaktadır.\" Boşluk?",
+   "c": [
+    "doğrusal bağlantılarla",
+    "doğru ifadelerle",
+    "doğru tanımlamalarla",
+    "yan bağlantılarla",
+    "üst bağlantılarla"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-065",
+   "u": 2,
+   "s": "Uygun çözümler kümesinin ve amaç fonksiyonunun grafiksel gösterilmesi ve uygun çözümlerin geometrik yorumlarla araştırılmasına ne ad verilir?",
+   "c": [
+    "Grafik yöntem",
+    "Problemin kısıtları",
+    "Uygun çözüm",
+    "Amaç fonksiyonu",
+    "Matematiksel yöntem"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-066",
+   "u": 2,
+   "s": "\"Kısıtın uygun çözüm alanını etkilemediği, dolayısıyla kısıtın ......... olduğu söylenebilir.\" Boşluk?",
+   "c": [
+    "artık kısıt",
+    "kar değişkeni",
+    "amaç fonksiyonu",
+    "işaret kısıtı",
+    "fonksiyonel kısıt"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-067",
+   "u": 3,
+   "s": "Her fonksiyonel kısıtın sınırı eşitlik hâline karşı gelen bir doğru ile gösterilir; bu doğruların kesiştikleri noktalar problemin nesi olarak adlandırılır?",
+   "c": [
+    "uç-nokta çözümleri",
+    "uç-nokta uygun (UNU) çözümler",
+    "uç nokta uygun olmayan çözümler",
+    "komşu uç noktalar",
+    "kenarı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-068",
+   "u": 4,
+   "s": "I. Arz miktarı belirli ve sabittir II. Talep miktarı belirli ve sabittir III. Toplam arz toplam talebe eşit değildir IV. Birim taşıma maliyeti (cij) belirli ve sabittir V. Tedarik noktalarında aynı ürünün özdeş birimleri üretilir. Hangisi ulaştırma problemi varsayımlarından değildir?",
+   "c": [
+    "Yalnız III",
+    "Yalnız I",
+    "I ve III",
+    "II ve IV",
+    "III ve V"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-069",
+   "u": 4,
+   "s": "Ulaştırma probleminde denge durumu bozulduğunda ne yapılması gerekir?",
+   "c": [
+    "Tabloya sanal merkezler eklenir",
+    "Tabloda sanal merkezler eksiltilir",
+    "Var olan sanal merkezler bölünür",
+    "Tabloya talep noktaları eklenmez",
+    "Tabloya üretim merkezi eklenmez"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-070",
+   "u": 4,
+   "s": "Dengeli ulaştırma problemini elde etmek için eklenen sanal noktaya karşı gelen birim taşıma maliyetleri kaç olarak belirlenir?",
+   "c": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "c-001",
+   "u": 1,
+   "s": "Bir mandıracı 1 kg tereyağı üretmek için 10 litre süt, 1 kg yoğurt üretmek için de 1 litre süt kullanmaktadır. Bu mandıracı, toplam 10 kg tereyağı ve 10 kg yoğurt üretmek için ne kadar süt kullanmalıdır?",
+   "c": [
+    "110",
+    "150",
+    "50",
+    "32",
+    "11"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-002",
+   "u": 1,
+   "s": "Bir bal üreticisi, ürettiği balı, A köyünden X büyükşehrindeki pazara olabilecek en kısa yoldan ulaştırmak istemektedir. Haritaya baktığında farklı merkezlerden geçerek gidebileceği çok sayıda seçeneğin var olduğunu görür. Güzergah üzerindeki başka yerlere uğrama zorunluluğu bulunmayan bu üreticinin karşılaştığı problemin türü aşağıdakilerden hangisidir?",
+   "c": [
+    "En kısa yol problemi",
+    "Ulaştırma problemi",
+    "En küçük kapsayan ağaç problemi",
+    "Atama problemi",
+    "En yüksek kâr problemi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 2. soru."
+  },
+  {
+   "id": "c-003",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi bir doğrusal programlama problemine ait bir kısıt olabilir?",
+   "c": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-004",
+   "u": 2,
+   "s": "A ve B gibi iki ürün üreten bir işletmede üretimin gerçekleştirilebilmesi için günlük en çok 40 işgücü saati ve en çok 60 makine saati kullanılmaktadır. A ürününden bir birim üretmek için 3 işgücü saati ve 4 makine saati, B ürününden bir birim üretmek için 2 işgücü saati ve 1 makine saati kullanılmaktadır. İşletme bir birim A ürününün satışından 5 TL ve bir birim B ürününün satışından ise 6 TL kâr elde etmektedir. En büyük kârı elde etmeyi amaçlayan bu işletme için makine saatine ait kısıt aşağıdakilerden hangisidir?",
+   "c": [
+    "4x1 + x2≤ 60",
+    "3x1 + 2x2 ≤ 40",
+    "3x1 + 2x2≥ 60",
+    "4x1 + x2≤ 40",
+    "5x1 + 6x2≥ 60"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-005",
+   "u": 2,
+   "s": "0.1x1 + 0.25x2 ≥ 1 x1+ 0.25x2 ≥ 5 110x1 + 120x2 ≥ 400 x1 , x2 ≥ 0 kısıtları altında Enk Z= 3.8x1 + 4.2x2 Bir problemin yukarıda verilen matematiksel modelinde amaç fonksiyonu aşağıdakilerden hangisini ifade etmektedir?",
+   "c": [
+    "x1 ve x2 değişkenlerinin en küçük değeri almasını",
+    "x1 değişkeninin mümkün olan en yüksek değeri almasını",
+    "x1 veya x2 değişkeninin birisinin değerinin 120'den büyük olmasını",
+    "x1 değişkeninin 0.1 değerini almasını",
+    "x2 değişkeninin 0.25 değerinde sabitlenmesini"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-006",
+   "u": 1,
+   "s": "1947 yılında George Dantzig, Yöneylem Araştırması dalında çok önemli bulgu olan, doğrusal programlama problemlerinin çözümü için ------- yöntemi geliştirdi. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "Simpleks",
+    "Scoop",
+    "Doğrusal",
+    "Yöneylem",
+    "Optimizasyon"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-007",
+   "u": 2,
+   "s": "Bir tekstil işletmesi ceket ve gömlek üretmektedir. Bir ceket yapımı için 4 metre kumaşa ve 6 saat iş gücüne gerek vardır. Bir gömlek yapımı için de 2 metre kumaşa ve 7 saat iş gücüne gerek vardır. İşletmenin elinde 1300 metre kumaş ile 540 saat iş gücü vardır. Ayrıca bir ceket satışından elde edilen kâr 22 Lira ve bir gömleğin satışından elde edilen kâr 11 Liradır. İşletmenin amacı maksimum kâra ulaşmaktır. Buna göre kâr miktarının en büyük olabilmesi için işletme hangi üründen ne kadar üretmesi gerektiğini bulmak istemektedir. Aşağıdakilerden hangisi problem için oluşturulacak doğrusal programlama modelinin amaç fonksiyonudur?",
+   "c": [
+    "Enb Z= 22x1 + 11x2",
+    "Enb Z= 22x1 + 7x2",
+    "Enb Z= 1300x1 + 540x2",
+    "Enb Z= 4x1 + 2x2",
+    "Enb Z= 6x1 + 7x2"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-008",
+   "u": 3,
+   "s": "Bir fonksiyonel kısıtta sadece bir karar değişkeni +1 katsayıya sahiptir ve bu değişkenler diğer hiçbir kısıtta bulunmamaktadır. Ayrıca bu değişkenlerin amaç fonksiyonundaki katsayıları da sıfıra eşittir. Yukarıda özellikleri verilen değişkenler aşağıdakilerden hangisi ile tanımlanmaktadır?",
+   "c": [
+    "İzole edilmiş değişkenler",
+    "Sağ taraf sabiti değişkenler",
+    "Kısıt",
+    "Kanonik değişkenler",
+    "Doğrusal değişkenler"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-011",
+   "u": 3,
+   "s": "Aşağıda bir doğrusal programlama problemi verilmiştir: x1 − 2x2+ x4 = 5, −x2 + x3 + x4 = 3, xj ≥ 0, j = 1,2,3,4 kısıtları altında Enb Z = 0x1 + 2x2 + 0x3 − 3x4 Kanonik şekilde verilmiş olan problemin temel değişkenleri ve almaları gereken değerler aşağıdakilerden hangisidir?",
+   "c": [
+    "x1 = 5; x3 = 3",
+    "x2 = 5, x4 = 3",
+    "x2= 5, x3 = 5",
+    "x2 = 2, x4 = 3",
+    "x2 = 0, x4 = 0"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-013",
+   "u": 4,
+   "s": "Temel kısıtlar dışında özel bir kısıtı olmayan bir ulaştırma probleminde, üç fabrikadan üç pazara ürün gönderilmektedir. Fabrikaların kapasiteleri sırasıyla; 130, 120 ve 100 birim, pazarların talepleri ise sırasıyla 90, 135 ve 125 birimdir. Buna göre birinci pazarın talep kısıtı aşağıdakilerden hangisidir?",
+   "c": [
+    "X11+X21+X31≥ 90",
+    "X11+X12+X13 ≤ 90",
+    "X12+X22+X32 ≥ 135",
+    "X13+X23+X33 ≥ 125",
+    "X31+X32+X33 ≤ 125"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-015",
+   "u": 2,
+   "s": "Bir doğrusal karar probleminin tanımlanması sırasında belirlenen tüm parametrelerin değerlerinin bilinen sabitlerden ibaret olması doğrusal programlama prolemlerinin hangi özelliğini ifade etmektedir?",
+   "c": [
+    "Belirlilik",
+    "Toplanabilirlik",
+    "Bölünebilirlik",
+    "Orantılılık",
+    "Uyumluluk"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-017",
+   "u": 4,
+   "s": "Aşağıda iki fabrikasından dört farklı müşterisine ürün gönderen bir firmanın ulaştırma problemine ait birim taşıma maliyetleri (hücrelerin sol üst köşelerinde, TL), müşteri talepleri ve fabrikaların tedarik miktarlarının yer aldığı tablo verilmiştir. Buna göre, en küçük maliyet yöntemi ile çözüm araştırıldığında atama yapılacak ilk hücre ve atama değeri aşağıdakilerden hangisinde verilmiştir?",
+   "c": [
+    "(2, 4) – 50 adet",
+    "(1, 1) – 25 adet",
+    "(1, 2) – 20 adet",
+    "(1, 4) – 50 adet",
+    "(2, 3) – 35 adet"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 20. soru."
+  },
+  {
+   "id": "c-018",
+   "u": 1,
+   "s": "Aşağıdaki bilim insanlarından hangisi Yöneylem Araştırması'ndaki çalışmaları üzerine 1975 yılında “Nobel Ekonomi Ödülüne” layık görülmüştür?",
+   "c": [
+    "L. V. Kantoroviç",
+    "George Dantzig",
+    "Minkovski",
+    "Von Neyman",
+    "Marshall K. Wood"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 1. soru."
+  },
+  {
+   "id": "c-019",
+   "u": 1,
+   "s": "1 ton ürünü A şehrinden B şehrine götürmek için nakliye şirketi 1000 lira talep ediyor ve indirim yapmıyorsa, problemin doğasının da doğrusal olduğu biliniyorsa, 10 ton ürün için ödenmesi gereken meblağ ne kadar olacaktır?",
+   "c": [
+    "10000",
+    "2000",
+    "1000",
+    "20",
+    "10"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 2. soru."
+  },
+  {
+   "id": "c-020",
+   "u": 1,
+   "s": "Bir çiftçi 1 kg peynir yapmak için 16 litre süt, 1 kg krema yapmak için de 8 litre süt kullanmaktadır. Buna göre, bu çiftçi 8 kg peynir ve 12 kg krema elde etmek için toplam kaç litre süt kullanmalıdır?",
+   "c": [
+    "224",
+    "216",
+    "236",
+    "248",
+    "254"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 4. soru."
+  },
+  {
+   "id": "c-021",
+   "u": 2,
+   "s": "Bir doğrusal karar modelinde, bir karar değişkeninin her türlü tam ve küsuratlı değeri alabilmesi karşısında bir engel bulunmaması durumu hangi varsayım olarak adlandırılmaktadır?",
+   "c": [
+    "Bölünebilirlik",
+    "Eklenebilirlik",
+    "Toplanabilirlik",
+    "Belirlilik",
+    "Yüzdelik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 6. soru."
+  },
+  {
+   "id": "c-022",
+   "u": 3,
+   "s": "Bir matematiksel programlama probleminin tüm kısıtlarını sağlayan çözümlere ne ad verilmektedir?",
+   "c": [
+    "Uygun çözüm",
+    "Amaçsal çözüm",
+    "En iyi çözüm",
+    "Eksik çözüm",
+    "Hedef çözüm"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 7. soru."
+  },
+  {
+   "id": "c-023",
+   "u": 4,
+   "s": "Bir restoran zinciri şehirde yeni bir şube açmak istiyor. Bu restoran için bütçe 680,000 TL' dir. Aynı zamanda, bu restoranın aylık geliri 90,000 TL' den fazla olmalı ve popülerlik puanı 100 üzerinden 50' nin üstünde olmalıdır. Yukarıda verilen bilgilere göre aşağıdaki restoranlardan hangisi bu kriterlere en uygun opsiyondur?",
+   "c": [
+    "Fiyat: 600,000 TL Aylık gelir: 150,000 TL Popülerlik: 70",
+    "Fiyat: 650,000 TL Aylık gelir: 95,000 TL Popülerlik: 43",
+    "Fiyat: 700,000 TL Aylık gelir: 100,000 TL Popülerlik: 53",
+    "Fiyat: 460,000 TL Aylık gelir: 80,000 TL Popülerlik: 90",
+    "Fiyat: 200,000 TL Aylık gelir: 45,000 TL Popülerlik: 16"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 9. soru."
+  },
+  {
+   "id": "c-026",
+   "u": 4,
+   "s": "Simpleks yönteminin en önemli işlemlerinden biri olan pivot işleminin amacı aşağıdakilerden hangisidir?",
+   "c": [
+    "Bir değişkeni temel değişken haline getirmek",
+    "Amaç fonksiyonuna en büyük değeri verecek değişkeni tespit edebilmek",
+    "Değişkenleri tabloda gösterebilmek",
+    "Değişkenleri özetleyebilmek",
+    "Temel değişkeni temel dışı değişken yapmak"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 14. soru."
+  },
+  {
+   "id": "c-028",
+   "u": 4,
+   "s": "m tedarik noktası ve n talep noktası olan bir dengeli ulaştırma probleminde ------- adet döngü oluşturmayan karar değişkeni bir temel çözüm oluşturur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "m + n - 1",
+    "m - n",
+    "m - n + 1",
+    "m + n + 1",
+    "m - n - 1"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 18. soru."
+  },
+  {
+   "id": "c-029",
+   "u": 4,
+   "s": "Aşağıda üç fabrikadan dört farklı müşteriye ürün gönderen bir firmanın ulaştırma problemine ait birim taşıma maliyetleri (hücrelerin sol üst köşelerinde, TL), müşteri talepleri ve fabrikaların kapasitelerinin yer aldığı tablo verilmiştir. Buna göre, problem en küçük maliyet yöntemiyle çözüm araştırıldığında ilk sevkiyat hangi fabrikadan hangi müşteriye yapılmalıdır?",
+   "c": [
+    "Üçüncü fabrikadan dördüncü müşteriye",
+    "Birinci fabrikadan birinci müşteriye",
+    "Birinci fabrikadan dördüncü müşteriye",
+    "İkinci fabrikadan ikinci müşteriye",
+    "Üçüncü fabrikadan birinci müşteriye"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 19. soru."
+  },
+  {
+   "id": "c-030",
+   "u": 4,
+   "s": "Dengeli ulaştırma problemlerinin temel özelliği aşağıdakilerden hangisidir?",
+   "c": [
+    "Toplam arz miktarı toplam talep miktarına eşittir.",
+    "Arz talepten daha fazladır.",
+    "Müşteri sayısı üretici sayısına eşittir.",
+    "Üreticilerin sayısı talep edenlerin sayısından daha fazladır.",
+    "Talep arzdan daha fazladır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 20. soru."
+  },
+  {
+   "id": "c-031",
+   "u": 1,
+   "s": "Yöneylem araştırmalarının tarihte kullanıldığı ilk alan aşağıdakilerden hangisidir?",
+   "c": [
+    "Savaş",
+    "Tekstil",
+    "İnşaat",
+    "Gıda",
+    "Eğitim"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 2. soru."
+  },
+  {
+   "id": "c-032",
+   "u": 2,
+   "s": "Bir işyerinde 10 tane personel görev yapmaktadır. Her personelin motivasyonu, verimliliklerini etkilemektedir. Örneğin bir personelin motivasyonu %70 iken 10 görev için sahip olduğu zamanda sadece 7 görev tamamlayabilmektedir. Motivasyonu %90 olduğunda ise 9 görev tamamlayabilmektedir. Yukarıda verilen örneğe göre, orantı ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "c": [
+    "İşçinin motivasyonu, işçinin verimliliği ile doğru orantılıdır.",
+    "İşçinin motivasyonu, işçinin verimliliği ile ters orantılıdır.",
+    "İşçinin görev sayısı, işçinin motivasyonu ile ters orantılıdır.",
+    "İşçinin motivasyonu, personel sayısı ile doğru orantılıdır.",
+    "İş yerindeki personel sayısı, işçinin verimliliği ile doğru orantılıdır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 3. soru."
+  },
+  {
+   "id": "c-034",
+   "u": 1,
+   "s": "------- problemlerinde her bir işin yapılmış olması ve işi yapabilen her bir birime de atama yapılmış olması gerekmektedir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "Atama",
+    "En Kısa Yol",
+    "Ulaştırma",
+    "En Küçük Kapsayan Ağaç",
+    "Tam Sayılı Programlama"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 5. soru."
+  },
+  {
+   "id": "c-036",
+   "u": 2,
+   "s": "x 1 karar değişkeninin aldığı değere bağlı olarak oluşacak katkı 8x , x karar değişkeninin aldığı 1 2 değere bağlı olarak oluşacak katkı ise 15x olsun. Bu durumda oluşacak toplam katkı 8x +15x olur. 1 2 Yukarıdaki durum aşağıdaki özelliklerden hangisine uyar?",
+   "c": [
+    "Toplanabilirlik",
+    "Bölünebilirlik",
+    "Bilinirlik",
+    "Orantılılık",
+    "Bilimsellik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 8. soru."
+  },
+  {
+   "id": "c-037",
+   "u": 2,
+   "s": "Uygun çözüm alanını etkilemeyen kısıt aşağıdaki kavramlardan hangisiyle tanımlanmaktadır?",
+   "c": [
+    "Artık kısıt",
+    "Doğrusal kısıt",
+    "Optimum çözüm",
+    "Karar değişkeni",
+    "Amaç fonksiyonu"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 9. soru."
+  },
+  {
+   "id": "c-038",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi eniyileme problemleri için uygun çözümü tanımlamaktadır?",
+   "c": [
+    "Problemin tüm kısıtlarını sağlayan çözümlerdir.",
+    "Hiçbir amaç fonksiyonu olmayan çözümlerdir.",
+    "Yalnızca doğrusal olmayan çözümlerdir.",
+    "Tüm çözümler arasından en iyi çözümlerdir.",
+    "Hiçbir kısıtı sağlamayan bir çözümlerdir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 10. soru."
+  },
+  {
+   "id": "c-039",
+   "u": 3,
+   "s": "Bir doğrusal programlama probleminin tüm kısıtlarını sağlayan noktaları kapsayan kümeye ne ad verilir?",
+   "c": [
+    "Uygun çözüm alanı",
+    "Hedef alan",
+    "Sınırlandırılmış alan",
+    "Sınırlandırılmamış alan",
+    "En iyi çözüm"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 11. soru."
+  },
+  {
+   "id": "c-041",
+   "u": 4,
+   "s": "Bir dengeli ulaştırma probleminde 3 fabrika ve 4 müşteri bulunmaktadır. Fabrikaların toplam tedarik miktarı 120 birim ise toplam talep miktarı kaç olmalıdır?",
+   "c": [
+    "120",
+    "30",
+    "40",
+    "80",
+    "150"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 16. soru."
+  },
+  {
+   "id": "c-042",
+   "u": 4,
+   "s": "------- problemleri, ürün ve/veya hizmetin müşterilere ya da hizmet noktalarına ulaştırılabilmesi için arz ve talep noktalarının birbirine bağlandığı ağ yapısında, hangi arz noktasından hangi talep noktasına ne kadar miktarda ürün gönderileceğinin araştırıldığı problemlerdir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "Ulaştırma",
+    "Tam sayılı programlama",
+    "En küçük kapsayan ağaç",
+    "Atama",
+    "Çanta"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 17. soru."
+  },
+  {
+   "id": "c-044",
+   "u": 4,
+   "s": "Bir ulaştırma probleminin en küçük maliyet yöntemi ile çözümünde ilk olarak hangi işlem yapılır?",
+   "c": [
+    "Tablodaki en küçük maliyetli hücre belirlenir.",
+    "Maliyetler tabloya eklenir.",
+    "Döngü analizi yapılır.",
+    "Talep ve tedarik miktarları eşitlenir.",
+    "Kuzeybatı köşe yöntemi kullanılır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 20. soru."
+  },
+  {
+   "id": "c-045",
+   "u": 1,
+   "s": "Doğrusal programlama problemlerinin çözümünde kullanılan simpleks yöntemi aşağıdakilerden hangisi tarafından geliştirmiştir?",
+   "c": [
+    "George B. Dantzig",
+    "Leonid V. Kantorovich",
+    "Tjalling C. Koopmans",
+    "Marshall Wood",
+    "Michel L. Balinski"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 1. soru."
+  },
+  {
+   "id": "c-047",
+   "u": 1,
+   "s": "Bir mandıracı, 1 kg tereyağı için 5 litre, 1 kg peynir için 4 litre süt kullanmaktadır. Buna göre, günlük en fazla 60 litre süt kullanabiliyorsa, süte ilişkin kısıt aşağıdakilerden hangisidir?",
+   "c": [
+    "5x + 4y ≤ 60",
+    "2x + y ≤ 60",
+    "4x + 5y ≥ 60",
+    "5x + 4y ≥ 60",
+    "x + y ≤ 60"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 4. soru."
+  },
+  {
+   "id": "c-048",
+   "u": 4,
+   "s": "Simpleks yöntemi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+   "c": [
+    "Doğrusal problemlerin çözümü için geliştirilen bir yöntemdir.",
+    "Yapay sinir ağlarında kullanılan bir yöntemdir.",
+    "Küme problemlerinin çözümü için geliştirilen bir yöntemdir.",
+    "Basit problemlerin çözümü için geliştirilen bir yöntemdir.",
+    "Doğrusal olmayan problemlerin çözümü için geliştirilen bir yöntemdir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 5. soru."
+  },
+  {
+   "id": "c-049",
+   "u": 4,
+   "s": "Aşağıda bir doğrusal programlama problemi verilmiştir: x + y ≤ 10 x ≥ 0, y ≥ 0, kısıtları altında, Maks. Z = 3x + 4y Yukarıdaki doğrusal programlama modeline göre, x ve y'nin alabileceği değerler aşağıdakilerden hangisidir?",
+   "c": [
+    "(10, 0)",
+    "(0, 12)",
+    "(5, 6)",
+    "(8, 4)",
+    "(11, -1)"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 6. soru."
+  },
+  {
+   "id": "c-050",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi doğrusal programlama modelinin temel unsurlarından biri değildir?",
+   "c": [
+    "Duyarlılık analizi",
+    "Amaç fonksiyonu",
+    "Karar değişkenleri",
+    "Parametreler",
+    "Kısıtlar"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 7. soru."
+  },
+  {
+   "id": "c-052",
+   "u": 1,
+   "s": "Doğrusal programlamada bütün kısıtları sağlayan seçenekler aşağıdakilerden hangisiyle ifade edilir?",
+   "c": [
+    "Uygun çözüm",
+    "İkincil çözüm",
+    "Dejenerasyon",
+    "Yalancı çözüm",
+    "Temel çözüm"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 9. soru."
+  },
+  {
+   "id": "c-054",
+   "u": 3,
+   "s": "Simpleks yönteminde pivot satırdaki sağ taraf sabiti sıfır olduğunda pivot işleminin yapılması sonucunda elde edilen yeni çözüm aşağıdakilerden hangisidir?",
+   "c": [
+    "Dejenere çözüm",
+    "Uygun çözüm",
+    "En iyi çözüm",
+    "Eşdeğer çözüm",
+    "Yeni uygun çözüm"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 12. soru."
+  },
+  {
+   "id": "c-055",
+   "u": 3,
+   "s": "''−X + X ≤ 3'' olarak verilen kanonik haldeki 1 2 bir problemin kısıtını eşitlik olarak yazabilmek için aşağıdakilerden hangisi yapılmalıdır?",
+   "c": [
+    "Denklemin sol tarafına pozitif bir aylak değişken eklenmelidir.",
+    "Denklemin sağ tarafındaki değerin işareti negatife dönüştürülmelidir.",
+    "Denklemin iki tarafınada (3) eklenmelidir.",
+    "Denklemin iki tarafı da (-1) ile çarpılmalıdır.",
+    "−X 'in işareti (+) yapılmalıdır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 13. soru."
+  },
+  {
+   "id": "c-056",
+   "u": 3,
+   "s": "Simpleks yöntemin geometrik yorumunda, bir uç-nokta uygun çözümün optimal olup olmadığını anlamak için aşağıdakilerden hangisi yeterlidir?",
+   "c": [
+    "Sadece komşu uç-noktalarla amaç fonksiyonunu karşılaştırmak",
+    "Temel dışı değişkenleri artırmak",
+    "Tüm uç-noktalarla tek tek karşılaştırmak",
+    "Amaç fonksiyonunu sıfıra eşitlemek",
+    "Tüm kısıtları eşitlik yapmak"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 14. soru."
+  },
+  {
+   "id": "c-057",
+   "u": 4,
+   "s": "Bir ulaştırma probleminde en küçük birim maliyete sahip birden fazla hücre varsa, en küçük maliyet yöntemine göre aşağıdakilerden hangisi yapılmalıdır?",
+   "c": [
+    "En yüksek gönderim miktarının yapılabileceği hücre seçilir.",
+    "Alfabetik sırayla seçim yapılır.",
+    "Kuzeybatı hücresi seçilir.",
+    "Rastgele seçim yapılır.",
+    "İlk bulunan hücre seçilir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 16. soru."
+  },
+  {
+   "id": "c-058",
+   "u": 4,
+   "s": "Değişik fiyat düzeylerinde üretilen, üreticilerin üretip satmaya hazır oldukları mal miktarına ne ad verilir?",
+   "c": [
+    "Arz",
+    "Talep",
+    "Sermaye",
+    "Hasılat",
+    "Maliyet"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 18. soru."
+  },
+  {
+   "id": "c-059",
+   "u": 2,
+   "s": "Bir firma masa ve sandalye ürünlerini A1 ve A2 olmak üzere iki farklı atölyede üretebilmektedir. A1 atölyesinde 1 ton kereste kullanılarak toplam 10 adet masa ve 45 adet sandalye üretilmektedir. A2 atölyesinde ise 1 ton keresteden 20 adet masa ve 25 adet sandalye üretimi yapılmaktadır. Firmanın en az 3000 adet masa ve 4000 adet sandalye üretmesi istenmektedir. 1 ton kereste kullanılarak yapılan üretimin maliyeti A1 atölyesinde 150 TL ve A2 atölyesinde 100 TL’dir. Firma talep edilen masa ve sandalyeyi en düşük maliyetle üretmek istemektedir. Buna göre, bu amaçla kurulacak matematiksel modelde A1 atölyesinde kullanılacak kereste miktarı x ve A2 atölyesinde kullanılacak kereste miktarı y ile ifade edilecek olursa, istenilen miktarda sandalye üretiminin gerçekleştirilmesi gerektiğini gösteren kısıt aşağıdakilerden hangisidir?",
+   "c": [
+    "45x + 25y ≥ 4000",
+    "10x + 20y ≥ 3000",
+    "10x + 20y ≥ 4000",
+    "45x + 25y ≥ 3000",
+    "150x + 100y ≥ 3000"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 19. soru."
+  },
+  {
+   "id": "c-060",
+   "u": 4,
+   "s": "Ulaştırma problemlerinde toplam arz miktarının toplam talep miktarına eşit olduğu durumlara ------- ulaştırma problemi denir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "dengeli",
+    "optimal",
+    "dengesiz",
+    "tekil",
+    "aşamalı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 20. soru."
+  },
+  {
+   "id": "c-061",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi doğru orantılı bir bağlantıyı tarif etmektedir?",
+   "c": [
+    "1 kg krema üretmek için 5 kg süt kullanan bir mandıracı, 5 kg krema için 25 kg süt kullanmıştır.",
+    "60 km mesafeyi 1 saatte giden bir araba, 120 km mesafeyi 3 saatte gitmiştir.",
+    "50 km mesafeyi 1 saatte giden bir araba, 200 km mesafeyi 5 saatte gitmiştir.",
+    "80 km mesafeyi 1 saatte giden bir araba, 240 km mesafeyi 4 saatte gitmiştir.",
+    "1 kg tereyağı üretmek için 6 kg süt kullanan bir mandıracı, 5 kg tereyağı için 35 kg süt kullanmıştır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-062",
+   "u": 3,
+   "s": "Doğrusal programlama problemlerinin en iyi çözümünü bulmak için kullanılan Simpleks Algoritma hangi yılda bulunmuştur?",
+   "c": [
+    "1947",
+    "1937",
+    "1957",
+    "1967",
+    "1977"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 2. soru."
+  },
+  {
+   "id": "c-063",
+   "u": 1,
+   "s": "Bir fabrika A ve B gibi iki çeşit ürün üretmekte ve bu ürünleri üretmek için sınırlı miktarlarda sahip olduğu H1 ve H2 gibi iki çeşit hammadde kullanmaktadır. H1 hammaddesinin birim miktarının fiyatı 2 TL, H2 hammaddesinin birim miktarının fiyatı ise 3 TL’dir. A ürününün birim miktarından 10 TL, B ürününün birim miktarından ise 12 TL kâr elde eden fabrika, elde edeceği toplam kârı en büyüklemek için her bir üründen ne kadar üretmesi gerektiğine karar vermek istemektedir. Bunun için x toplam üretilecek A ürünü miktarını, x ise toplam üretilecek B ürünü miktarını gösterdiğine göre fabrikanın, bu ürünlerden elde edeceği toplam kârı en büyüklemek için oluşturması gereken matematiksel modelin amaç fonksiyonu aşağıdakilerden hangisidir?",
+   "c": [
+    "Enb z = 10x + 12x 1 2",
+    "Enb z = 2x + 3x 1 2",
+    "Enb z = 2x + 4x 1 2",
+    "Enb z = 5x + 3x 1 2",
+    "Enb z = 5x + 4x 1 2"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-065",
+   "u": 2,
+   "s": "Karar değişkenleri, problemin kısıtlarını sağlayan tam sayı ve tam olmayan sayılar dâhil her türlü reel sayı değerini alabilir olmalıdır. Bir doğrusal karar modelinde, bir karar değişkeninin her türlü tam ve küsuratlı değeri alabilmesi karşısında bir engel olmamalıdır. Yukarıda anlatılan karar değişkeni özelliği aşağıdakilerden hangisidir?",
+   "c": [
+    "Bölünebilirlik",
+    "Toplanabilirlik",
+    "Belirlilik",
+    "Orantılılık",
+    "Türetilebilirlik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-066",
+   "u": 2,
+   "s": "Bir çiftçi A ve B köylerindeki çiftliklerden aldığı sütten, tereyağ ve peynir üretmektedir. A köyündeki çiftlikten alınan 1 litre sütten 0,5 kg tereyağı ve 0,2 kg peynir üretilmektedir. B köyündeki çiftlikten alınan 1 litre sütten ise 0,4 kg tereyağı ve 0,3 kg peynir üretilmektedir. Bu çiftçi bir günde en fazla 11 kg tereyağ ve 17 kg peynir satabilmektedir. Her gün yaptığı hesap sonucu A köyünden alınan her 1 litre sütten üretilen ürünlerin satışından toplam 5,2 TL, B köyünden alınan her 1 litre sütten üretilen ürünlerin satışından ise toplam 4 TL kâr elde etmektedir. Çiftçi toplam kârını en büyüklemek amacıyla bu problemin matematiksel modelini kurmak için A köyünden aldığı sütün toplam miktarını x ile, B köyünden aldığı sütün toplam miktarını ise y ile belirtmiştir. Buna göre, toplam kârı en büyükleyecek şekilde bir amaç fonksiyonu aşağıdakilerden hangisidir?",
+   "c": [
+    "Enb z = 5,2 x +4y",
+    "Enb z = 11 x +17y",
+    "Enb z = 0,5 x +0,2y",
+    "Enb z = 0,4 x +0,3 y",
+    "Enb z = 0,9 x +0,5 y"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-067",
+   "u": 4,
+   "s": "Simpleks yönteminde pivot kısıtın seçilmesi işleminin diğer adı aşağıdakilerden hangisidir?",
+   "c": [
+    "En küçük oranlar yöntemi",
+    "Uygun çözümün iyileştirilmesi kriteri",
+    "Alternatif çözüm kriteri",
+    "Cebirsel en iyilik kriteri",
+    "Sınırsızlık kriteri"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-070",
+   "u": 4,
+   "s": "Bir dengeli ulaştırma problemine ait uygun çözümde toplam atama (nakliye) sayısı kaç olmalıdır?",
+   "c": [
+    "m+n−1",
+    "m+n",
+    "m*n",
+    "n",
+    "m"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-071",
+   "u": 4,
+   "s": "Ulaştırma problemlerinin amacı aşağıdakilerden hangisini en küçüklemektir?",
+   "c": [
+    "Toplam ulaştırma maliyetlerini",
+    "Toplam üretim maliyetlerini",
+    "Toplam sürücü maliyetlerini",
+    "Toplam yakıt giderlerini",
+    "Toplam nakliye sayısını"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-073",
+   "u": 2,
+   "s": "x karar değişkeninin aldığı değere bağlı olarak oluşacak katkı 8x , x karar değişkeninin aldığı 1 2 değere bağlı olarak oluşacak katkı ise 15x olsun. Bu durumda oluşacak toplam katkı 8x +15x olur. 1 2 Yukarıdaki durum aşağıdaki özelliklerden hangisine uyar?",
+   "c": [
+    "Toplanabilirlik",
+    "Bölünebilirlik",
+    "Oranlılık",
+    "Bilinirlik",
+    "Bilimsellik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (B), 6. soru."
+  }
+ ]
 }

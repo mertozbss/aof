@@ -1,126 +1,3439 @@
 {
-  "id": "km",
-  "ad": "Karar Modelleri",
-  "kod": "YBS403U",
-  "sinav": "Ara sınav: 20 soru, Ünite 1-4",
-  "uniteler": [
-    {"no":1,"ad":"Karar Süreci","kartlar":[
-      ["Karar ve karar verme","Karar sonuçtur, kesin bir yargıdır. Karar verme ise o sonuca ulaşmak için izlenen süreçtir: amaca ulaşmak için eldeki olanak ve koşulları dikkate alarak hareket biçimleri arasından en uygun olanı seçmek. Karar verebilmek için en az iki seçenek gerekir."],
-      ["Karar probleminin elemanları","Karar verici; amaç, hedefler ve kriterler; seçenekler; doğal durumlar; olasılıklar; sonuçlar."],
-      ["Amaç ve hedef","Amaç, karar sonucunda neye ulaşılmak istendiğinin ifadesidir ve genellikle bir en büyükleme ya da en küçüklemedir (kârın en büyüklenmesi gibi). Hedef, amaca ulaşmak için yapılması gerekendir (satışları %5 artırmak gibi)."],
-      ["Karar kriteri","Seçeneklerin hangi açılardan değerlendirileceği, ya da karar vericinin amaca ulaşmada kabul edebileceği değere ilişkin tutumu."],
-      ["Doğal durumlar","Karar vericinin kontrolü dışındaki faktörlerdir; çevresel faktörler de denir. Bunlara ilişkin belirsizlik, olasılıkların belirlenmesiyle azaltılır."],
-      ["Strateji tablosu","Her seçenek ve doğal durum ikilisine karşılık gelen sonuç değerlerinden oluşan matristir."],
-      ["Çözüm yaklaşımları","Sezgisel, tecrübeye dayalı ve bilimsel yaklaşım. Bunlara ek olarak uzman görüşü ve rastgele seçim de sayılabilir."],
-      ["Karar ortamları","Belirlilik: doğal durumlar kesin olarak bilinir (doğrusal programlama gibi teknikler kullanılır). Belirsizlik: doğal durumlar bilinir ama olasılıkları bilinmez. Risk: doğal durumlar ve olasılıkları bilinir."],
-      ["Yönetim kademesine göre","Stratejik: üst düzey, uzun vadeli, belirsizlik ortamında verilir ve programlanmamıştır. Taktik: orta vadeli, risk ortamında, orta düzey yöneticiler verir. Operasyonel: günlük ve kısa süreli, belirlilik ortamında, alt düzey yöneticiler verir."],
-      ["Diğer karar türleri","Programlanmış kararlar rutin olarak tekrarlanır, yöntemleri bellidir, karar vericinin müdahalesi gerekmez. Programlanmamış kararlar özgündür. Statik kararlar bir kez verilir; dinamik kararlar birbirine bağlıdır. Tek ya da çok kriterli kararlar; bireysel ya da grup kararları."],
-      ["Karar sürecinin 6 adımı","1) Problemin ifade edilmesi. 2) Amaç ve hedeflerin belirlenmesi. 3) Bilgi toplanması. 4) Seçeneklerin ifade edilmesi. 5) Seçeneklerin kriterlerle değerlendirilmesi. 6) En uygun seçeneğin belirlenmesi."],
-      ["İyi kararın özellikleri","Etkili: problemi çözme derecesi. Verimli: maliyetin öngörülen düzeyde kalması. Uygulanabilir. Zamanında verilmiş."]
-    ]},
-    {"no":2,"ad":"Belirsizlik Ortamında Karar","kartlar":[
-      ["Belirsizlik","Doğal durumlar bilinir ama ortaya çıkma olasılıkları bilinmez. Bu ortamdaki ölçütler karar vericinin psikolojik durumunu yansıtır."],
-      ["İyimserlik (Plunger)","'Benim için hep en iyisi olur.' Kazanç probleminde her satırın en büyüğü alınır, bunların en büyüğü seçilir (maks-maks). Maliyet probleminde her satırın en küçüğü alınır, bunların en küçüğü seçilir (min-min)."],
-      ["Kötümserlik (Wald)","'Benim için hep en kötüsü olur.' Kazanç probleminde her satırın en küçüğü alınır, bunların en büyüğü seçilir (maks-min). Maliyet probleminde her satırın en büyüğü alınır, bunların en küçüğü seçilir (min-maks)."],
-      ["Uzlaşma (Hurwicz)","α iyimserlik katsayısıdır ve 0 ile 1 arasındadır; α=1 iyimser, α=0 kötümser demektir. Kazanç: maks{α·satır maks + (1−α)·satır min}. Maliyet: min{α·satır min + (1−α)·satır maks}."],
-      ["Eş olasılık (Laplace)","Her doğal durumun olasılığı 1/m kabul edilir, böylece ortam risk ortamına dönüşür. Her satırın aritmetik ortalaması hesaplanır. Kazanç probleminde en büyük, maliyet probleminde en küçük ortalama seçilir."]
-    ]},
-    {"no":3,"ad":"Risk Ortamında Karar","kartlar":[
-      ["Risk","Karar modellerinde risk 'en iyi çözümden sapma' demektir. Risk ortamında doğal durumların olasılıkları bilinir ve olasılıkların toplamı 1 olmalıdır."],
-      ["En iyi beklenen değer (EMV)","En çok kullanılan ölçüttür. Her satırda Σ(sonuç × olasılık) hesaplanır. Kazanç probleminde en büyük, maliyet probleminde en küçük değer seçilir."],
-      ["En büyük olasılık ölçütü","Yalnızca olasılığı en yüksek doğal duruma bakılır ve o sütunda en iyi değere sahip seçenek seçilir. Hesaplaması en kolay ama en zayıf ölçüttür, çünkü tek bir doğal durumu dikkate alır."],
-      ["Hırs düzeyi ölçütü","Hırs düzeyi, karar vericinin kabul edebileceği en düşük katkı ya da katlanabileceği en yüksek maliyettir. Amaç en büyüklemek değil, tatmin olmaktır. Her seçenek için hırs düzeyine ulaşma olasılığı hesaplanır ve olasılığı en büyük olan seçilir."]
-    ]},
-    {"no":4,"ad":"Karar Ağacı ve Bayes Teoremi","kartlar":[
-      ["Karar ağacı","Problemin tüm öğelerini geometrik sembollerle gösteren grafiksel bir tekniktir. Özellikle ardışık kararlar için kullanışlıdır. Ağaç soldan sağa çizilir."],
-      ["Düğümler","Karar düğümü kare ile gösterilir ve karar değişkenini temsil eder; ilk düğüm genellikle karar düğümüdür (kök düğüm). Şans düğümü daire ile gösterilir ve rassal değişkeni (doğal durumları) temsil eder. Bitiş düğümü kısa bir düşey çizgiyle gösterilir."],
-      ["Dal, senaryo, sonuç","Karar düğümünden çıkan çizgi karar dalı, şans düğümünden çıkan çizgi şans dalıdır. Bir şans düğümünden çıkan olasılıkların toplamı 1'dir. Bitişe giden yola senaryo denir. Sonuç gelir ile maliyet arasındaki farktır ve negatif olabilir."],
-      ["Çözüm: geriye doğru katlama","Çözüm sağdan sola yapılır. Şans düğümünde Σ(sonuç × olasılık) hesaplanır. Karar düğümünde en iyi seçenek seçilir, diğer dallar // ile işaretlenip elenir."],
-      ["Bayes teoremi","Önsel (başlangıç) olasılıklar, sonradan elde edilen ek bilgiyle güncellenir. P(Ai|B) = P(B|Ai)·P(Ai) / Σ P(B|Ai)·P(Ai)."],
-      ["Bayes örneği","Ürünlerin %25'i A makinesinden (%10'u bozuk), %75'i B makinesinden (%20'si bozuk) çıkıyor. P(bozuk) = 0,025 + 0,15 = 0,175. P(A | bozuk) = 0,025 / 0,175 ≈ %14,29."]
-    ]}
-  ],
-  "sorular": [
-    {"id":"u1-01","u":1,"s":"Belirlenen amaca ulaşmak için eldeki olanak ve koşulları dikkate alarak uygulanabilecek hareket biçimlerinden en uygun olanı seçmeye ne ad verilir?","c":["Karar verme","Strateji geliştirme","Beyin fırtınası","Aksiyon alma","Sistem analizi"],"d":0,"a":"'Karar' bir sonuçtur, 'karar verme' ise o sonuca götüren süreçtir."},
-    {"id":"u1-02","u":1,"s":"Karar sonucunda neye ulaşılmak istendiğinin ifadesine ne ad verilir?","c":["Amaç","Hedef","Kriter","Seçenek","Doğal durum"],"d":0,"a":"Hedef, amaca ulaşmak için yerine getirilmesi gereken şeydir."},
-    {"id":"u1-03","u":1,"s":"Aşağıdakilerden hangisi karar problemi elemanlarından 'amaç'a örnektir?","c":["Birim zamanda hizmet alan kişi sayısının en büyüklenmesi","Satışların %5 artırılması","Döviz kurunun düşmesi","Yeni makinenin fiyatının düşük olması","Teşvik koşullarının iyileşmesi"],"d":0,"a":"Amaç genellikle bir en büyükleme ya da en küçüklemedir. 'Satışların %5 artırılması' bir hedeftir. İki yıl sınavda çıktı."},
-    {"id":"u1-04","u":1,"s":"Seçeneklerin hangi açılardan değerlendirileceği ya da karar vericinin amaca ulaşmada kabul edebileceği değere ilişkin tutumuna ne ad verilir?","c":["Karar kriteri","Doğal durum","Amaç","Seçenek","Hedef"],"d":0,"a":"Karar üzerinde etkili olan sayısal büyüklükler karar kriterlerine karşılık gelir."},
-    {"id":"u1-05","u":1,"s":"Bir karar probleminde çevresel faktörlere ilişkin belirsizlik hangisinin belirlenmesiyle azaltılır?","c":["Olasılıklar","Hedefler","Sonuçlar","Doğal durumlar","Seçenekler"],"d":0,"a":"Olasılıklar geçmiş verilerden (objektif) ya da kişisel yargıdan (sübjektif) tahmin edilir. İki yıl sınavda çıktı."},
-    {"id":"u1-06","u":1,"s":"I. Amaç  II. Araştırma yöntemleri  III. Seçenekler  IV. 5N-1K tablosu  V. Doğal durumlar\nBunlardan hangileri karar probleminin elemanlarıdır?","c":["I, III ve V","II ve IV","I, II ve IV","II, III ve IV","III, IV ve V"],"d":0,"a":"Karar probleminin elemanları karar verici, amaç ve kriterler, seçenekler, doğal durumlar, olasılıklar ve sonuçlardır."},
-    {"id":"u1-07","u":1,"s":"Karar probleminin tüm bileşenlerini ve sonuçlarını gösteren tabloya ne ad verilir?","c":["Strateji tablosu","Frekans tablosu","Varyans tablosu","Ortalamalar tablosu","Kesin olay tablosu"],"d":0,"a":"Strateji tablosundaki her hücre bir seçenek ve doğal durum ikilisinin sonucunu gösterir."},
-    {"id":"u1-08","u":1,"s":"I. Sezgisel  II. Tecrübeye dayalı  III. Bilimsel  IV. Klasik  V. Dinamik\nBunlardan hangileri karar problemlerinin çözüm yaklaşımlarıdır?","c":["I, II ve III","I ve V","I ve IV","II ve V","III, IV ve V"],"d":0,"a":"Bunlara ek olarak uzman görüşü ve rastgele seçim de sayılabilir."},
-    {"id":"u1-09","u":1,"s":"Karar vericinin doğal durumları tanımlayabildiği VE bunların olasılıklarını belirleyecek bilgiye sahip olduğu ortam hangisidir?","c":["Risk ortamı","Belirsizlik ortamı","Belirlilik ortamı","Programlanmış karar ortamı","Operasyonel ortam"],"d":0,"a":"Olasılıklar bilinmiyorsa ortam belirsizlik ortamıdır."},
-    {"id":"u1-10","u":1,"s":"Doğal durumların ortaya çıkma olasılıklarının bilinmediği karar verme durumu nasıl tanımlanır?","c":["Belirsizlik ortamında karar verme","Risk ortamında karar verme","Belirlilik ortamında karar verme","Taktiksel ortamda karar verme","Operasyonel ortamda karar verme"],"d":0,"a":"Belirlilik ortamında ise doğal durumlar kesin olarak bilinir."},
-    {"id":"u1-11","u":1,"s":"Doğrusal programlama ve hedef programlama gibi matematiksel teknikler hangi karar ortamındaki problemlerin çözümünde kullanılır?","c":["Belirlilik ortamı","Belirsizlik ortamı","Risk ortamı","Grup karar ortamı","Dinamik ortam"],"d":0,"a":"Bu tekniklerin ayrıntıları Yöneylem Araştırması dersinde ele alınır."},
-    {"id":"u1-12","u":1,"s":"Günlük konuları içeren, kısa süreli olan ve alt düzey yöneticilerin yetki alanına giren kararlar hangi sınıftadır?","c":["Operasyonel kararlar","Taktik kararlar","Stratejik kararlar","Programlanmamış kararlar","Risk taşıyan kararlar"],"d":0,"a":"Operasyonel kararlar belirlilik ortamında verilir. İki yıl sınavda çıktı."},
-    {"id":"u1-13","u":1,"s":"Bir pasta fırınının toptancıya vereceği günlük un sipariş miktarı kararı yönetim kademesine göre hangi sınıftadır?","c":["Operasyonel","Stratejik","Taktik","Programlanmamış","Statik"],"d":0,"a":"Günlük ve rutin bir karar olduğu için operasyoneldir."},
-    {"id":"u1-14","u":1,"s":"Üretimde yeni bir teknoloji kullanma kararı yönetim kademesine göre hangi sınıftadır?","c":["Stratejik karar","Taktik karar","Operasyonel karar","Belirlilik ortamında karar","Grup kararı"],"d":0,"a":"Uzun vadeli ve belirsizlik içeren bir karar olduğu için stratejiktir."},
-    {"id":"u1-15","u":1,"s":"Orta vadede yapılacak faaliyetlere ilişkin olan, genellikle risk ortamında ve orta düzey yöneticilerce verilen kararlar hangileridir?","c":["Taktik kararlar","Stratejik kararlar","Operasyonel kararlar","Statik kararlar","Programlanmış kararlar"],"d":0,"a":"Stratejik kararlar üst düzeyde, belirsizlik ortamında verilir."},
-    {"id":"u1-16","u":1,"s":"I. Rutin tekrarlanan kararlardır.  II. Çözüm yolu ve yöntemi önceden belirlidir.  III. Karar vericinin müdahalesi gerekir.  IV. Karmaşık yapıdadır.\nProgramlanmış kararlarla ilgili hangileri doğrudur?","c":["I ve II","Yalnız III","II ve IV","I, II ve III","II, III ve IV"],"d":0,"a":"Programlanmış kararlarda karar vericinin müdahalesi gerekmez."},
-    {"id":"u1-17","u":1,"s":"Ahmet Bey dört otomobil arasından fiyat, konfor, güvenlik ve bakım ücretine göre tek başına seçim yapıyor. Bu karar hangi sınıftadır?","c":["Bireysel karar – Çok kriterli karar","Bireysel karar – Tek kriterli karar","Grup kararı – Çok kriterli karar","Grup kararı – Tek kriterli karar","Bireysel karar – Dinamik karar"],"d":0,"a":"Kararı tek kişi veriyor ve dört kriter kullanıyor."},
-    {"id":"u1-18","u":1,"s":"Hasan Bey bisiklet seçerken fiyat, servis ağı ve garanti süresine bakıyor. Karar verirken dikkate aldığı kriter sayısı kaçtır?","c":["3","1","2","4","5"],"d":0,"a":"Fiyat, servis ağı ve garanti olmak üzere üç kriter var. Model sayısı (4) seçenek sayısıdır, kriter sayısı değildir."},
-    {"id":"u1-19","u":1,"s":"Karar verme sürecinin ilk adımında karar verici ne yapar?","c":["Problemi ifade eder.","Doğal durumları tespit eder.","Seçenekleri belirler.","Bütçeyi belirler.","En uygun seçeneği uygular."],"d":0,"a":"Sonraki adımlar: amaç ve hedefler, bilgi toplama, seçenekler, değerlendirme ve en uygun seçeneğin belirlenmesi."},
-    {"id":"u1-20","u":1,"s":"Karar verme sürecinde 'problemin çözümü ile ulaşılmak istenen nedir?' sorusu neyi belirlemek için sorulur?","c":["Amacı","Kriterleri","Seçenekleri","En uygun seçeneği","Çözüm tekniğini"],"d":0,"a":"Bu soru sürecin 2. adımıdır: amaç ve hedeflerin belirlenmesi."},
-    {"id":"u1-21","u":1,"s":"Kararın uygulanmasında ortaya çıkan maliyetin öngörülen düzeyde kalması iyi kararın hangi özelliğidir?","c":["Kararın verimli olması","Kararın etkili olması","Kararın uygulanabilir olması","Kararın zamanında verilmesi","Doğru teknikle verilmesi"],"d":0,"a":"Etkililik problemi çözme derecesiyle ölçülür, verimlilik maliyetle."},
-    {"id":"u1-22","u":1,"s":"Aşağıdakilerden hangisi yöneticilerin doğru karar vermesini zorlaştıran nedenlerden biridir?","c":["Ulaşılmak istenen amaçların iyi tanımlanmamış olması","Problemin tek bir bölümü ilgilendirmesi","Tek bir seçeneğin olması","İşletmenin farklı ürünler üretmesi","Karar vericilerin farklı uzmanlıklara sahip olması"],"d":0,"a":"Tek seçenek varsa zaten karar verme durumu oluşmaz."},
-    {"id":"u1-23","u":1,"s":"Bir klima üreticisi yeni modeli 'üretmek' ya da 'üretmemek' arasında karar verecek. Talep yazın sıcaklığına bağlı: ortalama, ortalama altı, ortalama üstü. Doğal durum ve seçenek sayıları sırasıyla kaçtır?","c":["3 ve 2","2 ve 3","3 ve 3","2 ve 2","1 ve 3"],"d":0,"a":"Sıcaklık senaryoları doğal durumlardır (3), üretme kararları seçeneklerdir (2)."},
-
-    {"id":"u2-01","u":2,"s":"Aşağıdakilerden hangisi belirsizlik ortamında kullanılan karar ölçütlerinden biridir?","c":["Uzlaşma ölçütü","En iyi beklenen değer ölçütü","En büyük olasılık ölçütü","Hırs düzeyi ölçütü","Karar ağacı ölçütü"],"d":0,"a":"Belirsizlik ölçütleri iyimserlik, kötümserlik, uzlaşma ve eş olasılıktır. Diğerleri risk ortamı ölçütleridir."},
-    {"id":"u2-02","u":2,"s":"Kazanç yapılı bir problemde kötümserlik ölçütünü uygulayan karar verici ne yapar?","c":["Her satırın en küçüğünü belirler, bunların en büyüğünü seçer.","Her satırın en büyüğünü belirler, bunların en küçüğünü seçer.","Her satırın en büyüğünü belirler, bunların en büyüğünü seçer.","Her satırın ortalamasını alır.","En olası sütuna bakar."],"d":0,"a":"Bu yönteme maks-min denir. 'Kazanabileceğim en küçük kazançlardan en büyüğünü seçerim' anlayışıdır."},
-    {"id":"u2-03","u":2,"s":"Maliyet yapılı bir problemde iyimserlik ölçütünü uygulayan karar verici ne yapar?","c":["Her satırın en küçük maliyetini belirler, bunların en küçüğünü seçer.","Her satırın en büyük maliyetini belirler, bunların en küçüğünü seçer.","Her satırın en büyük maliyetini belirler, bunların en büyüğünü seçer.","Satır ortalamalarının en küçüğünü seçer.","Olasılıklarla çarpar."],"d":0,"a":"Bu yönteme min-min denir. İyimser karar verici en iyi durumun gerçekleşeceğini varsayar."},
-    {"id":"u2-04","u":2,"s":"İyimserlik ölçütünü geliştiren kişi kimdir?","c":["Plunger","Wald","Hurwicz","Laplace","Bayes"],"d":0,"a":"Kötümserlik Wald'a, uzlaşma Hurwicz'e, eş olasılık Laplace'a aittir."},
-    {"id":"u2-05","u":2,"s":"'Benim için hep en kötü durumlar ortaya çıkar' felsefesine dayanan ve Wald tarafından önerilen ölçüt hangisidir?","c":["Kötümserlik","İyimserlik","Uzlaşma","Eş olasılık","Hırs düzeyi"],"d":0,"a":"Kazanç probleminde maks-min, maliyet probleminde min-maks uygulanır."},
-    {"id":"u2-06","u":2,"s":"Laplace, doğal durumlardan birinin diğerlerinden daha olası olduğuna dair tutarlı bir neden yoksa her durumun aynı olasılıkla gerçekleşeceğini kabul eden ------- ölçütünü önermiştir.","c":["eş olasılık","Hurwicz","risk","durağan durum","olanaklı olay"],"d":0,"a":"Her durumun olasılığı 1/m kabul edilir ve satır ortalamaları karşılaştırılır."},
-    {"id":"u2-07","u":2,"s":"Hurwicz'in uzlaşma ölçütündeki α katsayısı için hangisi doğrudur?","c":["0 ile 1 arasındadır; α = 1 tam iyimser karar vericiyi gösterir.","α = 1 tam kötümser karar vericiyi gösterir.","α negatif değer alabilir.","α her zaman 0,5'tir.","α doğal durum sayısını gösterir."],"d":0,"a":"α = 0 tam kötümser demektir."},
-    {"id":"u2-08","u":2,"s":"Kazanç tablosu (doğal durumlar D1, D2, D3):\nA1: 50, 20, -10\nA2: 30, 25, 15\nA3: 80, 10, -30\nİyimserlik ölçütüne göre seçilecek seçenek ve değeri nedir?","c":["A3; 80","A1; 50","A2; 30","A2; 15","A1; -10"],"d":0,"a":"Satır maksimumları 50, 30 ve 80'dir. Bunların en büyüğü 80'dir (A3)."},
-    {"id":"u2-09","u":2,"s":"Kazanç tablosu:\nA1: 50, 20, -10\nA2: 30, 25, 15\nA3: 80, 10, -30\nKötümserlik ölçütüne göre seçilecek seçenek ve değeri nedir?","c":["A2; 15","A1; -10","A3; -30","A3; 80","A2; 30"],"d":0,"a":"Satır minimumları -10, 15 ve -30'dur. Bunların en büyüğü 15'tir (A2)."},
-    {"id":"u2-10","u":2,"s":"Kazanç tablosu:\nA1: 50, 20, -10\nA2: 30, 25, 15\nA3: 80, 10, -30\nα = 0,6 için uzlaşma (Hurwicz) ölçütüne göre en iyi değer kaçtır?","c":["36 (A3)","26 (A1)","24 (A2)","80 (A3)","15 (A2)"],"d":0,"a":"A1: 0,6·50 + 0,4·(−10) = 26. A2: 0,6·30 + 0,4·15 = 24. A3: 0,6·80 + 0,4·(−30) = 36."},
-    {"id":"u2-11","u":2,"s":"Kazanç tablosu:\nA1: 50, 20, -10\nA2: 30, 25, 15\nA3: 80, 10, -30\nEş olasılık (Laplace) ölçütüne göre en iyi seçeneğin değeri kaçtır?","c":["23,33 (A2)","20 (A1)","20 (A3)","26,67 (A3)","15 (A2)"],"d":0,"a":"Satır ortalamaları: A1 = 60/3 = 20; A2 = 70/3 ≈ 23,33; A3 = 60/3 = 20."},
-    {"id":"u2-12","u":2,"s":"Maliyet tablosu (kur aynı, yükselir, düşer):\nC1: 40, 60, 75\nC2: 20, 53, 90\nC3: 34, 45, 64\nKötümserlik ölçütüne göre seçilen projenin maliyeti kaçtır?","c":["64","20","34","75","90"],"d":0,"a":"Maliyette satır maksimumları alınır: 75, 90 ve 64. Bunların en küçüğü 64'tür (min-maks)."},
-    {"id":"u2-13","u":2,"s":"Maliyet tablosu:\nC1: 40, 60, 75\nC2: 20, 53, 90\nC3: 34, 45, 64\nİyimserlik ölçütüne göre seçilen projenin maliyeti kaçtır?","c":["20","34","40","64","53"],"d":0,"a":"Satır minimumları 40, 20 ve 34'tür. Bunların en küçüğü 20'dir (min-min)."},
-    {"id":"u2-14","u":2,"s":"Maliyet tablosu:\nC1: 40, 60, 75\nC2: 20, 53, 90\nC3: 34, 45, 64\nEş olasılık ölçütüne göre en iyi seçeneğin değeri kaçtır?","c":["47,67","54,33","58,33","64","43,3"],"d":0,"a":"Satır ortalamaları 58,33; 54,33 ve 47,67'dir. Maliyette en küçüğü seçilir."},
-    {"id":"u2-15","u":2,"s":"Eş olasılık ölçütü uygulandığında karar ortamı neye dönüşür?","c":["Risk ortamına","Belirlilik ortamına","Belirsizlik ortamına","Grup karar ortamına","Dinamik ortama"],"d":0,"a":"Her doğal duruma 1/m olasılık atandığı için ortam risk ortamı olur."},
-    {"id":"u2-16","u":2,"s":"Belirsizlik ortamındaki karar ölçütlerinin ortak özelliği nedir?","c":["Karar vericinin psikolojik durumunu yansıtırlar.","Olasılıkların bilinmesini gerektirirler.","Yalnızca maliyet problemlerinde kullanılırlar.","Karar ağacı gerektirirler.","Bayes teoremine dayanırlar."],"d":0,"a":"İyimser, kötümser ya da arada bir tutum ölçütlere yansır."},
-    {"id":"u2-17","u":2,"s":"Maliyet yapılı problemde Hurwicz ölçütünün formülü hangisidir?","c":["EnKüçük{ α·EnKüçük(sij) + (1−α)·EnBüyük(sij) }","EnBüyük{ α·EnBüyük(sij) + (1−α)·EnKüçük(sij) }","EnKüçük{ EnBüyük(sij) }","EnBüyük{ EnKüçük(sij) }","Σ sij / m"],"d":0,"a":"Kazanç probleminde formül EnBüyük{ α·EnBüyük + (1−α)·EnKüçük } şeklindedir."},
-    {"id":"u2-18","u":2,"s":"Hurwicz ölçütünde α = 0 alınırsa sonuç hangi ölçütle aynı olur?","c":["Kötümserlik ölçütü","İyimserlik ölçütü","Eş olasılık ölçütü","Beklenen değer ölçütü","Hırs düzeyi ölçütü"],"d":0,"a":"α = 1 alınırsa sonuç iyimserlik ölçütüyle aynı olur."},
-    {"id":"u2-19","u":2,"s":"------- söz konusu olduğunda karar verici her alternatifin getirisini ya da bedelini farklı karar ölçütlerine göre hesaplayarak içinde bulunduğu duruma en uygun alternatifi seçer.","c":["Belirsizlik ortamı","En iyi beklenen değer ölçütü","Hırs düzeyi ölçütü","Tam bilginin beklenen değeri","En büyük olasılık ölçütü"],"d":0,"a":"Belirsizlik ortamında karar verici iyimserlik, kötümserlik gibi farklı ölçütlerden birini seçer."},
-    {"id":"u2-20","u":2,"s":"Belirsizlik ortamı örneğinde, yatırımcının hiç araştırma yapmadan bir yakınına güvenerek apartman inşaatına ortak olması karar sürecinde neyin eksikliğini gösterir?","c":["Kontrol edilemeyen değişkene (talep) ilişkin bilginin ve olasılıkların bilinmemesi","Seçeneklerin olmaması","Amacın olmaması","Karar vericinin olmaması","Sonuçların sayısal olması"],"d":0,"a":"Talep miktarı kontrol edilemeyen bir değişkendi ve alacağı değer başlangıçta bilinmiyordu."},
-
-    {"id":"u3-01","u":3,"s":"Karar modellerinde risk kavramı nasıl tanımlanır?","c":["En iyi çözümden sapma","Kâr kaybı olasılığı","Belirsizliğin tamamen ortadan kalkması","Doğal durum sayısı","Seçenekler arası fark"],"d":0,"a":"Risk ortamında karar verici doğal durumların olasılıklarını bilir."},
-    {"id":"u3-02","u":3,"s":"Risk ortamında doğal durum olasılıkları için hangisi zorunludur?","c":["Her durum için olasılık belirlenmeli ve toplamları 1 olmalıdır.","Olasılıklar eşit olmalıdır.","Olasılıkların toplamı 100'den büyük olmalıdır.","Yalnızca en olası durumun olasılığı bilinmelidir.","Olasılıklar negatif olabilir."],"d":0,"a":"Olasılıklar 0 ile 1 arasında değer alır."},
-    {"id":"u3-03","u":3,"s":"Risk ortamında en çok kullanılan ve EMV kısaltmasıyla gösterilen ölçüt hangisidir?","c":["En iyi beklenen değer ölçütü","En büyük olasılık ölçütü","Hırs düzeyi ölçütü","Uzlaşma ölçütü","Kötümserlik ölçütü"],"d":0,"a":"EMV: expected monetary value (beklenen parasal değer)."},
-    {"id":"u3-04","u":3,"s":"Kazanç tablosu (olasılıklar: D1 = 0,3; D2 = 0,5; D3 = 0,2):\nA1: 50, 20, -10\nA2: 30, 25, 15\nA3: 80, 10, -30\nEn iyi beklenen değer ölçütüne göre seçilecek seçenek ve değeri nedir?","c":["A2; 24,5","A1; 23","A3; 23","A3; 80","A2; 25"],"d":0,"a":"A1 = 15 + 10 − 2 = 23. A2 = 9 + 12,5 + 3 = 24,5. A3 = 24 + 5 − 6 = 23."},
-    {"id":"u3-05","u":3,"s":"Aynı tabloda (olasılıklar 0,3 / 0,5 / 0,2) en büyük olasılık ölçütüne göre hangi seçenek seçilir?","c":["A2","A1","A3","A1 ve A3","Seçim yapılamaz"],"d":0,"a":"En olası durum D2'dir (0,5). Bu sütunda A1 = 20, A2 = 25, A3 = 10; en büyük değer A2'dedir."},
-    {"id":"u3-06","u":3,"s":"Aynı tabloda hırs düzeyi 25 (en az 25 kazanç) olarak belirlenirse hangi seçenek seçilir?","c":["A2 (olasılık 0,8)","A1 (olasılık 0,3)","A3 (olasılık 0,3)","A3 (olasılık 0,8)","A1 (olasılık 0,8)"],"d":0,"a":"25 ve üzerinde kazanç olasılığı: A1 için yalnızca D1 (0,3); A2 için D1 + D2 (0,8); A3 için yalnızca D1 (0,3)."},
-    {"id":"u3-07","u":3,"s":"Karar vericinin kabul edebileceği en düşük katkıya ya da katlanabileceği en yüksek maliyete ne ad verilir?","c":["Hırs düzeyi","Beklenen değer","Uzlaşma katsayısı","Fırsat kaybı","Önsel olasılık"],"d":0,"a":"Hırs düzeyi ölçütünde en büyükleme ya da en küçükleme yoktur; tatmin olma düzeyi esastır."},
-    {"id":"u3-08","u":3,"s":"Hırs düzeyi ölçütünde birden fazla strateji hırs düzeyini karşılarsa hangisi seçilir?","c":["Hırs düzeyine ulaşma olasılığı en büyük olan","En yüksek kazançlı olan","İlk sıradaki","En düşük maliyetli olan","Rastgele biri"],"d":0,"a":"Bu strateji, karar vericiyi hırs düzeyine ulaştırmada en olası stratejidir."},
-    {"id":"u3-09","u":3,"s":"En büyük olasılık ölçütü neden diğer ölçütlere göre daha zayıf kabul edilir?","c":["Yalnızca tek bir doğal durumu dikkate aldığı için","Hesaplaması çok zor olduğu için","Olasılık kullanmadığı için","Yalnızca maliyet problemlerinde kullanıldığı için","Karar ağacı gerektirdiği için"],"d":0,"a":"Olasılığı düşük bir olay da gerçekleşebilir, ama bu ölçüt o olayı hiç dikkate almaz."},
-    {"id":"u3-10","u":3,"s":"Maliyet yapılı bir problemde en iyi beklenen değer ölçütüne göre hangi seçenek seçilir?","c":["Beklenen değeri en küçük olan","Beklenen değeri en büyük olan","En olası durumdaki en büyük değer","Satır maksimumlarının en küçüğü","Satır ortalamalarının en büyüğü"],"d":0,"a":"Kazanç probleminde ise beklenen değeri en büyük olan seçilir."},
-    {"id":"u3-11","u":3,"s":"Aşağıdakilerden hangisi risk ortamında kullanılan ölçütlerden biri değildir?","c":["Kötümserlik ölçütü","En iyi beklenen değer ölçütü","En büyük olasılık ölçütü","Hırs düzeyi ölçütü","Hiçbiri, hepsi risk ölçütüdür."],"d":0,"a":"Kötümserlik bir belirsizlik ortamı ölçütüdür."},
-    {"id":"u3-12","u":3,"s":"Maliyet yapılı bir problemde hırs düzeyi ölçütünde hangi stratejiler kabul edilir?","c":["Maliyeti hırs düzeyine eşit ya da daha düşük olanlar","Maliyeti hırs düzeyinden yüksek olanlar","Yalnızca maliyeti en düşük olan","Beklenen değeri en büyük olan","Tümü"],"d":0,"a":"Kazanç probleminde ise kazancı hırs düzeyine eşit ya da daha yüksek olanlar kabul edilir."},
-    {"id":"u3-13","u":3,"s":"Olasılıkları 0,4 ve 0,6 olan iki doğal durumda bir seçeneğin sonuçları 100 ve 50'dir. Bu seçeneğin beklenen değeri kaçtır?","c":["70","75","60","150","50"],"d":0,"a":"0,4 · 100 + 0,6 · 50 = 40 + 30 = 70."},
-    {"id":"u3-14","u":3,"s":"Risk ortamında karar verirken olasılığı düşük bir doğal duruma yüksek olasılık atanırsa ne olur?","c":["Karar vericinin kararı yanlış olabilir.","Karar her zaman doğru çıkar.","Ortam belirlilik ortamına dönüşür.","Beklenen değer değişmez.","Hırs düzeyi otomatik olarak artar."],"d":0,"a":"Bu yüzden risk ortamında olasılıkların doğru belirlenmesi çok önemlidir."},
-    {"id":"u3-15","u":3,"s":"Doğal durum olasılıklarının bilinmesi karar vericiye hangi avantajı sağlar?","c":["Seçtiği alternatifte ne düzeyde risk aldığını öngörebilmeyi","Kesin sonucu bilmeyi","Seçenek sayısını artırmayı","Kriterleri ortadan kaldırmayı","Maliyeti sıfırlamayı"],"d":0,"a":"Risk ortamında riskin düzeyi ölçülebilir hale gelir."},
-    {"id":"u3-16","u":3,"s":"En büyük olasılık ölçütü maliyet yapılı bir problemde nasıl uygulanır?","c":["En olası doğal durumda en küçük maliyetli seçenek seçilir.","En olası durumda en büyük maliyetli seçenek seçilir.","Tüm durumların ortalaması alınır.","Satır minimumları karşılaştırılır.","Hırs düzeyi belirlenir."],"d":0,"a":"Kazanç probleminde ise en olası durumda en yüksek kazançlı seçenek seçilir."},
-
-    {"id":"u4-01","u":4,"s":"Karar probleminin tüm öğelerini geometrik sembollerle gösteren ve ağaç üzerinde beklenen değer hesaplamalarıyla çözüm sağlayan grafiksel teknik hangisidir?","c":["Karar ağacı","Strateji tablosu","Bayes teoremi","Hırs düzeyi","Pareto diyagramı"],"d":0,"a":"Karar ağacı, özellikle ardışık kararların gösterimi ve çözümü için kullanışlıdır."},
-    {"id":"u4-02","u":4,"s":"Karar ağacında kare ile gösterilen ve karar değişkenini temsil eden düğüm hangisidir?","c":["Karar düğümü","Şans düğümü","Bitiş düğümü","Sonuç düğümü","Olasılık düğümü"],"d":0,"a":"İlk düğüm genellikle karar düğümüdür ve kök düğüm olarak da adlandırılır."},
-    {"id":"u4-03","u":4,"s":"Karar ağacında daire ile gösterilen ve doğal durumları (rassal değişkeni) temsil eden düğüm hangisidir?","c":["Şans düğümü","Karar düğümü","Bitiş düğümü","Kök düğüm","Senaryo düğümü"],"d":0,"a":"Şans düğümü en az iki olası sonucu gösterir."},
-    {"id":"u4-04","u":4,"s":"Karar ağacında bitiş düğümü nasıl gösterilir?","c":["Kısa düşey çizgi","Kare","Daire","Üçgen","Çift çizgi (//)"],"d":0,"a":"Çift çizgi (//) karar düğümünde elenen seçenekleri işaretlemek için kullanılır."},
-    {"id":"u4-05","u":4,"s":"Karar vericinin başlangıçtan bitiş düğümüne ulaşırken izlediği yola ne ad verilir?","c":["Senaryo","Dal","Kök","Strateji tablosu","Hırs düzeyi"],"d":0,"a":"Düğümleri birbirine bağlayan çizgilere dal denir."},
-    {"id":"u4-06","u":4,"s":"Karar ağacı oluşturulurken ve çözülürken izlenen yönler sırasıyla hangileridir?","c":["Soldan sağa; sağdan sola","Sağdan sola; soldan sağa","Yukarıdan aşağıya; aşağıdan yukarıya","Soldan sağa; soldan sağa","Ortadan dışa; dıştan ortaya"],"d":0,"a":"Çözüm yöntemine geriye doğru katlama (geriye doğru sonuç çıkarma) denir."},
-    {"id":"u4-07","u":4,"s":"Karar ağacının çözümünde kullanılan analiz yöntemi hangisidir?","c":["Geriye doğru katlama","İleriye doğru tarama","Simpleks yöntemi","Kuzeybatı köşe yöntemi","Monte Carlo"],"d":0,"a":"Ağacın en sonundaki düğümler önce analiz edilir, başlangıç düğümüne doğru ilerlenir."},
-    {"id":"u4-08","u":4,"s":"Bir şans düğümünden 0,6 olasılıkla 100 TL kâr, 0,4 olasılıkla 50 TL zarar (−50) çıkıyorsa düğümün beklenen değeri kaçtır?","c":["40","60","80","20","50"],"d":0,"a":"0,6 · 100 + 0,4 · (−50) = 60 − 20 = 40."},
-    {"id":"u4-09","u":4,"s":"Karar düğümünde seçilmeyen (elenen) seçenekler nasıl işaretlenir?","c":["Dal üzerine çift çizgi (//) çizilerek","Daire içine alınarak","Kırmızıya boyanarak","Kare ile","Silinerek"],"d":0,"a":"Karar düğümünde amaca en uygun (en büyük ya da en küçük) seçenek seçilir."},
-    {"id":"u4-10","u":4,"s":"Bir şans düğümünden çıkan dalların olasılıkları toplamı kaç olmalıdır?","c":["1","0","100","Dal sayısı kadar","0,5"],"d":0,"a":"Şans dallarının üzerindeki ondalık sayılar olasılıkları gösterir."},
-    {"id":"u4-11","u":4,"s":"Karar ağacında 'sonuç' için hangisi doğrudur?","c":["Toplam gelir ile maliyet arasındaki farktır; pozitif ya da negatif olabilir.","Her zaman pozitiftir.","Olasılık değeridir.","Yalnızca maliyeti gösterir.","Şans düğümünde yazılır."],"d":0,"a":"Pozitif sonuç net kâra, negatif sonuç net maliyete eşdeğerdir."},
-    {"id":"u4-12","u":4,"s":"Önsel bilgilerin sonradan yapılan araştırmalarla elde edilen ek bilgilerle ilişkilendirilmesinde kullanılan yaklaşım hangisidir?","c":["Bayes teoremi","Laplace ölçütü","Hurwicz ölçütü","Wald ölçütü","Karar ağacı"],"d":0,"a":"Önce önsel dağılım belirlenir, ardından ek bilgiyle sonsal (bilgi sonrası) dağılım bulunur."},
-    {"id":"u4-13","u":4,"s":"Bayes formülünde P(Ai) neyi ifade eder?","c":["Ai olayının önsel (başlangıç) olasılığını","B bilindiğinde Ai'nin olasılığını","Ai bilindiğinde B'nin olasılığını","B'nin toplam olasılığını","Sonsal olasılığı"],"d":0,"a":"P(B|Ai) olabilirlik, P(Ai|B) sonsal olasılıktır."},
-    {"id":"u4-14","u":4,"s":"Ürünlerin %25'i A makinesinde (%10 bozuk), %75'i B makinesinde (%20 bozuk) üretiliyor. Rastgele seçilen bir ürünün bozuk olma olasılığı kaçtır?","c":["0,175","0,15","0,025","0,30","0,125"],"d":0,"a":"0,25 · 0,10 + 0,75 · 0,20 = 0,025 + 0,15 = 0,175."},
-    {"id":"u4-15","u":4,"s":"Aynı örnekte seçilen ürünün bozuk olduğu biliniyorsa A makinesinden gelmiş olma olasılığı yaklaşık kaçtır?","c":["%14,29","%25","%10","%85,71","%17,5"],"d":0,"a":"P(A|bozuk) = 0,025 / 0,175 ≈ 0,1429."},
-    {"id":"u4-16","u":4,"s":"Aynı örnekte bozuk ürünün B makinesinden gelmiş olma olasılığı yaklaşık kaçtır?","c":["%85,71","%75","%20","%14,29","%15"],"d":0,"a":"0,15 / 0,175 ≈ 0,857. İki sonsal olasılığın toplamı 1'dir."},
-    {"id":"u4-17","u":4,"s":"Karar ağacının öğeleri arasında hangisi yer almaz?","c":["Regresyon katsayısı","Karar düğümü","Şans düğümü","Dal","Olasılık"],"d":0,"a":"Öğeler: karar düğümü, şans düğümü, bitiş düğümü, dal, sonuç ve olasılık."},
-    {"id":"u4-18","u":4,"s":"Tecrübe ve sezgilerin gerçek olasılık değerlerinden sapmasının nedeni nedir?","c":["İlişkisiz olayları birbirine neden-sonuç ilişkisi içindeymiş gibi yakıştırmak","Olasılıkların toplamının 1 olması","Karar ağacı kullanmak","Bayes teoremini uygulamak","Çok fazla veri toplamak"],"d":0,"a":"Ayrıntılar arttıkça her ayrıntının gerçekleşme olasılığı azalır. Bu yüzden grafiksel yaklaşımlar karar vericinin işini kolaylaştırır."},
-    {"id":"u4-19","u":4,"s":"Bir şans düğümünün beklenen değeri nasıl hesaplanır?","c":["Çıkan tüm dallarda sonuç × olasılık hesaplanıp toplanır.","Dalların en büyük sonucu alınır.","Dalların ortalaması alınır.","En olası dal seçilir.","Olasılıklar çarpılır."],"d":0,"a":"Karar düğümünde ise beklenen değerler karşılaştırılır ve en iyisi seçilir."}
-  ]
+ "id": "km",
+ "ad": "Karar Modelleri",
+ "kod": "YBS403U",
+ "sinav": "Ara sınav: 20 soru, Ünite 1-4",
+ "uniteler": [
+  {
+   "no": 1,
+   "ad": "Karar Süreci",
+   "kartlar": [
+    [
+     "Karar ve karar verme",
+     "Karar sonuçtur, kesin bir yargıdır. Karar verme ise o sonuca ulaşmak için izlenen süreçtir: amaca ulaşmak için eldeki olanak ve koşulları dikkate alarak hareket biçimleri arasından en uygun olanı seçmek. Karar verebilmek için en az iki seçenek gerekir."
+    ],
+    [
+     "Karar probleminin elemanları",
+     "Karar verici; amaç, hedefler ve kriterler; seçenekler; doğal durumlar; olasılıklar; sonuçlar."
+    ],
+    [
+     "Amaç ve hedef",
+     "Amaç, karar sonucunda neye ulaşılmak istendiğinin ifadesidir ve genellikle bir en büyükleme ya da en küçüklemedir (kârın en büyüklenmesi gibi). Hedef, amaca ulaşmak için yapılması gerekendir (satışları %5 artırmak gibi)."
+    ],
+    [
+     "Karar kriteri",
+     "Seçeneklerin hangi açılardan değerlendirileceği, ya da karar vericinin amaca ulaşmada kabul edebileceği değere ilişkin tutumu."
+    ],
+    [
+     "Doğal durumlar",
+     "Karar vericinin kontrolü dışındaki faktörlerdir; çevresel faktörler de denir. Bunlara ilişkin belirsizlik, olasılıkların belirlenmesiyle azaltılır."
+    ],
+    [
+     "Strateji tablosu",
+     "Her seçenek ve doğal durum ikilisine karşılık gelen sonuç değerlerinden oluşan matristir."
+    ],
+    [
+     "Çözüm yaklaşımları",
+     "Sezgisel, tecrübeye dayalı ve bilimsel yaklaşım. Bunlara ek olarak uzman görüşü ve rastgele seçim de sayılabilir."
+    ],
+    [
+     "Karar ortamları",
+     "Belirlilik: doğal durumlar kesin olarak bilinir (doğrusal programlama gibi teknikler kullanılır). Belirsizlik: doğal durumlar bilinir ama olasılıkları bilinmez. Risk: doğal durumlar ve olasılıkları bilinir."
+    ],
+    [
+     "Yönetim kademesine göre",
+     "Stratejik: üst düzey, uzun vadeli, belirsizlik ortamında verilir ve programlanmamıştır. Taktik: orta vadeli, risk ortamında, orta düzey yöneticiler verir. Operasyonel: günlük ve kısa süreli, belirlilik ortamında, alt düzey yöneticiler verir."
+    ],
+    [
+     "Diğer karar türleri",
+     "Programlanmış kararlar rutin olarak tekrarlanır, yöntemleri bellidir, karar vericinin müdahalesi gerekmez. Programlanmamış kararlar özgündür. Statik kararlar bir kez verilir; dinamik kararlar birbirine bağlıdır. Tek ya da çok kriterli kararlar; bireysel ya da grup kararları."
+    ],
+    [
+     "Karar sürecinin 6 adımı",
+     "1) Problemin ifade edilmesi. 2) Amaç ve hedeflerin belirlenmesi. 3) Bilgi toplanması. 4) Seçeneklerin ifade edilmesi. 5) Seçeneklerin kriterlerle değerlendirilmesi. 6) En uygun seçeneğin belirlenmesi."
+    ],
+    [
+     "İyi kararın özellikleri",
+     "Etkili: problemi çözme derecesi. Verimli: maliyetin öngörülen düzeyde kalması. Uygulanabilir. Zamanında verilmiş."
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Belirsizlik Ortamında Karar",
+   "kartlar": [
+    [
+     "Belirsizlik",
+     "Doğal durumlar bilinir ama ortaya çıkma olasılıkları bilinmez. Bu ortamdaki ölçütler karar vericinin psikolojik durumunu yansıtır."
+    ],
+    [
+     "İyimserlik (Plunger)",
+     "'Benim için hep en iyisi olur.' Kazanç probleminde her satırın en büyüğü alınır, bunların en büyüğü seçilir (maks-maks). Maliyet probleminde her satırın en küçüğü alınır, bunların en küçüğü seçilir (min-min)."
+    ],
+    [
+     "Kötümserlik (Wald)",
+     "'Benim için hep en kötüsü olur.' Kazanç probleminde her satırın en küçüğü alınır, bunların en büyüğü seçilir (maks-min). Maliyet probleminde her satırın en büyüğü alınır, bunların en küçüğü seçilir (min-maks)."
+    ],
+    [
+     "Uzlaşma (Hurwicz)",
+     "α iyimserlik katsayısıdır ve 0 ile 1 arasındadır; α=1 iyimser, α=0 kötümser demektir. Kazanç: maks{α·satır maks + (1−α)·satır min}. Maliyet: min{α·satır min + (1−α)·satır maks}."
+    ],
+    [
+     "Eş olasılık (Laplace)",
+     "Her doğal durumun olasılığı 1/m kabul edilir, böylece ortam risk ortamına dönüşür. Her satırın aritmetik ortalaması hesaplanır. Kazanç probleminde en büyük, maliyet probleminde en küçük ortalama seçilir."
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Risk Ortamında Karar",
+   "kartlar": [
+    [
+     "Risk",
+     "Karar modellerinde risk 'en iyi çözümden sapma' demektir. Risk ortamında doğal durumların olasılıkları bilinir ve olasılıkların toplamı 1 olmalıdır."
+    ],
+    [
+     "En iyi beklenen değer (EMV)",
+     "En çok kullanılan ölçüttür. Her satırda Σ(sonuç × olasılık) hesaplanır. Kazanç probleminde en büyük, maliyet probleminde en küçük değer seçilir."
+    ],
+    [
+     "En büyük olasılık ölçütü",
+     "Yalnızca olasılığı en yüksek doğal duruma bakılır ve o sütunda en iyi değere sahip seçenek seçilir. Hesaplaması en kolay ama en zayıf ölçüttür, çünkü tek bir doğal durumu dikkate alır."
+    ],
+    [
+     "Hırs düzeyi ölçütü",
+     "Hırs düzeyi, karar vericinin kabul edebileceği en düşük katkı ya da katlanabileceği en yüksek maliyettir. Amaç en büyüklemek değil, tatmin olmaktır. Her seçenek için hırs düzeyine ulaşma olasılığı hesaplanır ve olasılığı en büyük olan seçilir."
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Karar Ağacı ve Bayes Teoremi",
+   "kartlar": [
+    [
+     "Karar ağacı",
+     "Problemin tüm öğelerini geometrik sembollerle gösteren grafiksel bir tekniktir. Özellikle ardışık kararlar için kullanışlıdır. Ağaç soldan sağa çizilir."
+    ],
+    [
+     "Düğümler",
+     "Karar düğümü kare ile gösterilir ve karar değişkenini temsil eder; ilk düğüm genellikle karar düğümüdür (kök düğüm). Şans düğümü daire ile gösterilir ve rassal değişkeni (doğal durumları) temsil eder. Bitiş düğümü kısa bir düşey çizgiyle gösterilir."
+    ],
+    [
+     "Dal, senaryo, sonuç",
+     "Karar düğümünden çıkan çizgi karar dalı, şans düğümünden çıkan çizgi şans dalıdır. Bir şans düğümünden çıkan olasılıkların toplamı 1'dir. Bitişe giden yola senaryo denir. Sonuç gelir ile maliyet arasındaki farktır ve negatif olabilir."
+    ],
+    [
+     "Çözüm: geriye doğru katlama",
+     "Çözüm sağdan sola yapılır. Şans düğümünde Σ(sonuç × olasılık) hesaplanır. Karar düğümünde en iyi seçenek seçilir, diğer dallar // ile işaretlenip elenir."
+    ],
+    [
+     "Bayes teoremi",
+     "Önsel (başlangıç) olasılıklar, sonradan elde edilen ek bilgiyle güncellenir. P(Ai|B) = P(B|Ai)·P(Ai) / Σ P(B|Ai)·P(Ai)."
+    ],
+    [
+     "Bayes örneği",
+     "Ürünlerin %25'i A makinesinden (%10'u bozuk), %75'i B makinesinden (%20'si bozuk) çıkıyor. P(bozuk) = 0,025 + 0,15 = 0,175. P(A | bozuk) = 0,025 / 0,175 ≈ %14,29."
+    ]
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "id": "u1-01",
+   "u": 1,
+   "s": "Belirlenen amaca ulaşmak için eldeki olanak ve koşulları dikkate alarak uygulanabilecek hareket biçimlerinden en uygun olanı seçmeye ne ad verilir?",
+   "c": [
+    "Karar verme",
+    "Strateji geliştirme",
+    "Beyin fırtınası",
+    "Aksiyon alma",
+    "Sistem analizi"
+   ],
+   "d": 0,
+   "a": "'Karar' bir sonuçtur, 'karar verme' ise o sonuca götüren süreçtir."
+  },
+  {
+   "id": "u1-02",
+   "u": 1,
+   "s": "Karar sonucunda neye ulaşılmak istendiğinin ifadesine ne ad verilir?",
+   "c": [
+    "Amaç",
+    "Hedef",
+    "Kriter",
+    "Seçenek",
+    "Doğal durum"
+   ],
+   "d": 0,
+   "a": "Hedef, amaca ulaşmak için yerine getirilmesi gereken şeydir."
+  },
+  {
+   "id": "u1-03",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi karar problemi elemanlarından 'amaç'a örnektir?",
+   "c": [
+    "Birim zamanda hizmet alan kişi sayısının en büyüklenmesi",
+    "Satışların %5 artırılması",
+    "Döviz kurunun düşmesi",
+    "Yeni makinenin fiyatının düşük olması",
+    "Teşvik koşullarının iyileşmesi"
+   ],
+   "d": 0,
+   "a": "Amaç genellikle bir en büyükleme ya da en küçüklemedir. 'Satışların %5 artırılması' bir hedeftir. İki yıl sınavda çıktı."
+  },
+  {
+   "id": "u1-04",
+   "u": 1,
+   "s": "Seçeneklerin hangi açılardan değerlendirileceği ya da karar vericinin amaca ulaşmada kabul edebileceği değere ilişkin tutumuna ne ad verilir?",
+   "c": [
+    "Karar kriteri",
+    "Doğal durum",
+    "Amaç",
+    "Seçenek",
+    "Hedef"
+   ],
+   "d": 0,
+   "a": "Karar üzerinde etkili olan sayısal büyüklükler karar kriterlerine karşılık gelir."
+  },
+  {
+   "id": "u1-05",
+   "u": 1,
+   "s": "Bir karar probleminde çevresel faktörlere ilişkin belirsizlik hangisinin belirlenmesiyle azaltılır?",
+   "c": [
+    "Olasılıklar",
+    "Hedefler",
+    "Sonuçlar",
+    "Doğal durumlar",
+    "Seçenekler"
+   ],
+   "d": 0,
+   "a": "Olasılıklar geçmiş verilerden (objektif) ya da kişisel yargıdan (sübjektif) tahmin edilir. İki yıl sınavda çıktı."
+  },
+  {
+   "id": "u1-06",
+   "u": 1,
+   "s": "I. Amaç  II. Araştırma yöntemleri  III. Seçenekler  IV. 5N-1K tablosu  V. Doğal durumlar\nBunlardan hangileri karar probleminin elemanlarıdır?",
+   "c": [
+    "I, III ve V",
+    "II ve IV",
+    "I, II ve IV",
+    "II, III ve IV",
+    "III, IV ve V"
+   ],
+   "d": 0,
+   "a": "Karar probleminin elemanları karar verici, amaç ve kriterler, seçenekler, doğal durumlar, olasılıklar ve sonuçlardır."
+  },
+  {
+   "id": "u1-07",
+   "u": 1,
+   "s": "Karar probleminin tüm bileşenlerini ve sonuçlarını gösteren tabloya ne ad verilir?",
+   "c": [
+    "Strateji tablosu",
+    "Frekans tablosu",
+    "Varyans tablosu",
+    "Ortalamalar tablosu",
+    "Kesin olay tablosu"
+   ],
+   "d": 0,
+   "a": "Strateji tablosundaki her hücre bir seçenek ve doğal durum ikilisinin sonucunu gösterir."
+  },
+  {
+   "id": "u1-08",
+   "u": 1,
+   "s": "I. Sezgisel  II. Tecrübeye dayalı  III. Bilimsel  IV. Klasik  V. Dinamik\nBunlardan hangileri karar problemlerinin çözüm yaklaşımlarıdır?",
+   "c": [
+    "I, II ve III",
+    "I ve V",
+    "I ve IV",
+    "II ve V",
+    "III, IV ve V"
+   ],
+   "d": 0,
+   "a": "Bunlara ek olarak uzman görüşü ve rastgele seçim de sayılabilir."
+  },
+  {
+   "id": "u1-09",
+   "u": 1,
+   "s": "Karar vericinin doğal durumları tanımlayabildiği VE bunların olasılıklarını belirleyecek bilgiye sahip olduğu ortam hangisidir?",
+   "c": [
+    "Risk ortamı",
+    "Belirsizlik ortamı",
+    "Belirlilik ortamı",
+    "Programlanmış karar ortamı",
+    "Operasyonel ortam"
+   ],
+   "d": 0,
+   "a": "Olasılıklar bilinmiyorsa ortam belirsizlik ortamıdır."
+  },
+  {
+   "id": "u1-10",
+   "u": 1,
+   "s": "Doğal durumların ortaya çıkma olasılıklarının bilinmediği karar verme durumu nasıl tanımlanır?",
+   "c": [
+    "Belirsizlik ortamında karar verme",
+    "Risk ortamında karar verme",
+    "Belirlilik ortamında karar verme",
+    "Taktiksel ortamda karar verme",
+    "Operasyonel ortamda karar verme"
+   ],
+   "d": 0,
+   "a": "Belirlilik ortamında ise doğal durumlar kesin olarak bilinir."
+  },
+  {
+   "id": "u1-11",
+   "u": 1,
+   "s": "Doğrusal programlama ve hedef programlama gibi matematiksel teknikler hangi karar ortamındaki problemlerin çözümünde kullanılır?",
+   "c": [
+    "Belirlilik ortamı",
+    "Belirsizlik ortamı",
+    "Risk ortamı",
+    "Grup karar ortamı",
+    "Dinamik ortam"
+   ],
+   "d": 0,
+   "a": "Bu tekniklerin ayrıntıları Yöneylem Araştırması dersinde ele alınır."
+  },
+  {
+   "id": "u1-12",
+   "u": 1,
+   "s": "Günlük konuları içeren, kısa süreli olan ve alt düzey yöneticilerin yetki alanına giren kararlar hangi sınıftadır?",
+   "c": [
+    "Operasyonel kararlar",
+    "Taktik kararlar",
+    "Stratejik kararlar",
+    "Programlanmamış kararlar",
+    "Risk taşıyan kararlar"
+   ],
+   "d": 0,
+   "a": "Operasyonel kararlar belirlilik ortamında verilir. İki yıl sınavda çıktı."
+  },
+  {
+   "id": "u1-13",
+   "u": 1,
+   "s": "Bir pasta fırınının toptancıya vereceği günlük un sipariş miktarı kararı yönetim kademesine göre hangi sınıftadır?",
+   "c": [
+    "Operasyonel",
+    "Stratejik",
+    "Taktik",
+    "Programlanmamış",
+    "Statik"
+   ],
+   "d": 0,
+   "a": "Günlük ve rutin bir karar olduğu için operasyoneldir."
+  },
+  {
+   "id": "u1-14",
+   "u": 1,
+   "s": "Üretimde yeni bir teknoloji kullanma kararı yönetim kademesine göre hangi sınıftadır?",
+   "c": [
+    "Stratejik karar",
+    "Taktik karar",
+    "Operasyonel karar",
+    "Belirlilik ortamında karar",
+    "Grup kararı"
+   ],
+   "d": 0,
+   "a": "Uzun vadeli ve belirsizlik içeren bir karar olduğu için stratejiktir."
+  },
+  {
+   "id": "u1-15",
+   "u": 1,
+   "s": "Orta vadede yapılacak faaliyetlere ilişkin olan, genellikle risk ortamında ve orta düzey yöneticilerce verilen kararlar hangileridir?",
+   "c": [
+    "Taktik kararlar",
+    "Stratejik kararlar",
+    "Operasyonel kararlar",
+    "Statik kararlar",
+    "Programlanmış kararlar"
+   ],
+   "d": 0,
+   "a": "Stratejik kararlar üst düzeyde, belirsizlik ortamında verilir."
+  },
+  {
+   "id": "u1-16",
+   "u": 1,
+   "s": "I. Rutin tekrarlanan kararlardır.  II. Çözüm yolu ve yöntemi önceden belirlidir.  III. Karar vericinin müdahalesi gerekir.  IV. Karmaşık yapıdadır.\nProgramlanmış kararlarla ilgili hangileri doğrudur?",
+   "c": [
+    "I ve II",
+    "Yalnız III",
+    "II ve IV",
+    "I, II ve III",
+    "II, III ve IV"
+   ],
+   "d": 0,
+   "a": "Programlanmış kararlarda karar vericinin müdahalesi gerekmez."
+  },
+  {
+   "id": "u1-17",
+   "u": 1,
+   "s": "Ahmet Bey dört otomobil arasından fiyat, konfor, güvenlik ve bakım ücretine göre tek başına seçim yapıyor. Bu karar hangi sınıftadır?",
+   "c": [
+    "Bireysel karar – Çok kriterli karar",
+    "Bireysel karar – Tek kriterli karar",
+    "Grup kararı – Çok kriterli karar",
+    "Grup kararı – Tek kriterli karar",
+    "Bireysel karar – Dinamik karar"
+   ],
+   "d": 0,
+   "a": "Kararı tek kişi veriyor ve dört kriter kullanıyor."
+  },
+  {
+   "id": "u1-18",
+   "u": 1,
+   "s": "Hasan Bey bisiklet seçerken fiyat, servis ağı ve garanti süresine bakıyor. Karar verirken dikkate aldığı kriter sayısı kaçtır?",
+   "c": [
+    "3",
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "d": 0,
+   "a": "Fiyat, servis ağı ve garanti olmak üzere üç kriter var. Model sayısı (4) seçenek sayısıdır, kriter sayısı değildir."
+  },
+  {
+   "id": "u1-19",
+   "u": 1,
+   "s": "Karar verme sürecinin ilk adımında karar verici ne yapar?",
+   "c": [
+    "Problemi ifade eder.",
+    "Doğal durumları tespit eder.",
+    "Seçenekleri belirler.",
+    "Bütçeyi belirler.",
+    "En uygun seçeneği uygular."
+   ],
+   "d": 0,
+   "a": "Sonraki adımlar: amaç ve hedefler, bilgi toplama, seçenekler, değerlendirme ve en uygun seçeneğin belirlenmesi."
+  },
+  {
+   "id": "u1-20",
+   "u": 1,
+   "s": "Karar verme sürecinde 'problemin çözümü ile ulaşılmak istenen nedir?' sorusu neyi belirlemek için sorulur?",
+   "c": [
+    "Amacı",
+    "Kriterleri",
+    "Seçenekleri",
+    "En uygun seçeneği",
+    "Çözüm tekniğini"
+   ],
+   "d": 0,
+   "a": "Bu soru sürecin 2. adımıdır: amaç ve hedeflerin belirlenmesi."
+  },
+  {
+   "id": "u1-21",
+   "u": 1,
+   "s": "Kararın uygulanmasında ortaya çıkan maliyetin öngörülen düzeyde kalması iyi kararın hangi özelliğidir?",
+   "c": [
+    "Kararın verimli olması",
+    "Kararın etkili olması",
+    "Kararın uygulanabilir olması",
+    "Kararın zamanında verilmesi",
+    "Doğru teknikle verilmesi"
+   ],
+   "d": 0,
+   "a": "Etkililik problemi çözme derecesiyle ölçülür, verimlilik maliyetle."
+  },
+  {
+   "id": "u1-22",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi yöneticilerin doğru karar vermesini zorlaştıran nedenlerden biridir?",
+   "c": [
+    "Ulaşılmak istenen amaçların iyi tanımlanmamış olması",
+    "Problemin tek bir bölümü ilgilendirmesi",
+    "Tek bir seçeneğin olması",
+    "İşletmenin farklı ürünler üretmesi",
+    "Karar vericilerin farklı uzmanlıklara sahip olması"
+   ],
+   "d": 0,
+   "a": "Tek seçenek varsa zaten karar verme durumu oluşmaz."
+  },
+  {
+   "id": "u1-23",
+   "u": 1,
+   "s": "Bir klima üreticisi yeni modeli 'üretmek' ya da 'üretmemek' arasında karar verecek. Talep yazın sıcaklığına bağlı: ortalama, ortalama altı, ortalama üstü. Doğal durum ve seçenek sayıları sırasıyla kaçtır?",
+   "c": [
+    "3 ve 2",
+    "2 ve 3",
+    "3 ve 3",
+    "2 ve 2",
+    "1 ve 3"
+   ],
+   "d": 0,
+   "a": "Sıcaklık senaryoları doğal durumlardır (3), üretme kararları seçeneklerdir (2)."
+  },
+  {
+   "id": "u2-01",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi belirsizlik ortamında kullanılan karar ölçütlerinden biridir?",
+   "c": [
+    "Uzlaşma ölçütü",
+    "En iyi beklenen değer ölçütü",
+    "En büyük olasılık ölçütü",
+    "Hırs düzeyi ölçütü",
+    "Karar ağacı ölçütü"
+   ],
+   "d": 0,
+   "a": "Belirsizlik ölçütleri iyimserlik, kötümserlik, uzlaşma ve eş olasılıktır. Diğerleri risk ortamı ölçütleridir."
+  },
+  {
+   "id": "u2-02",
+   "u": 2,
+   "s": "Kazanç yapılı bir problemde kötümserlik ölçütünü uygulayan karar verici ne yapar?",
+   "c": [
+    "Her satırın en küçüğünü belirler, bunların en büyüğünü seçer.",
+    "Her satırın en büyüğünü belirler, bunların en küçüğünü seçer.",
+    "Her satırın en büyüğünü belirler, bunların en büyüğünü seçer.",
+    "Her satırın ortalamasını alır.",
+    "En olası sütuna bakar."
+   ],
+   "d": 0,
+   "a": "Bu yönteme maks-min denir. 'Kazanabileceğim en küçük kazançlardan en büyüğünü seçerim' anlayışıdır."
+  },
+  {
+   "id": "u2-03",
+   "u": 2,
+   "s": "Maliyet yapılı bir problemde iyimserlik ölçütünü uygulayan karar verici ne yapar?",
+   "c": [
+    "Her satırın en küçük maliyetini belirler, bunların en küçüğünü seçer.",
+    "Her satırın en büyük maliyetini belirler, bunların en küçüğünü seçer.",
+    "Her satırın en büyük maliyetini belirler, bunların en büyüğünü seçer.",
+    "Satır ortalamalarının en küçüğünü seçer.",
+    "Olasılıklarla çarpar."
+   ],
+   "d": 0,
+   "a": "Bu yönteme min-min denir. İyimser karar verici en iyi durumun gerçekleşeceğini varsayar."
+  },
+  {
+   "id": "u2-04",
+   "u": 2,
+   "s": "İyimserlik ölçütünü geliştiren kişi kimdir?",
+   "c": [
+    "Plunger",
+    "Wald",
+    "Hurwicz",
+    "Laplace",
+    "Bayes"
+   ],
+   "d": 0,
+   "a": "Kötümserlik Wald'a, uzlaşma Hurwicz'e, eş olasılık Laplace'a aittir."
+  },
+  {
+   "id": "u2-05",
+   "u": 2,
+   "s": "'Benim için hep en kötü durumlar ortaya çıkar' felsefesine dayanan ve Wald tarafından önerilen ölçüt hangisidir?",
+   "c": [
+    "Kötümserlik",
+    "İyimserlik",
+    "Uzlaşma",
+    "Eş olasılık",
+    "Hırs düzeyi"
+   ],
+   "d": 0,
+   "a": "Kazanç probleminde maks-min, maliyet probleminde min-maks uygulanır."
+  },
+  {
+   "id": "u2-06",
+   "u": 2,
+   "s": "Laplace, doğal durumlardan birinin diğerlerinden daha olası olduğuna dair tutarlı bir neden yoksa her durumun aynı olasılıkla gerçekleşeceğini kabul eden ------- ölçütünü önermiştir.",
+   "c": [
+    "eş olasılık",
+    "Hurwicz",
+    "risk",
+    "durağan durum",
+    "olanaklı olay"
+   ],
+   "d": 0,
+   "a": "Her durumun olasılığı 1/m kabul edilir ve satır ortalamaları karşılaştırılır."
+  },
+  {
+   "id": "u2-07",
+   "u": 2,
+   "s": "Hurwicz'in uzlaşma ölçütündeki α katsayısı için hangisi doğrudur?",
+   "c": [
+    "0 ile 1 arasındadır; α = 1 tam iyimser karar vericiyi gösterir.",
+    "α = 1 tam kötümser karar vericiyi gösterir.",
+    "α negatif değer alabilir.",
+    "α her zaman 0,5'tir.",
+    "α doğal durum sayısını gösterir."
+   ],
+   "d": 0,
+   "a": "α = 0 tam kötümser demektir."
+  },
+  {
+   "id": "u2-08",
+   "u": 2,
+   "s": "Kazanç tablosu (doğal durumlar D1, D2, D3):\nA1: 50, 20, -10\nA2: 30, 25, 15\nA3: 80, 10, -30\nİyimserlik ölçütüne göre seçilecek seçenek ve değeri nedir?",
+   "c": [
+    "A3; 80",
+    "A1; 50",
+    "A2; 30",
+    "A2; 15",
+    "A1; -10"
+   ],
+   "d": 0,
+   "a": "Satır maksimumları 50, 30 ve 80'dir. Bunların en büyüğü 80'dir (A3)."
+  },
+  {
+   "id": "u2-09",
+   "u": 2,
+   "s": "Kazanç tablosu:\nA1: 50, 20, -10\nA2: 30, 25, 15\nA3: 80, 10, -30\nKötümserlik ölçütüne göre seçilecek seçenek ve değeri nedir?",
+   "c": [
+    "A2; 15",
+    "A1; -10",
+    "A3; -30",
+    "A3; 80",
+    "A2; 30"
+   ],
+   "d": 0,
+   "a": "Satır minimumları -10, 15 ve -30'dur. Bunların en büyüğü 15'tir (A2)."
+  },
+  {
+   "id": "u2-10",
+   "u": 2,
+   "s": "Kazanç tablosu:\nA1: 50, 20, -10\nA2: 30, 25, 15\nA3: 80, 10, -30\nα = 0,6 için uzlaşma (Hurwicz) ölçütüne göre en iyi değer kaçtır?",
+   "c": [
+    "36 (A3)",
+    "26 (A1)",
+    "24 (A2)",
+    "80 (A3)",
+    "15 (A2)"
+   ],
+   "d": 0,
+   "a": "A1: 0,6·50 + 0,4·(−10) = 26. A2: 0,6·30 + 0,4·15 = 24. A3: 0,6·80 + 0,4·(−30) = 36."
+  },
+  {
+   "id": "u2-11",
+   "u": 2,
+   "s": "Kazanç tablosu:\nA1: 50, 20, -10\nA2: 30, 25, 15\nA3: 80, 10, -30\nEş olasılık (Laplace) ölçütüne göre en iyi seçeneğin değeri kaçtır?",
+   "c": [
+    "23,33 (A2)",
+    "20 (A1)",
+    "20 (A3)",
+    "26,67 (A3)",
+    "15 (A2)"
+   ],
+   "d": 0,
+   "a": "Satır ortalamaları: A1 = 60/3 = 20; A2 = 70/3 ≈ 23,33; A3 = 60/3 = 20."
+  },
+  {
+   "id": "u2-12",
+   "u": 2,
+   "s": "Maliyet tablosu (kur aynı, yükselir, düşer):\nC1: 40, 60, 75\nC2: 20, 53, 90\nC3: 34, 45, 64\nKötümserlik ölçütüne göre seçilen projenin maliyeti kaçtır?",
+   "c": [
+    "64",
+    "20",
+    "34",
+    "75",
+    "90"
+   ],
+   "d": 0,
+   "a": "Maliyette satır maksimumları alınır: 75, 90 ve 64. Bunların en küçüğü 64'tür (min-maks)."
+  },
+  {
+   "id": "u2-13",
+   "u": 2,
+   "s": "Maliyet tablosu:\nC1: 40, 60, 75\nC2: 20, 53, 90\nC3: 34, 45, 64\nİyimserlik ölçütüne göre seçilen projenin maliyeti kaçtır?",
+   "c": [
+    "20",
+    "34",
+    "40",
+    "64",
+    "53"
+   ],
+   "d": 0,
+   "a": "Satır minimumları 40, 20 ve 34'tür. Bunların en küçüğü 20'dir (min-min)."
+  },
+  {
+   "id": "u2-14",
+   "u": 2,
+   "s": "Maliyet tablosu:\nC1: 40, 60, 75\nC2: 20, 53, 90\nC3: 34, 45, 64\nEş olasılık ölçütüne göre en iyi seçeneğin değeri kaçtır?",
+   "c": [
+    "47,67",
+    "54,33",
+    "58,33",
+    "64",
+    "43,3"
+   ],
+   "d": 0,
+   "a": "Satır ortalamaları 58,33; 54,33 ve 47,67'dir. Maliyette en küçüğü seçilir."
+  },
+  {
+   "id": "u2-15",
+   "u": 2,
+   "s": "Eş olasılık ölçütü uygulandığında karar ortamı neye dönüşür?",
+   "c": [
+    "Risk ortamına",
+    "Belirlilik ortamına",
+    "Belirsizlik ortamına",
+    "Grup karar ortamına",
+    "Dinamik ortama"
+   ],
+   "d": 0,
+   "a": "Her doğal duruma 1/m olasılık atandığı için ortam risk ortamı olur."
+  },
+  {
+   "id": "u2-16",
+   "u": 2,
+   "s": "Belirsizlik ortamındaki karar ölçütlerinin ortak özelliği nedir?",
+   "c": [
+    "Karar vericinin psikolojik durumunu yansıtırlar.",
+    "Olasılıkların bilinmesini gerektirirler.",
+    "Yalnızca maliyet problemlerinde kullanılırlar.",
+    "Karar ağacı gerektirirler.",
+    "Bayes teoremine dayanırlar."
+   ],
+   "d": 0,
+   "a": "İyimser, kötümser ya da arada bir tutum ölçütlere yansır."
+  },
+  {
+   "id": "u2-17",
+   "u": 2,
+   "s": "Maliyet yapılı problemde Hurwicz ölçütünün formülü hangisidir?",
+   "c": [
+    "EnKüçük{ α·EnKüçük(sij) + (1−α)·EnBüyük(sij) }",
+    "EnBüyük{ α·EnBüyük(sij) + (1−α)·EnKüçük(sij) }",
+    "EnKüçük{ EnBüyük(sij) }",
+    "EnBüyük{ EnKüçük(sij) }",
+    "Σ sij / m"
+   ],
+   "d": 0,
+   "a": "Kazanç probleminde formül EnBüyük{ α·EnBüyük + (1−α)·EnKüçük } şeklindedir."
+  },
+  {
+   "id": "u2-18",
+   "u": 2,
+   "s": "Hurwicz ölçütünde α = 0 alınırsa sonuç hangi ölçütle aynı olur?",
+   "c": [
+    "Kötümserlik ölçütü",
+    "İyimserlik ölçütü",
+    "Eş olasılık ölçütü",
+    "Beklenen değer ölçütü",
+    "Hırs düzeyi ölçütü"
+   ],
+   "d": 0,
+   "a": "α = 1 alınırsa sonuç iyimserlik ölçütüyle aynı olur."
+  },
+  {
+   "id": "u2-19",
+   "u": 2,
+   "s": "------- söz konusu olduğunda karar verici her alternatifin getirisini ya da bedelini farklı karar ölçütlerine göre hesaplayarak içinde bulunduğu duruma en uygun alternatifi seçer.",
+   "c": [
+    "Belirsizlik ortamı",
+    "En iyi beklenen değer ölçütü",
+    "Hırs düzeyi ölçütü",
+    "Tam bilginin beklenen değeri",
+    "En büyük olasılık ölçütü"
+   ],
+   "d": 0,
+   "a": "Belirsizlik ortamında karar verici iyimserlik, kötümserlik gibi farklı ölçütlerden birini seçer."
+  },
+  {
+   "id": "u2-20",
+   "u": 2,
+   "s": "Belirsizlik ortamı örneğinde, yatırımcının hiç araştırma yapmadan bir yakınına güvenerek apartman inşaatına ortak olması karar sürecinde neyin eksikliğini gösterir?",
+   "c": [
+    "Kontrol edilemeyen değişkene (talep) ilişkin bilginin ve olasılıkların bilinmemesi",
+    "Seçeneklerin olmaması",
+    "Amacın olmaması",
+    "Karar vericinin olmaması",
+    "Sonuçların sayısal olması"
+   ],
+   "d": 0,
+   "a": "Talep miktarı kontrol edilemeyen bir değişkendi ve alacağı değer başlangıçta bilinmiyordu."
+  },
+  {
+   "id": "u3-01",
+   "u": 3,
+   "s": "Karar modellerinde risk kavramı nasıl tanımlanır?",
+   "c": [
+    "En iyi çözümden sapma",
+    "Kâr kaybı olasılığı",
+    "Belirsizliğin tamamen ortadan kalkması",
+    "Doğal durum sayısı",
+    "Seçenekler arası fark"
+   ],
+   "d": 0,
+   "a": "Risk ortamında karar verici doğal durumların olasılıklarını bilir."
+  },
+  {
+   "id": "u3-02",
+   "u": 3,
+   "s": "Risk ortamında doğal durum olasılıkları için hangisi zorunludur?",
+   "c": [
+    "Her durum için olasılık belirlenmeli ve toplamları 1 olmalıdır.",
+    "Olasılıklar eşit olmalıdır.",
+    "Olasılıkların toplamı 100'den büyük olmalıdır.",
+    "Yalnızca en olası durumun olasılığı bilinmelidir.",
+    "Olasılıklar negatif olabilir."
+   ],
+   "d": 0,
+   "a": "Olasılıklar 0 ile 1 arasında değer alır."
+  },
+  {
+   "id": "u3-03",
+   "u": 3,
+   "s": "Risk ortamında en çok kullanılan ve EMV kısaltmasıyla gösterilen ölçüt hangisidir?",
+   "c": [
+    "En iyi beklenen değer ölçütü",
+    "En büyük olasılık ölçütü",
+    "Hırs düzeyi ölçütü",
+    "Uzlaşma ölçütü",
+    "Kötümserlik ölçütü"
+   ],
+   "d": 0,
+   "a": "EMV: expected monetary value (beklenen parasal değer)."
+  },
+  {
+   "id": "u3-04",
+   "u": 3,
+   "s": "Kazanç tablosu (olasılıklar: D1 = 0,3; D2 = 0,5; D3 = 0,2):\nA1: 50, 20, -10\nA2: 30, 25, 15\nA3: 80, 10, -30\nEn iyi beklenen değer ölçütüne göre seçilecek seçenek ve değeri nedir?",
+   "c": [
+    "A2; 24,5",
+    "A1; 23",
+    "A3; 23",
+    "A3; 80",
+    "A2; 25"
+   ],
+   "d": 0,
+   "a": "A1 = 15 + 10 − 2 = 23. A2 = 9 + 12,5 + 3 = 24,5. A3 = 24 + 5 − 6 = 23."
+  },
+  {
+   "id": "u3-05",
+   "u": 3,
+   "s": "Aynı tabloda (olasılıklar 0,3 / 0,5 / 0,2) en büyük olasılık ölçütüne göre hangi seçenek seçilir?",
+   "c": [
+    "A2",
+    "A1",
+    "A3",
+    "A1 ve A3",
+    "Seçim yapılamaz"
+   ],
+   "d": 0,
+   "a": "En olası durum D2'dir (0,5). Bu sütunda A1 = 20, A2 = 25, A3 = 10; en büyük değer A2'dedir."
+  },
+  {
+   "id": "u3-06",
+   "u": 3,
+   "s": "Aynı tabloda hırs düzeyi 25 (en az 25 kazanç) olarak belirlenirse hangi seçenek seçilir?",
+   "c": [
+    "A2 (olasılık 0,8)",
+    "A1 (olasılık 0,3)",
+    "A3 (olasılık 0,3)",
+    "A3 (olasılık 0,8)",
+    "A1 (olasılık 0,8)"
+   ],
+   "d": 0,
+   "a": "25 ve üzerinde kazanç olasılığı: A1 için yalnızca D1 (0,3); A2 için D1 + D2 (0,8); A3 için yalnızca D1 (0,3)."
+  },
+  {
+   "id": "u3-07",
+   "u": 3,
+   "s": "Karar vericinin kabul edebileceği en düşük katkıya ya da katlanabileceği en yüksek maliyete ne ad verilir?",
+   "c": [
+    "Hırs düzeyi",
+    "Beklenen değer",
+    "Uzlaşma katsayısı",
+    "Fırsat kaybı",
+    "Önsel olasılık"
+   ],
+   "d": 0,
+   "a": "Hırs düzeyi ölçütünde en büyükleme ya da en küçükleme yoktur; tatmin olma düzeyi esastır."
+  },
+  {
+   "id": "u3-08",
+   "u": 3,
+   "s": "Hırs düzeyi ölçütünde birden fazla strateji hırs düzeyini karşılarsa hangisi seçilir?",
+   "c": [
+    "Hırs düzeyine ulaşma olasılığı en büyük olan",
+    "En yüksek kazançlı olan",
+    "İlk sıradaki",
+    "En düşük maliyetli olan",
+    "Rastgele biri"
+   ],
+   "d": 0,
+   "a": "Bu strateji, karar vericiyi hırs düzeyine ulaştırmada en olası stratejidir."
+  },
+  {
+   "id": "u3-09",
+   "u": 3,
+   "s": "En büyük olasılık ölçütü neden diğer ölçütlere göre daha zayıf kabul edilir?",
+   "c": [
+    "Yalnızca tek bir doğal durumu dikkate aldığı için",
+    "Hesaplaması çok zor olduğu için",
+    "Olasılık kullanmadığı için",
+    "Yalnızca maliyet problemlerinde kullanıldığı için",
+    "Karar ağacı gerektirdiği için"
+   ],
+   "d": 0,
+   "a": "Olasılığı düşük bir olay da gerçekleşebilir, ama bu ölçüt o olayı hiç dikkate almaz."
+  },
+  {
+   "id": "u3-10",
+   "u": 3,
+   "s": "Maliyet yapılı bir problemde en iyi beklenen değer ölçütüne göre hangi seçenek seçilir?",
+   "c": [
+    "Beklenen değeri en küçük olan",
+    "Beklenen değeri en büyük olan",
+    "En olası durumdaki en büyük değer",
+    "Satır maksimumlarının en küçüğü",
+    "Satır ortalamalarının en büyüğü"
+   ],
+   "d": 0,
+   "a": "Kazanç probleminde ise beklenen değeri en büyük olan seçilir."
+  },
+  {
+   "id": "u3-11",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi risk ortamında kullanılan ölçütlerden biri değildir?",
+   "c": [
+    "Kötümserlik ölçütü",
+    "En iyi beklenen değer ölçütü",
+    "En büyük olasılık ölçütü",
+    "Hırs düzeyi ölçütü",
+    "Hiçbiri, hepsi risk ölçütüdür."
+   ],
+   "d": 0,
+   "a": "Kötümserlik bir belirsizlik ortamı ölçütüdür."
+  },
+  {
+   "id": "u3-12",
+   "u": 3,
+   "s": "Maliyet yapılı bir problemde hırs düzeyi ölçütünde hangi stratejiler kabul edilir?",
+   "c": [
+    "Maliyeti hırs düzeyine eşit ya da daha düşük olanlar",
+    "Maliyeti hırs düzeyinden yüksek olanlar",
+    "Yalnızca maliyeti en düşük olan",
+    "Beklenen değeri en büyük olan",
+    "Tümü"
+   ],
+   "d": 0,
+   "a": "Kazanç probleminde ise kazancı hırs düzeyine eşit ya da daha yüksek olanlar kabul edilir."
+  },
+  {
+   "id": "u3-13",
+   "u": 3,
+   "s": "Olasılıkları 0,4 ve 0,6 olan iki doğal durumda bir seçeneğin sonuçları 100 ve 50'dir. Bu seçeneğin beklenen değeri kaçtır?",
+   "c": [
+    "70",
+    "75",
+    "60",
+    "150",
+    "50"
+   ],
+   "d": 0,
+   "a": "0,4 · 100 + 0,6 · 50 = 40 + 30 = 70."
+  },
+  {
+   "id": "u3-14",
+   "u": 3,
+   "s": "Risk ortamında karar verirken olasılığı düşük bir doğal duruma yüksek olasılık atanırsa ne olur?",
+   "c": [
+    "Karar vericinin kararı yanlış olabilir.",
+    "Karar her zaman doğru çıkar.",
+    "Ortam belirlilik ortamına dönüşür.",
+    "Beklenen değer değişmez.",
+    "Hırs düzeyi otomatik olarak artar."
+   ],
+   "d": 0,
+   "a": "Bu yüzden risk ortamında olasılıkların doğru belirlenmesi çok önemlidir."
+  },
+  {
+   "id": "u3-15",
+   "u": 3,
+   "s": "Doğal durum olasılıklarının bilinmesi karar vericiye hangi avantajı sağlar?",
+   "c": [
+    "Seçtiği alternatifte ne düzeyde risk aldığını öngörebilmeyi",
+    "Kesin sonucu bilmeyi",
+    "Seçenek sayısını artırmayı",
+    "Kriterleri ortadan kaldırmayı",
+    "Maliyeti sıfırlamayı"
+   ],
+   "d": 0,
+   "a": "Risk ortamında riskin düzeyi ölçülebilir hale gelir."
+  },
+  {
+   "id": "u3-16",
+   "u": 3,
+   "s": "En büyük olasılık ölçütü maliyet yapılı bir problemde nasıl uygulanır?",
+   "c": [
+    "En olası doğal durumda en küçük maliyetli seçenek seçilir.",
+    "En olası durumda en büyük maliyetli seçenek seçilir.",
+    "Tüm durumların ortalaması alınır.",
+    "Satır minimumları karşılaştırılır.",
+    "Hırs düzeyi belirlenir."
+   ],
+   "d": 0,
+   "a": "Kazanç probleminde ise en olası durumda en yüksek kazançlı seçenek seçilir."
+  },
+  {
+   "id": "u4-01",
+   "u": 4,
+   "s": "Karar probleminin tüm öğelerini geometrik sembollerle gösteren ve ağaç üzerinde beklenen değer hesaplamalarıyla çözüm sağlayan grafiksel teknik hangisidir?",
+   "c": [
+    "Karar ağacı",
+    "Strateji tablosu",
+    "Bayes teoremi",
+    "Hırs düzeyi",
+    "Pareto diyagramı"
+   ],
+   "d": 0,
+   "a": "Karar ağacı, özellikle ardışık kararların gösterimi ve çözümü için kullanışlıdır."
+  },
+  {
+   "id": "u4-02",
+   "u": 4,
+   "s": "Karar ağacında kare ile gösterilen ve karar değişkenini temsil eden düğüm hangisidir?",
+   "c": [
+    "Karar düğümü",
+    "Şans düğümü",
+    "Bitiş düğümü",
+    "Sonuç düğümü",
+    "Olasılık düğümü"
+   ],
+   "d": 0,
+   "a": "İlk düğüm genellikle karar düğümüdür ve kök düğüm olarak da adlandırılır."
+  },
+  {
+   "id": "u4-03",
+   "u": 4,
+   "s": "Karar ağacında daire ile gösterilen ve doğal durumları (rassal değişkeni) temsil eden düğüm hangisidir?",
+   "c": [
+    "Şans düğümü",
+    "Karar düğümü",
+    "Bitiş düğümü",
+    "Kök düğüm",
+    "Senaryo düğümü"
+   ],
+   "d": 0,
+   "a": "Şans düğümü en az iki olası sonucu gösterir."
+  },
+  {
+   "id": "u4-04",
+   "u": 4,
+   "s": "Karar ağacında bitiş düğümü nasıl gösterilir?",
+   "c": [
+    "Kısa düşey çizgi",
+    "Kare",
+    "Daire",
+    "Üçgen",
+    "Çift çizgi (//)"
+   ],
+   "d": 0,
+   "a": "Çift çizgi (//) karar düğümünde elenen seçenekleri işaretlemek için kullanılır."
+  },
+  {
+   "id": "u4-05",
+   "u": 4,
+   "s": "Karar vericinin başlangıçtan bitiş düğümüne ulaşırken izlediği yola ne ad verilir?",
+   "c": [
+    "Senaryo",
+    "Dal",
+    "Kök",
+    "Strateji tablosu",
+    "Hırs düzeyi"
+   ],
+   "d": 0,
+   "a": "Düğümleri birbirine bağlayan çizgilere dal denir."
+  },
+  {
+   "id": "u4-06",
+   "u": 4,
+   "s": "Karar ağacı oluşturulurken ve çözülürken izlenen yönler sırasıyla hangileridir?",
+   "c": [
+    "Soldan sağa; sağdan sola",
+    "Sağdan sola; soldan sağa",
+    "Yukarıdan aşağıya; aşağıdan yukarıya",
+    "Soldan sağa; soldan sağa",
+    "Ortadan dışa; dıştan ortaya"
+   ],
+   "d": 0,
+   "a": "Çözüm yöntemine geriye doğru katlama (geriye doğru sonuç çıkarma) denir."
+  },
+  {
+   "id": "u4-07",
+   "u": 4,
+   "s": "Karar ağacının çözümünde kullanılan analiz yöntemi hangisidir?",
+   "c": [
+    "Geriye doğru katlama",
+    "İleriye doğru tarama",
+    "Simpleks yöntemi",
+    "Kuzeybatı köşe yöntemi",
+    "Monte Carlo"
+   ],
+   "d": 0,
+   "a": "Ağacın en sonundaki düğümler önce analiz edilir, başlangıç düğümüne doğru ilerlenir."
+  },
+  {
+   "id": "u4-08",
+   "u": 4,
+   "s": "Bir şans düğümünden 0,6 olasılıkla 100 TL kâr, 0,4 olasılıkla 50 TL zarar (−50) çıkıyorsa düğümün beklenen değeri kaçtır?",
+   "c": [
+    "40",
+    "60",
+    "80",
+    "20",
+    "50"
+   ],
+   "d": 0,
+   "a": "0,6 · 100 + 0,4 · (−50) = 60 − 20 = 40."
+  },
+  {
+   "id": "u4-09",
+   "u": 4,
+   "s": "Karar düğümünde seçilmeyen (elenen) seçenekler nasıl işaretlenir?",
+   "c": [
+    "Dal üzerine çift çizgi (//) çizilerek",
+    "Daire içine alınarak",
+    "Kırmızıya boyanarak",
+    "Kare ile",
+    "Silinerek"
+   ],
+   "d": 0,
+   "a": "Karar düğümünde amaca en uygun (en büyük ya da en küçük) seçenek seçilir."
+  },
+  {
+   "id": "u4-10",
+   "u": 4,
+   "s": "Bir şans düğümünden çıkan dalların olasılıkları toplamı kaç olmalıdır?",
+   "c": [
+    "1",
+    "0",
+    "100",
+    "Dal sayısı kadar",
+    "0,5"
+   ],
+   "d": 0,
+   "a": "Şans dallarının üzerindeki ondalık sayılar olasılıkları gösterir."
+  },
+  {
+   "id": "u4-11",
+   "u": 4,
+   "s": "Karar ağacında 'sonuç' için hangisi doğrudur?",
+   "c": [
+    "Toplam gelir ile maliyet arasındaki farktır; pozitif ya da negatif olabilir.",
+    "Her zaman pozitiftir.",
+    "Olasılık değeridir.",
+    "Yalnızca maliyeti gösterir.",
+    "Şans düğümünde yazılır."
+   ],
+   "d": 0,
+   "a": "Pozitif sonuç net kâra, negatif sonuç net maliyete eşdeğerdir."
+  },
+  {
+   "id": "u4-12",
+   "u": 4,
+   "s": "Önsel bilgilerin sonradan yapılan araştırmalarla elde edilen ek bilgilerle ilişkilendirilmesinde kullanılan yaklaşım hangisidir?",
+   "c": [
+    "Bayes teoremi",
+    "Laplace ölçütü",
+    "Hurwicz ölçütü",
+    "Wald ölçütü",
+    "Karar ağacı"
+   ],
+   "d": 0,
+   "a": "Önce önsel dağılım belirlenir, ardından ek bilgiyle sonsal (bilgi sonrası) dağılım bulunur."
+  },
+  {
+   "id": "u4-13",
+   "u": 4,
+   "s": "Bayes formülünde P(Ai) neyi ifade eder?",
+   "c": [
+    "Ai olayının önsel (başlangıç) olasılığını",
+    "B bilindiğinde Ai'nin olasılığını",
+    "Ai bilindiğinde B'nin olasılığını",
+    "B'nin toplam olasılığını",
+    "Sonsal olasılığı"
+   ],
+   "d": 0,
+   "a": "P(B|Ai) olabilirlik, P(Ai|B) sonsal olasılıktır."
+  },
+  {
+   "id": "u4-14",
+   "u": 4,
+   "s": "Ürünlerin %25'i A makinesinde (%10 bozuk), %75'i B makinesinde (%20 bozuk) üretiliyor. Rastgele seçilen bir ürünün bozuk olma olasılığı kaçtır?",
+   "c": [
+    "0,175",
+    "0,15",
+    "0,025",
+    "0,30",
+    "0,125"
+   ],
+   "d": 0,
+   "a": "0,25 · 0,10 + 0,75 · 0,20 = 0,025 + 0,15 = 0,175."
+  },
+  {
+   "id": "u4-15",
+   "u": 4,
+   "s": "Aynı örnekte seçilen ürünün bozuk olduğu biliniyorsa A makinesinden gelmiş olma olasılığı yaklaşık kaçtır?",
+   "c": [
+    "%14,29",
+    "%25",
+    "%10",
+    "%85,71",
+    "%17,5"
+   ],
+   "d": 0,
+   "a": "P(A|bozuk) = 0,025 / 0,175 ≈ 0,1429."
+  },
+  {
+   "id": "u4-16",
+   "u": 4,
+   "s": "Aynı örnekte bozuk ürünün B makinesinden gelmiş olma olasılığı yaklaşık kaçtır?",
+   "c": [
+    "%85,71",
+    "%75",
+    "%20",
+    "%14,29",
+    "%15"
+   ],
+   "d": 0,
+   "a": "0,15 / 0,175 ≈ 0,857. İki sonsal olasılığın toplamı 1'dir."
+  },
+  {
+   "id": "u4-17",
+   "u": 4,
+   "s": "Karar ağacının öğeleri arasında hangisi yer almaz?",
+   "c": [
+    "Regresyon katsayısı",
+    "Karar düğümü",
+    "Şans düğümü",
+    "Dal",
+    "Olasılık"
+   ],
+   "d": 0,
+   "a": "Öğeler: karar düğümü, şans düğümü, bitiş düğümü, dal, sonuç ve olasılık."
+  },
+  {
+   "id": "u4-18",
+   "u": 4,
+   "s": "Tecrübe ve sezgilerin gerçek olasılık değerlerinden sapmasının nedeni nedir?",
+   "c": [
+    "İlişkisiz olayları birbirine neden-sonuç ilişkisi içindeymiş gibi yakıştırmak",
+    "Olasılıkların toplamının 1 olması",
+    "Karar ağacı kullanmak",
+    "Bayes teoremini uygulamak",
+    "Çok fazla veri toplamak"
+   ],
+   "d": 0,
+   "a": "Ayrıntılar arttıkça her ayrıntının gerçekleşme olasılığı azalır. Bu yüzden grafiksel yaklaşımlar karar vericinin işini kolaylaştırır."
+  },
+  {
+   "id": "u4-19",
+   "u": 4,
+   "s": "Bir şans düğümünün beklenen değeri nasıl hesaplanır?",
+   "c": [
+    "Çıkan tüm dallarda sonuç × olasılık hesaplanıp toplanır.",
+    "Dalların en büyük sonucu alınır.",
+    "Dalların ortalaması alınır.",
+    "En olası dal seçilir.",
+    "Olasılıklar çarpılır."
+   ],
+   "d": 0,
+   "a": "Karar düğümünde ise beklenen değerler karşılaştırılır ve en iyisi seçilir."
+  },
+  {
+   "id": "r-001",
+   "u": 3,
+   "s": "\"Her karar alternatifindeki sonuçlar ilgili doğal durum olasılıkları ile çarpılır, çarpımlar her satır için toplanarak beklenen kazanç/maliyet hesaplanır.\" Bu formül hangi karar ölçütüne aittir?",
+   "c": [
+    "En İyi Beklenen Değer Ölçütü",
+    "En Büyük Olasılık Ölçütü",
+    "Hırs Düzeyi Ölçütü",
+    "İyilik Ölçütü",
+    "Maliyet Hesap Ölçütü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-002",
+   "u": 1,
+   "s": "Geleceğe ilişkin karar vermeyi zorlaştıran belirsizliğin kaynağını hangi unsurlar oluşturur?",
+   "c": [
+    "Çevresel faktörler",
+    "Olasılıklar",
+    "Sonuçlar",
+    "Karar vericiler",
+    "Amaçlar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-003",
+   "u": 1,
+   "s": "Karar vericinin doğal durumları tanımlayabildiği ve olasılıklarını belirleyebilecek yeterli bilgiye sahip olduğu karar ortamı hangisidir?",
+   "c": [
+    "Risk ortamında karar",
+    "Belirlilik ortamında karar",
+    "Belirsizlik ortamında karar",
+    "Yönetim kademesine göre karar",
+    "Stratejik kararlar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-004",
+   "u": 1,
+   "s": "Bir ticari işletmede verilen kararlar hangisini maksimize etmeyi amaçlar?",
+   "c": [
+    "Ticari kazanç",
+    "Çalışanların performansı",
+    "İşletmenin çalışma süresi",
+    "Müşteri memnuniyeti",
+    "Toplumsal fayda"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-005",
+   "u": 1,
+   "s": "Karar ve karar verme konusunda hangisi yanlıştır?",
+   "c": [
+    "Karar vericinin yaptığı iş, en az tek bir seçeneğin olduğu durumlarda bir seçim yapmaktır.",
+    "Karar, düşünülerek verilen kesin yargıdır.",
+    "Karar bir sonucu, karar verme süreci ifade eder.",
+    "Seçim yapmak, olanakları dikkate alarak en uygun seçeneği tercih etmektir.",
+    "Karar vermekle sorumlu yönetici seçeneklerden en uygununu belirleyen kişidir."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-006",
+   "u": 1,
+   "s": "Hangisi bağlantılı olma durumuna göre olan kararların çeşitleri arasındadır?",
+   "c": [
+    "Statik kararlar",
+    "Risk ortamında kararlar",
+    "Bireysel kararlar",
+    "Çok kriterli kararlar",
+    "Programlanmış kararlar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-007",
+   "u": 2,
+   "s": "I. Her alternatifin en yüksek kazanç değerleri ile karşılaşacağını düşünür II. Her alternatifin en düşük maliyet değerleri ile karşılaşacağını düşünür III. Yüksek risk taşır IV. En büyük maliyetlerden en küçüğünü seçer. İyimserlik ölçütüne göre hangileri doğrudur?",
+   "c": [
+    "I, II ve III",
+    "I ve II",
+    "I ve III",
+    "I, II ve IV",
+    "Sadece IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-008",
+   "u": 2,
+   "s": "Hurwicz'in geliştirdiği ölçüt hangisidir?",
+   "c": [
+    "Uzlaşma",
+    "İyimserlik",
+    "Taviz",
+    "Kötümserlik",
+    "Eş olasılık"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-009",
+   "u": 2,
+   "s": "Belirsizlik ortamında karar verme ile ilgili hangisi yanlıştır?",
+   "c": [
+    "Karar verici hangi seçeneklere sahip olduğunu bilemez.",
+    "Olasılık değerine sahip olunmayan duruma belirsizlik denir.",
+    "Kontrol edilemeyen çevresel faktörlerle ilgili bilgi düzeyi karar ortamını belirler.",
+    "Olasılıklarının bilinmediği karar verme durumu belirsizlik ortamıdır.",
+    "Karar verici nasıl bir riske girdiğini hesaplayamaz."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-010",
+   "u": 2,
+   "s": "Eş olasılık ölçütüne göre on doğal durumlu bir problemde herhangi bir doğal durumun olasılığı nedir?",
+   "c": [
+    "0,10",
+    "0,25",
+    "0,30",
+    "0,50",
+    "0,75"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-011",
+   "u": 2,
+   "s": "Maliyet yapılı problem: A1 = 750, 200, 350; A2 = 620, 380, 500; A3 = 150, 460, 845. Eş olasılık ölçütüne göre en iyi karar hangisidir?",
+   "c": [
+    "Birinci alternatif",
+    "İkinci alternatif",
+    "Üçüncü alternatif",
+    "Birinci ve ikinci",
+    "İkinci ve üçüncü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-012",
+   "u": 2,
+   "s": "I. İyimserlik ve kötümserliği bir arada kullanmaya imkan tanır II. İyimserlik düzeyi α ile gösterilir III. α=1 ise iyimser, 0 ise kötümser. Hangileri uzlaşma ölçütünün özellikleridir?",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "I ve III",
+    "I ve II",
+    "Yalnız III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-013",
+   "u": 2,
+   "s": "İyimserlik ölçütüne göre maliyet yapılı problemlerde benimsenecek alternatif hangi formülle bulunur?",
+   "c": [
+    "EnKüçük{EnKüçük(sij)}",
+    "EnBüyük{EnBüyük(sij)}",
+    "EnBüyük{EnKüçük(sij)}",
+    "EnKüçük{EnBüyük(sij)}",
+    "EnKüçük{α EnKüçük + (1-α) EnBüyük}"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-014",
+   "u": 2,
+   "s": "Kötümserlik ölçütüne göre kazanç yapılı problemlerde benimsenecek alternatif hangi formülle bulunur?",
+   "c": [
+    "EnBüyük{EnKüçük(sij)}",
+    "EnKüçük{EnBüyük(sij)}",
+    "EnBüyük{EnBüyük(sij)}",
+    "EnKüçük{EnKüçük(sij)}",
+    "EnBüyük{α EnBüyük + (1-α) EnKüçük}"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-015",
+   "u": 4,
+   "s": "Tek veya çok aşamalı problemlerde kullanılabilen, tüm öğeleri geometrik sembollerle temsil eden grafiksel karar tekniği hangisidir?",
+   "c": [
+    "Karar ağacı",
+    "Karar Düğümü",
+    "Şans Düğümü",
+    "Dal",
+    "Bitiş Düğümü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-016",
+   "u": 4,
+   "s": "Bitiş düğümünde ortaya çıkan parasal tutara ne ad verilir?",
+   "c": [
+    "Sonuç",
+    "Olasılık",
+    "Şans düğümü",
+    "Bitiş düğümü",
+    "Dal"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-017",
+   "u": 4,
+   "s": "Karar ağacında kare şekliyle gösterilen karar düğümü neyi temsil eder?",
+   "c": [
+    "Karar değişkenini",
+    "Şans değişkenini",
+    "Bitiş düğümü",
+    "Sıra değişkenini",
+    "Olasılık düğümü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-018",
+   "u": 1,
+   "s": "Toplam gelirle maliyetler arasındaki farkı gösteren öğe hangisidir?",
+   "c": [
+    "Sonuç",
+    "Karar düğümü",
+    "Olasılık",
+    "Şans düğümü",
+    "Bitiş düğümü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-019",
+   "u": 4,
+   "s": "Karar ağacında çözüm sürecinde izlenen yol hangisidir?",
+   "c": [
+    "Sağdan sola",
+    "Aşağıdan yukarıya",
+    "Diyagonal",
+    "Soldan sağa",
+    "Yukarıdan aşağıya"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-020",
+   "u": 4,
+   "s": "Topların %30'u 1., %55'i 2., %15'i 3. makinede üretiliyor; hatalı (beyaz) olma olasılıkları %5, %6, %7. Rastgele seçilen beyaz topun 1. makinede üretilmiş olma olasılığı?",
+   "c": [
+    "0,256",
+    "0,179",
+    "0,206",
+    "0,564",
+    "0,612"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-021",
+   "u": 3,
+   "s": "Risk ortamında karar verme ile ilgili hangileri doğrudur? I. Strateji tablosundaki tüm doğal durumların gerçekleşme olasılığı mutlaka belirlenmelidir. II. Karar verici doğal durumların olasılıklarını biliyorsa risk ortamında karar veriyordur. III. Olasılık değerleri 0 ile 1 arasındadır. IV. Olasılığı düşük doğal duruma yüksek olasılık atanması kararın yanlış olmasına neden olur.",
+   "c": [
+    "Hepsi",
+    "I, II",
+    "I ve III",
+    "Yalnız III",
+    "II ve IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-022",
+   "u": 2,
+   "s": "3 doğal durum ve 5 alternatifli bir karar probleminde hangisi bir doğal durumun ortaya çıkma olasılığı olamaz?",
+   "c": [
+    "1,05",
+    "0,10",
+    "0,30",
+    "0,90",
+    "0,05"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-023",
+   "u": 1,
+   "s": "Hangisi bağlantılı olma durumuna göre kararlardandır?",
+   "c": [
+    "Dinamik kararlar",
+    "Taktik kararlar",
+    "Tek kriterli kararlar",
+    "Grup kararları",
+    "Bireysel kararlar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-024",
+   "u": 1,
+   "s": "Hangisinin, amaç ve hedeflerin belirlenmesinden önce yapılması gerekir?",
+   "c": [
+    "Problemin ifade edilmesi",
+    "Çözüm seçeneklerinin ifade edilmesi",
+    "Seçeneklerin karar kriterleri ile değerlendirilmesi",
+    "Problemin çözümü için gerekli bilgilerin toplanması",
+    "En uygun seçeneğin belirlenmesi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-025",
+   "u": 1,
+   "s": "\"Bir iş ya da problem hakkında düşünülerek verilen kesin yargıdır.\" Bu tanım hangisine aittir?",
+   "c": [
+    "Karar",
+    "Karar Verme",
+    "Karar Problemi",
+    "Karar Verici",
+    "Amaç"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-026",
+   "u": 1,
+   "s": "Karar problemi çözüm yaklaşımlarından Sezgisel karar vermenin tanımı hangisidir?",
+   "c": [
+    "Sezgi ve duygu gibi soyut faktörlerin temel alındığı, ayrıntılı araştırma ve bilimsel analiz yapılmadan karar verilen yaklaşımdır.",
+    "Geçmişteki benzer problemlerden edinilen tecrübeye dayanarak hareket edilir.",
+    "Problem bilimsel yöntemle ele alınır, rasyonel karar hedeflenir.",
+    "Karar vericinin seçebileceği alternatiflerin her biridir.",
+    "Karara ulaşmak için gereken tüm aşamaları içeren süreçtir."
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-027",
+   "u": 1,
+   "s": "I. Sezgisel karar verme II. Tecrübeye dayanarak karar verme III. Bilimsel yaklaşımla karar verme. Hangileri karar problemi çözüm yaklaşımları arasındadır?",
+   "c": [
+    "I - II - III",
+    "I - II",
+    "I - III",
+    "II - III",
+    "Hiçbiri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-028",
+   "u": 1,
+   "s": "Aynı anda veya farklı zamanda verilen, birbiriyle ilişkili, aynı konuda birbirinin devamı olarak ele alınabilecek kararlar hangisidir?",
+   "c": [
+    "Dinamik Kararlar",
+    "Statik Kararlar",
+    "Taktik Kararlar",
+    "Stratejik Kararlar",
+    "Çok Kriterli Kararlar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-029",
+   "u": 1,
+   "s": "I. Programlanmış II. Stratejik III. Taktik IV. Operasyonel V. Belirsizlik ortamında karar — hangisi karar verme ortamına göre kararlardandır?",
+   "c": [
+    "V",
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-030",
+   "u": 1,
+   "s": "Hangisi yapılarına göre kararlardan biridir?",
+   "c": [
+    "Programlanmış Kararlar",
+    "Stratejik Kararlar",
+    "Belirlilik Ortamında Karar",
+    "Belirsizlik Ortamında Karar",
+    "Risk Ortamında Karar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-031",
+   "u": 1,
+   "s": "Hangisi bağlantılı olma durumuna göre kararlardan biridir?",
+   "c": [
+    "Dinamik Kararlar",
+    "Programlanmış Kararlar",
+    "Stratejik Kararlar",
+    "Belirlilik Ortamında Karar",
+    "Belirsizlik Ortamında Karar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-032",
+   "u": 2,
+   "s": "Kazanç tablosu: A1 = 45, 42, 60, 50; A2 = 50, 46, 44, 48; A3 = 42, 56, 45, 50. İyimserlik ölçütüne göre seçilecek alternatif ve doğal durum hangisidir?",
+   "c": [
+    "Alternatif 1 - Doğal Durum 3",
+    "Alternatif 2 - Doğal Durum 1",
+    "Alternatif 3 - Doğal Durum 1",
+    "Alternatif 1 - Doğal Durum 2",
+    "Alternatif 2 - Doğal Durum 3"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-033",
+   "u": 2,
+   "s": "İyimserlik ölçütü için hangileri doğrudur? I. PLUNGER tarafından geliştirilmiştir. II. Kazanç yapılıda \"en küçük kazançlardan en büyüğünü seçerim\" felsefesi. III. Maliyet yapılıda \"en büyük maliyetlerden en küçüğünü seçerim\" felsefesi.",
+   "c": [
+    "Yalnız I",
+    "II ve III",
+    "I ve III",
+    "Yalnız III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-034",
+   "u": 4,
+   "s": "Düğüm sonuçlarının ve olasılık değerlerinin matematiksel bileşimine ne ad verilir?",
+   "c": [
+    "Beklenen değer",
+    "Olasılık",
+    "Sonuç",
+    "Şans",
+    "Karar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-035",
+   "u": 4,
+   "s": "Karar ağacı oluşumu sırasında izlenecek yol hangisidir?",
+   "c": [
+    "Soldan sağa",
+    "Sağdan sola",
+    "Yukarıdan aşağıya",
+    "Aşağıdan yukarıya",
+    "Saat yönünde"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-036",
+   "u": 4,
+   "s": "Bir şans düğümünde dalın sonucu = 20 ve olasılığı = 60 ise beklenen değer kaçtır?",
+   "c": [
+    "1200",
+    "3",
+    "120",
+    "80",
+    "40"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-037",
+   "u": 4,
+   "s": "Karar ağacında (A karar düğümünden şans düğümüne giden) 2 numaralı öğenin adı nedir?",
+   "c": [
+    "Karar dalı",
+    "Karar düğümü",
+    "Şans düğümü",
+    "Şans dalı",
+    "Bitiş düğümü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-038",
+   "u": 4,
+   "s": "Karar ağacında kısa düşey çizgi ile gösterilen öğe hangisidir?",
+   "c": [
+    "Bitiş düğümü",
+    "Karar düğümü",
+    "Karar dalı",
+    "Şans düğümü",
+    "Şans dalı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-039",
+   "u": 2,
+   "s": "Kazanç tablosu (Güçlü / Zayıf ekonomi): Apartman 50.000 / 30.000; Ofis 100.000 / −40.000; Depo 30.000 / 10.000. Uzlaşma ölçütünde α = 0,40 ise en iyi karar için bulunan değer nedir?",
+   "c": [
+    "38.000",
+    "16.000",
+    "18.000",
+    "28.000",
+    "36.000"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-040",
+   "u": 3,
+   "s": "Karar verici kazancı en büyükleme/maliyeti en küçükleme yerine kabul edebileceği en düşük katkı ya da katlanabileceği en yüksek maliyeti dikkate alıyorsa hangi ölçütü kullanır?",
+   "c": [
+    "Hırs düzeyi ölçütü",
+    "En büyük olasılık ölçütü",
+    "En iyi beklenen değer ölçütü",
+    "İyimserlik ölçütü",
+    "Kötümserlik ölçütü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-041",
+   "u": 3,
+   "s": "5 alternatif, 4 doğal durumlu kâr yapılı problemde Alternatif 2'nin hırs düzeyini karşılama olasılığı 0,50 ise hangisi doğrudur?",
+   "c": [
+    "Sonuçlarından 2 tanesi hırs düzeyinin üzerindedir",
+    "Hiçbir sonucu hırs düzeyinin üzerinde değildir",
+    "Sonuçlarından 1 tanesi hırs düzeyinin üzerindedir",
+    "Sonuçlarından 3 tanesi hırs düzeyinin üzerindedir",
+    "Sonuçlarının tamamı hırs düzeyinin üzerindedir"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-042",
+   "u": 1,
+   "s": "I. Fazlaca alternatif çözüm olması II. Nicel ve nitel boyutların olması III. İşletmenin birden fazla bölümünü ilgilendirmesi — hangileri karar problemlerinin karmaşıklığına sebep olur?",
+   "c": [
+    "I-II-III",
+    "Yalnız I",
+    "Yalnız II",
+    "I-II",
+    "II-III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-043",
+   "u": 1,
+   "s": "Standart bir yaklaşımla verilemeyen, tekrarlanmayan, özgün kararlara ne ad verilir?",
+   "c": [
+    "Programlanmamış kararlar",
+    "Dinamik kararlar",
+    "Statik kararlar",
+    "Taktik kararlar",
+    "Stratejik kararlar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-044",
+   "u": 1,
+   "s": "Karar verme sürecinin ilk adımı problemin ifade edilmesidir. İkinci adım hangisidir?",
+   "c": [
+    "Amaç ve hedeflerin net olarak belirlenmesi",
+    "Çözüm seçeneklerinin ifade edilmesi",
+    "Problemin çözümü için gerekli bilgilerin toplanması",
+    "Seçeneklerin karar kriterleri ile değerlendirilmesi",
+    "En uygun seçeneğin belirlenmesi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-045",
+   "u": 1,
+   "s": "Strateji tablosunda S11, S12, … Smn ile temsil edilen kavram nedir?",
+   "c": [
+    "Sonuçlar",
+    "Seçenekler",
+    "Stratejiler",
+    "Sezgiler",
+    "Süreçler"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-046",
+   "u": 1,
+   "s": "Hangisi karar vermenin karmaşık yapıda olmasının sebeplerinden biri değildir?",
+   "c": [
+    "Ulaşılmak istenen amaç veya amaçların çok iyi tanımlanmış olması",
+    "Problemin birden fazla bölümü ilgilendirmesi",
+    "Nicel ve nitel boyutların olması ve aralarındaki ilişkilerin açık ifade edilmemesi",
+    "Birden fazla çözüm yolu olması",
+    "Çevredeki gelecek gelişmelerin belirsiz olması"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-047",
+   "u": 1,
+   "s": "\"Karara ulaşabilmek için gereken tüm aşamaları içeren süreçtir.\" tanımı hangisine aittir?",
+   "c": [
+    "Karar verme",
+    "Karar",
+    "Karar problemi",
+    "Karar verici",
+    "Amaç"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-048",
+   "u": 2,
+   "s": "Kötümserlik ölçütü yaklaşımı hangi araştırmacı tarafından geliştirilmiştir?",
+   "c": [
+    "Wald",
+    "Plunger",
+    "Kühn",
+    "Laplace",
+    "Hurwicz"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-049",
+   "u": 2,
+   "s": "Maliyet yapılı tablo: A1 (750,200,350), A2 (620,380,500), A3 (150,460,845). %70 iyimser karar verici uzlaşma ölçütüne göre hangi alternatifi seçer?",
+   "c": [
+    "Üçüncü alternatif",
+    "Birinci alternatif",
+    "İkinci alternatif",
+    "Birinci ve üçüncü alternatif",
+    "İkinci ve üçüncü alternatif"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından. 0,7·150+0,3·845=358,5"
+  },
+  {
+   "id": "r-050",
+   "u": 2,
+   "s": "Belirsizlik ortamında hangi ölçüt iki ölçütün bir arada kullanılmasına imkân sağlar?",
+   "c": [
+    "Uzlaşma",
+    "Risk",
+    "Eş olasılık",
+    "İyimserlik",
+    "Kötümserlik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-051",
+   "u": 2,
+   "s": "Kazanç yapılı tablo: A1 (35,62,45), A2 (25,50,48), A3 (75,65,60). İyimserlik ölçütüne göre seçilecek alternatif / değer?",
+   "c": [
+    "Alternatif 3 / 75",
+    "Alternatif 1 / 62",
+    "Alternatif 2 / 75",
+    "Alternatif 3 / 65",
+    "Alternatif 1 / 75"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-052",
+   "u": 2,
+   "s": "Hangisi belirsizlik ortamında karar vericinin kullanabileceği ölçütler arasındadır?",
+   "c": [
+    "Kötümserlik",
+    "Şüphecilik",
+    "Çekimserlik",
+    "Mutsuzluk",
+    "Uzlaşmazlık"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-053",
+   "u": 2,
+   "s": "Doğal durumların olasılıklarının farklı olduğuna dair tutarlı bir neden yoksa her durumu aynı olasılıkla kabul eden ölçüt hangisidir?",
+   "c": [
+    "Eş olasılık",
+    "Şüphecilik",
+    "Uzlaşma",
+    "İyimserlik",
+    "Kötümserlik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-054",
+   "u": 2,
+   "s": "WALD'ın önerdiği, \"benim için hep kötü durumlar ortaya çıkar\" felsefesine dayanan ölçüt hangisidir?",
+   "c": [
+    "Kötümserlik ölçütü",
+    "İyimserlik ölçütü",
+    "Uzlaşma ölçütü",
+    "Eş olasılık ölçütü",
+    "Nötr davranma yaklaşımı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-055",
+   "u": 2,
+   "s": "Beş doğal durumda değerleri 110, 125, 255, 300, 330 olan alternatifin eş olasılık ölçütüne göre beklenen değeri?",
+   "c": [
+    "224",
+    "220",
+    "255",
+    "300",
+    "330"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-056",
+   "u": 3,
+   "s": "Hangisi belirsizlik ortamında karar vermeye örnektir?",
+   "c": [
+    "Birikimlerle yatırım amaçlı döviz almak",
+    "Marketten makarna almak",
+    "Otobüsle İzmir'e bilet almak",
+    "Yakıt almak için istasyona gitmek",
+    "Kafeden içecek almak"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-057",
+   "u": 4,
+   "s": "Karar düğümünde tercih edilmeyip göz ardı edilen seçenekler hangi işaretle gösterilir?",
+   "c": [
+    "(//)",
+    "(*)",
+    "(!)",
+    "(\")",
+    "(#)"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-058",
+   "u": 4,
+   "s": "Karar ağacında kare şeklinde gösterilen hangisidir?",
+   "c": [
+    "Karar düğümü",
+    "Şans düğümü",
+    "Bitiş düğümü",
+    "Dal",
+    "Sonuç"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-059",
+   "u": 4,
+   "s": "\"Bitiş düğümünde ortaya çıkan parasal tutardır; net kâr ya da yatırımın geri dönüşü olarak da adlandırılabilen ..... toplam gelirle maliyetler arasındaki farktır.\" Boşluğa ne gelir?",
+   "c": [
+    "Sonuç",
+    "Olasılık",
+    "Dal",
+    "Karar düğümü",
+    "Şans düğümü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-060",
+   "u": 3,
+   "s": "I. Kazanç yapılıysa en yüksek olasılıklı doğal durumda en yüksek sonucu veren alternatif en iyidir. II. En büyük olasılık ölçütü hesaplaması kolay ama tek doğal durumu dikkate aldığı için daha zayıftır. III. Olasılıklar biliniyorsa risk ortamında karar verme söz konusudur. IV. Risk ortamında en iyi beklenen değer, en büyük olasılık ve hırs düzeyi ölçütleri kullanılabilir. Hangileri doğrudur?",
+   "c": [
+    "Hepsi",
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-061",
+   "u": 2,
+   "s": "5 alternatif 5 doğal durumlu maliyet yapılı problemde beklenen maliyetler A1=150, A2=180, A3=170, A4=310, A5=190 ise en iyi beklenen değer ölçütüne göre hangi alternatif seçilir?",
+   "c": [
+    "Alternatif 1",
+    "Alternatif 2",
+    "Alternatif 3",
+    "Alternatif 4",
+    "Alternatif 5"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-062",
+   "u": 1,
+   "s": "Seçeneklerden hangisi karar probleminin elemanlarından biri değildir?",
+   "c": [
+    "Örneklem",
+    "Karar verici",
+    "Amaç",
+    "Hedefler",
+    "Olasılıklar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-063",
+   "u": 1,
+   "s": "Hangi karar çeşidi bağlantılı olma durumuna göre kararlardan biridir?",
+   "c": [
+    "Dinamik kararlar",
+    "Çok kriterli kararlar",
+    "Programlanmamış kararlar",
+    "Taktik kararlar",
+    "Risk ortamında kararlar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-064",
+   "u": 1,
+   "s": "Bir ustabaşının günlük eksilen malzemeleri belirleyip üst yöneticisine sipariş miktarını bildirmesi yönetim kademesine göre hangi tür karardır?",
+   "c": [
+    "Operasyonel karar",
+    "Stratejik karar",
+    "Taktik karar",
+    "Anlık karar",
+    "Programlanmamış karar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-065",
+   "u": 2,
+   "s": "İyimserlik ölçütüne göre doğru olanlar: I. Her alternatifte en yüksek kazançla karşılaşacağını düşünür II. Her alternatifte en düşük maliyetle karşılaşacağını düşünür III. Yüksek risk taşır IV. En büyük maliyetlerden en küçüğünü seçer",
+   "c": [
+    "I, II ve III",
+    "I ve II",
+    "I ve III",
+    "I, II ve IV",
+    "Sadece IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-066",
+   "u": 2,
+   "s": "Doğal durumların ortaya çıkışına ilişkin karar vericinin hiçbir olasılık değerine sahip olmadığı durum ne olarak adlandırılır?",
+   "c": [
+    "Belirsizlik",
+    "İyimserlik ölçütü",
+    "Kötümserlik ölçütü",
+    "Uzlaşma",
+    "Eş olasılık ölçütü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-067",
+   "u": 2,
+   "s": "Karar vericinin ortaya çıkabilecek olayların eşit şansa sahip olduğu varsayımıyla hareket ettiği ölçüt hangisidir?",
+   "c": [
+    "Eş olasılık ölçütü",
+    "Uzlaşma ölçütü",
+    "Kötümserlik ölçütü",
+    "İyimserlik ölçütü",
+    "PLUNGER ölçütü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-068",
+   "u": 2,
+   "s": "Maliyet yapılı problemlerde EnKüçük_i {EnBüyük_j (s_ij)} işlemi ile karar hangi ölçüte göre tespit edilir?",
+   "c": [
+    "Kötümserlik ölçütü",
+    "İyimserlik ölçütü",
+    "En büyük olasılık ölçütü",
+    "En iyi beklenen değer ölçütü",
+    "Uzlaşma ölçütü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-069",
+   "u": 2,
+   "s": "İyimserlik ölçütünde karar verici her alternatiften hangi değerlerle karşılaşacağını düşünür? I. En yüksek kazanç II. En düşük maliyet III. En düşük kazanç",
+   "c": [
+    "I ve II",
+    "Yalnız I",
+    "Yalnız III",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-070",
+   "u": 3,
+   "s": "İthalat yapacak şirket (alış fiyatı = maliyet): Ülke 1 (4,2 / 7,6 / 9,8), Ülke 2 (3,3 / 5,2 / 7,9), Ülke 3 (5,7 / 8,4 / 11,2). İyimserlik ölçütüne göre seçilecek ülke ve fiyat?",
+   "c": [
+    "Ülke 2 / 3,3",
+    "Ülke 1 / 4,2",
+    "Ülke 2 / 5,2",
+    "Ülke 3 / 8,4",
+    "Ülke 3 / 5,7"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-071",
+   "u": 2,
+   "s": "Kötümserlik ölçütüne göre maliyet yapılı problemlerde karar hangi formülle tespit edilir?",
+   "c": [
+    "EnKüçük_i {EnBüyük_j (s_ij)}",
+    "EnBüyük_i {EnKüçük_j (s_ij)}",
+    "EnKüçük_i {EnKüçük_j (s_ij)}",
+    "EnBüyük_i {α EnBüyük_j + (1-α) EnKüçük_j}",
+    "EnKüçük_i {α EnKüçük_j + (1-α) EnBüyük_j}"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-072",
+   "u": 4,
+   "s": "Hangisi karar ağacının öğeleri arasında yer almaz?",
+   "c": [
+    "Gövde",
+    "Şans düğümü",
+    "Karar düğümü",
+    "Bitiş düğümü",
+    "Dal"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-073",
+   "u": 4,
+   "s": "Karar ağacının oluşturulmasında başlangıç kararından sonra hangi düğümler eklenebilir?",
+   "c": [
+    "Şans düğümü-Karar düğümü",
+    "Olasılık-Bitiş düğümü",
+    "Bitiş düğümü-Şans düğümü",
+    "Karar düğümü-Olasılık",
+    "Olasılık-Şans düğümü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-074",
+   "u": 4,
+   "s": "A karar değişkeninin durum uzayı 5, şans değişkeni S'nin örnek uzayı 10 elemanlı ise kartezyen çarpımın eleman sayısı kaçtır?",
+   "c": [
+    "50",
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-075",
+   "u": 4,
+   "s": "\"Karar ağacında kısa düşey çizgi ile gösterilir. ..... noktasını varış düğümü olarak kabul eden dal için nihai sonucu belirtir.\" Boşluğa ne gelir?",
+   "c": [
+    "Bitiş",
+    "Karar",
+    "Şans",
+    "Dal",
+    "Sonuç"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-076",
+   "u": 4,
+   "s": "Hangisi karar ağacının öğelerinden biri değildir?",
+   "c": [
+    "Dal düğümü",
+    "Karar düğümü",
+    "Şans düğümü",
+    "Bitiş düğümü",
+    "Olasılık"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-077",
+   "u": 3,
+   "s": "Hırs düzeyi ölçütüyle ilgili hangileri doğrudur? I. Kabul edilebilecek en düşük katkı ya da katlanılabilecek en yüksek maliyete hırs düzeyi denir. II. Kazancı en büyükleme/maliyeti en küçükleme söz konusu değildir. III. Kazanç yapılıda her strateji için kazancın hırs düzeyine eşit veya fazla olma olasılıkları belirlenir. IV. En büyük olasılık değerine sahip strateji en iyi strateji seçilir.",
+   "c": [
+    "Hepsi",
+    "I ve II",
+    "I ve III",
+    "I ve IV",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-078",
+   "u": 1,
+   "s": "Karar verme sürecinde problemin çözümü (bilgi toplama) ile ilgili hangisi yanlıştır?",
+   "c": [
+    "Problemin boyutu belirlenmeden önce gerekli belgeler eksiksiz toplanır",
+    "Problemin yaşandığı sistem ile bağlı diğer sistemler arasındaki ilişki belirlenmelidir",
+    "Bilgiler zamanında, yeterli ve doğru elde edilmelidir",
+    "Karar verilmesinde etkili faktörler incelenir",
+    "Etkili faktörlerden hangilerinin kontrol edilemez olduğu incelenir"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-079",
+   "u": 1,
+   "s": "Karar verme süreci doğru sıralama (I. Çözüm seçeneklerinin ifadesi II. En uygun seçeneğin belirlenmesi III. Problemin ifadesi IV. Bilgilerin toplanması V. Seçeneklerin kriterlerle değerlendirilmesi VI. Amaç ve hedeflerin belirlenmesi)",
+   "c": [
+    "III – VI – IV – I – V – II",
+    "VI – I – II – III – V – IV",
+    "I – II – VI – V – III – IV",
+    "IV – III – VI – V – II – I",
+    "II – I – III – VI – V – IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-080",
+   "u": 1,
+   "s": "Karar vericinin kontrolü altında olmayan ancak karar sonucunu etkileyen karar problemi elemanı hangisidir?",
+   "c": [
+    "Doğal durumlar",
+    "Amaç",
+    "Hedefler ve kriterler",
+    "Seçenekler",
+    "Olasılıklar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-081",
+   "u": 1,
+   "s": "Hangisi yönetim kademesine göre kararlardan biridir?",
+   "c": [
+    "Taktik kararlar",
+    "Belirlilik ortamında karar",
+    "Belirsizlik ortamında karar",
+    "Programlanmış kararlar",
+    "Risk ortamında karar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-082",
+   "u": 2,
+   "s": "Hangisi belirsizlik ortamındaki karar vericinin kullanabileceği ölçütler arasında değildir?",
+   "c": [
+    "Çatışma ölçütü",
+    "İyimserlik ölçütü",
+    "Kötümserlik ölçütü",
+    "Uzlaşma ölçütü",
+    "Eş olasılık ölçütü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-083",
+   "u": 2,
+   "s": "Uzlaşma ölçütüne göre maliyet yapılı problemlerde karar hangi işlemle belirlenir?",
+   "c": [
+    "EnKüçük_i {α EnKüçük_j(s_ij) + (1-α) EnBüyük_j(s_ij)}",
+    "EnBüyük_i {α EnKüçük_j + (1-α) EnBüyük_j}",
+    "EnKüçük_i {α EnBüyük_j − (1-α) EnBüyük_j}",
+    "EnKüçük_i {α EnKüçük_j + (1+α) EnKüçük_j}",
+    "EnKüçük_i {EnBüyük_j (s_ij)}"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-084",
+   "u": 2,
+   "s": "Eş olasılık ölçütüne göre on doğal durumlu bir alternatifte herhangi bir doğal durumun ortaya çıkma olasılığı nedir?",
+   "c": [
+    "0,10",
+    "0,25",
+    "0,30",
+    "0,50",
+    "0,75"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-085",
+   "u": 2,
+   "s": "Karar vericinin doğal durumların ortaya çıkma olasılıklarını bilemediği karar ortamı hangisidir?",
+   "c": [
+    "Belirsizlik ortamı",
+    "Belirlilik ortamı",
+    "Risk ortamı",
+    "Doğal ortam",
+    "Risksiz ortam"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-086",
+   "u": 2,
+   "s": "İyimserlik ölçütü (kazanç yapılı): I. Satırlardaki en büyük değerler belirlenir II. Satırlardaki en küçük değerler belirlenir III. Bunlar içinden en büyüğü seçilir. Hangileri doğrudur?",
+   "c": [
+    "I ve III",
+    "Yalnız I",
+    "II ve III",
+    "Yalnız II",
+    "I ve II"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-087",
+   "u": 2,
+   "s": "Hangisi belirsizlik ortamındaki karar vericinin kullanabileceği ölçütlerden biri değildir?",
+   "c": [
+    "Nötr davranma yaklaşımı",
+    "İyimserlik",
+    "Kötümserlik",
+    "Uzlaşma",
+    "Eş olasılık"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-088",
+   "u": 2,
+   "s": "Beş doğal durum değerleri 100, 125, 255, 300, 330 olan alternatifin eş olasılık ölçütüne göre beklenen değeri?",
+   "c": [
+    "222",
+    "150",
+    "200",
+    "250",
+    "300"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-089",
+   "u": 4,
+   "s": "Karar ağacı oluşturulurken izlenecek yol hangisidir?",
+   "c": [
+    "Soldan sağa",
+    "Sağdan sola",
+    "Yukarıdan aşağıya",
+    "Aşağıdan yukarıya",
+    "Saat yönünde"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-090",
+   "u": 4,
+   "s": "Bitiş düğümünde ortaya çıkan sonuç (parasal tutar) negatifse ne anlama gelir?",
+   "c": [
+    "Net zarar",
+    "Net kâr",
+    "Toplam hasılat",
+    "Net maliyet",
+    "Net çıktılar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-091",
+   "u": 2,
+   "s": "Kazanç yapılı tablo: Apartman (50.000 / 30.000), Ofis (100.000 / −40.000), Depo (30.000 / 10.000). Eşit olasılık ölçütüne göre tercih edilecek alternatifin değeri?",
+   "c": [
+    "40.000",
+    "10.000",
+    "20.000",
+    "30.000",
+    "50.000"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "c-001",
+   "u": 1,
+   "s": "Günlük konuları içeren kısa süreli kararlar olup alt düzey yöneticilerin yetki alanında yer alan kararlar hangi başlık altında sınıflandırılmaktadır?",
+   "c": [
+    "Operasyonel kararlar",
+    "Taktik kararlar",
+    "Stratejik kararlar",
+    "Programlanmamış kararlar",
+    "Risk taşıyan kararlar"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-002",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi yöneticilerin doğru karar vermesini zorlaştıran nedenlerden biridir?",
+   "c": [
+    "Ulaşılmak istenen amaç veya amaçların iyi tanımlanmamış olması",
+    "Problemin işletmenin tek bir bölümünü ilgilendiriyor olması",
+    "Karar vericilerin farklı uzmanlık alanlarına sahip olması",
+    "İşletmenin farklı ürünler üretiyor olması",
+    "Problemin çözümü için tek bir seçeneğin olması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-003",
+   "u": 1,
+   "s": "Kararın verilmesi ve uygulanması aşamasında ortaya çıkabilecek maliyetin ön görülen düzeyde kalması iyi kararın hangi özelliğini tanımlar?",
+   "c": [
+    "Kararın verimli olması",
+    "Kararın etkili olması",
+    "Kararın uygulanabilir olması",
+    "Kararın zamanında verilmiş olması",
+    "Kararın doğru teknik ile verilmiş olması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 4. soru."
+  },
+  {
+   "id": "c-004",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi karar problemi elemanlarından biri olan amaca verilebilecek örneklerden biridir?",
+   "c": [
+    "Birim zamanda belirli bir konuda hizmet alan kişi sayısının en büyüklenmesi",
+    "Çalışılan sektörde teşvik koşullarının iyileşmesi",
+    "Satışların % 5 artırılması",
+    "Yeni alınacak makinenin fiyatının düşük olması",
+    "Döviz kurunun düşmesi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-006",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi belirsizlik ortamında kullanılan karar ölçütlerinden biridir?",
+   "c": [
+    "Uzlaşma ölçütü",
+    "En iyi beklenen değer ölçütü",
+    "En büyük olasılık ölçütü",
+    "Hırs düzeyi ölçütü",
+    "Karar ağacı ölçütü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-007",
+   "u": 2,
+   "s": "Kazanç yapılı bir karar probleminde kötümserlik ölçütünü uygulayan bir karar verici strateji tablosu üzerinde aşağıdakilerden hangisini uygular?",
+   "c": [
+    "Önce her satırdaki en küçük değeri belirler, daha sonra bu değerler içerisinden en büyük değere sahip seçeneği en iyi karar olarak benimser.",
+    "Öncelikle bir kötümserlik katsayısı belirler, daha sonra her satırdaki en büyük değer ile kötümserlik katsayısını çarpar, tüm sonuçlar içerisinden en büyük değere sahip olanı en iyi karar olarak benimser.",
+    "Önce her satırdaki en büyük değeri belirler, daha sonra bu değerler içerisinden en küçük değere sahip seçeneği en iyi karar olarak benimser.",
+    "Önce her satırdaki en büyük değeri belirler, daha sonra bu değerler içerisinden yine en büyük değere sahip seçeneği en iyi karar olarak benimser.",
+    "Önce her satırdaki en küçük değeri belirler, daha sonra bu değerler içerisinden de en küçük değere sahip seçeneği en iyi karar olarak benimser."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-008",
+   "u": 2,
+   "s": "Beş doğal durumu bulunan ve her birinin değeri sırasıyla 220, 240, 120, 160 ve 320 olan bir karar alternatifinin eş olasılık ölçütüne göre beklenen değeri kaçtır?",
+   "c": [
+    "212",
+    "230",
+    "224",
+    "220",
+    "218"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-009",
+   "u": 3,
+   "s": "Risk ortamında karar verme süreci ile karşı karşıya kalan karar verici, eğer tüm doğal durumlar üzerinden hesaplama yapmak yerine ortaya çıkma şansı en yüksek olan doğal duruma göre hareket ederse, ------- göre karar vermiş olur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "en büyük olasılık ölçütüne",
+    "eş olasılık ölçütüne",
+    "en iyi beklenen değer ölçütüne",
+    "iyimserlik ölçütüne",
+    "hırs düzeyi ölçütüne"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-010",
+   "u": 4,
+   "s": "Dört doğal durumun olduğu bir karar probleminde birinci doğal durumun ortaya çıkma olasılığı 0,15 ikinci doğal durumun ortaya çıkma olasılığı 0,25 üçüncü doğal durumun ortaya çıkma olasılığı 0,35 ise dördüncü doğal durumun ortaya çıkma olasılığı kaçtır?",
+   "c": [
+    "0,25",
+    "0,15",
+    "0,35",
+    "0,45",
+    "1"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-011",
+   "u": 3,
+   "s": "Bir karar vericinin bir karar probleminde kabul edebileceği en düşük katkı ya da katlanabileceği en yüksek maliyet değerine ne ad verilir?",
+   "c": [
+    "Hırs düzeyi",
+    "En küçük olasılık düzeyi",
+    "Kâr düzeyi",
+    "En büyük olasılık düzeyi",
+    "Eş olasılık düzeyi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-012",
+   "u": 4,
+   "s": "Bir karar ağacında şans düğümü aşağıdakilerden hangisi ile gösterilir?",
+   "c": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-013",
+   "u": 4,
+   "s": "Bitiş düğümünde ortaya çıkan parasal tutara ------- denir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "sonuç",
+    "hasılat",
+    "yatırım",
+    "kâr",
+    "zarar"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-014",
+   "u": 4,
+   "s": "Herhangi bir düğümün beklenen değeri, -------- yönünde bağlantılı olduğu bir önceki düğümün sonuç değeridir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "kök düğüm",
+    "karar düğümü",
+    "bitiş düğümü",
+    "şans düğümü",
+    "sonuç düğümü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-015",
+   "u": 4,
+   "s": "Bayes Teoremi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+   "c": [
+    "Belirsizlik ortamında kullanılan karar verme yöntemlerinden biridir.",
+    "Karar vermede çok önemli yeri olan sayısal bir analiz tekniğidir.",
+    "Bayes Teoreminde kullanılan formül ile, verilen bir olayın sonucu belli iken bu sonucu meydana getiren nedenlerin olasılığı araştırılır.",
+    "Bayes formülünün hesaplanmasında koşullu olasılıklardan yararlanılır.",
+    "Thomas Bayes tarafından 18. yüzyılda geliştirilmiştir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-016",
+   "u": 4,
+   "s": "Bir fabrikada üretilen ürünlerin %30’u birinci bantta, %25’i ikinci bantta ve %45’i üçüncü bantta paketlenmektedir. Bu bantlarda paketlenen herhangi bir ürünün hatalı olması olasılıklarının sırasıyla %5, %8 ve %3 olduğu bilinmektedir. Ürün paketleri arasından rassal olarak seçilen bir ürünün hatalı paketlendiği görülmüştür. Bu hatalı paketlenen ürünün birinci bantta paketlenmiş olma olasılığı kaçtır?",
+   "c": [
+    "0,3092",
+    "0,2144",
+    "0,2423",
+    "0,2652",
+    "0,2834"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 20. soru."
+  },
+  {
+   "id": "c-017",
+   "u": 1,
+   "s": "Üretimde yeni bir teknolojiyi kullanma kararı, yönetim kademesine göre hangi sınıfta yer alır?",
+   "c": [
+    "Stratejik karar",
+    "Taktik karar",
+    "Belirlilik ortamında karar",
+    "Operasyonel karar",
+    "Grup kararı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 1. soru."
+  },
+  {
+   "id": "c-018",
+   "u": 1,
+   "s": "Karar seçeneklerinin hangi açılardan değerlendirileceği ya da kararı veren kişinin amaca ulaşma konusunda kabul edebileceği değere ilişkin tutumuna ne ad verilir?",
+   "c": [
+    "Karar kriterleri",
+    "Doğal durumlar",
+    "Amaç",
+    "Seçenekler",
+    "Hedefler"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 2. soru."
+  },
+  {
+   "id": "c-019",
+   "u": 1,
+   "s": "Bir karar probleminde çevresel faktörlere ilişkin belirsizlik aşağıdakilerden hangisinin belirlenmesi ile azaltılır?",
+   "c": [
+    "Olasılıklar",
+    "Hedefler",
+    "Sonuçlar",
+    "Doğal durumlar",
+    "Seçenekler"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 3. soru."
+  },
+  {
+   "id": "c-020",
+   "u": 1,
+   "s": "I. Rutin tekrarlanan nitelikteki kararlardır. II. Karar vermede izlenecek çözüm yolu ve kullanılacak yöntem önceden belirlenmiştir. III. Karar vericinin müdahalesine ihtiyaç duyulmaktadır. IV. Karmaşık yapıda kararlardır. Programlanmış kararlar ile ilgili yukarıdaki ifadelerden hangisi/hangileri doğrudur?",
+   "c": [
+    "I ve II",
+    "Yalnız III",
+    "II ve IV",
+    "I, II ve III",
+    "II, III ve IV"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 5. soru."
+  },
+  {
+   "id": "c-021",
+   "u": 2,
+   "s": "Maliyet yapılı bir karar probleminde iyimserlik ölçütünü uygulayan bir karar verici strateji tablosu üzerinde aşağıdakilerden hangisini uygular?",
+   "c": [
+    "İlk adım olarak her satırdaki en küçük değeri belirler, daha sonra bu değerler içerisinden de en küçük değere sahip seçeneği en iyi karar olarak benimser.",
+    "İlk adım olarak bir iyimserlik katsayısı belirler, daha sonra her satırdaki en büyük değer ile iyimserlik katsayısını çarpar, tüm sonuçlar içerisinden en küçük değere sahip olanı en iyi karar olarak benimser.",
+    "İlk adım olarak her satırdaki en küçük değeri belirler, daha sonra bu değerler içerisinden en büyük değere sahip seçeneği en iyi karar olarak benimser.",
+    "İlk adım olarak her satırdaki en büyük değeri belirler, daha sonra bu değerler içerisinden yine en büyük değere sahip seçeneği en iyi karar olarak benimser.",
+    "İlk adım olarak her satırdaki en büyük değeri belirler, daha sonra bu değerler içerisinden en küçük değere sahip seçeneği en iyi karar olarak benimser."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 7. soru."
+  },
+  {
+   "id": "c-022",
+   "u": 3,
+   "s": "Aşağıdaki karar ölçütlerinden hangisi belirsizlik ortamında kullanılmaz?",
+   "c": [
+    "Hırs düzeyi ölçütü",
+    "İyimserlik ölçütü",
+    "Eş olasılık ölçütü",
+    "Kötümserlik ölçütü",
+    "Uzlaşma ölçütü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 8. soru."
+  },
+  {
+   "id": "c-023",
+   "u": 2,
+   "s": "Risk ortamı ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+   "c": [
+    "Karar verici karar problemine ilişkin doğal durumların ortaya çıkma olasılıklarını bilir.",
+    "Dört doğal durumun olduğu bir karar probleminde doğal durumların ortaya çıkma olasılıkları toplamı 4 olacaktır.",
+    "İyimserlik ve kötümserlik ölçütleri risk ortamında kullanılan ölçütler arasında yer alır.",
+    "Risk ortamında karar vermede en çok kullanılan ölçüt uzlaşma ölçütüdür.",
+    "Karar verici hangi seçeneklere sahip olduğunu bilemez."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 11. soru."
+  },
+  {
+   "id": "c-024",
+   "u": 3,
+   "s": "Bir karar probleminde karar vericinin katlanabileceği en yüksek maliyet 750 TL olarak belirlendiğinde karar verici seçenekleri aşağıdakilerden hangisi yardımıyla değerlendirir?",
+   "c": [
+    "P (Maliyet ≤ 750)",
+    "P (Kazanç ≥ 750)",
+    "P (Maliyet ≥ 750)",
+    "P (Kazanç ≤ 750 ≤ Maliyet)",
+    "P (Kazanç = 750)"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 12. soru."
+  },
+  {
+   "id": "c-025",
+   "u": 3,
+   "s": "------- hesaplanması için her bir karar alternatifinde yer alan sonuçlar ilgili doğal durum olasılıkları ile çarpılır, daha sonra bu çarpım değerleri her satır için toplanır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "En iyi beklenen değerin",
+    "Kötümserlik derecesinin",
+    "İyimserlik derecesinin",
+    "Riskin",
+    "Hırs düzeyinin"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 13. soru."
+  },
+  {
+   "id": "c-026",
+   "u": 4,
+   "s": "Üç doğal durumun olduğu bir karar probleminde birinci doğal durumun ortaya çıkma olasılığı 0,25 ikinci doğal durumun ortaya çıkma olasılığı 0,35 ise üçüncü doğal durumun ortaya çıkma olasılığı kaçtır?",
+   "c": [
+    "0,40",
+    "0,25",
+    "0,35",
+    "0,45",
+    "0,60"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 14. soru."
+  },
+  {
+   "id": "c-027",
+   "u": 4,
+   "s": "Bir karar ağacındaki karar düğümü aşağıdakilerden hangisi ile gösterilir?",
+   "c": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 16. soru."
+  },
+  {
+   "id": "c-028",
+   "u": 4,
+   "s": "Bir işletmede aynı ürün biri yeni diğeri eski iki farklı makinede üretilebilmektedir. Üretilen ürünlerin %20’si eski makinede %80’i yeni makinede üretilmektedir. Eski makinede üretilen ürünlerin hatalı olması olasılığının %7, yeni makinede üretilen ürünlerin hatalı olması olasılığının %2 olduğu bilinmektedir. Ürünler arasından rassal olarak seçilen birinin hatalı olduğu görülmüştür. Hatalı ürünün yeni makinede üretilmiş olması olasılığı belirlenmek istendiğinde aşağıdakilerden hangisi uygulanmalıdır?",
+   "c": [
+    "Bayes teoremi",
+    "En iyi beklenen değer ölçütü",
+    "İyimserlik yaklaşımı",
+    "Kötümserlik yaklaşımı",
+    "En büyük olasılık ölçütü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 17. soru."
+  },
+  {
+   "id": "c-029",
+   "u": 4,
+   "s": "Karar ağacındaki pozitif sonuç aşağıdakilerden hangisine eş değerdir?",
+   "c": [
+    "Net kâra",
+    "Net maliyete",
+    "Toplam maliyete",
+    "Kâr oranına",
+    "Kâr marjına"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 18. soru."
+  },
+  {
+   "id": "c-031",
+   "u": 4,
+   "s": "Karar ağacının çözüm sürecinde -------- doğru bir akış izlenir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "sağdan sola",
+    "yukarıdan aşağıya",
+    "aşağıdan yukarıya",
+    "düz",
+    "soldan sağa"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara, 20. soru."
+  },
+  {
+   "id": "c-032",
+   "u": 1,
+   "s": "Karar problemlerinde problemin tüm bileşenlerini ve sonuçlarını gösteren tabloya ne ad verilir?",
+   "c": [
+    "Strateji tablosu",
+    "Frekans tablosu",
+    "Varyans tablosu",
+    "Ortalamalar tablosu",
+    "Kesin olay tablosu"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 1. soru."
+  },
+  {
+   "id": "c-033",
+   "u": 1,
+   "s": "Karar verme sürecinde “problemin çözümü ile ulaşılmak istenen nedir?” sorusu aşağıdakilerden hangisini belirlemek için sorulur?",
+   "c": [
+    "Amacı",
+    "Kriterleri",
+    "Seçenekleri",
+    "En uygun seçeneği",
+    "Çözüm tekniğini"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 2. soru."
+  },
+  {
+   "id": "c-034",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi karar verme ortamlarından biridir?",
+   "c": [
+    "Risk ortamı",
+    "n düzen deneme tarlası",
+    "Hipotez testi",
+    "Varyans analizi düzeni",
+    "Rassal deney ortamı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 3. soru."
+  },
+  {
+   "id": "c-035",
+   "u": 1,
+   "s": "Karar verici, karar verme sürecinin ilk adımında aşağıdakilerden hangisini yapar?",
+   "c": [
+    "Problemin ifade edilmesi",
+    "Bütçe belirlenmesi",
+    "Doğal durumların tespiti",
+    "Seçenek belirlenmesi",
+    "En uygun seçeneğin uygulanması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 4. soru."
+  },
+  {
+   "id": "c-036",
+   "u": 2,
+   "s": "Laplace, doğal durumlardan herhangi birinin ortaya çıkma olasılığının, diğerlerine göre daha yüksek ya da daha düşük olabileceği yönünde tutarlı bir neden olmadığında, her durumun aynı olasılıkla ortaya çıkabileceğini kabul ederek ------- ölçütünü önermiştir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "eş olasılık",
+    "hurwicz risk",
+    "pearson korelasyon",
+    "olanaklı olay",
+    "durağan durum"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 6. soru."
+  },
+  {
+   "id": "c-037",
+   "u": 2,
+   "s": "Maliyet yapılı bir karar probleminde strateji tablosunun her satırındaki en küçük maliyetlerin seçilerek oluşturulan serinin en küçük değerinin seçilmesi işlemi hangi karar verme tekniğinde uygulanır?",
+   "c": [
+    "İyimserlik ölçütü",
+    "Kötümserlik ölçütü",
+    "Çizge ölçütü",
+    "Bayes ölçütü",
+    "Risk ölçütü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 8. soru."
+  },
+  {
+   "id": "c-038",
+   "u": 2,
+   "s": "------- söz konusu olduğunda karar verici, her bir karar alternatifinin seçimi sonucunda elde edeceği getiriyi (kâr/fayda) ya da katlanacağı bedeli (zarar/maliyet) farklı karar ölçütlerine göre hesaplayarak, içinde bulunduğu duruma en uygun karar alternatifini seçer. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "Belirsizlik ortamı",
+    "En iyi beklenen değer ölçütü",
+    "Hırs düzeyi ölçütü",
+    "En büyük olasılık ölçütü",
+    "Tam bilginin beklenen değeri"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 10. soru."
+  },
+  {
+   "id": "c-039",
+   "u": 4,
+   "s": "------- risk ortamında karar verme durumunda en çok kullanılan ölçüttür. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "En iyi beklenen değer",
+    "Uzlaşma",
+    "En büyük olasılık",
+    "Kötümserlik",
+    "İyimserlik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 12. soru."
+  },
+  {
+   "id": "c-040",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi, kazanç yapılı bir karar probleminde eniyi stratejiyi belirlemek için kullanılan kuralda hırs düzeyi (HD) ve olasılığın doğru gösterimidir?",
+   "c": [
+    "P(Kazanç ≥HD)",
+    "P(HD>Kazanç)",
+    "P(HD=100)",
+    "P(HD≥100)",
+    "P(Kazanç ≤HD)"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 15. soru."
+  },
+  {
+   "id": "c-041",
+   "u": 4,
+   "s": "Karar ağacında herhangi bir düğümün beklenen değeri, kök düğüm yönünde bağlantılı olduğu bir önceki düğümün ------- değeridir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "sonuç",
+    "risk",
+    "olasılık",
+    "alfa",
+    "hırs düzeyi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 17. soru."
+  },
+  {
+   "id": "c-042",
+   "u": 4,
+   "s": "Karar ağacı oluşturulurken yatay doğrultuda -------- doğru bir yön izlenir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "soldan sağa",
+    "yukarıdan aşağıya",
+    "sağdan sola",
+    "aşağıdan yukarıya",
+    "düz"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 18. soru."
+  },
+  {
+   "id": "c-043",
+   "u": 4,
+   "s": "Strateji tablosu ve ilgili karar ölçütleri yardımıyla çözülebilecek karar problemleri için de kullanılabilen ------- özellikle birden fazla kararın ardışık olarak verilmesini gerektiren problemlerinin gösterimi ve çözümü için çok kullanışlıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "karar ağacı tekniği",
+    "doğrusal programlama tekniği",
+    "benzetim tekniği",
+    "akış tekniği",
+    "çizge tekniği"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 19. soru."
+  },
+  {
+   "id": "c-044",
+   "u": 4,
+   "s": "Bir fabrikada üretilen ürünlerin %30’u birinci bantta, %45’i ikinci bantta ve %25’i üçüncü bantta paketlenmektedir. Bu makinelerde paketlenen herhangi bir ürünün hatalı olması olasılıklarının sırasıyla; %4, %7 ve %2 olduğu bilinmektedir. Ürün paketleri arasından rassal olarak seçilen bir ürünün hatalı paketlendiği görülmüştür. Bu hatalı paketlenen ürünün ikinci makinede paketlenmişolma olasılığı kaçtır?",
+   "c": [
+    "0,6494",
+    "0,1030",
+    "0,2474",
+    "0,3324",
+    "0,3529"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara, 20. soru."
+  },
+  {
+   "id": "c-046",
+   "u": 1,
+   "s": "-------, belirlenen amaca ulaşabilmek için eldeki olanak ve koşulları dikkate alarak uygulanabilecek çeşitli hareket biçimlerinden en uygun olanı seçmektir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "Karar verme",
+    "Strateji geliştirme",
+    "Beyin fırtınası",
+    "Aksiyon alma",
+    "Sistem analizi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 2. soru."
+  },
+  {
+   "id": "c-047",
+   "u": 1,
+   "s": "-------, karar sonucunda neye ulaşmak istenildiğinin ifadesidir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "Amaç",
+    "Seçenekler",
+    "Kriterler",
+    "Doğal durumlar",
+    "Sonuçlar"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 3. soru."
+  },
+  {
+   "id": "c-048",
+   "u": 1,
+   "s": "I. Amaç II. Araştırma yöntemleri III. Seçenekler IV. 5N-1K tablosu V. Doğal durumlar Yukarıdakilerden hangileri karar probleminin elemanları arasındadır?",
+   "c": [
+    "I, III ve V",
+    "II ve IV",
+    "I, II ve IV",
+    "II, III ve IV",
+    "III, IV ve V"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 4. soru."
+  },
+  {
+   "id": "c-049",
+   "u": 2,
+   "s": "Doğal durumların ortaya çıkma olasılıklarının bilinmediği karar verme durumu; ------- karar verme olarak tanımlanır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "belirsizlik ortamında",
+    "taktiksel ortamda",
+    "risk ortamında",
+    "belirlilik ortamında",
+    "operasyonel ortamda"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 6. soru."
+  },
+  {
+   "id": "c-052",
+   "u": 4,
+   "s": "Yedek parça üretip satan bir işletmenin üretiminin %70’i E şehrinde, %30’u ise Z şehrinde gerçekleştirilmekte ve tüm ürünler şehir ayrımı olmaksızın tek bir depoda muhafaza edilmektedir. Geçmiş veriler incelendiğinde E şehrinden gelen ürünlerin %5’inin ve Z şehrinden gelen ürünlerin %7’sinin kırık olduğu için müşteri tarafından iade edildiği bilinmektedir. Merkeze gelen son ürünler içinde kırık olduğu görülen bir ürünün E şehrinden gelmiş olma olasılığı nedir?",
+   "c": [
+    "0,625",
+    "0,021",
+    "0,035",
+    "0,056",
+    "0,375"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 16. soru."
+  },
+  {
+   "id": "c-053",
+   "u": 4,
+   "s": "Şans düğümü ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+   "c": [
+    "Karar ağacı üzerinde daire şekliyle gösterilir ve rassal değişkeni temsil eder.",
+    "Karar verici, şans düğümünde en az iki seçenek arasından bir seçim yaparak karar verir.",
+    "Karar ağacında kısa düşey çizgi ile gösterilir ve net kârı temsil eder.",
+    "Karar ağacı üzerinde üçgen ile gösterilir toplam gelirle maliyetler arasındaki farkı içerir.",
+    "Karar ağacı üzerindeki her bir senaryonun sonucunu gösteren düğümdür."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 17. soru."
+  },
+  {
+   "id": "c-054",
+   "u": 4,
+   "s": "Bir karar probleminin karar ağacı ile çözümü için ------- analiz yöntemi kullanılır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "geriye doğru katlama",
+    "olasılık",
+    "karar düğümü kesimi",
+    "ileriye doğru katlama",
+    "şans düğümü kesimi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara, 19. soru."
+  },
+  {
+   "id": "c-058",
+   "u": 1,
+   "s": "Karar vericinin doğal durumları tanımlayabildiği ve doğal durumların ortaya çıkmalarına ilişkin olasılıkları belirleyecek yeterli bilgiye sahip olduğu karar ortamı aşağıdakilerden hangisidir?",
+   "c": [
+    "Risk ortamı",
+    "Belirlilik ortamı",
+    "Programlanmış karar ortamı",
+    "Belirsizlik ortamı",
+    "Operasyonel karar ortamı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 4. soru."
+  },
+  {
+   "id": "c-059",
+   "u": 1,
+   "s": "Bir pasta fırınından toptancıya verilecek günlük un sipariş miktarı kararı, yönetim kademesine göre hangi sınıfta yer alır?",
+   "c": [
+    "Operasyonel",
+    "Stratejik",
+    "Programlanmamış",
+    "Statik",
+    "Taktik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-060",
+   "u": 2,
+   "s": "------- karar verici kazanç yapılı bir problem ile karşı karşıya ise, öncelikle her karar alternatifi için strateji tablosunun satırlarında yer alan en büyük değerleri belirler. Daha sonra, belirlenen bu değerler içinden en büyük değere sahip karar alternatifini en iyi karar olarak seçer. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "İyimserlik ölçütünde",
+    "Eş olasılık ölçütünde",
+    "Kötümserlik ölçütünde",
+    "En iyi beklenen değer ölçütünde",
+    "Uzlaşma ölçütünde"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-061",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi risk ortamında karar verme ölçütlerinden biridir?",
+   "c": [
+    "En büyük olasılık ölçütü",
+    "Kötümserlik ölçütü",
+    "Eş olasılık ölçütü",
+    "Uzlaşma ölçütü",
+    "İyimserlik ölçütü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-062",
+   "u": 4,
+   "s": "Karar ağacı üzerinde kare sembolü ile temsil edilen öge aşağıdakilerden hangisidir?",
+   "c": [
+    "Karar düğümü",
+    "Bitiş düğümü",
+    "Olasılık düğümü",
+    "Sonuç düğümü",
+    "Şans düğümü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-063",
+   "u": 4,
+   "s": "Bir fabrikada üretilen ürünlerin %40’ı birinci bantta, %35’i ikinci bantta ve %25’i üçüncü bantta paketlenmektedir. Bu bantlarda paketlenen herhangi bir ürünün hatalı olması olasılıklarının sırasıyla; %3, %5 ve %2 olduğu bilinmektedir. Ürün paketleri arasından rassal olarak seçilen bir ürünün hatalı paketlendiği görülmüştür. Bu hatalı paketlenen ürünün ikinci bantta paketlenmiş olma olasılığı kaçtır?",
+   "c": [
+    "0,507",
+    "0,620",
+    "0,685",
+    "0,705",
+    "0,735"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-065",
+   "u": 4,
+   "s": "ifadesi aşağıdakilerden hangisini temsil eder?",
+   "c": [
+    "Ai olayının meydana geldiği bilindiğinde B olayının ortaya çıkma olasılığını",
+    "Ai olayının meydana geldiği bilinmediğinde B olayının ortaya çıkma olasılığını",
+    "B olayının meydana geldiği bilindiğinde Ai olayının ortaya çıkmama olasılığını",
+    "Ai olayının meydana geldiği bilindiğinde B olayının ortaya çıkmama olasılığını",
+    "B olayının meydana geldiği bilindiğinde Ai olayının ortaya çıkma olasılığını"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 20. soru."
+  }
+ ]
 }

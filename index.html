@@ -56,7 +56,7 @@
 <main id="app"><p class="mut">Yükleniyor…</p></main>
 <script>
 const LS = 'aof:v1';
-const APP_SURUM = '11 · Dinle modu + ses seçici';
+const APP_SURUM = '12 · Resmi deneme + çıkmış sorular';
 const st = load();
 const cache = {};          // ders verisi
 let quiz = null;           // aktif test
@@ -116,6 +116,15 @@ async function vDers(id){
     <div class="mut">Tüm ünitelerden dengeli 20 soru, gerçek sınav gibi${kb!=null?` <span class="pill">En iyi: ${kb}</span>`:''}</div>
     <div class="row"><button class="b" onclick="location.hash='#/q/${id}/karma'">Başla</button>
       <button class="b sec" onclick="location.hash='#/l/${id}/karma'">🎧 Dinle, sonra çöz</button></div></div>`;
+  const nR = d.sorular.filter(q => q.k === 'deneme').length, nC = d.sorular.filter(q => q.k === 'cikmis').length;
+  if(nR){ const br = st.best[id+':resmi'];
+    h += `<div class="card"><h3>📋 Resmi Deneme Soruları</h3>
+    <div class="mut">eKampüs'teki resmi ara sınav denemelerinde çıkan ${nR} soru, rastgele 20${br!=null?` <span class="pill">En iyi: ${br}</span>`:''}</div>
+    <div class="row"><button class="b" onclick="location.hash='#/q/${id}/resmi'">Başla</button></div></div>`; }
+  if(nC){ const bc = st.best[id+':cikmis'];
+    h += `<div class="card"><h3>🗂️ Çıkmış Sorular</h3>
+    <div class="mut">Geçmiş yılların ara sınavlarından ${nC} soru, rastgele 20${bc!=null?` <span class="pill">En iyi: ${bc}</span>`:''}</div>
+    <div class="row"><button class="b" onclick="location.hash='#/q/${id}/cikmis'">Başla</button></div></div>`; }
   h += `<div class="card"><h3>Yanlışlarım <span class="pill ${w?'bad':''}">${w}</span></h3>
     <div class="mut">Yanlış yaptığın sorular. Doğru cevapladığında listeden düşer.</div>
     <div class="row"><button class="b ${w?'':'sec'}" ${w?'':'disabled'} onclick="location.hash='#/q/${id}/yanlis'">Yanlışları çöz</button></div></div>`;
@@ -139,6 +148,8 @@ function pick(d, mode){
     const ids = Object.keys(wrongOf(id));
     return shuffle(d.sorular.filter(q => ids.includes(q.id))).slice(0, 20);
   }
+  if(mode === 'resmi') return shuffle(d.sorular.filter(q => q.k === 'deneme')).slice(0, 20);
+  if(mode === 'cikmis') return shuffle(d.sorular.filter(q => q.k === 'cikmis')).slice(0, 20);
   if(mode === 'karma'){
     const us = d.uniteler.map(u => u.no), per = Math.floor(20 / us.length);
     let out = [], rest = [];
@@ -172,6 +183,8 @@ function title(){
   const m = quiz.mode;
   if(m === 'karma') return 'Karma Deneme';
   if(m === 'yanlis') return 'Yanlışlarım';
+  if(m === 'resmi') return 'Resmi Deneme Soruları';
+  if(m === 'cikmis') return 'Çıkmış Sorular';
   const u = quiz.d.uniteler.find(x => 'u'+x.no === m);
   return `Ünite ${u.no}: ${u.ad}`;
 }

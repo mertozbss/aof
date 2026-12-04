@@ -1,5 +1,5 @@
 // Ağ öncelikli: internet varsa her zaman güncel soruları çeker, yoksa önbellekten açar.
-const CACHE = 'aof-v11';
+const CACHE = 'aof-v12';
 const SHELL = ['./', 'index.html', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png', 'data/dersler.json'];
 
 self.addEventListener('install', e => {

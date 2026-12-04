@@ -56,7 +56,7 @@
 <main id="app"><p class="mut">Yükleniyor…</p></main>
 <script>
 const LS = 'aof:v1';
-const APP_SURUM = '10 · Dinle modu + ses seçici';
+const APP_SURUM = '11 · Dinle modu + ses seçici';
 const st = load();
 const cache = {};          // ders verisi
 let quiz = null;           // aktif test
@@ -427,7 +427,13 @@ addEventListener('hashchange', route);
 route();
 
 if('serviceWorker' in navigator){
-  navigator.serviceWorker.register('sw.js').catch(()=>{});
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(()=>{});
+  // Yeni sürüm devreye girince sayfayı bir kez yenile
+  let yenilendi = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if(yenilendi || (dinle && dinle.started && !dinle.paused)) return;
+    yenilendi = true; location.reload();
+  });
 }
 </script>
 </body>

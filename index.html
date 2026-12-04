@@ -56,6 +56,7 @@
 <main id="app"><p class="mut">Yükleniyor…</p></main>
 <script>
 const LS = 'aof:v1';
+const APP_SURUM = '10 · Dinle modu + ses seçici';
 const st = load();
 const cache = {};          // ders verisi
 let quiz = null;           // aktif test
@@ -102,7 +103,7 @@ async function vHome(){
       <div class="mut">${esc(d.kod||'')}${b!=null?` <span class="pill">Deneme en iyi: ${b}</span>`:''}${w?` <span class="pill bad">${w} yanlış</span>`:''}</div>
     </div>`;
   }
-  h += `<p class="mut center" style="margin-top:24px">Soru bankası sürümü: ${esc(idx.surum||'-')}</p>`;
+  h += `<p class="mut center" style="margin-top:24px">Uygulama sürümü: ${APP_SURUM}<br>Soru bankası: ${esc(idx.surum||'-')}</p>`;
   $('#app').innerHTML = h;
 }
 

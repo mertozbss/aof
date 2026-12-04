@@ -2313,6 +2313,441 @@
    "a": "Resmi eKampüs deneme sınavından."
   },
   {
+   "id": "r-053",
+   "u": 1,
+   "s": "Bilişim aygıtları arasında ortak bilgi paylaşımını sağlayan hizmetlere ne ad verilir?",
+   "c": [
+    "Bulut bilişim",
+    "Somut bilişim",
+    "Büyük veri",
+    "HTTP",
+    "TCP-IP"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-054",
+   "u": 1,
+   "s": "E-posta protokolünü 1972'de ARPANet'e uyarlayan ve ilk kez @ işaretini kullanan kimdir?",
+   "c": [
+    "Ray Tomlinson",
+    "Stanford Araştırma Enstitüsü",
+    "Los Angeles Kaliforniya Üniversitesi",
+    "Charley S. Kline",
+    "Utah Üniversitesi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-055",
+   "u": 1,
+   "s": "İnternete bağlı sunucular ve son kullanıcılar arasında bilgilerin nasıl aktarılacağı ile ilgili kural ve yöntemleri düzenleyen protokol hangisidir?",
+   "c": [
+    "HTTP",
+    "FTP",
+    "IMAP",
+    "SMTP",
+    "TCP"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-056",
+   "u": 1,
+   "s": "Hangisi veri aktarım hızını ölçmek için kullanılan terimlerden biri değildir?",
+   "c": [
+    "Grabyte",
+    "Kilobyte",
+    "Megabyte",
+    "Gigabyte",
+    "Terabyte"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-057",
+   "u": 2,
+   "s": "Doğrusal olmayan biçimde okunabilen ve farklı biçimlerde düzenlenebilen bilgisayar temelli metne ne ad verilir?",
+   "c": [
+    "Hiper metin",
+    "TELNET",
+    "FTP",
+    "Web",
+    "E-posta"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-058",
+   "u": 2,
+   "s": "http://www.anadolu.edu.tr/acikogretim/yonetim/yonetim-bilisim-sistemleri.html#dersler adresinde \"yonetim-bilisim-sistemleri.html\" kısmı hangi bileşendir?",
+   "c": [
+    "Dosya adı",
+    "Alt etki alan adı",
+    "Etki alan adı",
+    "Referans",
+    "Protokol"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-059",
+   "u": 1,
+   "s": "Hangi protokol bilgisayar üzerindeki bir dosyaya erişim sağlar?",
+   "c": [
+    "file",
+    "http",
+    "ftp",
+    "https",
+    "telnet"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-060",
+   "u": 2,
+   "s": "\"Web tarayıcı yazılımı\"nın fonksiyonu hangisidir?",
+   "c": [
+    "URL'ler yardımıyla HTTP isteklerinde bulunur ve sunucudan gönderilen HTML sayfalarını görüntüler",
+    "HTTP isteklere cevap veren bir yazılımdır",
+    "Web kaynaklarının benzersiz konumlandırılmasını sağlayan açık standarttır",
+    "İstek ve cevapların nasıl işleneceğini belirler",
+    "Web sayfalarını oluşturmak ve bağlantı sağlamak için kullanılır"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-061",
+   "u": 2,
+   "s": "\"Farklı tarayıcılarda JavaScript betiklerin nasıl davranacağının yönetilmesini kolaylaştıran hızlı ve küçük JavaScript nesne kütüphanesi\" hangisidir?",
+   "c": [
+    "JQuery, JQuery Mobile",
+    "AJAX",
+    "AngularJS",
+    "Node.js",
+    "Bootstrap"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-062",
+   "u": 2,
+   "s": "https'nin sağladığı kolaylık nedir?",
+   "c": [
+    "Hiper metin türündeki web kaynaklarına güvenli (şifrelenmiş) bağlantı üzerinden erişim",
+    "Hiper metin türündeki web kaynaklarına erişim",
+    "URL'nin işlendiği bilgisayardaki bir dosyaya erişim",
+    "Bir telnet sunucusuna erişim",
+    "Bir dosya sunucusundaki dosyaya erişim"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-063",
+   "u": 3,
+   "s": "Body etiketinde kullanılan onload özelliği neyle ilgilidir?",
+   "c": [
+    "Sayfa yüklenirken çalışacak JavaScript'in belirtilmesi",
+    "Sayfadaki renk kodunun yazılması",
+    "Arka plan resminin çağrılması",
+    "Ziyaret edilen bağlantıların renk kodu",
+    "Sayfanın ekrandaki ölçüleri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-064",
+   "u": 4,
+   "s": "I. Kenar yumuşatma II. Oval kenarlıklar III. Hareketli stiller IV. Metin boyutu ayarlama — hangileri ilk defa CSS3 ile mümkün olmuştur?",
+   "c": [
+    "I, II ve III",
+    "Yalnız III",
+    "I ve III",
+    "II ve IV",
+    "II, III ve IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-065",
+   "u": 4,
+   "s": "Padding'i alttan 40px, üstten 20px, sağdan 5px, soldan 10px yapan kod hangisidir? (sıra: üst sağ alt sol)",
+   "c": [
+    "padding: 20px 5px 40px 10px;",
+    "padding: 40px 20px 10px 5px;",
+    "padding: 20px 40px 10px 5px;",
+    "padding: 20px 40px 5px 10px;",
+    "padding: 10px 5px 40px 20px;"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-066",
+   "u": 3,
+   "s": "Harici bir CSS belgesini HTML sayfasında kullanmak için gereken kod hangi etiketin içine yazılır?",
+   "c": [
+    "Head",
+    "Div",
+    "Style",
+    "Height",
+    "Headline"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-067",
+   "u": 4,
+   "s": "Bir div içindeki ilk nesnenin özelliklerini belirlemede kullanılan sözde sınıf hangisidir?",
+   "c": [
+    "first-child",
+    "hover",
+    "focus",
+    "active",
+    "nth-child(x)"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-068",
+   "u": 4,
+   "s": "Hücre için \"hücre dışı boşluk\" anlamına gelen özellik hangisidir?",
+   "c": [
+    "margin",
+    "width",
+    "height",
+    "padding",
+    "border"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-069",
+   "u": 4,
+   "s": "Hücre stillerinde \"margin\" ne anlama gelir?",
+   "c": [
+    "Hücre dışı boşluk",
+    "Hücre içi boşluk",
+    "Çerçeve",
+    "Yazı tipi",
+    "Arka plan rengi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-070",
+   "u": 1,
+   "s": "Hangisi OSI modelinde bulunan katmanlardan biri değildir?",
+   "c": [
+    "Komut katmanı",
+    "Fiziksel katman",
+    "Veri bağlantı katmanı",
+    "Taşıma katmanı",
+    "Ağ katmanı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-071",
+   "u": 1,
+   "s": "Birikmiş e-postaların sadece başlık bilgilerini istemciye indirmek isteyen kişi hangi protokolü tercih etmelidir?",
+   "c": [
+    "IMAP",
+    "SMTP",
+    "POP3",
+    "POPup",
+    "IMAC"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-072",
+   "u": 1,
+   "s": "Hangisi OSI model katmanlarından biri değildir?",
+   "c": [
+    "Veritabanı",
+    "Uygulama",
+    "Sunum",
+    "Oturum",
+    "Taşıma"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-073",
+   "u": 1,
+   "s": "Hangisi PROTOKOL'ün tanımıdır?",
+   "c": [
+    "Ağ üzerinde iletilen verinin biçimini ve nasıl işleneceğini tanımlayan kurallar kümesi",
+    "TDK'nın internet tanımı (sınırlaması ve yöneticisi olmayan uluslararası ağ)",
+    "Verinin bir hattan başka hatta aktarıldığı bağlantı noktaları",
+    "Bilgisayarların nasıl yerleştirileceğini ve bağlanacağını belirleyen genel yapı (topoloji)",
+    "Ağdaki adreslenebilir bağlantı noktaları"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-074",
+   "u": 2,
+   "s": "Belirli bir tarihten yeni dosyanın indirilmesi, önbelleklendiyse hiç indirilmemesi veya her zaman tekrar indirilmesi hangi parametreyle belirlenir?",
+   "c": [
+    "Cache-Control",
+    "Last-Modified",
+    "Content-Length",
+    "Content-Type",
+    "Content-Encoding"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-075",
+   "u": 2,
+   "s": "I. Web sunucu yazılımı II. Web tarayıcı yazılımı III. Dosya transfer protokolü — hangileri web mimarisinin ana bileşenleri arasındadır?",
+   "c": [
+    "I ve II",
+    "Yalnız I",
+    "Yalnız II",
+    "Yalnız III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-076",
+   "u": 2,
+   "s": "Web üzerindeki kaynakların benzersiz konumlarını sağlayan standart hangisidir?",
+   "c": [
+    "URL",
+    "HTTP",
+    "HTML",
+    "TCP/IP",
+    "FTP"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-077",
+   "u": 2,
+   "s": "Web'deki her sayfa ve kaynağın kendine ait özel adresi literatürde ne olarak adlandırılır?",
+   "c": [
+    "Tekdüzen Kaynak Konumlayıcı",
+    "Hiper metin",
+    "Çoklu ortam",
+    "E-posta",
+    "Web tarayıcı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-078",
+   "u": 4,
+   "s": "Hangisi CSS3 transition özelliği altında belirlenen değerlerden biri değildir?",
+   "c": [
+    "scale",
+    "property",
+    "duration",
+    "timing-function",
+    "delay"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-079",
+   "u": 4,
+   "s": "\"@import\" türü stil oluşturma genellikle hangi dosyalar için kullanılır?",
+   "c": [
+    "normalize.css",
+    "fault.css",
+    "assign.css",
+    "backup.css",
+    "dwnld.css"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-080",
+   "u": 4,
+   "s": "body { ... } şeklindeki bir CSS tanımlamasında \"body\" neyi ifade eder?",
+   "c": [
+    "Element seçici",
+    "Özellik",
+    "Değer bilgisi",
+    "Özelleştirilmiş stil adı",
+    "Id seçici"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-081",
+   "u": 4,
+   "s": "Animasyon öncesi ve sonrası hedef stilleri belirtmeyi sağlayan özellik hangisidir?",
+   "c": [
+    "animation-fill-mode",
+    "animation-name",
+    "animation-duration",
+    "animation-delay",
+    "animation-play-state"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
    "id": "c-001",
    "u": 1,
    "s": "-------, bulunduğu yerel alan ağı ile diğer ağlar arasında gerçekleşen tüm iletişimin idaresinden sorumludur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerin hangisi doğru şekilde tamamlar?",

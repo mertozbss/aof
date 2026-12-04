@@ -113,7 +113,8 @@ async function vDers(id){
   const kb = st.best[id+':karma'];
   h += `<div class="card"><h3>Karma Deneme</h3>
     <div class="mut">Tüm ünitelerden dengeli 20 soru, gerçek sınav gibi${kb!=null?` <span class="pill">En iyi: ${kb}</span>`:''}</div>
-    <div class="row"><button class="b" onclick="location.hash='#/q/${id}/karma'">Başla</button></div></div>`;
+    <div class="row"><button class="b" onclick="location.hash='#/q/${id}/karma'">Başla</button>
+      <button class="b sec" onclick="location.hash='#/l/${id}/karma'">🎧 Dinle, sonra çöz</button></div></div>`;
   h += `<div class="card"><h3>Yanlışlarım <span class="pill ${w?'bad':''}">${w}</span></h3>
     <div class="mut">Yanlış yaptığın sorular. Doğru cevapladığında listeden düşer.</div>
     <div class="row"><button class="b ${w?'':'sec'}" ${w?'':'disabled'} onclick="location.hash='#/q/${id}/yanlis'">Yanlışları çöz</button></div></div>`;
@@ -124,6 +125,7 @@ async function vDers(id){
       <div class="mut">${n} soru${b!=null?` <span class="pill">En iyi: ${b}</span>`:''}</div>
       <div class="row">
         <button class="b" onclick="location.hash='#/q/${id}/u${u.no}'">Test (${Math.min(20,n)})</button>
+        <button class="b sec" onclick="location.hash='#/l/${id}/u${u.no}'">🎧 Dinle, sonra çöz</button>
         ${u.kartlar&&u.kartlar.length?`<button class="b sec" onclick="location.hash='#/k/${id}/${u.no}'">Ezber kartları</button>`:''}
       </div></div>`;
   }
@@ -152,7 +154,11 @@ function pick(d, mode){
 
 async function vQuiz(id, mode){
   const d = await ders(id);
-  const qs = pick(d, mode);
+  let qs;
+  if(nextIds && nextIds.id === id && nextIds.mode === mode){
+    qs = shuffle(nextIds.ids.map(x => d.sorular.find(q => q.id === x)).filter(Boolean));
+  } else qs = pick(d, mode);
+  nextIds = null;
   if(!qs.length){ location.hash = '#/d/'+id; return; }
   quiz = { id, mode, d, qs: qs.map(q => {
       const order = shuffle(q.c.map((_, i) => i));
@@ -248,11 +254,154 @@ function renderK(){
   $('#app').innerHTML = h;
 }
 
+/* ---------- Dinle, sonra çöz ---------- */
+let nextIds = null;        // dinlenen soruları teste aktarmak için
+let dinle = null;
+let wakeLock = null;
+const TTS = window.speechSynthesis || null;
+let trVoice = null;
+function pickVoice(){
+  if(!TTS) return null;
+  const vs = TTS.getVoices().filter(v => /^tr/i.test(v.lang));
+  trVoice = vs.find(v => /natural|online|google/i.test(v.name)) || vs[0] || null;
+  return trVoice;
+}
+if(TTS){ pickVoice(); TTS.onvoiceschanged = () => { pickVoice(); if(dinle && !dinle.started) renderL(); }; }
+
+function sayable(t){
+  return String(t)
+    .replace(/<\/?\s*([a-z0-9]+)[^>]*>/gi, ' $1 etiketi ')
+    .replace(/&(nbsp|lt|gt|amp|quot);/g, ' $1 ')
+    .replace(/[·×]/g, ' çarpı ').replace(/≤/g, ' küçük eşit ').replace(/≥/g, ' büyük eşit ').replace(/−/g, ' eksi ')
+    .replace(/%\s?(\d+(?:[.,]\d+)?)/g, ' yüzde $1 ')
+    .replace(/[₀-₉]/g, c => String.fromCharCode(c.charCodeAt(0) - 8272))
+    .replace(/\s+/g, ' ').trim();
+}
+
+function speakParts(parts, onDone){
+  const z = dinle;
+  if(TTS) TTS.cancel();
+  clearTimeout(z.timer);
+  const token = z.token = (z.token || 0) + 1;
+  const chunks = [];
+  for(const p of parts){
+    if(typeof p === 'number') chunks.push(p);
+    else sayable(p).split(/(?<=[.!?;])\s+/).forEach(s => { if(s) chunks.push(s); });
+  }
+  let i = 0;
+  const step = () => {
+    if(dinle !== z || z.token !== token || z.paused) return;
+    if(i >= chunks.length){ onDone && onDone(); return; }
+    const c = chunks[i++];
+    if(typeof c === 'number' || !TTS){ z.timer = setTimeout(step, typeof c === 'number' ? c : 1200); return; }
+    const u = new SpeechSynthesisUtterance(c);
+    u.lang = 'tr-TR'; if(trVoice) u.voice = trVoice; u.rate = z.rate;
+    u.onend = step; u.onerror = step;
+    TTS.speak(u);
+  };
+  step();
+}
+
+async function vDinle(id, mode){
+  const d = await ders(id);
+  const qs = pick(d, mode);
+  if(!qs.length){ location.hash = '#/d/'+id; return; }
+  dinle = { id, mode, d, i: 0, qs: qs.map(q => ({ q, order: shuffle(q.c.map((_, i) => i)) })),
+    started: false, paused: false, reveal: false, done: false, auto: st.auto !== false, rate: st.rate || 1 };
+  renderL();
+}
+
+function narrate(){
+  const z = dinle, it = z.qs[z.i], q = it.q, L = 'ABCDE';
+  const parts = q.s.split('\n'), qt = parts.pop();
+  z.reveal = false; z.done = false; renderL();
+  const dot = t => String(t).replace(/[.\s]+$/,'') + '.';
+  const opts = it.order.map((ci, k) => `${L[k]} şıkkı: ${dot(q.c[ci])}`);
+  speakParts([`Soru ${z.i+1}.`, parts.length ? 'Kodu ekranda görebilirsin.' : '', qt, 700, ...opts, 1500], () => {
+    z.reveal = true; renderL();
+    const k = it.order.indexOf(q.d);
+    speakParts([`Doğru cevap ${L[k]} şıkkı: ${dot(q.c[q.d])}`, 400, 'Neden?', q.a || '', 1000], () => {
+      if(!z.auto){ renderL(); return; }
+      if(z.i + 1 < z.qs.length){ z.i++; narrate(); }
+      else { z.done = true; renderL(); speakParts(['Anlatım bitti. Şimdi aynı soruları sen çöz.'], null); }
+    });
+  });
+}
+
+async function keepAwake(on){
+  try{
+    if(on && 'wakeLock' in navigator && !wakeLock) wakeLock = await navigator.wakeLock.request('screen');
+    if(!on && wakeLock){ await wakeLock.release(); wakeLock = null; }
+  }catch(e){}
+}
+function lPlay(){ const z = dinle; z.started = true; z.paused = false; keepAwake(true); narrate(); }
+function lPause(){ const z = dinle; z.paused = true; if(TTS) TTS.cancel(); clearTimeout(z.timer); renderL(); }
+function lGo(dir){
+  const z = dinle, n = z.i + dir;
+  if(n < 0 || n >= z.qs.length) return;
+  if(TTS) TTS.cancel(); clearTimeout(z.timer);
+  z.i = n; z.reveal = false; z.done = false;
+  if(z.started && !z.paused) narrate(); else renderL();
+}
+function lReveal(){ dinle.reveal = true; renderL(); }
+function lRate(v){ dinle.rate = +v; st.rate = +v; save(); }
+function lAuto(v){ dinle.auto = v; st.auto = v; save(); }
+function lSolve(){
+  const z = dinle;
+  nextIds = { id: z.id, mode: z.mode, ids: z.qs.map(x => x.q.id) };
+  stopDinle();
+  location.hash = '#/q/'+z.id+'/'+z.mode;
+}
+function stopDinle(){
+  if(dinle){ dinle.paused = true; clearTimeout(dinle.timer); }
+  if(TTS) TTS.cancel();
+  keepAwake(false);
+}
+
+function renderL(){
+  const z = dinle, it = z.qs[z.i], q = it.q, L = 'ABCDE';
+  const parts = q.s.split('\n'), qt = parts.pop(), code = parts.join('\n');
+  const title = z.mode === 'karma' ? 'Karma: dinle, sonra çöz' : `Ünite ${z.mode.slice(1)}: dinle, sonra çöz`;
+  let h = hdr(title, z.d.ad, '#/d/'+z.id);
+  if(!TTS){
+    h += `<div class="card" style="border-color:var(--warn)">Bu tarayıcı sesli okumayı desteklemiyor. Soruları yine de okuyup ilerleyebilirsin.</div>`;
+  } else if(!trVoice){
+    h += `<div class="card" style="border-color:var(--warn)"><b>Türkçe ses bulunamadı.</b><div class="mut" style="margin-top:4px">Windows: Ayarlar → Zaman ve dil → Konuşma → Ses ekle → Türkçe. Android: Ayarlar → Metin okuma çıktısı → Google motoru, Türkçe ses verisini indir. Sonra uygulamayı yeniden aç.</div></div>`;
+  }
+  if(!z.started){
+    h += `<div class="card"><h3>Nasıl çalışır?</h3><div class="mut">${z.qs.length} soru. Anlatıcı her soruyu ve şıkları okur, doğru cevabı işaretler ve nedenini anlatır. Bitince aynı soruları şıklar karışık sırada sen çözersin. Dinlerken ekran açık kalır.</div>
+      <div class="row"><button class="b big" onclick="lPlay()">▶ Dinlemeye başla</button></div></div>`;
+  }
+  h += `<div class="bar"><i style="width:${(z.i + (z.reveal?1:0))/z.qs.length*100}%"></i></div>`;
+  h += `<div class="qmeta"><span>Soru ${z.i+1} / ${z.qs.length}</span><span>Ünite ${q.u}</span></div>`;
+  if(code) h += `<pre class="code">${esc(code)}</pre>`;
+  h += `<p class="qtext">${esc(qt)}</p>`;
+  it.order.forEach((ci, k) => {
+    h += `<div class="opt ${z.reveal && ci === q.d ? 'ok' : ''}"><b>${L[k]}</b><span>${esc(q.c[ci])}</span></div>`;
+  });
+  if(z.reveal) h += `<div class="expl"><strong style="color:var(--ok)">Doğru cevap: ${L[it.order.indexOf(q.d)]}</strong>${esc(q.a||'')}</div>`;
+  else if(!z.started || z.paused) h += `<div class="row" style="margin-top:0;margin-bottom:12px"><button class="b sec" onclick="lReveal()">Cevabı göster</button></div>`;
+  h += `<div class="row">
+    <button class="b sec" style="flex:0 0 64px;min-width:64px" ${z.i?'':'disabled'} onclick="lGo(-1)">⏮</button>
+    ${z.started && !z.paused ? `<button class="b" onclick="lPause()">⏸ Duraklat</button>` : `<button class="b" onclick="lPlay()">▶ ${z.started?'Devam':'Dinle'}</button>`}
+    <button class="b sec" style="flex:0 0 64px;min-width:64px" ${z.i+1<z.qs.length?'':'disabled'} onclick="lGo(1)">⏭</button>
+  </div>
+  <div class="row mut" style="align-items:center;gap:14px">
+    <label>Hız <select onchange="lRate(this.value)" style="background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:6px">
+      ${[0.8,1,1.15,1.3,1.5].map(r => `<option value="${r}" ${r===z.rate?'selected':''}>${r}x</option>`).join('')}</select></label>
+    <label><input type="checkbox" ${z.auto?'checked':''} onchange="lAuto(this.checked)"> Otomatik ilerle</label>
+  </div>`;
+  h += `<div class="row" style="margin-top:18px"><button class="b big ${z.done?'':'sec'}" onclick="lSolve()">✍️ Şimdi sen çöz (${z.qs.length} soru)</button></div>`;
+  $('#app').innerHTML = h;
+}
+
 /* ---------- Yönlendirme ---------- */
 async function route(){
   const p = location.hash.replace(/^#\/?/, '').split('/');
+  stopDinle();
   try{
-    if(p[0] === 'd') await vDers(p[1]);
+    if(p[0] === 'l') await vDinle(p[1], p[2]);
+    else if(p[0] === 'd') await vDers(p[1]);
     else if(p[0] === 'q') await vQuiz(p[1], p[2]);
     else if(p[0] === 'k') await vKart(p[1], p[2]);
     else await vHome();

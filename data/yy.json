@@ -1,136 +1,3349 @@
 {
-  "id": "yy",
-  "ad": "Yenilik Yönetimi",
-  "kod": "İŞY203U",
-  "sinav": "Ara sınav: 20 soru, Ünite 1-4",
-  "uniteler": [
-    {"no":1,"ad":"Temel Kavramlar","kartlar":[
-      ["Schumpeter'e göre yenilik faaliyetleri","Yeni ürün ya da mevcut üründe niteliksel değişim, yeni süreç, yeni pazar açılması, yeni tedarik kaynağı bulunması, endüstriyel örgütlenmede değişim. Schumpeter, Ar-Ge laboratuvarlı modern işletmelerin yeniliğin en önemli aktörü olduğunu söyler ve fiyattaki marjinal değişiklikler yerine yeni ürün rekabetini önemser."],
-      ["Udwadia'nın tanımı","Yenilik, yeni ürünlerin, hizmetlerin ve süreçlerin etkili şekilde yaratılması, geliştirilmesi ve uygulanmasıdır."],
-      ["'Yeni' sayılmanın koşulları","Şunlardan en az biri gerekir: maliyette önemli bir düşüş, yeni özellik ya da fonksiyon, tamamen yeni bir ürün ya da hizmet. Akla gelen iki soru: 'Yeni ile kastedilen nedir?' ve 'Kimin için yeni?'"],
-      ["Yenilik ve girişimcilik","İç içe kavramlardır ama aynı şey değildir. Schumpeter'e göre yenilikleri girişimciler gerçekleştirir. Yeniliğin ticari bir kimliği vardır: ticari değer yaratmayan şey yenilik sayılmaz."],
-      ["Yaratıcılık","Yenilik sürecinin ilk aşamasıdır. Bireysel yaratıcılık; entelektüel beceri, bilgi, düşünce tarzı, kişilik, motivasyon ve çevrenin fonksiyonudur. Örgütsel yaratıcılık; bireylerin yaratıcılığı, sosyal süreçler ve ilişkilerin fonksiyonudur."],
-      ["Yenilik ve icat","Yenilik ticarileştirilmiş icattır. İcat ancak ticari bir kimliğe kavuşunca yenilik olur."],
-      ["Örgüt yapısı","Mekanik yapılarda (sıkı denetim, yüksek hiyerarşi, yoğun standartlaşma ve uzmanlaşma) yenilik becerisi zayıftır. Organik yapılarda (yatay hiyerarşi, düşük standartlaşma) yenilik kapasitesi yüksektir."],
-      ["Yenilikçi kültür","Temel özelliği yüksek hata toleransıdır. Ölçülebilir risk almayı özendirir, cezalandırma korkusu olmadan fikir paylaşımını sağlar. Yenilikçi işletmeler etkili, esnek ve çeviktir."]
-    ]},
-    {"no":2,"ad":"Yenilik Çeşitleri ve Yeniliğin Yayılması","kartlar":[
-      ["Boyut ve etki derecesine göre","Radikal yenilik: mevcutlardan tamamen farklıdır. Artımsal (kademeli) yenilik: mevcut olan üzerinde değişiklik, ekleme veya çıkarma yapılır. İkisi birbirini tamamlar."],
-      ["Meydana getirdiği değişime göre","Yıkıcı yenilik davranış ve algıları kökten değiştirir, eskinin geçerliliğini kaldırır (Schumpeter'in 'yaratıcı yıkım' kavramı). Destekleyici yenilik mevcut ürünün performansını artırır; radikal de artımsal da olabilir."],
-      ["Kullanım alanına göre","Ürün-hizmet yeniliği, süreç yeniliği (tedarik, üretim, dağıtımda verimlilik ve değer artışı), pazarlama yeniliği."],
-      ["Teknoloji yoğunluğuna göre","Teknolojik yenilikler ve teknolojik olmayan yenilikler (yeni örgütlenme biçimi, ücretlendirme sistemi, pazarlama tekniği gibi). Bunlara ek olarak toplumsal ve örgütsel yenilikler de vardır."],
-      ["Yeni ürün türleri","Tamamen (icat olarak) yeni ürünler, pazar için yeni ürünler, işletme için yeni ürünler."],
-      ["Yeni ürün geliştirme süreci","Kavramsal çabalar: 1) fikir toplama, 2) değerlendirme ve eleme, 3) işletme analizi. Uygulamalar: 4) ürün geliştirme, 5) pazar testi, 6) ticarileştirme ve pazara sürme. Yeni ürünlerin yaklaşık %80-85'i başarısız olur."],
-      ["Yayılmanın 4 bileşeni","Yeniliğin kendisi, sosyal sistem, iletişim kanalı, zaman. Benimseme S eğrisiyle açıklanır."],
-      ["Benimseme hızını etkileyen faktörler","Nispi (göreceli) avantaj, uyumluluk, karmaşıklık, denenebilirlik, gözlemlenebilirlik."],
-      ["Benimseyen grupları (Rogers)","Yenilikçiler (öncüler), erken benimseyenler, erken çoğunluk, geç çoğunluk, geride kalanlar (yeniliği en son benimseyen grup). Farklılıkların temelinde ekonomik ve örgütsel engeller vardır."],
-      ["Değer yeniliği","Müşteriye sunulan yeni bir önerinin, mevcut ve alternatif seçeneklerden daha fazla ihtiyacı karşılamasının göstergesidir."]
-    ]},
-    {"no":3,"ad":"Yeniliğin Teorik Altyapısı ve Modern Uygulamalar","kartlar":[
-      ["Oslo Kılavuzu (OECD)","Yenilik: yeni ya da önemli ölçüde iyileştirilmiş bir ürün, süreç, pazarlama yöntemi ya da organizasyonel yöntemin uygulanmasıdır. Rekabet iki türlüdür: sürdürülebilir rekabet ve sıradan (fiyat) rekabeti."],
-      ["Model sınıflaması","Doğrusal modeller: teknoloji merkezli ve pazar merkezli. Doğrusal olmayan modeller: eşleştirme (3. kuşak), interaktif (4. kuşak), sistemik ve öğrenen ağ (5. kuşak)."],
-      ["Doğrusal modeller","Teknoloji itme: Ar-Ge'den çıkan bilimsel keşifler ürüne dönüştürülür. Pazar çekme: önce müşteri ihtiyacı belirlenir, sonra Ar-Ge yapılır, sonra imalat."],
-      ["Teknoloji merkezli modeller","Utterback ve Abernathy dinamik yenilik modeli (1978): akış, geçiş ve spesifik aşamalar; spesifik aşamada rekabetin kaynağı maliyet/kalite oranıdır. Tushman ve Rosenkopf: teknoloji yaşam döngüsü. Foster S eğrisi: üç büküm noktası (1. girişimcilerin ticari değeri görmesi, 2. baskın tasarımın ortaya çıkması, 3. ihtiyaçların karşılanması ya da teknolojinin sınırına ulaşılması)."],
-      ["Kuşak modelleri","3. kuşak eşleştirme: teknoloji itme ile pazar çekmenin birleşimi (Berkhout'a göre açık Ar-Ge modelleridir). 4. kuşak interaktif: 1980'lerin ortasında Japon endüstrisinden etkilenmiş, entegrasyonu ve bilgi değişimini artırır. 5. kuşak sistemik ve öğrenen ağ: ağ tabanlı, iç ve dış kaynaklardan öğrenme."],
-      ["Difüzyon (Rogers)","4 bileşeni: yenilik, iletişim kanalları, zaman, sosyal sistem. Yenilik-karar süreci: bilgi, ikna, karar, uygulama, onay. Belirsizlik benimsemeyi engelleyen önemli bir unsurdur."],
-      ["Kapalı ve açık yenilik","Chesbrough (2003). Kapalı yenilikte dışarıyla fikir alışverişi yapılmaz. Açık yenilikte iç ve dış fikirler ile iç ve dış pazar yolları birlikte kullanılır (örnek: P&G)."],
-      ["Modern uygulamalar","Açık yenilik, toplumsal yenilik, yeniliğin demokratikleştirilmesi (Hippel: kullanıcılar ürünleri kendileri geliştirip ücretsiz paylaşır), yenilikçi girişimcilik, tüketici yenilikçiliği."],
-      ["Girişimci türleri","Taklitçi girişimci ve yenilikçi girişimci. Sinha'ya göre yenilikçi girişimcilik ekonomiyi üç düzeyde etkiler: toplam düzey, tüketici düzeyi, firma düzeyi. Cantillon girişimciyi diğer aktörlerden ilk ayıran kişidir."],
-      ["Tüketici yenilikçiliği","Açık süreç yenilikçiliği ve alana özgü yenilikçilik. Dogmatizm ve kadercilik yenilikçilikle negatif ilişkilidir."]
-    ]},
-    {"no":4,"ad":"Yenilik Yönetimi ve Yenilikçi Örgüt Kültürü","kartlar":[
-      ["Örgütsel yenilik","Oslo Kılavuzu tanımı: işletmenin ticari uygulamalarında, işyeri organizasyonunda ve dış ilişkilerinde yeni bir örgütsel yöntemin uygulanması. Özellikleri: kullanılan bir ürün ya da yöntemle ilgilidir, örgütün çoğunluğunu ilgilendirir (tek bir çalışanla ilgili değişiklik yenilik sayılmaz), rutinin ötesindedir, faydalıdır."],
-      ["Başarı dinamikleri (Tidd)","Belirli bir strateji temeli, iç ve dış bağlantılar, esnek bir değişim mekanizması, destekleyici altyapı ve örgüt yapısı."],
-      ["Süreç modelleri","Tidd: araştırma, değerlendirme/seçme, uygulama. Zaltman: başlangıç ve uygulama. Rogers: başlangıç aşaması (gündem oluşturma, uyumlaştırma) ve uygulama aşaması (yeniden tanımlama, netleştirme, rutin hale getirme)."],
-      ["Belirsizlikler","Teknik belirsizlik (bilimsel bilginin ve teknik özelliklerin doğruluğu), pazar belirsizliği, örgütsel belirsizlik, kaynak belirsizliği."],
-      ["Üç yanılsama","Doğrusallık yanılsaması (aşamaların ardışık olduğunu sanmak), öngörülebilirlik yanılsaması (her şeyin tahmin edilebileceğini sanmak), kontrol yanılsaması (aşırı disipliner bir kontrolle başarılacağını sanmak)."],
-      ["Örgüt kültürü","Gözlenebilir öğeler: alışkanlıklar, iletişim, uygulamalar, fiziksel düzen, hikâyeler, semboller, davranışlar. Gizli öğeler: inançlar, değerler, kabuller, etik değerler."],
-      ["Handy'nin sınıflaması","Rol kültürü (bürokratik), güç kültürü (otoriter, bir ya da birkaç kişi yönetir), görev kültürü (matrix yapı ve takım çalışması), birey kültürü (özerklik)."],
-      ["Quinn'in sınıflaması","Klan kültürü: katılım ve takım çalışması. Pazar kültürü: rekabetçilik. Adokrasi: stratejik vurgusu yeniliktir. Hiyerarşi kültürü: değişmezlik."],
-      ["Yenilikçi örgütün özellikleri (Tidd)","Yenilik isteyen liderlik ve vizyon, uygun örgüt yapısı, yenilikçi bireyler, eğitim, yüksek katılım, etkili takım çalışması, yaratıcı iklim, dışa odaklanma, yaygın iletişim, öğrenen örgüt."],
-      ["Kültür oluşturmak (O'Reilly)","Üyelerin katılımı, değişimi destekleyen yönetim anlayışı, bilginin toplanıp paylaşılması, yenilikçi çalışmaların ödüllendirilmesi. Formel iletişimin yanında informel iletişime de önem verilmelidir."]
-    ]}
-  ],
-  "sorular": [
-    {"id":"u1-01","u":1,"s":"Firdaus E. Udwadia -------, yeni ürünlerin, hizmetlerin ve süreçlerin etkili şekilde yaratılması, geliştirilmesi ve uygulanması olarak tanımlamıştır. Boşluğa ne gelir?","c":["yeniliği","icadı","tasarımı","girişimciliği","yaratıcılığı"],"d":0,"a":"Udwadia'nın yenilik tanımı sınavda üç kez çıktı."},
-    {"id":"u1-02","u":1,"s":"Kişinin entelektüel becerilerinin, bilgisinin, düşünce tarzının, kişiliğinin, motivasyonunun ve çevrenin bir fonksiyonu olan kavram hangisidir?","c":["Bireysel yaratıcılık","Örgütsel yaratıcılık","Örgütsel yenilik","Girişimcilik","Tasarım"],"d":0,"a":"Örgütsel yaratıcılık ise bireylerin yaratıcılığı, sosyal süreçler ve ilişkilerin fonksiyonudur. Her yıl sınavda çıkıyor."},
-    {"id":"u1-03","u":1,"s":"Yenilik ile icat arasındaki ilişki için hangisi doğrudur?","c":["Yenilik ticarileştirilmiş icattır.","İcat ve yenilik aynı anlamdadır.","Her icat kendiliğinden yeniliktir.","Yenilik ticari değer gerektirmez.","İcat ticarileşmiş yeniliktir."],"d":0,"a":"İcatlar ancak ticari bir kimliğe kavuşunca yenilik adını alır."},
-    {"id":"u1-04","u":1,"s":"Bir ürünün 'yeni' kabul edilebilmesi için hangisi koşullardan biri değildir?","c":["Ambalaj renginin değiştirilmesi","Maliyetinde önemli bir düşüş sağlanması","Yeni özelliklere ve fonksiyonlara sahip olması","Tamamen yeni bir ürün olması","Hiçbiri, hepsi koşuldur."],"d":0,"a":"Koşullardan en az birinin sağlanması gerekir: maliyet düşüşü, yeni özellik veya fonksiyon, tamamen yeni ürün."},
-    {"id":"u1-05","u":1,"s":"Ar-Ge laboratuvarlarıyla donatılmış modern işletmelerin yeniliğin en önemli aktörleri olduğunu ifade eden kimdir?","c":["Schumpeter","Udwadia","Rogers","Chesbrough","Kanter"],"d":0,"a":"Schumpeter, ekonomik kalkınmada yeni ürünlerin önemini vurgulayan ilk isimlerdendir."},
-    {"id":"u1-06","u":1,"s":"Schumpeter ekonomik kalkınmada mevcut ürünlerin fiyatlarındaki marjinal değişiklikler yerine neyin daha önemli olduğunu savunmuştur?","c":["Yeni ürünlerin geliştirilmesinden doğan rekabetin","Fiyat indirimlerinin","Devlet desteklerinin","Maliyet muhasebesinin","Reklam harcamalarının"],"d":0,"a":"Yenilik, mikro ve makro ölçekte büyümenin temel itici gücüdür."},
-    {"id":"u1-07","u":1,"s":"Yenilik ve girişimcilik ilişkisine dair hangisi doğrudur?","c":["İç içe kavramlardır ama aynı anlamı taşımazlar; Schumpeter'e göre yenilikleri girişimciler gerçekleştirir.","Tamamen aynı anlamdadırlar.","Birbirleriyle ilişkisizdirler.","Yenilik yalnızca devlet tarafından yapılır.","Girişimcilik yenilik içermez."],"d":0,"a":"Ticari değer yaratmayan şey yenilik sayılmaz."},
-    {"id":"u1-08","u":1,"s":"Hangisi daha yüksek bir yenilik kapasitesine sahip örgüt yapısının özelliğidir?","c":["Yatay hiyerarşi, düşük standartlaşma ve uzmanlaşma (organik yapı)","Sıkı denetim sistemleri","Yüksek hiyerarşi","Yoğun standartlaşma","Mekanik yapı"],"d":0,"a":"Organik örgütlerin esnekliği yenilikçi becerilerini geliştirir."},
-    {"id":"u1-09","u":1,"s":"Yenilik becerilerinin gelişmemiş olduğu örgüt yapısı hangisidir?","c":["Sıkı denetimli, yüksek hiyerarşili mekanik yapı","Organik yapı","Yatay hiyerarşili yapı","Esnek yapı","Çevik yapı"],"d":0,"a":"Standartlaşmanın ve uzmanlaşmanın yoğun olduğu yapılarda yenilik zayıftır."},
-    {"id":"u1-10","u":1,"s":"Yenilik ve yaratıcılığı destekleyen örgüt kültürünün en temel özelliklerinden biri hangisidir?","c":["Yüksek hata toleransı","Sıkı cezalandırma","Bilgi saklama","Tek yönlü iletişim","Risk almamak"],"d":0,"a":"Çalışanlar cezalandırılma korkusu olmadan fikir paylaşabilir ve deneme yapabilir."},
-    {"id":"u1-11","u":1,"s":"Yenilik becerisine sahip olamayan ve rekabet koşullarına ayak uyduramayan işletmeler için hangisi söylenebilir?","c":["Ekonomik devamlılıklarını sürdürmeleri son derece zordur.","Pazar payları kendiliğinden artar.","Maliyetleri düşer.","Rekabetten etkilenmezler.","Devlet tarafından korunurlar."],"d":0,"a":"Teknoloji yatırımı ile verimlilik ve rekabet üstünlüğü arasında sıkı bir ilişki vardır."},
-    {"id":"u1-12","u":1,"s":"Yenilik yönetimiyle ilgili hangisi doğrudur?","c":["Yenilik, yönetilmesi gereken sistematik bir sürecin çıktısıdır; kendiliğinden ortaya çıkması beklenemez.","Yenilik tamamen tesadüfidir.","Yenilik yalnızca Ar-Ge bölümünün işidir.","Yenilik yönetilemez.","Yenilik ticarileştirme gerektirmez."],"d":0,"a":"Yenilik çabaları yaratıcı düşünceden ticarileştirmeye kadar yönetilmelidir."},
-    {"id":"u1-13","u":1,"s":"Yenilik kavramının öneminin artmasında en önemli etkiye sahip gelişme hangisidir?","c":["Pazarların küreselleşmesi","Nüfusun azalması","Teknolojinin durgunlaşması","Rekabetin azalması","Ürün çeşitliliğinin azalması"],"d":0,"a":"Yenilik, pek çok sektörde rekabetin en önemli itici gücüdür."},
-    {"id":"u1-14","u":1,"s":"Yenilik konusu yönetim kuramlarında en çok hangi kavramlarla ilişkilendirilir?","c":["Girişimcilik, yaratıcılık, icat ve tasarım","Muhasebe ve finans","Hukuk ve vergi","Lojistik ve depo","İnsan kaynakları bordrosu"],"d":0,"a":"Yenilik disiplinlerarası bir süreçtir."},
-    {"id":"u1-15","u":1,"s":"Kanter'e göre yenilikçi örgütlerin özelliklerinden biri değildir?","c":["Farklılıklara tahammül etmeyen","Bütünleşik yapıya sahip","Farklılıklara değer veren","Bireylerin yeteneklerine inanan","İşbirliği ve ekip çalışmasına önem veren"],"d":0,"a":"Yenilikçi örgütler farklılıklara değer verir ve saygı duyar."},
-    {"id":"u1-16","u":1,"s":"Yenilik sürecinin ilk aşaması olarak kabul edilen faaliyet hangisidir?","c":["Yeni fikirlerin yaratılması","Pazara sürme","Ticarileştirme","Satış sonrası hizmet","Fiyatlandırma"],"d":0,"a":"Bireysel ve örgütsel yaratıcılık yenilik sürecinin başlangıç noktasıdır."},
-
-    {"id":"u2-01","u":2,"s":"Mevcut olanlardan tamamen farklı ürün, hizmet ve süreçlerin geliştirilerek sosyal ve ekonomik faydaya dönüştürüldüğü yenilikler hangileridir?","c":["Radikal yenilikler","Artımsal yenilikler","Destekleyici yenilikler","Süreç yenilikleri","Pazarlama yenilikleri"],"d":0,"a":"Boyut ve etki derecesine göre yenilikler radikal ve artımsal olarak ikiye ayrılır."},
-    {"id":"u2-02","u":2,"s":"Mevcut ürün, hizmet ve süreçlere değişiklik, ekleme veya çıkarma yapılarak ortaya çıkan yenilikler hangileridir?","c":["Artımsal (kademeli) yenilikler","Radikal yenilikler","Yıkıcı yenilikler","Toplumsal yenilikler","Teknolojik olmayan yenilikler"],"d":0,"a":"Artımsal yenilikler genellikle radikal yenilikler üzerinde iyileştirme yapılarak gerçekleşir."},
-    {"id":"u2-03","u":2,"s":"Aşağıdakilerden hangisi 'boyutlarına ve etki derecelerine göre' yenilik türlerindendir?","c":["Radikal yenilik","Süreç yeniliği","Destekleyici yenilik","Teknolojik yenilik","Pazarlama yeniliği"],"d":0,"a":"Destekleyici ve yıkıcı yenilikler 'meydana getirdiği değişime göre' sınıflamadadır."},
-    {"id":"u2-04","u":2,"s":"'Destekleyici yenilikler' hangi yenilik sınıflandırmasında yer alır?","c":["Meydana getirdiği değişim ve farklılıklara göre","Boyutlarına ve etki derecelerine göre","Kullanım alanlarına göre","Teknolojik yoğunluğuna göre","Toplumsal düzeyine göre"],"d":0,"a":"Bu sınıflamanın diğer türü yıkıcı yeniliklerdir. Üç yıl sınavda çıktı."},
-    {"id":"u2-05","u":2,"s":"Davranış ve algılarımızı kökten değiştiren, yeni oyun kuralları getirip öncekilerin geçerliliğini kaldıran yenilikler hangileridir?","c":["Yıkıcı yenilikler","Destekleyici yenilikler","Artımsal yenilikler","Süreç yenilikleri","Örgütsel yenilikler"],"d":0,"a":"Schumpeter'in 'yaratıcı yıkım' (creative destruction) kavramı yıkıcı yenilikleri anlatır."},
-    {"id":"u2-06","u":2,"s":"Tedarik, üretim ve dağıtımda verimlilik ve değer artışı sağlamak için yapılan değişiklikler hangi yenilik türüdür?","c":["Süreç yeniliği","Ürün-hizmet yeniliği","Pazarlama yeniliği","Toplumsal yenilik","Radikal yenilik"],"d":0,"a":"Süreç yeniliği maliyet düşüşü ve verimlilik sağlar."},
-    {"id":"u2-07","u":2,"s":"Pazarlama sürecinin tamamına ya da bir aşamasına yönelik anlayış, uygulama ve süreçlerde yapılan yenilikler hangileridir?","c":["Pazarlama yenilikleri","Süreç yenilikleri","Teknolojik yenilikler","Radikal yenilikler","Destekleyici yenilikler"],"d":0,"a":"Pazarlama yenilikleri kullanım alanına göre yapılan sınıflamadadır."},
-    {"id":"u2-08","u":2,"s":"Aşağıdakilerden hangisi teknolojik olmayan bir yeniliktir?","c":["Yeni bir ücretlendirme sistemi","Yeni bir yonga seti","Yeni bir yazılım algoritması","Yeni bir üretim robotu","Yeni bir batarya teknolojisi"],"d":0,"a":"Örgütlenme biçimi, yönetim anlayışı ve pazarlama tekniği de teknolojik olmayan yeniliklerdir."},
-    {"id":"u2-09","u":2,"s":"Aşağıdakilerden hangisi firmaları yeni ürün ve hizmet geliştirmeye iten nedenlerden biri değildir?","c":["Pazardaki rekabetin azalması","Teknolojinin değişim hızının artması","Tüketicilerin yenilik beklentisinin artması","Uluslararası pazarlardaki kısıtların azalması","Firmaların yeni pazar arayışları"],"d":0,"a":"Rekabet azalmıyor, artıyor; firmaları yeni ürüne iten de bu artış. Hemen her yıl sınavda çıkıyor."},
-    {"id":"u2-10","u":2,"s":"Aşağıdakilerden hangisi yeni ürün türlerinden biri değildir?","c":["Rakip için yeni olan ürünler","Tamamen (icat olarak) yeni ürünler","Pazar için yeni olan ürünler","İşletme için yeni olan ürünler","Hiçbiri, hepsi yeni ürün türüdür."],"d":0,"a":"Yeni ürün türleri tamamen yeni, pazar için yeni ve işletme için yeni ürünlerdir."},
-    {"id":"u2-11","u":2,"s":"Yeni ürün geliştirme sürecinin 'kavramsal çabalar' kısmında hangisi yer almaz?","c":["Pazar testleri","Yeni ürün fikirlerinin toplanması","Fikirlerin değerlendirilmesi ve elenmesi","İşletme analizleri","Hiçbiri, hepsi kavramsal çabadır."],"d":0,"a":"Pazar testleri uygulamalar kısmındadır (geliştirme, pazar testi, ticarileştirme)."},
-    {"id":"u2-12","u":2,"s":"Yeni ürünlerin pazardaki başarısızlık oranı iyimser tahminle yaklaşık ne kadardır?","c":["%80-85","%10-15","%30-35","%50","%95-99"],"d":0,"a":"Pazara sunulan her 100 üründen 80-85'i başarısız olur."},
-    {"id":"u2-13","u":2,"s":"Aşağıdakilerden hangisi yeni ürünlerin başarısızlık nedenlerinden biri değildir?","c":["Tüketici ihtiyaçlarının doğru belirlenmesi","Yanlış zamanlama","Fiyatlamada yanlışlık","Yüksek maliyetler","Rekabetçi özelliklerin yetersizliği"],"d":0,"a":"İhtiyaçları belirlemede yapılan yanlışlıklar başarısızlık nedenidir."},
-    {"id":"u2-14","u":2,"s":"Aşağıdakilerden hangisi yeniliklerin yayılmasının dört temel bileşeninden biri değildir?","c":["Fiyat","Yeniliğin kendisi","Sosyal sistem","İletişim kanalı","Zaman"],"d":0,"a":"Dört bileşen: yenilik, sosyal sistem, iletişim kanalı ve zaman."},
-    {"id":"u2-15","u":2,"s":"Yeniliğin benimsenme hızını etkileyen faktörlerden biri değildir?","c":["Patent süresi","Nispi avantaj","Uyumluluk","Karmaşıklık","Denenebilirlik"],"d":0,"a":"Beşinci faktör gözlemlenebilirliktir."},
-    {"id":"u2-16","u":2,"s":"Yeniliğin sonuçlarının kullanıcılar tarafından görülebilmesine ilişkin benimseme faktörü hangisidir?","c":["Gözlemlenebilirlik","Denenebilirlik","Uyumluluk","Karmaşıklık","Nispi avantaj"],"d":0,"a":"Denenebilirlik yeniliğin sınırlı olarak denenebilmesidir."},
-    {"id":"u2-17","u":2,"s":"Yenilikleri en son benimseyen grup hangisidir?","c":["Geride kalanlar (laggards)","Geç kalanlar (geç çoğunluk)","Erken davrananlar","Erken benimseyenler","Yenilikçiler"],"d":0,"a":"Sıralama: yenilikçiler, erken benimseyenler, erken çoğunluk, geç çoğunluk, geride kalanlar."},
-    {"id":"u2-18","u":2,"s":"Benimseme önceliğine göre yeniliği ilk benimseyen grup hangisidir?","c":["Yenilikçiler (öncüler)","Erken benimseyenler","Erken çoğunluk","Geç çoğunluk","Geride kalanlar"],"d":0,"a":"Rogers (1995) kullanıcıları beş kategoride incelemiştir."},
-    {"id":"u2-19","u":2,"s":"Yeniliğin benimsenmesi ve sosyal yapı içindeki dağılımı hangi eğriyle açıklanır?","c":["S eğrisi","J eğrisi","U eğrisi","Talep eğrisi","Phillips eğrisi"],"d":0,"a":"Yenilik önce yavaş benimsenir, sonra hızlanır, en sonunda doygunluğa ulaşır."},
-    {"id":"u2-20","u":2,"s":"Müşteriye sunulan yeni bir önerinin mevcut ve alternatif seçeneklerden daha fazla ihtiyacı karşılamasının göstergesi hangisidir?","c":["Değer yeniliği","Süreç yeniliği","Artımsal yenilik","Pazar payı","Marka bilinirliği"],"d":0,"a":"Değer yeniliği, pazarlamanın sürdürülebilir başarı için kullanabileceği en önemli dinamiklerden biridir."},
-
-    {"id":"u3-01","u":3,"s":"OECD ve Avrupa Komisyonu'nun ortak yayınladığı ve yeniliği tanımlayan kılavuz hangisidir?","c":["Oslo Kılavuzu","Frascati Kılavuzu","Lizbon Stratejisi","Bologna Süreci","Kyoto Protokolü"],"d":0,"a":"Oslo Kılavuzu yeniliği yeni ya da önemli ölçüde iyileştirilmiş bir ürün, süreç, pazarlama veya organizasyonel yöntemin uygulanması olarak tanımlar."},
-    {"id":"u3-02","u":3,"s":"Doğrusal yenilik modellerinden biri olan 'teknoloji itme modeli' neye dayanır?","c":["Bilim insanlarının keşiflerinin teknolojiyle ürün fikirlerine ve prototiplere dönüştürülmesine","Müşteri ihtiyaçlarının önce belirlenmesine","Ar-Ge ile pazarlamanın eşleştirilmesine","Ağ tabanlı öğrenmeye","Japon uygulamalarına"],"d":0,"a":"Pazar çekme modelinde ise süreç müşteri ihtiyacından başlar. Hemen her yıl sınavda çıkıyor."},
-    {"id":"u3-03","u":3,"s":"Önce müşteri ihtiyaçlarının dikkate alındığı, ardından Ar-Ge ve imalatın geldiği doğrusal model hangisidir?","c":["Pazar çekme modeli","Teknoloji itme modeli","Eşleştirme modeli","İnteraktif model","S eğrisi modeli"],"d":0,"a":"Pazar çekme modelinde pazarlama süreçlerinin rolü öne çıkar."},
-    {"id":"u3-04","u":3,"s":"Utterback ve Abernathy'nin dinamik yenilik modelindeki aşamalar hangileridir?","c":["Akış, geçiş, spesifik","Giriş, büyüme, olgunluk","Bilgi, ikna, karar","Araştırma, seçim, uygulama","Gündem, uyum, rutin"],"d":0,"a":"Spesifik aşamada rekabetin ana kaynağı maliyet/kalite değer oranıdır ve yenilikler küçük, artımsal adımlarla sürer."},
-    {"id":"u3-05","u":3,"s":"Foster'in S eğrisi modelinde ilk büküm noktası neyi temsil eder?","c":["Yeniliğin ticari değerini gören girişimcileri","Baskın tasarımın ortaya çıkmasını","Teknolojinin doğal sınırına ulaşmasını","Talebin standartlaşmasını","Ürünün piyasadan çekilmesini"],"d":0,"a":"İkinci büküm noktası baskın tasarımın ortaya çıkması, üçüncüsü ihtiyaçların karşılanması ya da teknolojinin sınırına ulaşılmasıdır."},
-    {"id":"u3-06","u":3,"s":"Teknoloji itme ve pazar çekme modellerinin birleşiminden oluşan, Ar-Ge ile pazarlamanın sıkı eşleştirildiği model hangisidir?","c":["Üçüncü kuşak eşleştirme modeli","Dördüncü kuşak interaktif model","Beşinci kuşak öğrenen ağ modeli","Dinamik yenilik modeli","Teknoloji yaşam döngüsü modeli"],"d":0,"a":"Berkhout'a göre üçüncü kuşak modeller ürün ve süreç yeniliğini vurgulayan açık Ar-Ge modelleridir."},
-    {"id":"u3-07","u":3,"s":"1980'lerin ortasında geliştirilen ve Japon endüstrisinin uygulamalarından etkilenen yenilik modeli hangisidir?","c":["Dördüncü kuşak interaktif (etkileşimli) model","Üçüncü kuşak eşleştirme modeli","Teknoloji itme modeli","Beşinci kuşak öğrenen ağ modeli","Pazar çekme modeli"],"d":0,"a":"Model, süreçler arasındaki entegrasyonu ve bilgi değişimini artırır. Sınavda sık çıkıyor."},
-    {"id":"u3-08","u":3,"s":"Ağ tabanlı sisteme, sistem entegrasyonuna ve iç ve dış kaynaklardan öğrenmeye odaklanan yenilik modeli hangisidir?","c":["Beşinci kuşak sistemik ve öğrenen ağ modeli","Dördüncü kuşak interaktif model","Eşleştirme modeli","Dinamik yenilik modeli","Kapalı yenilik modeli"],"d":0,"a":"Bu model dördüncü kuşağın bir uzantısı olarak görülür."},
-    {"id":"u3-09","u":3,"s":"Berkhout'a göre ------- ürün ve süreç yeniliklerini vurgulayan, organizasyonel ve pazar yeniliklerini göz ardı eden açık Ar-Ge modelleridir.","c":["üçüncü kuşak yenilik modelleri","dördüncü kuşak yenilik modelleri","beşinci kuşak yenilik modelleri","teknoloji itme modelleri","kapalı yenilik modelleri"],"d":0,"a":"Bu modeller, firmanın yeni teknolojik özelliklerine odaklanır."},
-    {"id":"u3-10","u":3,"s":"Aşağıdakilerden hangisi işletme dışı öğrenme kaynaklarından biridir?","c":["Tersine mühendislik","Ar-Ge","Test yoluyla öğrenme","Yaparak öğrenme","Çapraz proje grupları"],"d":0,"a":"Diğer seçenekler işletme içi öğrenme kaynaklarıdır."},
-    {"id":"u3-11","u":3,"s":"Rogers'a göre difüzyonun dört ana bileşeni hangileridir?","c":["Yenilik, iletişim kanalları, zaman, sosyal sistem","Fiyat, ürün, dağıtım, tutundurma","Bilgi, ikna, karar, onay","Akış, geçiş, spesifik, olgunluk","Strateji, yapı, kültür, lider"],"d":0,"a":"Yenilik-karar sürecinin aşamaları ise bilgi, ikna, karar, uygulama ve onaydır."},
-    {"id":"u3-12","u":3,"s":"Yenilik-karar sürecinde bireylerin yenilik konusunda olumlu ya da olumsuz bir tutum geliştirdiği aşama hangisidir?","c":["İkna","Bilgi","Karar","Uygulama","Onay"],"d":0,"a":"Bilgi aşamasında yeniliğin varlığı öğrenilir, onay aşamasında karar pekiştirilir."},
-    {"id":"u3-13","u":3,"s":"Firmaların iç fikirlerin yanında dış fikirleri ve pazara ulaşmak için iç ve dış yolları birlikte kullanması gerektiğini savunan paradigma hangisidir?","c":["Açık yenilik","Kapalı yenilik","Teknoloji itme","Yaratıcı yıkım","Pazar çekme"],"d":0,"a":"Kavramı Chesbrough (2003) ortaya koymuştur. Procter & Gamble iyi bir örnektir."},
-    {"id":"u3-14","u":3,"s":"Kapalı yenilik yaklaşımının temel varsayımı nedir?","c":["Firma yenilik yapacaksa kendi kendine yapmalıdır; dışarıyla fikir alışverişi olmaz.","Tüm fikirler dışarıdan alınmalıdır.","Kullanıcılar ürünü kendileri tasarlamalıdır.","Devlet yeniliği yönetmelidir.","Rakiplerle ortak Ar-Ge yapılmalıdır."],"d":0,"a":"Yetenekli insanların hareketliliğinin ve girişim sermayesinin artması kapalı yeniliği sürdürülemez hale getirmiştir."},
-    {"id":"u3-15","u":3,"s":"İnsanların kullandıkları ürünlerin geliştirilmesine katılmasını, yaptıkları değişiklikleri genellikle ücretsiz paylaşmasını anlatan kavram hangisidir?","c":["Yeniliğin demokratikleştirilmesi","Açık yenilik","Toplumsal yenilik","Tüketici yenilikçiliği","Yaratıcı yıkım"],"d":0,"a":"Kavram Hippel (2005) ile ilişkilidir. Sınavda sık çıkıyor."},
-    {"id":"u3-16","u":3,"s":"Kişilerin ortak amaçları gerçekleştirmek için sosyal etkileşimlerini nasıl organize edeceğine dair yeni fikirlerin üretilmesi ve uygulanması hangisidir?","c":["Toplumsal yenilik","Süreç yeniliği","Açık yenilik","Radikal yenilik","Teknolojik yenilik"],"d":0,"a":"Toplumsal yenilik bir sosyal ihtiyacı karşılama amacıyla motive edilir."},
-    {"id":"u3-17","u":3,"s":"Sinha'ya göre yenilikçi girişimcilik ekonomiyi hangi düzeylerde etkiler?","c":["Toplam, tüketici ve firma düzeyi","Yerel, bölgesel ve ulusal","Birey, takım ve örgüt","Mikro, makro ve mezo","Kısa, orta ve uzun vade"],"d":0,"a":"Toplam düzeyde yeni iş olanakları, gelir artışı ve yatırım potansiyeli yaratır."},
-    {"id":"u3-18","u":3,"s":"Tüketici yenilikçiliğini etkileyen faktörlerden hangileri yenilikçilikle negatif ilişkilidir?","c":["Dogmatizm ve kadercilik","Eğitim ve gelir","Sosyal katılım ve medya kullanımı","Empati ve rasyonellik","Bilgi ve deneyim"],"d":0,"a":"Diğer tüm faktörlerle yenilikçilik arasında pozitif bir ilişki vardır."},
-    {"id":"u3-19","u":3,"s":"Girişimcileri diğer iktisadi aktörlerden ilk ayıran düşünür kimdir?","c":["Richard Cantillon","Schumpeter","Rogers","Chesbrough","Hippel"],"d":0,"a":"Cantillon iktisadi aktörleri toprak sahipleri, riski üstlenen girişimciler ve işçiler olarak üçe ayırmıştır."},
-    {"id":"u3-20","u":3,"s":"Yenilik modelleri öncelikle hangi iki gruba ayrılır?","c":["Doğrusal ve doğrusal olmayan modeller","Açık ve kapalı modeller","Radikal ve artımsal modeller","Teknolojik ve teknolojik olmayan modeller","Bireysel ve örgütsel modeller"],"d":0,"a":"Doğrusal olanlar teknoloji ve pazar merkezli modellerdir. Doğrusal olmayanlar eşleştirme, interaktif ve öğrenen ağ modelleridir."},
-
-    {"id":"u4-01","u":4,"s":"Oslo Kılavuzu'na göre 'işletmelerin ticari uygulamalarında, işyeri organizasyonlarında ve dış ilişkilerinde yeni bir yöntemin uygulanması' neyin tanımıdır?","c":["Örgütsel yenilik","Ürün yeniliği","Süreç yeniliği","Pazarlama yeniliği","Teknolojik yenilik"],"d":0,"a":"Örgütsel yenilik çalışmaları 1980'lerden sonra yoğunlaşmıştır."},
-    {"id":"u4-02","u":4,"s":"Örgütsel yeniliğin sahip olması gereken özelliklerden biri değildir?","c":["Yalnızca tek bir çalışanı ilgilendirmesi","Örgütte kullanılan bir ürün, hizmet ya da yöntemle ilgili olması","Örgütün çoğunluğunu ilgilendirmesi","Rutinin ötesinde bir değişiklik olması","Örgüt için faydalı olması"],"d":0,"a":"Tek bir çalışanı ilgilendiren değişiklik yenilik sayılmaz."},
-    {"id":"u4-03","u":4,"s":"Yeniliğin örgütsel performansa sağlayacağı kazanımlardan biri değildir?","c":["Yönetim maliyetlerini artırması","İşlem maliyetlerini azaltması","Çalışan memnuniyetini artırması","Çalışan verimliliğini artırması","Araç-gereç maliyetlerini düşürmesi"],"d":0,"a":"Yenilik yönetim maliyetlerini düşürür."},
-    {"id":"u4-04","u":4,"s":"Tidd'e göre yenilik yönetim sürecinin başarısını belirleyen dinamiklerden biri değildir?","c":["Değişimlere karşı katı bir mekanizma","Belirli bir strateji temeli","İç ve dış bağlantıların kurulması","Destekleyici altyapı ve örgüt yapısı","Esnek bir uygulama mekanizması"],"d":0,"a":"Değişimlerin uygulanması için katı değil, esnek bir mekanizma gerekir."},
-    {"id":"u4-05","u":4,"s":"Tidd ve arkadaşlarının yenilik süreci modelindeki aşamalar hangileridir?","c":["Araştırma, değerlendirme/seçme, uygulama","Başlangıç ve uygulama","Bilgi, ikna, karar","Akış, geçiş, spesifik","Gündem oluşturma ve rutin hale getirme"],"d":0,"a":"Zaltman ve Rogers'ın modelleri iki aşamalıdır: başlangıç ve uygulama."},
-    {"id":"u4-06","u":4,"s":"Rogers'ın örgütsel yenilik süreci modelinde 'başlangıç' aşamasının alt aşamaları hangileridir?","c":["Gündem oluşturma ve uyumlaştırma","Yeniden tanımlama ve netleştirme","Netleştirme ve rutin hale getirme","Araştırma ve seçme","Bilgi ve ikna"],"d":0,"a":"Uygulama aşamasının alt aşamaları yeniden tanımlama, netleştirme ve rutin hale getirmedir."},
-    {"id":"u4-07","u":4,"s":"Yeniliğin örgüt yapısıyla uyumlu hale geldiği, yabancılığını kaybettiği ve çalışanların yeni yöntemlere iyice alıştığı aşama hangisidir?","c":["Rutin hale getirme","Netleştirme","Yeniden tanımlama","Gündem oluşturma","Uyumlaştırma"],"d":0,"a":"Bu, Rogers'ın modelinde yenilik sürecinin son aşamasıdır."},
-    {"id":"u4-08","u":4,"s":"Örgütsel bir problemin, genellikle performans düşüşünün ortaya çıkmasıyla başlayan aşama hangisidir?","c":["Gündem oluşturma","Rutin hale getirme","Netleştirme","Uygulama","Onay"],"d":0,"a":"İşletme bu aşamada yeni yöntem ve çözümler aramaya başlar."},
-    {"id":"u4-09","u":4,"s":"Özellikle dışarıdan alınan yeniliklerin işletmenin yapısına uygun hale getirildiği, uygulamanın ilk aşaması hangisidir?","c":["Yeniden tanımlama / yapılanma","Netleştirme","Rutin hale getirme","Gündem oluşturma","Bilgi"],"d":0,"a":"Netleştirme aşamasında çalışanlar yeniliğe uyum sağlamaya çalışır."},
-    {"id":"u4-10","u":4,"s":"Yeniliğin temelini oluşturan bilimsel bilginin, üretim süreçlerinin ve teknik özelliklerin doğruluğu ve yeterliliğine ilişkin belirsizlik hangisidir?","c":["Teknik belirsizlik","Pazar belirsizliği","Örgütsel belirsizlik","Kaynak belirsizliği","Sonuç belirsizliği"],"d":0,"a":"Pazar belirsizliği tüketicilerin yeniliği benimseyip benimsemeyeceğiyle ilgilidir. Sınavda sık çıkıyor."},
-    {"id":"u4-11","u":4,"s":"Yenilik sürecinin aşırı disipliner bir kontrol anlayışıyla başarılı biçimde yürütülebileceğini sanmak hangi yanılsamadır?","c":["Kontrol yanılsaması","Doğrusallık yanılsaması","Öngörülebilirlik yanılsaması","Pazar yanılsaması","Kaynak yanılsaması"],"d":0,"a":"Doğrusallık yanılsaması aşamaların ardışık olduğunu, öngörülebilirlik yanılsaması her şeyin tahmin edilebileceğini sanmaktır."},
-    {"id":"u4-12","u":4,"s":"Yenilik sürecinin aşamalarının birbirini ardışık bir düzende izlediğini düşünmekten kaynaklanan yanılsama hangisidir?","c":["Doğrusallık yanılsaması","Kontrol yanılsaması","Öngörülebilirlik yanılsaması","Teknik yanılsama","Örgütsel yanılsama"],"d":0,"a":"Bu yanılsamaları King ve Anderson (1995) gruplandırmıştır."},
-    {"id":"u4-13","u":4,"s":"Aşağıdakilerden hangisi örgüt kültürünün gizli öğelerinden biridir?","c":["Değerler","Semboller","Hikâyeler","Fiziksel düzenlemeler","Yönetim uygulamaları"],"d":0,"a":"Gizli öğeler inançlar, değerler, kabuller ve etik değerlerdir. Diğer seçenekler gözlenebilir öğelerdir."},
-    {"id":"u4-14","u":4,"s":"Aşağıdakilerden hangisi örgüt kültürünün gözlenebilir öğelerinden biridir?","c":["Semboller","İnançlar","Kabuller","Etik değerler","Değerler"],"d":0,"a":"Gözlenebilir öğeler: alışkanlıklar, örgüt içi iletişim, yönetim uygulamaları, fiziksel düzen, hikâyeler, semboller, davranışlar."},
-    {"id":"u4-15","u":4,"s":"Aşağıdakilerden hangisi Handy'nin örgüt kültürü sınıflamasında yer almaz?","c":["Klan kültürü","Rol kültürü","Güç kültürü","Görev kültürü","Birey kültürü"],"d":0,"a":"Klan kültürü Quinn'in sınıflamasındadır (klan, hiyerarşi, adokrasi, pazar)."},
-    {"id":"u4-16","u":4,"s":"Handy'nin sınıflamasında matrix bir yapılanmanın ve takım çalışmasının öne çıktığı kültür hangisidir?","c":["Görev kültürü","Rol kültürü","Güç kültürü","Birey kültürü","Pazar kültürü"],"d":0,"a":"Rol kültürü bürokratik, güç kültürü otoriter yapıyı, birey kültürü ise özerkliği yansıtır."},
-    {"id":"u4-17","u":4,"s":"Quinn'in sınıflamasında stratejik vurgusu yenilik olan kültür hangisidir?","c":["Adokrasi","Hiyerarşi","Klan","Pazar","Rol"],"d":0,"a":"Hiyerarşi kültürünün stratejik vurgusu değişmezlik, pazar kültürünün rekabetçilik, klan kültürünün katılımdır."},
-    {"id":"u4-18","u":4,"s":"I. Öğrenen örgüt yapısı  II. Etkili takım çalışması  III. Dışa odaklanma  IV. Katı hiyerarşi\nBunlardan hangileri yenilikçi örgütlerin özelliklerindendir?","c":["I, II ve III","Yalnız IV","I ve IV","II ve IV","I, II, III ve IV"],"d":0,"a":"Katı hiyerarşi yeniliği zayıflatır."},
-    {"id":"u4-19","u":4,"s":"O'Reilly'e göre yenilikçi örgüt kültürü oluşturmak için yapılması gerekenlerden biri değildir?","c":["Bilgiyi bölümler arasında gizli tutmak","Örgüt üyelerinin katılımını sağlamak","Değişimi destekleyen bir yönetim anlayışı geliştirmek","Bilgiyi toplayıp paylaşmak","Yenilikçi çalışmaları ödüllendirmek"],"d":0,"a":"Bilgi ve enformasyon toplanmalı, analiz edilmeli ve paylaşılmalıdır."},
-    {"id":"u4-20","u":4,"s":"Mortimer'a göre yenilikçi bir kültürün sağlanmasında iletişim konusunda hangisi önerilir?","c":["Formel iletişimin yanında informel iletişime de önem verilmesi","Yalnızca yazılı formel iletişimin kullanılması","İletişimin yalnızca tepe yönetimine açık olması","Şikâyetlerin göz ardı edilmesi","Pazarlama ile teknik birimlerin ayrı tutulması"],"d":0,"a":"Yenilik sürecinde hataların önemli olduğu da bilinmelidir."},
-    {"id":"u4-21","u":4,"s":"Zangwill'e göre yeniliği destekleyen kültürel ortamın özelliklerinden biri değildir?","c":["Cezalandırma ve ayıplamanın ön plana çıkarılması","Tepe yönetimin yeniliği sahiplenmesi","Güven ve dürüstlüğün inşa edilmesi","Yaratıcı tartışmaların teşvik edilmesi","Tüketici isteklerine değer verilmesi"],"d":0,"a":"Cezalandırma yerine destek ve hoşgörü ön plana çıkarılmalıdır."}
-  ]
+ "id": "yy",
+ "ad": "Yenilik Yönetimi",
+ "kod": "İŞY203U",
+ "sinav": "Ara sınav: 20 soru, Ünite 1-4",
+ "uniteler": [
+  {
+   "no": 1,
+   "ad": "Temel Kavramlar",
+   "kartlar": [
+    [
+     "Schumpeter'e göre yenilik faaliyetleri",
+     "Yeni ürün ya da mevcut üründe niteliksel değişim, yeni süreç, yeni pazar açılması, yeni tedarik kaynağı bulunması, endüstriyel örgütlenmede değişim. Schumpeter, Ar-Ge laboratuvarlı modern işletmelerin yeniliğin en önemli aktörü olduğunu söyler ve fiyattaki marjinal değişiklikler yerine yeni ürün rekabetini önemser."
+    ],
+    [
+     "Udwadia'nın tanımı",
+     "Yenilik, yeni ürünlerin, hizmetlerin ve süreçlerin etkili şekilde yaratılması, geliştirilmesi ve uygulanmasıdır."
+    ],
+    [
+     "'Yeni' sayılmanın koşulları",
+     "Şunlardan en az biri gerekir: maliyette önemli bir düşüş, yeni özellik ya da fonksiyon, tamamen yeni bir ürün ya da hizmet. Akla gelen iki soru: 'Yeni ile kastedilen nedir?' ve 'Kimin için yeni?'"
+    ],
+    [
+     "Yenilik ve girişimcilik",
+     "İç içe kavramlardır ama aynı şey değildir. Schumpeter'e göre yenilikleri girişimciler gerçekleştirir. Yeniliğin ticari bir kimliği vardır: ticari değer yaratmayan şey yenilik sayılmaz."
+    ],
+    [
+     "Yaratıcılık",
+     "Yenilik sürecinin ilk aşamasıdır. Bireysel yaratıcılık; entelektüel beceri, bilgi, düşünce tarzı, kişilik, motivasyon ve çevrenin fonksiyonudur. Örgütsel yaratıcılık; bireylerin yaratıcılığı, sosyal süreçler ve ilişkilerin fonksiyonudur."
+    ],
+    [
+     "Yenilik ve icat",
+     "Yenilik ticarileştirilmiş icattır. İcat ancak ticari bir kimliğe kavuşunca yenilik olur."
+    ],
+    [
+     "Örgüt yapısı",
+     "Mekanik yapılarda (sıkı denetim, yüksek hiyerarşi, yoğun standartlaşma ve uzmanlaşma) yenilik becerisi zayıftır. Organik yapılarda (yatay hiyerarşi, düşük standartlaşma) yenilik kapasitesi yüksektir."
+    ],
+    [
+     "Yenilikçi kültür",
+     "Temel özelliği yüksek hata toleransıdır. Ölçülebilir risk almayı özendirir, cezalandırma korkusu olmadan fikir paylaşımını sağlar. Yenilikçi işletmeler etkili, esnek ve çeviktir."
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Yenilik Çeşitleri ve Yeniliğin Yayılması",
+   "kartlar": [
+    [
+     "Boyut ve etki derecesine göre",
+     "Radikal yenilik: mevcutlardan tamamen farklıdır. Artımsal (kademeli) yenilik: mevcut olan üzerinde değişiklik, ekleme veya çıkarma yapılır. İkisi birbirini tamamlar."
+    ],
+    [
+     "Meydana getirdiği değişime göre",
+     "Yıkıcı yenilik davranış ve algıları kökten değiştirir, eskinin geçerliliğini kaldırır (Schumpeter'in 'yaratıcı yıkım' kavramı). Destekleyici yenilik mevcut ürünün performansını artırır; radikal de artımsal da olabilir."
+    ],
+    [
+     "Kullanım alanına göre",
+     "Ürün-hizmet yeniliği, süreç yeniliği (tedarik, üretim, dağıtımda verimlilik ve değer artışı), pazarlama yeniliği."
+    ],
+    [
+     "Teknoloji yoğunluğuna göre",
+     "Teknolojik yenilikler ve teknolojik olmayan yenilikler (yeni örgütlenme biçimi, ücretlendirme sistemi, pazarlama tekniği gibi). Bunlara ek olarak toplumsal ve örgütsel yenilikler de vardır."
+    ],
+    [
+     "Yeni ürün türleri",
+     "Tamamen (icat olarak) yeni ürünler, pazar için yeni ürünler, işletme için yeni ürünler."
+    ],
+    [
+     "Yeni ürün geliştirme süreci",
+     "Kavramsal çabalar: 1) fikir toplama, 2) değerlendirme ve eleme, 3) işletme analizi. Uygulamalar: 4) ürün geliştirme, 5) pazar testi, 6) ticarileştirme ve pazara sürme. Yeni ürünlerin yaklaşık %80-85'i başarısız olur."
+    ],
+    [
+     "Yayılmanın 4 bileşeni",
+     "Yeniliğin kendisi, sosyal sistem, iletişim kanalı, zaman. Benimseme S eğrisiyle açıklanır."
+    ],
+    [
+     "Benimseme hızını etkileyen faktörler",
+     "Nispi (göreceli) avantaj, uyumluluk, karmaşıklık, denenebilirlik, gözlemlenebilirlik."
+    ],
+    [
+     "Benimseyen grupları (Rogers)",
+     "Yenilikçiler (öncüler), erken benimseyenler, erken çoğunluk, geç çoğunluk, geride kalanlar (yeniliği en son benimseyen grup). Farklılıkların temelinde ekonomik ve örgütsel engeller vardır."
+    ],
+    [
+     "Değer yeniliği",
+     "Müşteriye sunulan yeni bir önerinin, mevcut ve alternatif seçeneklerden daha fazla ihtiyacı karşılamasının göstergesidir."
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Yeniliğin Teorik Altyapısı ve Modern Uygulamalar",
+   "kartlar": [
+    [
+     "Oslo Kılavuzu (OECD)",
+     "Yenilik: yeni ya da önemli ölçüde iyileştirilmiş bir ürün, süreç, pazarlama yöntemi ya da organizasyonel yöntemin uygulanmasıdır. Rekabet iki türlüdür: sürdürülebilir rekabet ve sıradan (fiyat) rekabeti."
+    ],
+    [
+     "Model sınıflaması",
+     "Doğrusal modeller: teknoloji merkezli ve pazar merkezli. Doğrusal olmayan modeller: eşleştirme (3. kuşak), interaktif (4. kuşak), sistemik ve öğrenen ağ (5. kuşak)."
+    ],
+    [
+     "Doğrusal modeller",
+     "Teknoloji itme: Ar-Ge'den çıkan bilimsel keşifler ürüne dönüştürülür. Pazar çekme: önce müşteri ihtiyacı belirlenir, sonra Ar-Ge yapılır, sonra imalat."
+    ],
+    [
+     "Teknoloji merkezli modeller",
+     "Utterback ve Abernathy dinamik yenilik modeli (1978): akış, geçiş ve spesifik aşamalar; spesifik aşamada rekabetin kaynağı maliyet/kalite oranıdır. Tushman ve Rosenkopf: teknoloji yaşam döngüsü. Foster S eğrisi: üç büküm noktası (1. girişimcilerin ticari değeri görmesi, 2. baskın tasarımın ortaya çıkması, 3. ihtiyaçların karşılanması ya da teknolojinin sınırına ulaşılması)."
+    ],
+    [
+     "Kuşak modelleri",
+     "3. kuşak eşleştirme: teknoloji itme ile pazar çekmenin birleşimi (Berkhout'a göre açık Ar-Ge modelleridir). 4. kuşak interaktif: 1980'lerin ortasında Japon endüstrisinden etkilenmiş, entegrasyonu ve bilgi değişimini artırır. 5. kuşak sistemik ve öğrenen ağ: ağ tabanlı, iç ve dış kaynaklardan öğrenme."
+    ],
+    [
+     "Difüzyon (Rogers)",
+     "4 bileşeni: yenilik, iletişim kanalları, zaman, sosyal sistem. Yenilik-karar süreci: bilgi, ikna, karar, uygulama, onay. Belirsizlik benimsemeyi engelleyen önemli bir unsurdur."
+    ],
+    [
+     "Kapalı ve açık yenilik",
+     "Chesbrough (2003). Kapalı yenilikte dışarıyla fikir alışverişi yapılmaz. Açık yenilikte iç ve dış fikirler ile iç ve dış pazar yolları birlikte kullanılır (örnek: P&G)."
+    ],
+    [
+     "Modern uygulamalar",
+     "Açık yenilik, toplumsal yenilik, yeniliğin demokratikleştirilmesi (Hippel: kullanıcılar ürünleri kendileri geliştirip ücretsiz paylaşır), yenilikçi girişimcilik, tüketici yenilikçiliği."
+    ],
+    [
+     "Girişimci türleri",
+     "Taklitçi girişimci ve yenilikçi girişimci. Sinha'ya göre yenilikçi girişimcilik ekonomiyi üç düzeyde etkiler: toplam düzey, tüketici düzeyi, firma düzeyi. Cantillon girişimciyi diğer aktörlerden ilk ayıran kişidir."
+    ],
+    [
+     "Tüketici yenilikçiliği",
+     "Açık süreç yenilikçiliği ve alana özgü yenilikçilik. Dogmatizm ve kadercilik yenilikçilikle negatif ilişkilidir."
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Yenilik Yönetimi ve Yenilikçi Örgüt Kültürü",
+   "kartlar": [
+    [
+     "Örgütsel yenilik",
+     "Oslo Kılavuzu tanımı: işletmenin ticari uygulamalarında, işyeri organizasyonunda ve dış ilişkilerinde yeni bir örgütsel yöntemin uygulanması. Özellikleri: kullanılan bir ürün ya da yöntemle ilgilidir, örgütün çoğunluğunu ilgilendirir (tek bir çalışanla ilgili değişiklik yenilik sayılmaz), rutinin ötesindedir, faydalıdır."
+    ],
+    [
+     "Başarı dinamikleri (Tidd)",
+     "Belirli bir strateji temeli, iç ve dış bağlantılar, esnek bir değişim mekanizması, destekleyici altyapı ve örgüt yapısı."
+    ],
+    [
+     "Süreç modelleri",
+     "Tidd: araştırma, değerlendirme/seçme, uygulama. Zaltman: başlangıç ve uygulama. Rogers: başlangıç aşaması (gündem oluşturma, uyumlaştırma) ve uygulama aşaması (yeniden tanımlama, netleştirme, rutin hale getirme)."
+    ],
+    [
+     "Belirsizlikler",
+     "Teknik belirsizlik (bilimsel bilginin ve teknik özelliklerin doğruluğu), pazar belirsizliği, örgütsel belirsizlik, kaynak belirsizliği."
+    ],
+    [
+     "Üç yanılsama",
+     "Doğrusallık yanılsaması (aşamaların ardışık olduğunu sanmak), öngörülebilirlik yanılsaması (her şeyin tahmin edilebileceğini sanmak), kontrol yanılsaması (aşırı disipliner bir kontrolle başarılacağını sanmak)."
+    ],
+    [
+     "Örgüt kültürü",
+     "Gözlenebilir öğeler: alışkanlıklar, iletişim, uygulamalar, fiziksel düzen, hikâyeler, semboller, davranışlar. Gizli öğeler: inançlar, değerler, kabuller, etik değerler."
+    ],
+    [
+     "Handy'nin sınıflaması",
+     "Rol kültürü (bürokratik), güç kültürü (otoriter, bir ya da birkaç kişi yönetir), görev kültürü (matrix yapı ve takım çalışması), birey kültürü (özerklik)."
+    ],
+    [
+     "Quinn'in sınıflaması",
+     "Klan kültürü: katılım ve takım çalışması. Pazar kültürü: rekabetçilik. Adokrasi: stratejik vurgusu yeniliktir. Hiyerarşi kültürü: değişmezlik."
+    ],
+    [
+     "Yenilikçi örgütün özellikleri (Tidd)",
+     "Yenilik isteyen liderlik ve vizyon, uygun örgüt yapısı, yenilikçi bireyler, eğitim, yüksek katılım, etkili takım çalışması, yaratıcı iklim, dışa odaklanma, yaygın iletişim, öğrenen örgüt."
+    ],
+    [
+     "Kültür oluşturmak (O'Reilly)",
+     "Üyelerin katılımı, değişimi destekleyen yönetim anlayışı, bilginin toplanıp paylaşılması, yenilikçi çalışmaların ödüllendirilmesi. Formel iletişimin yanında informel iletişime de önem verilmelidir."
+    ]
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "id": "u1-01",
+   "u": 1,
+   "s": "Firdaus E. Udwadia -------, yeni ürünlerin, hizmetlerin ve süreçlerin etkili şekilde yaratılması, geliştirilmesi ve uygulanması olarak tanımlamıştır. Boşluğa ne gelir?",
+   "c": [
+    "yeniliği",
+    "icadı",
+    "tasarımı",
+    "girişimciliği",
+    "yaratıcılığı"
+   ],
+   "d": 0,
+   "a": "Udwadia'nın yenilik tanımı sınavda üç kez çıktı."
+  },
+  {
+   "id": "u1-02",
+   "u": 1,
+   "s": "Kişinin entelektüel becerilerinin, bilgisinin, düşünce tarzının, kişiliğinin, motivasyonunun ve çevrenin bir fonksiyonu olan kavram hangisidir?",
+   "c": [
+    "Bireysel yaratıcılık",
+    "Örgütsel yaratıcılık",
+    "Örgütsel yenilik",
+    "Girişimcilik",
+    "Tasarım"
+   ],
+   "d": 0,
+   "a": "Örgütsel yaratıcılık ise bireylerin yaratıcılığı, sosyal süreçler ve ilişkilerin fonksiyonudur. Her yıl sınavda çıkıyor."
+  },
+  {
+   "id": "u1-03",
+   "u": 1,
+   "s": "Yenilik ile icat arasındaki ilişki için hangisi doğrudur?",
+   "c": [
+    "Yenilik ticarileştirilmiş icattır.",
+    "İcat ve yenilik aynı anlamdadır.",
+    "Her icat kendiliğinden yeniliktir.",
+    "Yenilik ticari değer gerektirmez.",
+    "İcat ticarileşmiş yeniliktir."
+   ],
+   "d": 0,
+   "a": "İcatlar ancak ticari bir kimliğe kavuşunca yenilik adını alır."
+  },
+  {
+   "id": "u1-04",
+   "u": 1,
+   "s": "Bir ürünün 'yeni' kabul edilebilmesi için hangisi koşullardan biri değildir?",
+   "c": [
+    "Ambalaj renginin değiştirilmesi",
+    "Maliyetinde önemli bir düşüş sağlanması",
+    "Yeni özelliklere ve fonksiyonlara sahip olması",
+    "Tamamen yeni bir ürün olması",
+    "Hiçbiri, hepsi koşuldur."
+   ],
+   "d": 0,
+   "a": "Koşullardan en az birinin sağlanması gerekir: maliyet düşüşü, yeni özellik veya fonksiyon, tamamen yeni ürün."
+  },
+  {
+   "id": "u1-05",
+   "u": 1,
+   "s": "Ar-Ge laboratuvarlarıyla donatılmış modern işletmelerin yeniliğin en önemli aktörleri olduğunu ifade eden kimdir?",
+   "c": [
+    "Schumpeter",
+    "Udwadia",
+    "Rogers",
+    "Chesbrough",
+    "Kanter"
+   ],
+   "d": 0,
+   "a": "Schumpeter, ekonomik kalkınmada yeni ürünlerin önemini vurgulayan ilk isimlerdendir."
+  },
+  {
+   "id": "u1-06",
+   "u": 1,
+   "s": "Schumpeter ekonomik kalkınmada mevcut ürünlerin fiyatlarındaki marjinal değişiklikler yerine neyin daha önemli olduğunu savunmuştur?",
+   "c": [
+    "Yeni ürünlerin geliştirilmesinden doğan rekabetin",
+    "Fiyat indirimlerinin",
+    "Devlet desteklerinin",
+    "Maliyet muhasebesinin",
+    "Reklam harcamalarının"
+   ],
+   "d": 0,
+   "a": "Yenilik, mikro ve makro ölçekte büyümenin temel itici gücüdür."
+  },
+  {
+   "id": "u1-07",
+   "u": 1,
+   "s": "Yenilik ve girişimcilik ilişkisine dair hangisi doğrudur?",
+   "c": [
+    "İç içe kavramlardır ama aynı anlamı taşımazlar; Schumpeter'e göre yenilikleri girişimciler gerçekleştirir.",
+    "Tamamen aynı anlamdadırlar.",
+    "Birbirleriyle ilişkisizdirler.",
+    "Yenilik yalnızca devlet tarafından yapılır.",
+    "Girişimcilik yenilik içermez."
+   ],
+   "d": 0,
+   "a": "Ticari değer yaratmayan şey yenilik sayılmaz."
+  },
+  {
+   "id": "u1-08",
+   "u": 1,
+   "s": "Hangisi daha yüksek bir yenilik kapasitesine sahip örgüt yapısının özelliğidir?",
+   "c": [
+    "Yatay hiyerarşi, düşük standartlaşma ve uzmanlaşma (organik yapı)",
+    "Sıkı denetim sistemleri",
+    "Yüksek hiyerarşi",
+    "Yoğun standartlaşma",
+    "Mekanik yapı"
+   ],
+   "d": 0,
+   "a": "Organik örgütlerin esnekliği yenilikçi becerilerini geliştirir."
+  },
+  {
+   "id": "u1-09",
+   "u": 1,
+   "s": "Yenilik becerilerinin gelişmemiş olduğu örgüt yapısı hangisidir?",
+   "c": [
+    "Sıkı denetimli, yüksek hiyerarşili mekanik yapı",
+    "Organik yapı",
+    "Yatay hiyerarşili yapı",
+    "Esnek yapı",
+    "Çevik yapı"
+   ],
+   "d": 0,
+   "a": "Standartlaşmanın ve uzmanlaşmanın yoğun olduğu yapılarda yenilik zayıftır."
+  },
+  {
+   "id": "u1-10",
+   "u": 1,
+   "s": "Yenilik ve yaratıcılığı destekleyen örgüt kültürünün en temel özelliklerinden biri hangisidir?",
+   "c": [
+    "Yüksek hata toleransı",
+    "Sıkı cezalandırma",
+    "Bilgi saklama",
+    "Tek yönlü iletişim",
+    "Risk almamak"
+   ],
+   "d": 0,
+   "a": "Çalışanlar cezalandırılma korkusu olmadan fikir paylaşabilir ve deneme yapabilir."
+  },
+  {
+   "id": "u1-11",
+   "u": 1,
+   "s": "Yenilik becerisine sahip olamayan ve rekabet koşullarına ayak uyduramayan işletmeler için hangisi söylenebilir?",
+   "c": [
+    "Ekonomik devamlılıklarını sürdürmeleri son derece zordur.",
+    "Pazar payları kendiliğinden artar.",
+    "Maliyetleri düşer.",
+    "Rekabetten etkilenmezler.",
+    "Devlet tarafından korunurlar."
+   ],
+   "d": 0,
+   "a": "Teknoloji yatırımı ile verimlilik ve rekabet üstünlüğü arasında sıkı bir ilişki vardır."
+  },
+  {
+   "id": "u1-12",
+   "u": 1,
+   "s": "Yenilik yönetimiyle ilgili hangisi doğrudur?",
+   "c": [
+    "Yenilik, yönetilmesi gereken sistematik bir sürecin çıktısıdır; kendiliğinden ortaya çıkması beklenemez.",
+    "Yenilik tamamen tesadüfidir.",
+    "Yenilik yalnızca Ar-Ge bölümünün işidir.",
+    "Yenilik yönetilemez.",
+    "Yenilik ticarileştirme gerektirmez."
+   ],
+   "d": 0,
+   "a": "Yenilik çabaları yaratıcı düşünceden ticarileştirmeye kadar yönetilmelidir."
+  },
+  {
+   "id": "u1-13",
+   "u": 1,
+   "s": "Yenilik kavramının öneminin artmasında en önemli etkiye sahip gelişme hangisidir?",
+   "c": [
+    "Pazarların küreselleşmesi",
+    "Nüfusun azalması",
+    "Teknolojinin durgunlaşması",
+    "Rekabetin azalması",
+    "Ürün çeşitliliğinin azalması"
+   ],
+   "d": 0,
+   "a": "Yenilik, pek çok sektörde rekabetin en önemli itici gücüdür."
+  },
+  {
+   "id": "u1-14",
+   "u": 1,
+   "s": "Yenilik konusu yönetim kuramlarında en çok hangi kavramlarla ilişkilendirilir?",
+   "c": [
+    "Girişimcilik, yaratıcılık, icat ve tasarım",
+    "Muhasebe ve finans",
+    "Hukuk ve vergi",
+    "Lojistik ve depo",
+    "İnsan kaynakları bordrosu"
+   ],
+   "d": 0,
+   "a": "Yenilik disiplinlerarası bir süreçtir."
+  },
+  {
+   "id": "u1-15",
+   "u": 1,
+   "s": "Kanter'e göre yenilikçi örgütlerin özelliklerinden biri değildir?",
+   "c": [
+    "Farklılıklara tahammül etmeyen",
+    "Bütünleşik yapıya sahip",
+    "Farklılıklara değer veren",
+    "Bireylerin yeteneklerine inanan",
+    "İşbirliği ve ekip çalışmasına önem veren"
+   ],
+   "d": 0,
+   "a": "Yenilikçi örgütler farklılıklara değer verir ve saygı duyar."
+  },
+  {
+   "id": "u1-16",
+   "u": 1,
+   "s": "Yenilik sürecinin ilk aşaması olarak kabul edilen faaliyet hangisidir?",
+   "c": [
+    "Yeni fikirlerin yaratılması",
+    "Pazara sürme",
+    "Ticarileştirme",
+    "Satış sonrası hizmet",
+    "Fiyatlandırma"
+   ],
+   "d": 0,
+   "a": "Bireysel ve örgütsel yaratıcılık yenilik sürecinin başlangıç noktasıdır."
+  },
+  {
+   "id": "u2-01",
+   "u": 2,
+   "s": "Mevcut olanlardan tamamen farklı ürün, hizmet ve süreçlerin geliştirilerek sosyal ve ekonomik faydaya dönüştürüldüğü yenilikler hangileridir?",
+   "c": [
+    "Radikal yenilikler",
+    "Artımsal yenilikler",
+    "Destekleyici yenilikler",
+    "Süreç yenilikleri",
+    "Pazarlama yenilikleri"
+   ],
+   "d": 0,
+   "a": "Boyut ve etki derecesine göre yenilikler radikal ve artımsal olarak ikiye ayrılır."
+  },
+  {
+   "id": "u2-02",
+   "u": 2,
+   "s": "Mevcut ürün, hizmet ve süreçlere değişiklik, ekleme veya çıkarma yapılarak ortaya çıkan yenilikler hangileridir?",
+   "c": [
+    "Artımsal (kademeli) yenilikler",
+    "Radikal yenilikler",
+    "Yıkıcı yenilikler",
+    "Toplumsal yenilikler",
+    "Teknolojik olmayan yenilikler"
+   ],
+   "d": 0,
+   "a": "Artımsal yenilikler genellikle radikal yenilikler üzerinde iyileştirme yapılarak gerçekleşir."
+  },
+  {
+   "id": "u2-03",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi 'boyutlarına ve etki derecelerine göre' yenilik türlerindendir?",
+   "c": [
+    "Radikal yenilik",
+    "Süreç yeniliği",
+    "Destekleyici yenilik",
+    "Teknolojik yenilik",
+    "Pazarlama yeniliği"
+   ],
+   "d": 0,
+   "a": "Destekleyici ve yıkıcı yenilikler 'meydana getirdiği değişime göre' sınıflamadadır."
+  },
+  {
+   "id": "u2-04",
+   "u": 2,
+   "s": "'Destekleyici yenilikler' hangi yenilik sınıflandırmasında yer alır?",
+   "c": [
+    "Meydana getirdiği değişim ve farklılıklara göre",
+    "Boyutlarına ve etki derecelerine göre",
+    "Kullanım alanlarına göre",
+    "Teknolojik yoğunluğuna göre",
+    "Toplumsal düzeyine göre"
+   ],
+   "d": 0,
+   "a": "Bu sınıflamanın diğer türü yıkıcı yeniliklerdir. Üç yıl sınavda çıktı."
+  },
+  {
+   "id": "u2-05",
+   "u": 2,
+   "s": "Davranış ve algılarımızı kökten değiştiren, yeni oyun kuralları getirip öncekilerin geçerliliğini kaldıran yenilikler hangileridir?",
+   "c": [
+    "Yıkıcı yenilikler",
+    "Destekleyici yenilikler",
+    "Artımsal yenilikler",
+    "Süreç yenilikleri",
+    "Örgütsel yenilikler"
+   ],
+   "d": 0,
+   "a": "Schumpeter'in 'yaratıcı yıkım' (creative destruction) kavramı yıkıcı yenilikleri anlatır."
+  },
+  {
+   "id": "u2-06",
+   "u": 2,
+   "s": "Tedarik, üretim ve dağıtımda verimlilik ve değer artışı sağlamak için yapılan değişiklikler hangi yenilik türüdür?",
+   "c": [
+    "Süreç yeniliği",
+    "Ürün-hizmet yeniliği",
+    "Pazarlama yeniliği",
+    "Toplumsal yenilik",
+    "Radikal yenilik"
+   ],
+   "d": 0,
+   "a": "Süreç yeniliği maliyet düşüşü ve verimlilik sağlar."
+  },
+  {
+   "id": "u2-07",
+   "u": 2,
+   "s": "Pazarlama sürecinin tamamına ya da bir aşamasına yönelik anlayış, uygulama ve süreçlerde yapılan yenilikler hangileridir?",
+   "c": [
+    "Pazarlama yenilikleri",
+    "Süreç yenilikleri",
+    "Teknolojik yenilikler",
+    "Radikal yenilikler",
+    "Destekleyici yenilikler"
+   ],
+   "d": 0,
+   "a": "Pazarlama yenilikleri kullanım alanına göre yapılan sınıflamadadır."
+  },
+  {
+   "id": "u2-08",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi teknolojik olmayan bir yeniliktir?",
+   "c": [
+    "Yeni bir ücretlendirme sistemi",
+    "Yeni bir yonga seti",
+    "Yeni bir yazılım algoritması",
+    "Yeni bir üretim robotu",
+    "Yeni bir batarya teknolojisi"
+   ],
+   "d": 0,
+   "a": "Örgütlenme biçimi, yönetim anlayışı ve pazarlama tekniği de teknolojik olmayan yeniliklerdir."
+  },
+  {
+   "id": "u2-09",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi firmaları yeni ürün ve hizmet geliştirmeye iten nedenlerden biri değildir?",
+   "c": [
+    "Pazardaki rekabetin azalması",
+    "Teknolojinin değişim hızının artması",
+    "Tüketicilerin yenilik beklentisinin artması",
+    "Uluslararası pazarlardaki kısıtların azalması",
+    "Firmaların yeni pazar arayışları"
+   ],
+   "d": 0,
+   "a": "Rekabet azalmıyor, artıyor; firmaları yeni ürüne iten de bu artış. Hemen her yıl sınavda çıkıyor."
+  },
+  {
+   "id": "u2-10",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi yeni ürün türlerinden biri değildir?",
+   "c": [
+    "Rakip için yeni olan ürünler",
+    "Tamamen (icat olarak) yeni ürünler",
+    "Pazar için yeni olan ürünler",
+    "İşletme için yeni olan ürünler",
+    "Hiçbiri, hepsi yeni ürün türüdür."
+   ],
+   "d": 0,
+   "a": "Yeni ürün türleri tamamen yeni, pazar için yeni ve işletme için yeni ürünlerdir."
+  },
+  {
+   "id": "u2-11",
+   "u": 2,
+   "s": "Yeni ürün geliştirme sürecinin 'kavramsal çabalar' kısmında hangisi yer almaz?",
+   "c": [
+    "Pazar testleri",
+    "Yeni ürün fikirlerinin toplanması",
+    "Fikirlerin değerlendirilmesi ve elenmesi",
+    "İşletme analizleri",
+    "Hiçbiri, hepsi kavramsal çabadır."
+   ],
+   "d": 0,
+   "a": "Pazar testleri uygulamalar kısmındadır (geliştirme, pazar testi, ticarileştirme)."
+  },
+  {
+   "id": "u2-12",
+   "u": 2,
+   "s": "Yeni ürünlerin pazardaki başarısızlık oranı iyimser tahminle yaklaşık ne kadardır?",
+   "c": [
+    "%80-85",
+    "%10-15",
+    "%30-35",
+    "%50",
+    "%95-99"
+   ],
+   "d": 0,
+   "a": "Pazara sunulan her 100 üründen 80-85'i başarısız olur."
+  },
+  {
+   "id": "u2-13",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi yeni ürünlerin başarısızlık nedenlerinden biri değildir?",
+   "c": [
+    "Tüketici ihtiyaçlarının doğru belirlenmesi",
+    "Yanlış zamanlama",
+    "Fiyatlamada yanlışlık",
+    "Yüksek maliyetler",
+    "Rekabetçi özelliklerin yetersizliği"
+   ],
+   "d": 0,
+   "a": "İhtiyaçları belirlemede yapılan yanlışlıklar başarısızlık nedenidir."
+  },
+  {
+   "id": "u2-14",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi yeniliklerin yayılmasının dört temel bileşeninden biri değildir?",
+   "c": [
+    "Fiyat",
+    "Yeniliğin kendisi",
+    "Sosyal sistem",
+    "İletişim kanalı",
+    "Zaman"
+   ],
+   "d": 0,
+   "a": "Dört bileşen: yenilik, sosyal sistem, iletişim kanalı ve zaman."
+  },
+  {
+   "id": "u2-15",
+   "u": 2,
+   "s": "Yeniliğin benimsenme hızını etkileyen faktörlerden biri değildir?",
+   "c": [
+    "Patent süresi",
+    "Nispi avantaj",
+    "Uyumluluk",
+    "Karmaşıklık",
+    "Denenebilirlik"
+   ],
+   "d": 0,
+   "a": "Beşinci faktör gözlemlenebilirliktir."
+  },
+  {
+   "id": "u2-16",
+   "u": 2,
+   "s": "Yeniliğin sonuçlarının kullanıcılar tarafından görülebilmesine ilişkin benimseme faktörü hangisidir?",
+   "c": [
+    "Gözlemlenebilirlik",
+    "Denenebilirlik",
+    "Uyumluluk",
+    "Karmaşıklık",
+    "Nispi avantaj"
+   ],
+   "d": 0,
+   "a": "Denenebilirlik yeniliğin sınırlı olarak denenebilmesidir."
+  },
+  {
+   "id": "u2-17",
+   "u": 2,
+   "s": "Yenilikleri en son benimseyen grup hangisidir?",
+   "c": [
+    "Geride kalanlar (laggards)",
+    "Geç kalanlar (geç çoğunluk)",
+    "Erken davrananlar",
+    "Erken benimseyenler",
+    "Yenilikçiler"
+   ],
+   "d": 0,
+   "a": "Sıralama: yenilikçiler, erken benimseyenler, erken çoğunluk, geç çoğunluk, geride kalanlar."
+  },
+  {
+   "id": "u2-18",
+   "u": 2,
+   "s": "Benimseme önceliğine göre yeniliği ilk benimseyen grup hangisidir?",
+   "c": [
+    "Yenilikçiler (öncüler)",
+    "Erken benimseyenler",
+    "Erken çoğunluk",
+    "Geç çoğunluk",
+    "Geride kalanlar"
+   ],
+   "d": 0,
+   "a": "Rogers (1995) kullanıcıları beş kategoride incelemiştir."
+  },
+  {
+   "id": "u2-19",
+   "u": 2,
+   "s": "Yeniliğin benimsenmesi ve sosyal yapı içindeki dağılımı hangi eğriyle açıklanır?",
+   "c": [
+    "S eğrisi",
+    "J eğrisi",
+    "U eğrisi",
+    "Talep eğrisi",
+    "Phillips eğrisi"
+   ],
+   "d": 0,
+   "a": "Yenilik önce yavaş benimsenir, sonra hızlanır, en sonunda doygunluğa ulaşır."
+  },
+  {
+   "id": "u2-20",
+   "u": 2,
+   "s": "Müşteriye sunulan yeni bir önerinin mevcut ve alternatif seçeneklerden daha fazla ihtiyacı karşılamasının göstergesi hangisidir?",
+   "c": [
+    "Değer yeniliği",
+    "Süreç yeniliği",
+    "Artımsal yenilik",
+    "Pazar payı",
+    "Marka bilinirliği"
+   ],
+   "d": 0,
+   "a": "Değer yeniliği, pazarlamanın sürdürülebilir başarı için kullanabileceği en önemli dinamiklerden biridir."
+  },
+  {
+   "id": "u3-01",
+   "u": 3,
+   "s": "OECD ve Avrupa Komisyonu'nun ortak yayınladığı ve yeniliği tanımlayan kılavuz hangisidir?",
+   "c": [
+    "Oslo Kılavuzu",
+    "Frascati Kılavuzu",
+    "Lizbon Stratejisi",
+    "Bologna Süreci",
+    "Kyoto Protokolü"
+   ],
+   "d": 0,
+   "a": "Oslo Kılavuzu yeniliği yeni ya da önemli ölçüde iyileştirilmiş bir ürün, süreç, pazarlama veya organizasyonel yöntemin uygulanması olarak tanımlar."
+  },
+  {
+   "id": "u3-02",
+   "u": 3,
+   "s": "Doğrusal yenilik modellerinden biri olan 'teknoloji itme modeli' neye dayanır?",
+   "c": [
+    "Bilim insanlarının keşiflerinin teknolojiyle ürün fikirlerine ve prototiplere dönüştürülmesine",
+    "Müşteri ihtiyaçlarının önce belirlenmesine",
+    "Ar-Ge ile pazarlamanın eşleştirilmesine",
+    "Ağ tabanlı öğrenmeye",
+    "Japon uygulamalarına"
+   ],
+   "d": 0,
+   "a": "Pazar çekme modelinde ise süreç müşteri ihtiyacından başlar. Hemen her yıl sınavda çıkıyor."
+  },
+  {
+   "id": "u3-03",
+   "u": 3,
+   "s": "Önce müşteri ihtiyaçlarının dikkate alındığı, ardından Ar-Ge ve imalatın geldiği doğrusal model hangisidir?",
+   "c": [
+    "Pazar çekme modeli",
+    "Teknoloji itme modeli",
+    "Eşleştirme modeli",
+    "İnteraktif model",
+    "S eğrisi modeli"
+   ],
+   "d": 0,
+   "a": "Pazar çekme modelinde pazarlama süreçlerinin rolü öne çıkar."
+  },
+  {
+   "id": "u3-04",
+   "u": 3,
+   "s": "Utterback ve Abernathy'nin dinamik yenilik modelindeki aşamalar hangileridir?",
+   "c": [
+    "Akış, geçiş, spesifik",
+    "Giriş, büyüme, olgunluk",
+    "Bilgi, ikna, karar",
+    "Araştırma, seçim, uygulama",
+    "Gündem, uyum, rutin"
+   ],
+   "d": 0,
+   "a": "Spesifik aşamada rekabetin ana kaynağı maliyet/kalite değer oranıdır ve yenilikler küçük, artımsal adımlarla sürer."
+  },
+  {
+   "id": "u3-05",
+   "u": 3,
+   "s": "Foster'in S eğrisi modelinde ilk büküm noktası neyi temsil eder?",
+   "c": [
+    "Yeniliğin ticari değerini gören girişimcileri",
+    "Baskın tasarımın ortaya çıkmasını",
+    "Teknolojinin doğal sınırına ulaşmasını",
+    "Talebin standartlaşmasını",
+    "Ürünün piyasadan çekilmesini"
+   ],
+   "d": 0,
+   "a": "İkinci büküm noktası baskın tasarımın ortaya çıkması, üçüncüsü ihtiyaçların karşılanması ya da teknolojinin sınırına ulaşılmasıdır."
+  },
+  {
+   "id": "u3-06",
+   "u": 3,
+   "s": "Teknoloji itme ve pazar çekme modellerinin birleşiminden oluşan, Ar-Ge ile pazarlamanın sıkı eşleştirildiği model hangisidir?",
+   "c": [
+    "Üçüncü kuşak eşleştirme modeli",
+    "Dördüncü kuşak interaktif model",
+    "Beşinci kuşak öğrenen ağ modeli",
+    "Dinamik yenilik modeli",
+    "Teknoloji yaşam döngüsü modeli"
+   ],
+   "d": 0,
+   "a": "Berkhout'a göre üçüncü kuşak modeller ürün ve süreç yeniliğini vurgulayan açık Ar-Ge modelleridir."
+  },
+  {
+   "id": "u3-07",
+   "u": 3,
+   "s": "1980'lerin ortasında geliştirilen ve Japon endüstrisinin uygulamalarından etkilenen yenilik modeli hangisidir?",
+   "c": [
+    "Dördüncü kuşak interaktif (etkileşimli) model",
+    "Üçüncü kuşak eşleştirme modeli",
+    "Teknoloji itme modeli",
+    "Beşinci kuşak öğrenen ağ modeli",
+    "Pazar çekme modeli"
+   ],
+   "d": 0,
+   "a": "Model, süreçler arasındaki entegrasyonu ve bilgi değişimini artırır. Sınavda sık çıkıyor."
+  },
+  {
+   "id": "u3-08",
+   "u": 3,
+   "s": "Ağ tabanlı sisteme, sistem entegrasyonuna ve iç ve dış kaynaklardan öğrenmeye odaklanan yenilik modeli hangisidir?",
+   "c": [
+    "Beşinci kuşak sistemik ve öğrenen ağ modeli",
+    "Dördüncü kuşak interaktif model",
+    "Eşleştirme modeli",
+    "Dinamik yenilik modeli",
+    "Kapalı yenilik modeli"
+   ],
+   "d": 0,
+   "a": "Bu model dördüncü kuşağın bir uzantısı olarak görülür."
+  },
+  {
+   "id": "u3-09",
+   "u": 3,
+   "s": "Berkhout'a göre ------- ürün ve süreç yeniliklerini vurgulayan, organizasyonel ve pazar yeniliklerini göz ardı eden açık Ar-Ge modelleridir.",
+   "c": [
+    "üçüncü kuşak yenilik modelleri",
+    "dördüncü kuşak yenilik modelleri",
+    "beşinci kuşak yenilik modelleri",
+    "teknoloji itme modelleri",
+    "kapalı yenilik modelleri"
+   ],
+   "d": 0,
+   "a": "Bu modeller, firmanın yeni teknolojik özelliklerine odaklanır."
+  },
+  {
+   "id": "u3-10",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi işletme dışı öğrenme kaynaklarından biridir?",
+   "c": [
+    "Tersine mühendislik",
+    "Ar-Ge",
+    "Test yoluyla öğrenme",
+    "Yaparak öğrenme",
+    "Çapraz proje grupları"
+   ],
+   "d": 0,
+   "a": "Diğer seçenekler işletme içi öğrenme kaynaklarıdır."
+  },
+  {
+   "id": "u3-11",
+   "u": 3,
+   "s": "Rogers'a göre difüzyonun dört ana bileşeni hangileridir?",
+   "c": [
+    "Yenilik, iletişim kanalları, zaman, sosyal sistem",
+    "Fiyat, ürün, dağıtım, tutundurma",
+    "Bilgi, ikna, karar, onay",
+    "Akış, geçiş, spesifik, olgunluk",
+    "Strateji, yapı, kültür, lider"
+   ],
+   "d": 0,
+   "a": "Yenilik-karar sürecinin aşamaları ise bilgi, ikna, karar, uygulama ve onaydır."
+  },
+  {
+   "id": "u3-12",
+   "u": 3,
+   "s": "Yenilik-karar sürecinde bireylerin yenilik konusunda olumlu ya da olumsuz bir tutum geliştirdiği aşama hangisidir?",
+   "c": [
+    "İkna",
+    "Bilgi",
+    "Karar",
+    "Uygulama",
+    "Onay"
+   ],
+   "d": 0,
+   "a": "Bilgi aşamasında yeniliğin varlığı öğrenilir, onay aşamasında karar pekiştirilir."
+  },
+  {
+   "id": "u3-13",
+   "u": 3,
+   "s": "Firmaların iç fikirlerin yanında dış fikirleri ve pazara ulaşmak için iç ve dış yolları birlikte kullanması gerektiğini savunan paradigma hangisidir?",
+   "c": [
+    "Açık yenilik",
+    "Kapalı yenilik",
+    "Teknoloji itme",
+    "Yaratıcı yıkım",
+    "Pazar çekme"
+   ],
+   "d": 0,
+   "a": "Kavramı Chesbrough (2003) ortaya koymuştur. Procter & Gamble iyi bir örnektir."
+  },
+  {
+   "id": "u3-14",
+   "u": 3,
+   "s": "Kapalı yenilik yaklaşımının temel varsayımı nedir?",
+   "c": [
+    "Firma yenilik yapacaksa kendi kendine yapmalıdır; dışarıyla fikir alışverişi olmaz.",
+    "Tüm fikirler dışarıdan alınmalıdır.",
+    "Kullanıcılar ürünü kendileri tasarlamalıdır.",
+    "Devlet yeniliği yönetmelidir.",
+    "Rakiplerle ortak Ar-Ge yapılmalıdır."
+   ],
+   "d": 0,
+   "a": "Yetenekli insanların hareketliliğinin ve girişim sermayesinin artması kapalı yeniliği sürdürülemez hale getirmiştir."
+  },
+  {
+   "id": "u3-15",
+   "u": 3,
+   "s": "İnsanların kullandıkları ürünlerin geliştirilmesine katılmasını, yaptıkları değişiklikleri genellikle ücretsiz paylaşmasını anlatan kavram hangisidir?",
+   "c": [
+    "Yeniliğin demokratikleştirilmesi",
+    "Açık yenilik",
+    "Toplumsal yenilik",
+    "Tüketici yenilikçiliği",
+    "Yaratıcı yıkım"
+   ],
+   "d": 0,
+   "a": "Kavram Hippel (2005) ile ilişkilidir. Sınavda sık çıkıyor."
+  },
+  {
+   "id": "u3-16",
+   "u": 3,
+   "s": "Kişilerin ortak amaçları gerçekleştirmek için sosyal etkileşimlerini nasıl organize edeceğine dair yeni fikirlerin üretilmesi ve uygulanması hangisidir?",
+   "c": [
+    "Toplumsal yenilik",
+    "Süreç yeniliği",
+    "Açık yenilik",
+    "Radikal yenilik",
+    "Teknolojik yenilik"
+   ],
+   "d": 0,
+   "a": "Toplumsal yenilik bir sosyal ihtiyacı karşılama amacıyla motive edilir."
+  },
+  {
+   "id": "u3-17",
+   "u": 3,
+   "s": "Sinha'ya göre yenilikçi girişimcilik ekonomiyi hangi düzeylerde etkiler?",
+   "c": [
+    "Toplam, tüketici ve firma düzeyi",
+    "Yerel, bölgesel ve ulusal",
+    "Birey, takım ve örgüt",
+    "Mikro, makro ve mezo",
+    "Kısa, orta ve uzun vade"
+   ],
+   "d": 0,
+   "a": "Toplam düzeyde yeni iş olanakları, gelir artışı ve yatırım potansiyeli yaratır."
+  },
+  {
+   "id": "u3-18",
+   "u": 3,
+   "s": "Tüketici yenilikçiliğini etkileyen faktörlerden hangileri yenilikçilikle negatif ilişkilidir?",
+   "c": [
+    "Dogmatizm ve kadercilik",
+    "Eğitim ve gelir",
+    "Sosyal katılım ve medya kullanımı",
+    "Empati ve rasyonellik",
+    "Bilgi ve deneyim"
+   ],
+   "d": 0,
+   "a": "Diğer tüm faktörlerle yenilikçilik arasında pozitif bir ilişki vardır."
+  },
+  {
+   "id": "u3-19",
+   "u": 3,
+   "s": "Girişimcileri diğer iktisadi aktörlerden ilk ayıran düşünür kimdir?",
+   "c": [
+    "Richard Cantillon",
+    "Schumpeter",
+    "Rogers",
+    "Chesbrough",
+    "Hippel"
+   ],
+   "d": 0,
+   "a": "Cantillon iktisadi aktörleri toprak sahipleri, riski üstlenen girişimciler ve işçiler olarak üçe ayırmıştır."
+  },
+  {
+   "id": "u3-20",
+   "u": 3,
+   "s": "Yenilik modelleri öncelikle hangi iki gruba ayrılır?",
+   "c": [
+    "Doğrusal ve doğrusal olmayan modeller",
+    "Açık ve kapalı modeller",
+    "Radikal ve artımsal modeller",
+    "Teknolojik ve teknolojik olmayan modeller",
+    "Bireysel ve örgütsel modeller"
+   ],
+   "d": 0,
+   "a": "Doğrusal olanlar teknoloji ve pazar merkezli modellerdir. Doğrusal olmayanlar eşleştirme, interaktif ve öğrenen ağ modelleridir."
+  },
+  {
+   "id": "u4-01",
+   "u": 4,
+   "s": "Oslo Kılavuzu'na göre 'işletmelerin ticari uygulamalarında, işyeri organizasyonlarında ve dış ilişkilerinde yeni bir yöntemin uygulanması' neyin tanımıdır?",
+   "c": [
+    "Örgütsel yenilik",
+    "Ürün yeniliği",
+    "Süreç yeniliği",
+    "Pazarlama yeniliği",
+    "Teknolojik yenilik"
+   ],
+   "d": 0,
+   "a": "Örgütsel yenilik çalışmaları 1980'lerden sonra yoğunlaşmıştır."
+  },
+  {
+   "id": "u4-02",
+   "u": 4,
+   "s": "Örgütsel yeniliğin sahip olması gereken özelliklerden biri değildir?",
+   "c": [
+    "Yalnızca tek bir çalışanı ilgilendirmesi",
+    "Örgütte kullanılan bir ürün, hizmet ya da yöntemle ilgili olması",
+    "Örgütün çoğunluğunu ilgilendirmesi",
+    "Rutinin ötesinde bir değişiklik olması",
+    "Örgüt için faydalı olması"
+   ],
+   "d": 0,
+   "a": "Tek bir çalışanı ilgilendiren değişiklik yenilik sayılmaz."
+  },
+  {
+   "id": "u4-03",
+   "u": 4,
+   "s": "Yeniliğin örgütsel performansa sağlayacağı kazanımlardan biri değildir?",
+   "c": [
+    "Yönetim maliyetlerini artırması",
+    "İşlem maliyetlerini azaltması",
+    "Çalışan memnuniyetini artırması",
+    "Çalışan verimliliğini artırması",
+    "Araç-gereç maliyetlerini düşürmesi"
+   ],
+   "d": 0,
+   "a": "Yenilik yönetim maliyetlerini düşürür."
+  },
+  {
+   "id": "u4-04",
+   "u": 4,
+   "s": "Tidd'e göre yenilik yönetim sürecinin başarısını belirleyen dinamiklerden biri değildir?",
+   "c": [
+    "Değişimlere karşı katı bir mekanizma",
+    "Belirli bir strateji temeli",
+    "İç ve dış bağlantıların kurulması",
+    "Destekleyici altyapı ve örgüt yapısı",
+    "Esnek bir uygulama mekanizması"
+   ],
+   "d": 0,
+   "a": "Değişimlerin uygulanması için katı değil, esnek bir mekanizma gerekir."
+  },
+  {
+   "id": "u4-05",
+   "u": 4,
+   "s": "Tidd ve arkadaşlarının yenilik süreci modelindeki aşamalar hangileridir?",
+   "c": [
+    "Araştırma, değerlendirme/seçme, uygulama",
+    "Başlangıç ve uygulama",
+    "Bilgi, ikna, karar",
+    "Akış, geçiş, spesifik",
+    "Gündem oluşturma ve rutin hale getirme"
+   ],
+   "d": 0,
+   "a": "Zaltman ve Rogers'ın modelleri iki aşamalıdır: başlangıç ve uygulama."
+  },
+  {
+   "id": "u4-06",
+   "u": 4,
+   "s": "Rogers'ın örgütsel yenilik süreci modelinde 'başlangıç' aşamasının alt aşamaları hangileridir?",
+   "c": [
+    "Gündem oluşturma ve uyumlaştırma",
+    "Yeniden tanımlama ve netleştirme",
+    "Netleştirme ve rutin hale getirme",
+    "Araştırma ve seçme",
+    "Bilgi ve ikna"
+   ],
+   "d": 0,
+   "a": "Uygulama aşamasının alt aşamaları yeniden tanımlama, netleştirme ve rutin hale getirmedir."
+  },
+  {
+   "id": "u4-07",
+   "u": 4,
+   "s": "Yeniliğin örgüt yapısıyla uyumlu hale geldiği, yabancılığını kaybettiği ve çalışanların yeni yöntemlere iyice alıştığı aşama hangisidir?",
+   "c": [
+    "Rutin hale getirme",
+    "Netleştirme",
+    "Yeniden tanımlama",
+    "Gündem oluşturma",
+    "Uyumlaştırma"
+   ],
+   "d": 0,
+   "a": "Bu, Rogers'ın modelinde yenilik sürecinin son aşamasıdır."
+  },
+  {
+   "id": "u4-08",
+   "u": 4,
+   "s": "Örgütsel bir problemin, genellikle performans düşüşünün ortaya çıkmasıyla başlayan aşama hangisidir?",
+   "c": [
+    "Gündem oluşturma",
+    "Rutin hale getirme",
+    "Netleştirme",
+    "Uygulama",
+    "Onay"
+   ],
+   "d": 0,
+   "a": "İşletme bu aşamada yeni yöntem ve çözümler aramaya başlar."
+  },
+  {
+   "id": "u4-09",
+   "u": 4,
+   "s": "Özellikle dışarıdan alınan yeniliklerin işletmenin yapısına uygun hale getirildiği, uygulamanın ilk aşaması hangisidir?",
+   "c": [
+    "Yeniden tanımlama / yapılanma",
+    "Netleştirme",
+    "Rutin hale getirme",
+    "Gündem oluşturma",
+    "Bilgi"
+   ],
+   "d": 0,
+   "a": "Netleştirme aşamasında çalışanlar yeniliğe uyum sağlamaya çalışır."
+  },
+  {
+   "id": "u4-10",
+   "u": 4,
+   "s": "Yeniliğin temelini oluşturan bilimsel bilginin, üretim süreçlerinin ve teknik özelliklerin doğruluğu ve yeterliliğine ilişkin belirsizlik hangisidir?",
+   "c": [
+    "Teknik belirsizlik",
+    "Pazar belirsizliği",
+    "Örgütsel belirsizlik",
+    "Kaynak belirsizliği",
+    "Sonuç belirsizliği"
+   ],
+   "d": 0,
+   "a": "Pazar belirsizliği tüketicilerin yeniliği benimseyip benimsemeyeceğiyle ilgilidir. Sınavda sık çıkıyor."
+  },
+  {
+   "id": "u4-11",
+   "u": 4,
+   "s": "Yenilik sürecinin aşırı disipliner bir kontrol anlayışıyla başarılı biçimde yürütülebileceğini sanmak hangi yanılsamadır?",
+   "c": [
+    "Kontrol yanılsaması",
+    "Doğrusallık yanılsaması",
+    "Öngörülebilirlik yanılsaması",
+    "Pazar yanılsaması",
+    "Kaynak yanılsaması"
+   ],
+   "d": 0,
+   "a": "Doğrusallık yanılsaması aşamaların ardışık olduğunu, öngörülebilirlik yanılsaması her şeyin tahmin edilebileceğini sanmaktır."
+  },
+  {
+   "id": "u4-12",
+   "u": 4,
+   "s": "Yenilik sürecinin aşamalarının birbirini ardışık bir düzende izlediğini düşünmekten kaynaklanan yanılsama hangisidir?",
+   "c": [
+    "Doğrusallık yanılsaması",
+    "Kontrol yanılsaması",
+    "Öngörülebilirlik yanılsaması",
+    "Teknik yanılsama",
+    "Örgütsel yanılsama"
+   ],
+   "d": 0,
+   "a": "Bu yanılsamaları King ve Anderson (1995) gruplandırmıştır."
+  },
+  {
+   "id": "u4-13",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi örgüt kültürünün gizli öğelerinden biridir?",
+   "c": [
+    "Değerler",
+    "Semboller",
+    "Hikâyeler",
+    "Fiziksel düzenlemeler",
+    "Yönetim uygulamaları"
+   ],
+   "d": 0,
+   "a": "Gizli öğeler inançlar, değerler, kabuller ve etik değerlerdir. Diğer seçenekler gözlenebilir öğelerdir."
+  },
+  {
+   "id": "u4-14",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi örgüt kültürünün gözlenebilir öğelerinden biridir?",
+   "c": [
+    "Semboller",
+    "İnançlar",
+    "Kabuller",
+    "Etik değerler",
+    "Değerler"
+   ],
+   "d": 0,
+   "a": "Gözlenebilir öğeler: alışkanlıklar, örgüt içi iletişim, yönetim uygulamaları, fiziksel düzen, hikâyeler, semboller, davranışlar."
+  },
+  {
+   "id": "u4-15",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi Handy'nin örgüt kültürü sınıflamasında yer almaz?",
+   "c": [
+    "Klan kültürü",
+    "Rol kültürü",
+    "Güç kültürü",
+    "Görev kültürü",
+    "Birey kültürü"
+   ],
+   "d": 0,
+   "a": "Klan kültürü Quinn'in sınıflamasındadır (klan, hiyerarşi, adokrasi, pazar)."
+  },
+  {
+   "id": "u4-16",
+   "u": 4,
+   "s": "Handy'nin sınıflamasında matrix bir yapılanmanın ve takım çalışmasının öne çıktığı kültür hangisidir?",
+   "c": [
+    "Görev kültürü",
+    "Rol kültürü",
+    "Güç kültürü",
+    "Birey kültürü",
+    "Pazar kültürü"
+   ],
+   "d": 0,
+   "a": "Rol kültürü bürokratik, güç kültürü otoriter yapıyı, birey kültürü ise özerkliği yansıtır."
+  },
+  {
+   "id": "u4-17",
+   "u": 4,
+   "s": "Quinn'in sınıflamasında stratejik vurgusu yenilik olan kültür hangisidir?",
+   "c": [
+    "Adokrasi",
+    "Hiyerarşi",
+    "Klan",
+    "Pazar",
+    "Rol"
+   ],
+   "d": 0,
+   "a": "Hiyerarşi kültürünün stratejik vurgusu değişmezlik, pazar kültürünün rekabetçilik, klan kültürünün katılımdır."
+  },
+  {
+   "id": "u4-18",
+   "u": 4,
+   "s": "I. Öğrenen örgüt yapısı  II. Etkili takım çalışması  III. Dışa odaklanma  IV. Katı hiyerarşi\nBunlardan hangileri yenilikçi örgütlerin özelliklerindendir?",
+   "c": [
+    "I, II ve III",
+    "Yalnız IV",
+    "I ve IV",
+    "II ve IV",
+    "I, II, III ve IV"
+   ],
+   "d": 0,
+   "a": "Katı hiyerarşi yeniliği zayıflatır."
+  },
+  {
+   "id": "u4-19",
+   "u": 4,
+   "s": "O'Reilly'e göre yenilikçi örgüt kültürü oluşturmak için yapılması gerekenlerden biri değildir?",
+   "c": [
+    "Bilgiyi bölümler arasında gizli tutmak",
+    "Örgüt üyelerinin katılımını sağlamak",
+    "Değişimi destekleyen bir yönetim anlayışı geliştirmek",
+    "Bilgiyi toplayıp paylaşmak",
+    "Yenilikçi çalışmaları ödüllendirmek"
+   ],
+   "d": 0,
+   "a": "Bilgi ve enformasyon toplanmalı, analiz edilmeli ve paylaşılmalıdır."
+  },
+  {
+   "id": "u4-20",
+   "u": 4,
+   "s": "Mortimer'a göre yenilikçi bir kültürün sağlanmasında iletişim konusunda hangisi önerilir?",
+   "c": [
+    "Formel iletişimin yanında informel iletişime de önem verilmesi",
+    "Yalnızca yazılı formel iletişimin kullanılması",
+    "İletişimin yalnızca tepe yönetimine açık olması",
+    "Şikâyetlerin göz ardı edilmesi",
+    "Pazarlama ile teknik birimlerin ayrı tutulması"
+   ],
+   "d": 0,
+   "a": "Yenilik sürecinde hataların önemli olduğu da bilinmelidir."
+  },
+  {
+   "id": "u4-21",
+   "u": 4,
+   "s": "Zangwill'e göre yeniliği destekleyen kültürel ortamın özelliklerinden biri değildir?",
+   "c": [
+    "Cezalandırma ve ayıplamanın ön plana çıkarılması",
+    "Tepe yönetimin yeniliği sahiplenmesi",
+    "Güven ve dürüstlüğün inşa edilmesi",
+    "Yaratıcı tartışmaların teşvik edilmesi",
+    "Tüketici isteklerine değer verilmesi"
+   ],
+   "d": 0,
+   "a": "Cezalandırma yerine destek ve hoşgörü ön plana çıkarılmalıdır."
+  },
+  {
+   "id": "r-001",
+   "u": 4,
+   "s": "Hangisi yenilik faaliyetleri arasında değildir?",
+   "c": [
+    "Yeni çalışanların istihdamı",
+    "Yeni ürün geliştirme ya da mevcut üründe niteliksel değişim",
+    "Hammadde ve girdiler için yeni tedarik kaynakları bulunması",
+    "Yeni pazarların açılması",
+    "Sektör için yeni süreçlerin geliştirilmesi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-002",
+   "u": 3,
+   "s": "I. Yaratıcı düşünce II. Pazarlama III. Tasarım IV. İcat V. Motivasyon VI. Ticari uygulama — hangileri yeniliğin bileşenlerindendir?",
+   "c": [
+    "I-IV-VI",
+    "I-III-V",
+    "II-III-V",
+    "II-IV-VI",
+    "III-V-VI"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-003",
+   "u": 1,
+   "s": "I. Girişimcilik II. Markacılık III. İcat IV. Tasarım V. Küresellik — yenilik kavramı hangileriyle yakından ilişkilidir?",
+   "c": [
+    "I-III-IV",
+    "I-II-V",
+    "II-III-IV",
+    "III-IV-V",
+    "II-IV-V"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-004",
+   "u": 1,
+   "s": "Yenilik ve yaratıcılığı destekleyen örgüt kültürünün en temel özelliklerinden biri hangisidir?",
+   "c": [
+    "Yüksek hata toleransı",
+    "Güçlü iletişim kanalları",
+    "Sıkı denetim sistemleri",
+    "Yüksek hiyerarşi",
+    "Ölçülebilir riskleri almaya özendirme"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-005",
+   "u": 1,
+   "s": "II. Dünya Savaşı'nın hemen sonrasında işletmelerin temel rekabet gücü değişkeni ne kabul edilmiştir?",
+   "c": [
+    "İşletmelerin üretim kapasitesi",
+    "Farklılaşma",
+    "Yenilik",
+    "Maliyetler",
+    "Kalite"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-006",
+   "u": 2,
+   "s": "Hangisi yeni bir ürünün başarısız olma nedenleri arasında yer almaz?",
+   "c": [
+    "Yeni ürünlerin pazarlanmasında bütünleşik bir anlayışla hareket etmek",
+    "Tüketici ihtiyaçlarını belirlemede yanlışlık",
+    "Önemsiz ayrıntılara odaklanmak",
+    "Rekabetçi özelliklerin yetersizliği",
+    "Pazara sunumda yanlış zamanlama"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-007",
+   "u": 2,
+   "s": "I. Pazar testleri II. İşletme analizleri III. Ticarileştirme IV. Pazara sürme — hangileri yeni ürün geliştirme sürecinin \"kavramsal çabaları\" arasındadır?",
+   "c": [
+    "Yalnız II",
+    "I, II",
+    "II, III, IV",
+    "Yalnız III",
+    "I, II, III, IV"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-008",
+   "u": 3,
+   "s": "Türkiye'de bir süredir kullanılan ama ilk kez Almanya'ya ihraç edilen bir kumaş dokuma tekniği Almanya için hangi tür yeni üründür?",
+   "c": [
+    "Pazar için yeni ürünler",
+    "Tamamen yeni ürünler",
+    "İşletme için yeni ürünler",
+    "İcat olarak yeni ürünler",
+    "Ülke için yeni ürünler"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-009",
+   "u": 2,
+   "s": "Yeniliklerin, kullanıcılarca sahip olunmadan önce belirli düzeyde kullanılabilme ve tecrübe edilebilme derecesi hangisidir?",
+   "c": [
+    "Denenebilirlik",
+    "Nispi avantaj",
+    "Uyumluluk",
+    "Karmaşıklık",
+    "Gözlemlenebilirlik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-010",
+   "u": 2,
+   "s": "Yenilikleri ilk deneyen, istekli, atak, cesaretli ve riski seven, toplumda oranı az ama yayılım için önemli grup hangisidir?",
+   "c": [
+    "Yenilikçiler/Öncüler",
+    "Geride kalanlar",
+    "Geç kalanlar",
+    "Erken benimseyenler",
+    "Erken davrananlar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-011",
+   "u": 3,
+   "s": "Hangisi doğrusal olmayan yenilik modellerinden biridir?",
+   "c": [
+    "Eşleştirme modeli",
+    "Teknoloji merkezli yenilik modelleri",
+    "Dinamik yenilik modeli",
+    "Teknoloji yaşam döngüsü modeli",
+    "S eğrisi modeli"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-012",
+   "u": 3,
+   "s": "Foster'ın \"S\" eğrisi modelinde ilk büküm ne zaman oluşur?",
+   "c": [
+    "Girişimciler yeniliğin ticari değerini görüp etrafında iş kurmayı denediklerinde",
+    "Baskın tasarım ortaya çıktığında",
+    "Kullanıcı ihtiyaçları karşılandığında",
+    "Daha az performans artışı beklendiğinde",
+    "Ürün ortaya çıktığında"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-013",
+   "u": 3,
+   "s": "Literatürde yenilik kavramı hangi araştırmacıyla özdeşleşmiştir?",
+   "c": [
+    "Joseph Alois Schumpeter",
+    "Frederick Taylor",
+    "Michael Porter",
+    "Henry Ford",
+    "Max Weber"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-014",
+   "u": 3,
+   "s": "Bir endüstride ve firmalarında dinamik süreçler ile ürün ve süreç yeniliğinin değişim oranlarını açıklayan model hangisidir?",
+   "c": [
+    "Dinamik yenilik modeli",
+    "Foster'ın S eğrisi modeli",
+    "Tushman ve Rosenkopf modeli",
+    "Sistemik ve öğrenen ağ modeli",
+    "Teknoloji yaşam döngüsü modeli"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-015",
+   "u": 4,
+   "s": "İşletmede yenilikçi bir kültür oluşturmak için gerçekleştirilmesi gereken eylemlerden biri hangisidir?",
+   "c": [
+    "Yenilikçi çalışmaların ödüllendirilmesi",
+    "Sürece katılacak üyelerin seçilmesi",
+    "Değişimin yönetim dışı kademelerden başlaması",
+    "Dışarıdan gelen enformasyonun kesilmesi",
+    "Hataların ayıklanması"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-016",
+   "u": 4,
+   "s": "Çevresel ilişkilerden yeni tecrübeler edinmeyi ve hataları öğrenme malzemesi yapıp fırsata dönüştürmeyi gerektiren örgüt özelliği hangisidir?",
+   "c": [
+    "Öğrenen örgüt",
+    "Liderlik ve yenilikçi vizyon",
+    "Yeniliğe uygun örgüt yapısı",
+    "Etkili takım çalışması",
+    "Yaratıcı iklim"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-017",
+   "u": 4,
+   "s": "Örgütsel yenilik sürecindeki belirsizlik ve risklerin giderilip sürecin başarılı olması için neye ihtiyaç vardır?",
+   "c": [
+    "Yenilikçi ve esnek bir işletme yapısı ile kültürü ve aşamalar arası interaktif ilişki",
+    "Formel iletişim kanalları ve düşük yönetim maliyeti",
+    "Sektörel standartlaşma ve tek yönetim modeli",
+    "Dışarıdan transfer edilen yenilikler ve çalışan direncinin yok sayılması",
+    "Ticari olmayan varlıklara erişimin kısıtlanması"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-018",
+   "u": 1,
+   "s": "Bir yönetici yenilik sürecinde \"her aşama katı disiplinle denetlenmeli, hata payı sıfıra indirilmelidir\" kararı alıyor. En yerinde değerlendirme hangisidir?",
+   "c": [
+    "Karar yanlıştır; kontrol yanılsamasına dayanır ve yeniliğin gerektirdiği esneklik ile yaratıcılığı engeller",
+    "Karar doğrudur; belirsizliği azaltmak için sıkı denetim gerekir",
+    "Karar doğrudur; öngörülebilirlik yanılsamasını kaldırmanın tek yolu budur",
+    "Karar doğrudur; doğrusallık yanılsamasını aşmak için gerekir",
+    "Karar yanlıştır; teknik belirsizlikte esneklik, örgütsel belirsizlikte disiplin gerekir"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-019",
+   "u": 1,
+   "s": "Yenilik ve yaratıcılığı destekleyen örgüt kültürünün en temel özelliği hangisidir? (II)",
+   "c": [
+    "Örgütlerin sahip olduğu yüksek hata toleransı",
+    "Kurum dışı iletişim",
+    "Bireyler arası iletişim",
+    "Ar-Ge çalışmaları",
+    "Çalışanlara motivasyon sağlama"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-020",
+   "u": 3,
+   "s": "I. Sosyo-ekonomik özellikler II. Kişisel değişkenler III. Yenilikçilik IV. İletişim davranışı — hangileri karar verme biriminin özellikleri arasındadır?",
+   "c": [
+    "I, II, III, IV",
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "I, II, III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-021",
+   "u": 2,
+   "s": "Hangisi yenilik konusuyla ilişkilendirilemez?",
+   "c": [
+    "Motivasyon",
+    "Girişimcilik",
+    "Yaratıcılık",
+    "İcat",
+    "Tasarım"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-022",
+   "u": 1,
+   "s": "Hangisi örgütsel yaratıcılık sürecinin fonksiyonlarından biridir?",
+   "c": [
+    "İletişim",
+    "Çevre",
+    "Motivasyon",
+    "Kişilik",
+    "Entelektüel beceriler"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-023",
+   "u": 1,
+   "s": "Schumpeter'e göre yenilik ile girişimcilik arasındaki ilişki nasıldır?",
+   "c": [
+    "Ekonomik kalkınmayı hızlandıran unsurların başında yenilik gelir ve yenilikler girişimciler tarafından gerçekleştirilir",
+    "Ürünün öncekilerden farklı ve yeni olmasını sağlar",
+    "İkisi de özgünlük anlamı taşır",
+    "Yeni ürünü sunup kâr marjını korumak girişimciliktir",
+    "İkisini de başlatan süreç bireysel ve örgütsel yaratıcılıktır"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-024",
+   "u": 1,
+   "s": "II. Dünya Savaşı sonrasında yeniliğe en fazla katkı sağlayan unsurların başında hangisi gelir?",
+   "c": [
+    "Endüstriyel araştırma ve geliştirme çalışmaları",
+    "Teknolojinin hızlı gelişimi",
+    "İnternetin yaygınlaşması",
+    "Güçlü ekonomik gelişmeler",
+    "Sanayileşmenin artması"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-025",
+   "u": 1,
+   "s": "Yenilikçi kabul edilebilecek bir işletmenin hangi özelliği taşıması beklenir? (resmî cevap)",
+   "c": [
+    "Etkili ve girişimci olması",
+    "Etkili olması",
+    "Girişimci olması",
+    "Etkili ve esnek olması",
+    "Motivasyonu yüksek olması"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-026",
+   "u": 1,
+   "s": "Hangisi yoğun rekabet koşullarında işletmelerin yüzleşmek zorunda olduğu konulardan biri değildir?",
+   "c": [
+    "Yeni istihdam olanaklarının araştırılması",
+    "Yeni ürün ve hizmetlerin geliştirilmesi",
+    "Yeni girdi kaynaklarının bulunması",
+    "Yeni iş süreçlerinin geliştirilmesi",
+    "Örgütsel yapıyla ilişkili yenilikler"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-027",
+   "u": 2,
+   "s": "Yenilikler kullanım alanlarına ve teknolojik yoğunluklarına göre sınıflandırıldığında hangisi diğer sınıflandırma ölçütlerinden biridir?",
+   "c": [
+    "Yarattıkları değişimin boyutuna göre",
+    "Yarattıkları pazarın boyutuna göre",
+    "Hedef kitlenin boyutuna göre",
+    "Ekonomik değerin boyutuna göre",
+    "Rekabetin boyutuna göre"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-028",
+   "u": 2,
+   "s": "Yeni ürünler sınıflandırılırken \"pazar için yeni\" ve \"işletme için yeni\" kategorileriyle birlikte kullanılan grup hangisidir?",
+   "c": [
+    "Tamamen yeni olan ürünler",
+    "Tamamen yaratıcı ürünler",
+    "Tamamen kolay ulaşılabilir ürünler",
+    "Tamamen kullanıma uygun ürünler",
+    "Tamamen tavsiye edilen ürünler"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-029",
+   "u": 2,
+   "s": "Yeniliğin hedef kitlenin değer, inanç ve deneyimleriyle uyumlu olup ihtiyaçlarına en iyi cevabı verebilmesi hangisidir?",
+   "c": [
+    "Uyumluluk",
+    "Nispi avantaj",
+    "Karmaşıklık",
+    "Denenebilirlik",
+    "Gözlemlenebilirlik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-030",
+   "u": 2,
+   "s": "Hangisi kullanım alanlarına göre sınıflandırılan yeniliklerdendir?",
+   "c": [
+    "Ürün-hizmet yeniliği",
+    "Toplumsal yenilik",
+    "Yıkıcı yenilikler",
+    "Destekleyici yenilikler",
+    "Artımsal yenilikler"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-031",
+   "u": 2,
+   "s": "Yeniliklerin özelliklerine, değişimin derecesine, kullanım alanlarına ve teknoloji yoğunluğuna göre yapılan sınıflandırmalar neyi ifade eder?",
+   "c": [
+    "Yenilik çeşitleri",
+    "Yıkıcı yenilikler",
+    "Destekleyici yenilikler",
+    "Süreç yeniliği",
+    "Pazarlama yenilikleri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-032",
+   "u": 2,
+   "s": "Mevcutlardan tamamen farklı, davranış ve algılarımızı kökten değiştiren, mevcut olanın geçerliliğini ortadan kaldıran yenilikler hangisidir?",
+   "c": [
+    "Yıkıcı yenilikler",
+    "Pazarlama yenilikleri",
+    "Destekleyici yenilikler",
+    "Ürün-hizmet yeniliği",
+    "Süreç yeniliği"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-033",
+   "u": 3,
+   "s": "Hangisi girişimcinin özelliklerinden biri değildir?",
+   "c": [
+    "Geleneklere bağlı olma",
+    "Organizasyon becerisi",
+    "Atıl kaynakları değerlendirebilme",
+    "Fırsatları görüp değerlendirebilme",
+    "Değer yaratmasını bilme"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-034",
+   "u": 3,
+   "s": "Hangisi doğrusal olmayan yenilik modellerindendir? (II)",
+   "c": [
+    "Etkileşimli model",
+    "Pazar merkezli model",
+    "Dinamik yenilik modeli",
+    "Teknoloji yaşam döngüsü modeli",
+    "S eğrisi modeli"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-035",
+   "u": 3,
+   "s": "Üniversitelerden, yan sanayiden ve firma dışı mucitlerden fikir toplayarak yenilik yaratmak hangi modelde vardır?",
+   "c": [
+    "Açık yenilik modeli",
+    "Kapalı yenilik modeli",
+    "Etkileşimli yenilik modeli",
+    "Eş zamanlı ilişki modeli",
+    "Doğrusal yenilik modeli"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-036",
+   "u": 3,
+   "s": "Açık yenilik prensipleriyle ilgili hangisi yanlıştır?",
+   "c": [
+    "Araştırmadan kâr elde etmek için onu bizim başlatmamız gerekir",
+    "Zeki insanların hepsi bizim için çalışmaz; içerdeki ve dışarıdakilerle çalışmalıyız",
+    "Firma dışı Ar-Ge önemli değer yaratabilir",
+    "Daha iyi iş modeli geliştirmek pazara ilk girmekten iyidir",
+    "İç ve dış fikirleri en iyi kullanırsak kazanırız"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-037",
+   "u": 4,
+   "s": "Çalışanların yenilikler karşısındaki tutum ve davranışlarıyla ilgili belirsizlikler hangi belirsizlik alanıdır?",
+   "c": [
+    "Örgütsel belirsizlikler",
+    "Teknik belirsizlikler",
+    "Pazarla ilgili belirsizlikler",
+    "Kaynak belirsizlikleri",
+    "Süreçle ilgili belirsizlikler"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-038",
+   "u": 4,
+   "s": "Mühendisler ile pazarlama uzmanları arasında bilgi akışı kopukluğu yaşanan bir işletme yenilikçi altyapı için ne yapmalıdır?",
+   "c": [
+    "Pazarlama çalışanları ile teknik elemanlar arasında her düzeyde yakınlaşma ve iletişim sağlamak",
+    "Hataların önemli olduğu bilincini yaymak",
+    "Tepe yönetimin vizyonu sahiplenmesini beklemek",
+    "Formel raporlama sistemi kurmak",
+    "Memnun çalışanların taleplerini incelemek"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-039",
+   "u": 4,
+   "s": "Fikir üretimini maksimize eden, fikirleri teknik olarak hayata geçiren ve yenilikçileri destekleyen bir \"Yenilik Yaşam Döngüsü\" modeli hangisidir?",
+   "c": [
+    "Esnek yapıda yaratıcı bireylerin istihdamı + teknik bilgiye sahip dönüştürücüler + yenilikçileri koruyan ve motive eden sponsorlar",
+    "Proje yöneticileri + teknik dönüştürücüler + sponsorlar",
+    "Proje yöneticileri + esnek yapı + sponsorlar",
+    "Esnek yapıda yaratıcı bireyler + katma değer odaklı liderler + sponsorlar",
+    "Katma değer odaklı liderler + dönüştürücüler + proje yöneticileri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-040",
+   "u": 4,
+   "s": "Yenilikçi örgüt kültürünün geliştirilmesinde liderlerin rolüyle ilgili hangisi doğrudur?",
+   "c": [
+    "Tepe yönetimin yeniliği sahiplenmesi çalışanların yaratıcı rollerini destekleyen zemin oluşturur",
+    "Liderlerin vizyonu çalışanların rollerinden bağımsız işler",
+    "Liderlik vizyonu pazar odaklılıkla sınırlı kalmalıdır",
+    "Yöneticilerin temel rolü hataları kesin olarak engellemektir",
+    "Yönetimin rolü bireysel çıkarları öne çıkarmaktır"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-041",
+   "u": 1,
+   "s": "İşletmeler performans kriteri olarak cirolarının ne kadarını son kaç yılda geliştirdikleri ürünlerden elde ettiklerine bakar?",
+   "c": [
+    "5",
+    "3",
+    "4",
+    "6",
+    "7"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-042",
+   "u": 1,
+   "s": "Hangisi Kanter'e göre örgütlerin yenilik becerilerini artıran unsurlardan biri değildir?",
+   "c": [
+    "Standartlaşma ve uzmanlaşmanın yoğun olması",
+    "Bütünleşik yapıya sahip olma",
+    "Farklılıklara değer verme ve saygı duyma",
+    "Bireylerin beceri ve yeteneklerine inanma",
+    "İşbirliği ve ekip çalışmasına önem verme"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-043",
+   "u": 1,
+   "s": "Hangi ilişki doğrudur?",
+   "c": [
+    "Yaratıcı düşünce + İcat + Ticari uygulama = Yenilik",
+    "Yaratıcı düşünce + İcat + Yenilik = Ticari uygulama",
+    "Yenilik + İcat + Ticari uygulama = Yaratıcı düşünce",
+    "Yaratıcı düşünce + Yenilik + Ticari uygulama = İcat",
+    "Yaratıcı düşünce + İcat = Yenilik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-044",
+   "u": 1,
+   "s": "Ekonomistlerin ekonomik büyüme konusuna özellikle hangi dönemde daha fazla ilgi duydukları gözlemlenmektedir?",
+   "c": [
+    "II. Dünya Savaşı sonrasında",
+    "I. Dünya Savaşı sonrasında",
+    "1990'ların başında",
+    "1990'ların sonunda",
+    "2000'li yılların başında"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-045",
+   "u": 3,
+   "s": "Hangisi yeniliklerin yayılmasındaki bileşenlerden biri değildir?",
+   "c": [
+    "Maliyet",
+    "Sosyal sistem",
+    "Yeniliğin özelliği",
+    "İletişim kanalı",
+    "Zaman"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-046",
+   "u": 2,
+   "s": "Buharlı makinenin icadıyla elle yapılan üretimin ortadan kalkması hangi yenilik çeşididir?",
+   "c": [
+    "Yıkıcı yenilik",
+    "Artımsal yenilik",
+    "Destekleyici yenilik",
+    "Radikal yenilik",
+    "Teknolojik yenilik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-047",
+   "u": 2,
+   "s": "I. Pazar testleri II. İşletme analizleri III. Yeni ürün fikirlerinin toplanması IV. Ticarileştirme ve pazara sürme V. Yeni ürün geliştirme VI. Fikirlerin değerlendirilmesi ve elenmesi — hangileri kavramsal çabalardır?",
+   "c": [
+    "II-III-VI",
+    "I-II-V",
+    "I-IV-VI",
+    "II-IV-V",
+    "III-V-VI"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-048",
+   "u": 2,
+   "s": "Yenilikleri benimsemede şüpheci ve çekingen olan, riskler minimize olduktan sonra benimseyen ve sosyal baskıdan etkilenen kullanıcı hangi kategoridedir?",
+   "c": [
+    "Geç kalanlar (Late Majority)",
+    "Geride kalanlar (Laggard)",
+    "Yenilikçiler (Innovators)",
+    "Erken davrananlar (Early Majority)",
+    "Erken benimseyenler (Early Adopters)"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-049",
+   "u": 2,
+   "s": "Hangisi kullanım alanına göre yapılan yenilik sınıflandırmalarındandır?",
+   "c": [
+    "Süreç yeniliği",
+    "Toplumsal yenilik",
+    "Destekleyici yenilikler",
+    "Artımsal yenilik",
+    "Teknolojik yenilik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-050",
+   "u": 2,
+   "s": "Hangisi firmaları yeni ürün ve hizmet geliştirmeye iten nedenlerden biri olamaz?",
+   "c": [
+    "Yeni ürün ve hizmet üretmenin daha kolay ve kısa sürmesi",
+    "Rekabetin artması",
+    "Yeni pazar arayışları",
+    "Tüketicilerin yenilik beklentisinin artması",
+    "Uluslararası pazardaki sınırların azalması"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-051",
+   "u": 2,
+   "s": "Radikal yenilikler üzerinde iyileştirme, değişiklik ya da eklemeler yapılarak gerçekleştirilen ve onların olgunlaşmasını sağlayan yenilikler hangisidir?",
+   "c": [
+    "Artımsal yenilikler",
+    "Genel yenilikler",
+    "Yıkıcı yenilikler",
+    "Radikal yenilikler",
+    "Süreç yeniliği"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-052",
+   "u": 3,
+   "s": "Girişimcileri diğer iktisadi aktörlerden ilk ayıran isim kimdir?",
+   "c": [
+    "R. Cantillon",
+    "L. v. Mises",
+    "J. Schumpeter",
+    "J. L. Knight",
+    "W. Cukier"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-053",
+   "u": 3,
+   "s": "Eş zamanlı ilişki modellerinin çıkış noktası hangisidir? (resmî cevap)",
+   "c": [
+    "Pazarlama ve Ar-Ge",
+    "Çevresel faktörler",
+    "Pazarın ihtiyaçları ve teknolojik gelişmeler",
+    "Pazarın ihtiyaçları",
+    "Bilimsel ve teknolojik gelişme"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-054",
+   "u": 4,
+   "s": "\"Örgütlerin, özellikle bilgi ağının sosyal örgütlenmesine de önem vermesi\" yenilikçi örgütlerin hangi özelliği kapsamındadır?",
+   "c": [
+    "Yaygın iletişim",
+    "Eğitim ve gelişme",
+    "Yüksek katılım",
+    "Dış çevreye odaklanma",
+    "Öğrenen örgüt yapısı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-055",
+   "u": 4,
+   "s": "Gelişmeleri ekonomik ve sosyal katma değere dönüştürerek sürecin sürükleyicisi olan, girişimci ruhlu çalışan rolü hangisidir?",
+   "c": [
+    "Liderler",
+    "Fikir üreticileri",
+    "Proje yöneticileri",
+    "Dönüştürücüler",
+    "Sponsorlar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-056",
+   "u": 4,
+   "s": "Dışarıdan transfer edilen bir yeniliğin uygulama risklerini yönetmek için kaynak belirsizliğini gideren, çalışan direncini yöneten ve karar mekanizmalarını etkinleştiren strateji hangisidir?",
+   "c": [
+    "Nelerin yapılacağı ve ne kadar kaynak aktarılacağının belirlenmesi + çalışan tutumlarının analiz edilip önlem alınması + esnek yönetim ve yenilikçi kültürel altyapı",
+    "Teknik denetim + motivasyon + aşırı disipliner kontrol",
+    "Tüketici beklentisi ölçümü + teknik eğitim + doğrusal süreç",
+    "Kaynakların netleştirilmesi + tutumların gözlemlenmesi + mekanik karar mekanizması",
+    "Araç belirsizliklerinin giderilmesi + örgütsel belirsizliklerin görmezden gelinmesi + yenilikçi kültür"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-057",
+   "u": 4,
+   "s": "Dış çevreden fikir edinme ile kurum içi bilgi paylaşımını destekleyen iletişimin birlikte uygulanması öncelikle hangi sonucu doğurur?",
+   "c": [
+    "Yeniliklerin başarı şansının artması ve bilgi paylaşımının etkinleşmesi",
+    "İç fikirlerin hızla ürünleşmesi ve maliyet düşüşü",
+    "Teknik uzmanlık artışı ve hiyerarşinin güçlenmesi",
+    "Özerkliğin azalması ve dışa bağımlılık",
+    "Standartlaşma ve kültürel öğelerin yok olması"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-058",
+   "u": 1,
+   "s": "Bir çalışan fikrinin reddedilme riski ve baskılar nedeniyle projeyi başlatmaktan çekiniyorsa sponsorun yapması gereken nedir?",
+   "c": [
+    "Çalışanı destekleyerek korumak",
+    "Fikri teknik olarak ürüne dönüştürmek",
+    "Yeni fikirler için eğitim vermek",
+    "Fikrin katma değerini hesaplamak",
+    "Zaman çizelgesi oluşturmak"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "c-001",
+   "u": 1,
+   "s": "Firdaus E. Udwadia -------, yeni ürünlerin, hizmetlerin ve süreçlerin etkili bir şekilde yaratılması, geliştirilmesi ve uygulanması olarak tanımlamıştır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+   "c": [
+    "yeniliği",
+    "bileşimi",
+    "değişimi",
+    "eğitimi",
+    "gelişimi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-002",
+   "u": 1,
+   "s": "Yenilik ve icat arasındaki ilişki ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+   "c": [
+    "Yenilik ticarileştirilmiş icat olarak tanımlanabilir.",
+    "Ortaya konulan ürünün farklı olması kavramı icattır.",
+    "Bireysel yaratıcılık icatın sınıflandırmasıdır.",
+    "Yeni bir iş kurmak yalnızca icatla mümkün olabilir.",
+    "İcat ve yenilik aynı anlamda değerlendirilebilir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 2. soru."
+  },
+  {
+   "id": "c-003",
+   "u": 1,
+   "s": "\"Kişinin entelektüel becerilerinin, bilgisinin, düşünce tarzının, kişiliğinin, motivasyonunun ve çevrenin bir fonksiyonu\" olarak tanımlanan kavram aşağıdakilerden hangisidir?",
+   "c": [
+    "Bireysel yaratıcılık",
+    "Verimlilik",
+    "Örgütsel yaratıcılık",
+    "Girişimcilik",
+    "Tasarımcılık"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-004",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi daha yüksek bir yenilik kapasitesine sahip ve organik olarak nitelendirilen bir örgütün özelliklerinden birisidir?",
+   "c": [
+    "Hiyerarşinin yatay bir yapıda olması",
+    "Uzmanlaşma yoğunluğu",
+    "Esnekliğin azlığı",
+    "Standartlaşma yoğunluğu",
+    "Sıkı denetim sistemleri"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 4. soru."
+  },
+  {
+   "id": "c-005",
+   "u": 1,
+   "s": "Aşağıdaki sorulardan hangisi yenilik kavramının \"öznellik boyutu\" ile ilgilidir?",
+   "c": [
+    "Kimin için yeni?",
+    "Uygulaması nasıl?",
+    "Ne kadar yeni?",
+    "Yeni ile kastedilen nedir?",
+    "Maliyeti ne?"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-006",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi yeni ürün stratejilerinin belirlenmesi sürecinin ilk aşamasıdır?",
+   "c": [
+    "Yeni ürün fikirlerinin toplanması",
+    "Ticarileştirme ve pazara sürme",
+    "İşletme analizleri",
+    "Fikirlerin değerlendirilmesi ve elenmesi",
+    "Pazar testleri"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-007",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi yeniliklerin benimsenme kategorileri arasında yer almaz?",
+   "c": [
+    "Kararsızlar",
+    "Yenilikçiler",
+    "Erken çoğunluk",
+    "Erken benimseyenler",
+    "Geç kalan çoğunluk"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-008",
+   "u": 2,
+   "s": "\"Destekleyici yenilikler\" aşağıdaki yenilik sınıflandırmalarının hangisinin kapsamındadır?",
+   "c": [
+    "Meydana getirdiği değişim ve farklılıklara göre yenilikler",
+    "Boyutlarına ve etki derecesine göre yenilikler",
+    "Kullanım alanlarına göre yenilikler",
+    "Teknolojik yoğunluğuna göre yenilikler",
+    "Diğer yenilik sınıflandırmalarına göre yenilikler"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-009",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi firmaları yeni ürün ve hizmet geliştirmeye iten nedenler arasında yer alır?",
+   "c": [
+    "Tüketicilerin daha bilinçli hale gelmesi",
+    "Uluslararası pazarlardaki sınır ve kısıtların önemli oranda artması",
+    "Tüketicilerin yenilik beklentilerinin azalması",
+    "Firmaların daha katı bir yapıya sahip olmaları",
+    "Pazardaki rekabetin azalması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-010",
+   "u": 2,
+   "s": "Yeniliğin sonuçlarının kullanıcılar tarafından satın alınmadan görülebilirliğini ifade eden kavram aşağıdakilerden hangisidir?",
+   "c": [
+    "Gözlemlenebilirlik",
+    "Denenebilirlik",
+    "Uyumluluk",
+    "Nispi avantaj",
+    "Karmaşıklık"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-011",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi girişimcinin özelliklerinden biri değildir?",
+   "c": [
+    "Tetikte olmaktan ziyade ihtiyatlı araştırmalar yapmayı seçmesi",
+    "Değer yaratmasını bilmesi",
+    "Atıl veya kapasitenin altında kullanılan kaynakları değerlendirmesini bilmesi",
+    "Organizasyon becerisine sahip olması",
+    "Elindeki sınırlı kaynaklarla büyük atılımlara girmekten korkmaması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-012",
+   "u": 3,
+   "s": "Çıkış noktası çevresel faktörler olan ve 2000'li yıllarda ortaya çıkan yenilik modeli aşağıdakilerden hangisidir?",
+   "c": [
+    "Sistemik ve Öğrenen Ağ Modeli",
+    "Doğrusal Modeller 1",
+    "Doğrusal Modeller 2",
+    "Eş Zamanlı İlişki Modelleri",
+    "İnteraktif Modeller"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-013",
+   "u": 3,
+   "s": "İnsanların, kullandıkları ürünlerin geliştirilmesi sürecine nasıl katıldıklarını tasvir etmek için kullanılan kavrama ne ad verilir?",
+   "c": [
+    "Yeniliğin demokratikleştirilmesi",
+    "Yenilikçi girişimcilik",
+    "Toplumsal yenilik",
+    "Kapalı yenilik modelleri",
+    "Tüketici yenilikçiliği"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-014",
+   "u": 3,
+   "s": "Doğrusal yenilik modellerinden biri olan \"Teknoloji İtme Modeli\"nin aşamaları aşağıdakilerden hangisinde sırasıyla ve doğru olarak verilmiştir?",
+   "c": [
+    "Ar-Ge - İmalat - Pazarlama - Kullanıcı",
+    "İmalat - Ar-Ge - Pazarlama - Kullanıcı",
+    "İmalat - Pazarlama - Ar-Ge -Kullanıcı",
+    "Pazarlama - Kullanıcı - İmalat - Ar-Ge",
+    "Ar-Ge -Kullanıcı - Pazarlama - İmalat"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 14. soru."
+  },
+  {
+   "id": "c-015",
+   "u": 3,
+   "s": "Japon endüstrisinin uygulamalarından etkilenen, organizasyonların faaliyetlerini değiştirmelerine yol açan ve entegrasyon ile paralel gelişmeye odaklanan yenilik modeli aşağıdakilerden hangisidir?",
+   "c": [
+    "İnteraktif (Etkileşimli) Modeller",
+    "Teknoloji Merkezli Yenilik Modeli",
+    "Pazar Merkezli Yenilik Modeli",
+    "Dinamik Yenilik Modeli",
+    "Eşleştirme Modeli"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-016",
+   "u": 4,
+   "s": "I. Öğrenen örgüt yapısı II. Yenilik sürecine çalışanlar tarafından yüksek katılım III. Yaratıcı iklim Yukarıdakilerden hangisi/hangileri yenilikçi örgütlerin özelliklerindendir?",
+   "c": [
+    "I, II ve III",
+    "Yalnız II",
+    "Yalnız III",
+    "I ve II",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-017",
+   "u": 4,
+   "s": "------- yeni fikir ve gelişmeleri, ekonomik ve sosyal katma değere dönüştürecek sürecin sürükleyicileridir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+   "c": [
+    "Liderler",
+    "Fikir üreticileri",
+    "Denetleyici ve dönüştürücüler",
+    "Sponsorlar",
+    "Proje yöneticileri"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-018",
+   "u": 4,
+   "s": "Sürecin aşırı disipliner bir kontrol anlayışıyla başarılı bir şekilde yürütülebileceğine ilişkin yanılsama aşağıdakilerden hangisidir?",
+   "c": [
+    "Kontrol yanılsaması",
+    "Yönetsel yanılsama",
+    "Doğrusallık yanılsaması",
+    "Dolaylılık yanılsaması",
+    "Öngörülebilirlik yanılsaması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-019",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi informel yolla elde edilen bilginin üstünlüklerinden biridir?",
+   "c": [
+    "Formel yolla elde edilmesi mümkün olmayan yararlı bilgilerin elde edilebilmesi",
+    "Elde edilen bilginin doğruluk düzeyinin artması",
+    "Elde edilen bilginin niceliksel olarak artması",
+    "Yöneticilere yönelik güvenin artması",
+    "Personele yönelik güvenin artması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-020",
+   "u": 4,
+   "s": "-------, yeniliğin temelini oluşturan bilimsel bilginin, üretim süreçlerinin ve ürünlerin teknik özelliklerinin doğruluğu ve yeterliliğine ilişkin belirsizlikleri kapsamaktadır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+   "c": [
+    "Teknik belirsizlikler",
+    "Kaynak belirsizlikleri",
+    "Örgütsel belirsizlikler",
+    "Bütçesel belirsizlikler",
+    "Pazarla ilgili belirsizlikler"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 20. soru."
+  },
+  {
+   "id": "c-021",
+   "u": 1,
+   "s": "Yenilik becerilerine sahip olamayan ve mevcut rekabet koşullarına ayak uyduramayan işletmelerin ekonomik devamlılıklarını sürdürebilmeleri son derece zordur. 20. yüzyılda ABD’nin en büyük on iki işletmesinden aşağıdakilerden hangisi 21. yüzyılda değişen rekabet koşullarında ayakta kalmayı başarmıştır?",
+   "c": [
+    "General Electric Company",
+    "Pacific Mail Company",
+    "Federal Steel Corporation",
+    "People Gas Company",
+    "American Steel Company"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-022",
+   "u": 2,
+   "s": "Yeniliğin potansiyel kullanıcıları tarafından özellikleri ve kullanımı gibi konulardaki anlaşılırlık derecesini ifade eden kavram aşağıdakilerden hangisidir?",
+   "c": [
+    "Karmaşıklık",
+    "Uyumluluk",
+    "Nispi avantaj",
+    "Denenebilirlik",
+    "Gözlemlenebilirlik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 2. soru."
+  },
+  {
+   "id": "c-023",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi yenilikçi işletmelerin özelliklerinden biri değildir?",
+   "c": [
+    "Hantal örgüt yapısı",
+    "Deneysel çalışabilme",
+    "Esneklik",
+    "Çeviklik",
+    "Hata korkusundan yoksunluk"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-024",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi örgütsel yaratıcılık sürecinin fonksiyonlarından biridir?",
+   "c": [
+    "Bireylerarası ilişkiler ve iletişim",
+    "Bilgi birikimi",
+    "Düşünce yapısı",
+    "Kişilik",
+    "Entelektüel beceriler"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-025",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi rekabet güçlerini korumak ve geliştirmek isteyen günümüz işletmelerinin, yüzleşmek zorunda kaldığı önemli konulardan biri değildir?",
+   "c": [
+    "Rekabetçi firmaların standart ürünlere sahip olabilmesi",
+    "Yeni ürün ve hizmetlerin geliştirilmesi",
+    "Yeni girdi kaynaklarının bulunması",
+    "Yeni iş süreçlerinin geliştirilmesi",
+    "Örgütsel yapı ile ilişkili bir takım yeniliklerin gerçekleştirilmesi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-026",
+   "u": 1,
+   "s": "Yenilik becerilerinin gelişmemiş olduğu örgüt yapıları ile ilgili olarak aşağıdakilerden hangisi söylenemez?",
+   "c": [
+    "Uzmanlaşma ve standartlaşma düşük düzeydedir.",
+    "Mekanik olarak nitelendirilirler.",
+    "Sıkı denetim sistemleri görülmektedir.",
+    "Yüksek hiyerarşi mevcuttur.",
+    "Standartlaşma ve uzmanlaşma yoğun düzeydedir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-027",
+   "u": 2,
+   "s": "Yenilikleri benimseme önceliklerine göre kullanıcılar gruplandırıldığında, ürünleri ilk ve son kullananlar aşağıdakilerin hangisinde doğru şekilde verilmiştir?",
+   "c": [
+    "Yenilikçiler - Geride kalanlar",
+    "Erken benimseyenler - Geç kalanlar",
+    "Yenilikçiler - Geç kalanlar",
+    "Erken benimseyenler - Erken davrananlar",
+    "Erken davrananlar - Geride kalanlar"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-028",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi yeniliğin benimsenmesi ve sosyal yapı içerisindeki dağılım sürecini açıklamaya çalışan S eğrisinin gerçekleşme aşamalarından biri değildir?",
+   "c": [
+    "Hızlı başlangıç",
+    "Uçuşa geçme",
+    "Yavaşlayarak düşüşe geçme",
+    "Hızlı artış",
+    "Yavaş başlangıç"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-029",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi \"Boyutlarına ve etki derecelerine göre yenilikler\" kapsamında yer alır?",
+   "c": [
+    "Artımsal yenilikler",
+    "Destekleyici yenilikler",
+    "Ürün-hizmet yeniliği",
+    "Süreç yeniliği",
+    "Yıkıcı yenilikler"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-030",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi toplumsal yeniliğin hayatımızın içerisinde yer alan örneklerinden biri değildir?",
+   "c": [
+    "AVM'ler",
+    "Onarıcı adalet",
+    "Karbon salınımını azaltan konut projeleri",
+    "Ortak rüzgâr çiftlikleri",
+    "Açık üniversite"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-031",
+   "u": 4,
+   "s": "Yeniliğin temelini oluşturan bilimsel bilginin, üretim süreçlerinin ve ürünlerin teknik özelliklerinin doğruluğu ve yeterliliğine ilişkin belirsizlik türü aşağıdakilerden hangisidir?",
+   "c": [
+    "Teknik belirsizlik",
+    "Bilimsel bilgiye ilişkinbelirsizlikler",
+    "Pazarla ilgili belirsizlik",
+    "Örgütsel belirsizlik",
+    "Kaynak belirsizliği"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-032",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi yenilikçilik ilkelerinden biri değildir?",
+   "c": [
+    "Kapalılık, gizlilik ve durağanlık içeren iletişim modeli",
+    "Yenilik kaynaklarının ortaya çıkardığı fırsatların analizi",
+    "Ödül ve takdir",
+    "Kapsamlı ve açık iletişim",
+    "Algılamak, soru sormak ve dinlemek"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-033",
+   "u": 4,
+   "s": "Özellikle dışarıdan alınan yeniliklerin işletmeye özgü hale getirilmesi, işletme çalışanları tarafından kolayca benimsenmesi açısından önemlidir. Bu aşamada bazen de işletmenin yapısında ilgili yeniliğin uygulanmasını kolaylaştıracak bazı değişim ve düzenlemelere ihtiyaç duyulabilir. Yukarıdaki açıklama örgütlerde yenilik süreci aşamalarından hangisidir?",
+   "c": [
+    "Yeniden tanımlama",
+    "Gündem oluşturma",
+    "Rutin hale getirme",
+    "Netleştirme",
+    "Uyumlaştırma"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 14. soru."
+  },
+  {
+   "id": "c-034",
+   "u": 4,
+   "s": "I. Etkili takım çalışması II. Yaratıcı iklim III. Yaygın iletişim IV. İççevreye odaklanma V. Netleştirme Yukarıdakilerden hangileri yenilikçi örgütlerinözellikleri arasında yer alır?",
+   "c": [
+    "I, II ve III",
+    "I ve II",
+    "III ve IV",
+    "I, II ve IV",
+    "III, IV ve V"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-035",
+   "u": 4,
+   "s": "Örgütsel yeniliğin taşıması gereken özelliklerle ilgili olarak aşağıdakilerden hangisi doğrudur?",
+   "c": [
+    "Örgütün önemli bir bölümünü etkileyebilecek kamusal bir özelliğe sahiptir.",
+    "Örgütsel yenilik, tek başına bir fikirdir.",
+    "Fayda sağlamayan ama örgütte önemli bir değişim yaratan bir farklılık, yenilik olarak değerlendirilebilir.",
+    "Rutin bir değişikliktir.",
+    "Tek başına bir çalışanla ilgili bir değişikliktir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-036",
+   "u": 3,
+   "s": "Berkhout'a göre, ---------, ürün ve süreç yeniliklerini vurgulayan, organizasyonel ve pazar yeniliklerini göz ardı eden açık Ar-Ge modelleri olarak görülebilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "Üçüncükuşak modelleri",
+    "İnteraktif model",
+    "Teknoloji merkezli yenilik modelleri",
+    "Pazar merkezli yenilik modelleri",
+    "Sistematik ve öğrenen ağ modeli"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-037",
+   "u": 3,
+   "s": "I. Bilim ve pazarın dışında diğer çevresel faktörler de dikkate alınır. II. Sistem kendini yenileyen, esnek ve öğrenen bir yapıya sahiptir. III. İnteraktif ilişkiler ön plandadır. Yukarıda özellikleri verilen yenilik modeli aşağıdakilerden hangisidir?",
+   "c": [
+    "Sistemik ve Öğrenen Ağ Modeli",
+    "Doğrusal Modeller 1",
+    "İnteraktif Modeller",
+    "Doğrusal Modeller 2",
+    "Eş Zamanlı İlişki Modelleri"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-038",
+   "u": 4,
+   "s": "Örgütün üyelerini bir arada tutan ve yazılı olmayan normlar bütünü olarak ifade edilen kavram aşağıdakilerden hangisidir?",
+   "c": [
+    "Örgüt kültürü",
+    "Toplumsallaşma",
+    "Netleştirme",
+    "Uyumlaştırma",
+    "Yenilik kültürü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-039",
+   "u": 3,
+   "s": "Bilim adamları tarafından yapılan keşiflerin teknoloji yardımıyla ürün fikirlerine ve mühendisliklere çevrildiği ve ürünün testi için bu keşiflerin tasarımcılar tarafından prototipe dönüştürüldüğü varsayımına dayanan yenilik modeli aşağıdakilerden hangisidir?",
+   "c": [
+    "Teknoloji Odaklı Model",
+    "İnteraktif Model",
+    "Sistemik ve Öğrenen Ağ Modeli",
+    "Pazar Merkezli Model",
+    "Eşleştirme Modeli"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 20. soru."
+  },
+  {
+   "id": "c-040",
+   "u": 1,
+   "s": "Aşağıdaki ifadelerden hangisi yenilik kavramının icat kavramından farkını doğru bir şekilde açıklar?",
+   "c": [
+    "Yenilik, ticari kimliğe bürünen yeni ürün, hizmet, süreç veya örgütsel yapıyı ifade ederken, icat sadece özgün fikirleri ifade eder.",
+    "Yenilik ve icat kavramları tamamen aynı anlamda kullanılır.",
+    "İcat ve yenilik kavramları aynı özellikleri taşıdığı için birbirinin yerine kullanılabilir.",
+    "İcat, ticari bir kimliğe büründüğünde yenilik olarak kabul edilir.",
+    "Yenilik, sadece özgün fikirleri ifade eder ve ticari başarıya sahip olması gerekmez."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-041",
+   "u": 1,
+   "s": "Schumpeter, ekonomik kalkınmada mevcut ürün ve hizmetlerin fiyatlarındaki marjinal değişikliklerden ziyade aşağıdakilerden hangisinidahaönemli olarak kabul etmiştir?",
+   "c": [
+    "Yeni ürünlerin geliştirilmesi ve ortaya çıkan rekabeti",
+    "Mevcut ürünlerdeki fiyat indirimlerini",
+    "Eski teknolojilerin iyileştirilmesini",
+    "Mevcut ürünlerde kalite iyileştirmelerini",
+    "Üretim maliyetlerinin düşürülmesini"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 2. soru."
+  },
+  {
+   "id": "c-042",
+   "u": 1,
+   "s": "Bilgisayar destekli tasarım (CAD) ve bilgisayar destekli üretim (CAM) sistemlerinin işletmelere sağladığı avantajlardandır?",
+   "c": [
+    "Ürün tasarım ve üretim süreçlerini kısaltır.",
+    "Üretim döngülerini uzatır.",
+    "Müşteri ihtiyaçlarına yönelik ürün çeşitliliğini azaltır.",
+    "Maliyetleri artırır.",
+    "Rakiplerden ayrışma becerisini zayıflatır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-043",
+   "u": 2,
+   "s": "Aşağıdakilerin hangisinde yeniliklerin yayılma sürecindeki bileşenler birlikte ve doğru olarak verilmiştir?",
+   "c": [
+    "Yeniliğin kendisi- sosyal sistem- iletişim kanalı- zaman",
+    "Yeniliğin kendisi- teknoloji- iletişim kanalı- normlar",
+    "Sosyal sistem- fikir liderliği- zaman- bilgi",
+    "Yeniliğin kendisi- organizasyonlar- fikir liderliği- teknoloji",
+    "Sosyal sistem- normlar- bilgi- zaman"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-044",
+   "u": 2,
+   "s": "Aşağıdaki yenilik türlerinden hangisi mevcut ürünlerin performansını artırmaya yönelik olup, radikal veya artımsal özellikler taşıyabilir?",
+   "c": [
+    "Destekleyici yenilik",
+    "Yıkıcı yenilik",
+    "Radikal yenilik",
+    "Artımsal yenilik",
+    "İcat yenilik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-045",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi süreç yeniliğinin sağlayabileceği bir avantaj değildir?",
+   "c": [
+    "Yeni pazarlara giriş stratejileri geliştirmek",
+    "Müşterilere ürün ve hizmetlere ulaşmada rahatlık ve etkinlik sağlanması",
+    "Patentlerin korunmasıyla ilgili sorunların üstesinden gelinmesi",
+    "Maliyetlerin azaltılması ve kalite iyileştirmesi",
+    "Hammaddede, zaman ve personel istihdamında tasarruf sağlanması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-046",
+   "u": 2,
+   "s": "\"Yenilikleri en son benimseyen gruptur. Bu grup, içinde bulunduğu sosyal grupla çok bağlantısı olmayan bireylerden oluşur.\" Yukarıdaki bilgiler aşağıdaki yenilikleri benimseme kategorilerinden hangisine aittir?",
+   "c": [
+    "Geride kalanlar (Laggard)",
+    "Geç kalanlar (Late Majority)",
+    "Yenilikçiler/öncüler (Innovators)",
+    "Erken benimseyenler (Early adopters)",
+    "Erken davrananlar (Early Majority)"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-047",
+   "u": 3,
+   "s": "Utterback ve Abernathy'nin dinamik yenilik modelinde ürün yeniliği hangi aşamada düşüşe geçer?",
+   "c": [
+    "Spesifik aşama",
+    "Akış aşaması",
+    "Geçiş aşaması",
+    "Evrim aşaması",
+    "Pazarlama aşaması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-048",
+   "u": 3,
+   "s": "Rogers'a göre, difüzyon sürecinde \"verimli iletişim\" ne zaman gerçekleşir?",
+   "c": [
+    "Katılımcılar benzer olduğunda",
+    "Katılımcılar yeniliği hızlı adapte ettiğinde",
+    "Katılımcılar farklı düşüncelerde olduğunda",
+    "Yenilik mesajı doğru iletildiğinde",
+    "Kitle iletişim araçları kullanıldığında"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-049",
+   "u": 3,
+   "s": "Aşağıdaki kavramlardan hangisi insanların, kullandıkları ürünlerin geliştirilmesi sürecine nasıl katıldıklarını tasvir etmek için kullanılır?",
+   "c": [
+    "Yeniliğin demokratikleştirilmesi",
+    "Açık yenilik",
+    "Toplumsal yenilik",
+    "Kapalı yenilik",
+    "Yeniliğin teorisi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 14. soru."
+  },
+  {
+   "id": "c-050",
+   "u": 3,
+   "s": "Doğrusal Yenilik Modellerinden biri olan \"Pazar Çekme Modeli\"nin aşamaları aşağıdakilerden hangisinde doğru olarak sıralanmıştır?",
+   "c": [
+    "Pazarlama – Ar-Ge – İmalat – Kullanıcı",
+    "Pazarlama – İmalat – Ar-Ge – Kullanıcı",
+    "Ar-Ge – Pazarlama – İmalat – Kullanıcı",
+    "İmalat – Kullanıcı – Ar-Ge– Pazarlama",
+    "Ar-Ge – Kullanıcı– Pazarlama – İmalat"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-051",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi bir işletmede örgüt kültürü olarak \"güç kültürü\"nün hakim olduğunu gösterir?",
+   "c": [
+    "Örgütün güçlü ve otoriter bir ya da birkaç kişi tarafından yönetilmesi",
+    "Klasik bürokratik örgüt tipi rollerinin olması",
+    "Örgütte bireylerin özerklik ve bireylerarası iletişiminin öne çıkması",
+    "Örgütte matrix bir yapılanma ve takım çalışmasının ön planda olması",
+    "Örgütte değişim, yenilik ve girişimciliğin ön planda olması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-052",
+   "u": 4,
+   "s": "Yeniliğin örgütsel performansa sağlayacağı kazanımlar aşağıdakilerden hangisinin gerçekleşmesi ile sağlanabilir?",
+   "c": [
+    "Çalışanların işyeri memnuniyetini arttırmak",
+    "Ticari olmayan varlıklara erişimi engellemek",
+    "Yönetim maliyetlerini arttırmak",
+    "Gerekli araç ve gereç maliyetlerini yükseltmek",
+    "İşlem maliyetlerini arttırmak"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-053",
+   "u": 4,
+   "s": "Rogers (1995) modelindeki \"gündem oluşturma\" aşamasının ana amacı aşağıdakilerden hangisidir?",
+   "c": [
+    "İşletmenin performansında meydana gelen düşüşleri tespit etmek",
+    "Yeniliğin uygulanmasındaki riskleri minimize etmek",
+    "Yeniliğin işletmeye ne kadar uyumlu olduğunu değerlendirmek",
+    "Yeniliği çalışanlara tanıtmak",
+    "İşletmenin yapısında değişiklikler yapmak"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-054",
+   "u": 4,
+   "s": "I. Değerler II. Kabuller III. Davranışlar IV. Etik değerler V. İnançlar Yukarıdakilerden hangileri örgüt kültürünün gizliögeleri içinde yer alır?",
+   "c": [
+    "I, II, IV ve V",
+    "I, II ve III",
+    "I, III ve V",
+    "II, III, IV ve V",
+    "I, II, III, IV ve V"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-055",
+   "u": 4,
+   "s": "Yenilik sürecinde işletmelerin karşılaştıkları alternatifleri değerlendirip, en avantajlı olanını seçmeleri hangi aşamada gerçekleşir?",
+   "c": [
+    "Değerlendirme",
+    "Uyumluluk",
+    "Araştırma",
+    "Başlangıç",
+    "Uygulama"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 20. soru."
+  },
+  {
+   "id": "c-056",
+   "u": 1,
+   "s": "İşletmelerin uzun vadede rekabet üstünlüğünü sürdürebilmesinin temel koşulu aşağıdakilerden hangisidir?",
+   "c": [
+    "Sürekli yenilik yapabilme becerisine sahip olmak",
+    "Maliyetleri sürekli düşürmek",
+    "Yalnızca üretim kapasitesini artırmak",
+    "Hiyerarşiyi artırmak",
+    "Sıkı denetim uygulamak"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-057",
+   "u": 3,
+   "s": "Yenilik sürecinde girişimcinin rolü aşağıdakilerden hangisidir?",
+   "c": [
+    "Yenilikçi fikirleri ticari başarıya dönüştürmek",
+    "İcatları teorik düzeyde geliştirmek",
+    "Pazarlama faaliyetlerinden sorumlu olmak",
+    "İşletmenin maliyetlerini azaltmak",
+    "Örgütsel yapıyı değiştirmek"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-058",
+   "u": 4,
+   "s": "Yeniliğin örgüt içinde başarılı olabilmesi için en önemli kültürel özelliklerden biri aşağıdakilerden hangisidir?",
+   "c": [
+    "Yüksek hata toleransı",
+    "Sıkı hiyerarşi",
+    "Katı standartlaşma",
+    "Cezalandırma odaklı yapı",
+    "Düşük iletişim"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 4. soru."
+  },
+  {
+   "id": "c-059",
+   "u": 1,
+   "s": "İşletmeler için “Yenilik yapmamanın yok olmak anlamına geldiği” fikrini savunan yönetim düşünürü aşağıdakilerden hangisidir?",
+   "c": [
+    "Christopher Freeman",
+    "Peter F. Drucker",
+    "Michael Porter",
+    "Michael Hammer",
+    "Bill Hollins"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-060",
+   "u": 3,
+   "s": "Süreç yeniliğinin firmalara sağladığı başlıca avantajlardan biri aşağıdakilerden hangisidir?",
+   "c": [
+    "Ürünlerin maliyetini düşürme",
+    "Müşteri sadakatini artırma",
+    "İmaj geliştirme",
+    "Yeni pazar bulma",
+    "Patent başvurusunu kolaylaştırma"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-061",
+   "u": 2,
+   "s": "Yeniliklerin yayılmasının dört temel bileşeninden biri aşağıdakilerden hangisidir?",
+   "c": [
+    "Sosyal sistem",
+    "Marka değeri",
+    "Rekabet avantajı",
+    "Ürün ömrü",
+    "Maliyet analizi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-062",
+   "u": 2,
+   "s": "Yeniliğin potansiyel kullanıcıları tarafından özellikleri ve kullanımı gibi konulardaki anlaşılırlık derecesini ifade eden kavram aşağıdakilerden hangisidir?",
+   "c": [
+    "Karmaşıklık",
+    "Uyumluluk",
+    "Nispi avantaj",
+    "Gözlemlenebilirlik",
+    "Denenebilirlik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-063",
+   "u": 2,
+   "s": "\"Destekleyici yenilikler\" aşağıdaki yenilik sınıflandırmalarından hangisinin kapsamındadır?",
+   "c": [
+    "Meydana getirdiği değişim ve farklılıklara göre yenilikler",
+    "Boyutlarına ve etki derecesine göre yenilikler",
+    "Teknolojik yoğunluğuna göre yenilikler",
+    "Diğer yenilik sınıflandırmalarına göre yenilikler",
+    "Kullanım alanlarına göre yenilikler"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-064",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi teknolojik olmayan yeniliklere örnek gösterilebilir?",
+   "c": [
+    "Yeni ücretlendirme sistemi",
+    "Yeni bir yazılım geliştirilmesi",
+    "5G teknolojisi",
+    "Robotik sistemler",
+    "Yeni makine icadı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-065",
+   "u": 3,
+   "s": "Yenilik (inovasyon) kavramı en çok hangi iktisatçı ile özdeşleşmiştir?",
+   "c": [
+    "Joseph Schumpeter",
+    "Adam Smith",
+    "John Maynard Keynes",
+    "David Ricardo",
+    "Karl Marx"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-066",
+   "u": 3,
+   "s": "Foster’in “S” eğrisi modelinde ilk büküm noktası aşağıdakilerden hangisini temsil eder?",
+   "c": [
+    "Yeniliğin ticari değerini gören girişimcileri",
+    "Kullanıcı ihtiyaçlarının aşılmasını",
+    "Standart tasarımın ortaya çıkışını",
+    "Teknolojinin doğal sınırlarına ulaşmasını",
+    "Rekabetin azalmasını"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-067",
+   "u": 3,
+   "s": "Dinamik yenilik modelinde teknolojik dönüşüm süreci üç aşamadan oluşmaktadır. Bu aşamalar aşağıdakilerden hangisinde birlikte ve doğru olarak verilmiştir?",
+   "c": [
+    "Akış-Geçiş-Spesifik",
+    "Deney-Uygulama-Olgunluk",
+    "Yaratım-Benimseme-Yayılım",
+    "Başlangıç -Gelişim-Sonuç",
+    "İcat-Ticarileşme-Doğallaşma"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 14. soru."
+  },
+  {
+   "id": "c-068",
+   "u": 4,
+   "s": "Yenilik sürecindeki “öngörülebilirlik yanılsaması” aşağıdakilerden hangisini ifade eder?",
+   "c": [
+    "Her şeyin tahmin edilebilir olduğunu düşünmek",
+    "Yenilik sürecinin aşamalarının doğrusal ilerlediğini varsaymak",
+    "Sürecin tamamen kontrol edilebileceğine inanmak",
+    "Sürecin hiç yönetilemeyeceğini düşünmek",
+    "Belirsizliğin teknik alanla sınırlı olduğunu varsaymak"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-069",
+   "u": 4,
+   "s": "Handy’nin sınıflamasına göre, klasik bürokratik örgüt tipinin kültür modeli aşağıdakilerden hangisidir?",
+   "c": [
+    "Rol kültürü",
+    "Güç kültürü",
+    "Görev kültürü",
+    "Birey kültürü",
+    "Adokrasi kültürü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-070",
+   "u": 4,
+   "s": "Yenilikçi bir örgüt kültürü oluşturmak için aşağıdakilerden hangisi gerekli değildir?",
+   "c": [
+    "Bürokratik kurallarla disiplinin artırılması",
+    "Sürece katılımın sağlanması",
+    "Değişimi destekleyen yönetim anlayışı",
+    "Yenilikçi çalışmaların ödüllendirilmesi",
+    "Bilgi ve enformasyonun paylaşılması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-071",
+   "u": 3,
+   "s": "“Pazar için bir yeniliği ilk olarak getiren şirket ilk kazanan olacaktır.” ve “Eğer yeniliği ilk biz keşfedersek, onu pazara ilk biz sunabiliriz.” şeklindeki düşünceler aşağıdaki yenilik modellerden hangisine aittir?",
+   "c": [
+    "Kapalı Yenilik",
+    "Süreç Yeniliği",
+    "Ürün Yeniliği",
+    "Toplumsal Yenilik",
+    "Açık Yenilik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 4. soru."
+  },
+  {
+   "id": "c-072",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi yeni ürünleri diğer tüketicilere göre daha çabuk ve daha çok satın alma eğilimi olarak adlandırılmaktadır?",
+   "c": [
+    "Tüketici yenilikçiliği",
+    "Sosyal inovasyon",
+    "Firma yenilikçiliği",
+    "Sosyal girişimcilik",
+    "Yenilikçi liderlik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-073",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi günümüz işletmelerinin yüzleşmek zorunda kaldığı önemli konulardan biri değildir?",
+   "c": [
+    "Rekabetçi firmaların standart ürünlere sahip olabilmesi",
+    "Yeni ürün ve hizmetlerin geliştirilmesi",
+    "Yeni girdi kaynaklarının bulunması",
+    "Yeni iş süreçlerinin geliştirilmesi",
+    "Örgütsel yapı ile ilişkili bir takım yeniliklerin gerçekleştirilmesi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-074",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi yenilik sürecine katkı sağlayan faktörlerden biri değildir?",
+   "c": [
+    "İşletmenin yönetim kurulundaki üye sayısı",
+    "İşletmenin fonksiyonları",
+    "Yaratıcı bireyler",
+    "İşletmenin dış bağlantıları",
+    "İşletmenin yapısı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-075",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi yeniliğin yayılımı (difüzyonu) ana bileşenlerinden biri değildir?",
+   "c": [
+    "Pazarlama",
+    "Zaman",
+    "Sosyal Sistem",
+    "İletişim Kanalları",
+    "Yenilik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-076",
+   "u": 2,
+   "s": "Pazarlama sürecinin tamamını kapsayacak şekilde ya da pazarlama sürecinin herhangi bir aşamasına yönelik olarak anlayış, uygulama ve süreçlere ilişkin yapılan yenilikler ------- olarak kabul edilirler. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "pazarlama yenilikleri",
+    "destekleyici yenilikler",
+    "süreç yeniliği",
+    "yönetimsel yenilik",
+    "örgütsel yenilikler"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-077",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi Handy’nin örgüt kültürü sınıflandırmalarından biri değildir?",
+   "c": [
+    "Klan kültürü",
+    "Güç kültürü",
+    "Rol kültürü",
+    "Görev kültürü",
+    "Birey kültürü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-078",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi \"Meydana Getirdiği Değişim ve Farklılıklara Göre Yenilikler\" kapsamında yer alır?",
+   "c": [
+    "Destekleyici Yenilikler",
+    "Pazarlama Yenilikleri",
+    "Süreç Yeniliği",
+    "Teknolojik Yenilikler",
+    "Toplumsal Yenilikler"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-079",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi örgütte yenilikçi bir kültürün hakim olmasını sağlayacak temel faaliyetlerden biri değildir?",
+   "c": [
+    "Örgüt liderlerinin öngörülü olması",
+    "Yenilik sürecinde hataların önemli olduğunun bilinmesi",
+    "Formel olduğu kadar informel iletişime de önem verilmesi",
+    "Tüketici isteklerine değer verilmesi",
+    "Çalışanlara değer verilmesi ve motive edilmesi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-080",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi yeni ürünlerin başarısızlık nedenlerinden biri değildir?",
+   "c": [
+    "Yeni ürünlerin pazarlanmasında bütünleşik bir anlayışla hareket etmek",
+    "Tüketicilerin ihtiyaçlarını belirlemede yapılan yanlışlıklar",
+    "Konumlandırmada ve reklamlarda yapılan hatalar",
+    "Yeni ürünün özellik, fayda ve kullanım şeklinin tüketicilere doğru aktarılamaması",
+    "Pazara sunumda yanlış zamanlama"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-081",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi yenilikçi örgütlerin özelliklerinden biri değildir?",
+   "c": [
+    "Yenilik sürecine çalışanlar tarafından düşük katılım",
+    "Yenilik isteğine sahip bir liderlik ve vizyon",
+    "Yeniliğe uygun bir örgüt yapısı",
+    "Etkili takım çalışması",
+    "Yaygın iletişim"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 20. soru."
+  }
+ ]
 }

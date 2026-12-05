@@ -1,183 +1,4028 @@
 {
-  "id": "gik",
-  "ad": "Girişimcilik ve İş Kurma",
-  "kod": "İŞL203U",
-  "sinav": "Ara sınav: 20 soru, Ünite 1-4",
-  "uniteler": [
-    {
-      "no": 1,
-      "ad": "Girişimcilik Kavramı, Çeşitleri ve Etik",
-      "kartlar": [
-        ["Terimin kökeni", "Terimi ilk kez 1730'larda Fransız Richard Cantillon kullandı. Fransızca 'entreprendre' fiilinden 'entrepreneur' türedi. Kavramın temeli Endüstri Devrimi'ne dayanır. Eş anlamlısı: müteşebbislik."],
-        ["Girişimciliğin yapı taşları", "Fırsatları görme, yenilikçilik, risk alma ve harekete geçme. Eylem yoksa girişimcilik olmaz. Riskten kaçınmak tanımda yer almaz, statüko da yer almaz."],
-        ["Alt süreçler", "Arama, seçme, uygulama, değerlendirme."],
-        ["Girişimcinin özellikleri", "Zekâ, enerji, deneyim, girişimcilik ruhu, rasyonel davranış yetisi, motivasyon. Bu özellikler kalıcıdır. Girişimci aynı zamanda inovasyon lideridir ve gücünü özgürlükten alır."],
-        ["Mitler (yanlış bilinenler)", "Sermayesi olan herkes başarır. X'i taklit eden de kazanır. Okulda başarısız olan girişimcilikte de başarısız olur. İş fikri olan herkes girişimci olabilir. İflas yüz kızartıcı suçtur. Girişimci kumarbazdır."],
-        ["Kapsam bakımından", "Dış (genel, başlangıç) girişimcilik: yeni bir işletme ya da örgüt kurmak. İç (kurum içi) girişimcilik: mevcut bir işletmede yapılan yenilikleri ticari hale getirmek."],
-        ["İç girişimci ile dış girişimci", "Benzerlikler: fırsat kovalama, risk alma, kaynakları verimli kullanma, doğrudan katılım (temsilcilik yoluyla değil). Farklar: iç girişimci fon bulmakta daha rahattır, riski kariyeri ve istihdamıyla ilgilidir, şirketteki engellerle uğraşır. Dış girişimci pazardaki engellerle uğraşır."],
-        ["İçerik bakımından", "Ekonomik (ticari) girişimcilik: sahibine kâr, müşterisine katma değer sağlar, getirisi kârdır. Sosyal girişimcilik: getirisi sosyal faydadır, temeli 'aldığından fazlasını vermek'tir. 2006 Nobel Barış Ödülü: Muhammed Yunus (Bangladeş)."],
-        ["Kadın ve genç girişimcilik", "Türkiye'de yaklaşık 1,3 milyon erkek, 80 bin kadın girişimci var. Kadınların işgücüne katılımı: Türkiye %26, AB %55, dünya %46. Türkiye'deki girişimcilerin %80'i üniversite mezunu değil."],
-        ["Geleneksel ve yeni girişimcilik", "Geleneksel: sorunları mevcut ürün, hizmet ve iş anlayışıyla çözer, büyüme hızı düşüktür. Yeni: inovasyona dayanır, finansmanı ve hedefi küreseldir, bilim ve teknolojiye dayanır, işsizliği daha iyi çözer."],
-        ["Etik ve itibar", "İş fikri kişinin öz malıdır, fikri mülkiyet hakkıyla korunur. Etik dışı yollardan kazananlar itibarı düşürür. İflas hukuku düzenlenirse gerçek girişimci sözde girişimciden ayrılır."]
-      ]
-    },
-    {
-      "no": 2,
-      "ad": "Ekonomik, Toplumsal ve Kültürel Temeller",
-      "kartlar": [
-        ["KOBİ'ler", "KOBİ'ler tüm işletmelerin %99,3'ünü, istihdamın %76,7'sini oluşturur."],
-        ["Neden popüler oldu?", "1) İstihdam sorununun artması. 2) Yeni ekonominin güçlenmesiyle değişen ekonomik yapı. 3) Ekonomi ve işletme alanındaki teorik gelişmeler ve girişimciliğin genel kabulü. Dünya Girişimcilik Platformu'nun 29 ülkelik araştırması: girişimciliği yüksek ülkeler ortalamanın üzerinde büyüyor."],
-        ["Üretime 3 katkı", "1) Kaynakları yeni bir tarzda birleştirip kullanılmayan faktörleri devreye sokar. 2) Mevcut araç ve girdileri farklı şekillerde kullanıp üretimi artırır. 3) Yeni düşüncelerin yaratılmasını, yayılmasını ve uygulanmasını hızlandırır."],
-        ["19. yüzyıl ve öncesi", "Marco Polo, risk sermayesinin ilk örneğidir (kârın %75'i sermayedara, %25'i tüccara). Orta çağda girişimci risk üstlenmez, kamu kaynaklarını kullanırdı; tipik örnek din görevlileridir. 17. yüzyılda risk ile girişimci arasındaki bağ kuruldu (devletle sabit fiyatlı anlaşma). 18. yüzyılda sanayileşmeyle girişimci sermaye sağlayıcıdan ayrıldı."],
-        ["20. yüzyıl", "Girişimci yöneticiden ayrılmıyor. Kişisel çıkarı için işletme yöneten kişi olarak görülüyor. En önemli işlevi yenilik yaratmak."],
-        ["Fransız ekolü ve Cantillon", "Cantillon, Say, Turgot, Quesnay, Beaudeu. Girişimciliğin ekonomideki rolüne dair ilk düşünceleri Cantillon ortaya attı. Cantillon'a göre üç grup: kaynak sahipleri, girişimciler (aktif olanlar), istihdam edilen profesyoneller."],
-        ["Üç ekol", "Alman (Thünen, Schumpeter, Baumol): değişim, reform, devrim; potansiyel yaratma. Neoklasik (Marshall, Say, Knight): piyasa dengesi; risk alan kapitalist, yönetici. Avusturya (Menger, Mises, Kirzner): kâr fırsatı yakalama; potansiyeli gerçekleştirme."],
-        ["Say ve Schumpeter", "J.B. Say: girişimcilik dördüncü üretim faktörüdür. Schumpeter: yıkıcı yaratıcılık; girişimci ekonomik büyümenin en önemli aktörüdür."],
-        ["Girişimci kişiliği", "Başarı ihtiyacı, risk üstlenme, yüksek kontrol, yenilikçilik, hayal gücü ve vizyon, esneklik, başarısızlığı kabul etmeme. Üç temel özellik: vizyon, misyon, hırs. Güçlü sezgiler ve iyi gözlemcilik."],
-        ["Batı ve Doğu iş kültürü", "Batı: bireysellik. Risk alan, hiyerarşik sistemle çalışan, yenilikçi, yüksek bireysellik, hatalardan ders çıkaran, bağımsız. Doğu: aile ve grup, düşük bireysellik. İş bir sorumluluk ve ödevdir; statü, imaj, itibar, şeref önemlidir; başarısızlık saygınlık kaybıdır."]
-      ]
-    },
-    {
-      "no": 3,
-      "ad": "İş Modeli, Girişimcilik Süreçleri ve İş Fikri",
-      "kartlar": [
-        ["İş modeli", "Başarısı kanıtlanmış bir iş yapış şeklidir. Müşteriye istediği ürünü, ödeyebileceği fiyattan, istediği yerde ve zamanda sunma mantığıdır. İş süreci modeli değildir. Taklit edilebilir olduğu için stratejiden ayrılır."],
-        ["İş modeli soru başlıkları", "Müşteri, Değer Üretme, Farklılaşma (stratejik durum), Kapsam."],
-        ["Altın üçgen (marka gücü)", "İş modeli + Ürün + Marka sinyali"],
-        ["4 bileşen", "Müşteri Değer Önermesi (CVP), Kâr Formülü (maliyet, kâr marjı, gelir modeli, kaynak hızı), Kilit Kaynaklar, Kilit Süreçler (operasyonel ve idari). Rakipler bu bileşenlerden biri değildir."],
-        ["Değer formülü", "Değer = Fayda / Fiyat"],
-        ["Sıralama", "İş modeli iş planından önce gelir. En öncelikli inovasyon türü iş modeli inovasyonudur."],
-        ["Girişimcilik süreçleri", "1) İş fikri arama ve bulma: yaratıcılığın en çok kullanıldığı safha. 2) Seçme. 3) Uygulamaya hazırlama: iş planı ve eylem planı. 4) Uygulama: en çok zaman ve paranın harcandığı aşama, sonunda deneme üretimi yapılır."],
-        ["Fikir arama teknikleri", "GZFT, öncü kullanıcılar, öngörü ve yol haritaları, PEST, senaryo analizi, süreç analizi, temel yetenek analizi."],
-        ["Fizibilite araştırmaları", "Pazar (işletmenin nereye kurulacağını da gösterir), teknolojik, finansal/ekonomik (öz kaynak / dış kaynak oranı), örgütsel, yasal (tefecilik kârlı olabilir ama yasal değildir)."],
-        ["İş planı", "30-40 sayfalık bir belgedir. Riskleri kâğıt üzerinde gösterir, girişimcinin objektif olmasını ve yatırımcıyla iletişim kurmasını sağlar, odaklanmaya yardım eder. Vergi denetimi belgesi DEĞİLDİR. Eylem planı bir iş takvimidir."],
-        ["İş fikrinin 3 kriteri", "Müşteriye fayda sağlamalı, rekabet avantajı getirmeli, paydaşlara ve bize kazanım sağlamalı. Sorulacak 3 soru: Talep edilecek mi? Üretebilir miyiz? Para kazanacak mıyız?"],
-        ["Fikir yaratma yolları", "İlişkilendirme (Medici etkisi), sorgulama (Drucker; 'Neden olmasın?'), gözlemleme, deney yapma (prototip), ağ kurma. Mavi okyanus stratejisi: yeni pazar yaratıp rekabetten sıyrılmak."]
-      ]
-    },
-    {
-      "no": 4,
-      "ad": "Girişimcilikte Tasarım",
-      "kartlar": [
-        ["Kelime kökeni", "İngilizce design, Fransızca projeter. Latince 'signum' (işaret etmek) kökünden gelir. Türkçesi 'tasar' kökünden türeyen 'tasarı'dır."],
-        ["Tasarım tanımı", "Nesnelerin, süreçlerin, hizmetlerin ve bunların sistemlerinin çok yönlü niteliklerini bütün yaşam döngüleri içine yerleştirmeyi hedefleyen yaratıcı faaliyet."],
-        ["Yaratıcılık modeli (5 aşama)", "İlk kavrayış → Hazırlık (zihinsel altyapı, bilgi araştırması, önceki deneyimler) → Kuluçka → Aydınlanma → Doğrulama (test etme ve fikri uygulama)."],
-        ["İcat ve inovasyon", "İcat bireyin yeteneğine ve ilhamına dayanır. İnovasyon icadı yaygın kullanıma sokmaktır ve çok kişinin uzun süreli katkısını gerektirir (ampul, post-it). Emprovizasyon (doğaçlama) pazarı izleyenlerin ya da sonradan girenlerin stratejisidir."],
-        ["Rothwell'e göre tasarım süreci", "Uyarıcı → Kavram geliştirme → Proje planlama → Tasarım brifi → Tasarım yeteneği kaynağı → Kavram tasarımı → Spesifikasyonlar → Kavram geliştirme → Prototip ve test (maket ya da modelin üretilip test edildiği aşama) → Detaylı tasarım → Pazar / teknik geliştirme → Pazara sürme → Değerlendirme → Destek → Yeniden inovasyon."],
-        ["En önemli aşamalar", "Tasarım brifinin hazırlanması, kavram geliştirme, detaylı tasarım, son çıktıların değerlendirilmesi."],
-        ["Walsh'ın 4C'si", "Yaratıcılık (Creativity), Karmaşıklık (Complexity), Uzlaşma (Compromise), Seçim (Choice). Belirsizlik bunlardan biri DEĞİLDİR."],
-        ["Ürün geliştirme (3 aşama)", "1) Fırsatın anlaşılması: vizyon, pazar fırsat analizi, müşteri ihtiyaç analizi, rekabet analizi. 2) Kavram geliştirme: portfolyo planlama, fonksiyonel modelleme, ürün yapısı, kavram mühendisliği. 3) Kavramın uygulanması: şekillendirme, fiziksel ve analitik modelleme, X için tasarım, sağlam tasarım."],
-        ["Strateji", "4 amacı: yön belirlemek, yoğun çaba sarf etmek, tutarlılık, esneklik. Rekabet stratejisinin 3 elemanı: üstün değer yaratma, yeterli müşteri kazanma, maliyet yönetimi."],
-        ["Tasarımcının rolü", "3 rol: yöneticinin ufkunu açar, fikirleri gerçekleştirir (prototip), fikirleri için mücadele eder. 7 faktör: fikir lideri olabilmek, uyuşmazlıklarla mücadele, dikkat, herkesi dinlemek, düşünülmeyeni düşünmek, iyi ilişkiler, hızlı uyum. 'Herkesin aynı fikirde olmasını sağlamak' bu faktörlerden biri DEĞİLDİR."],
-        ["Pazarlama ve tasarım", "Tasarımın 4P'nin hepsinde yeri vardır. Gorb ve Dumas: 'sessiz tasarımcı', tasarımcı olmadığı halde tasarım kararlarını etkileyen kişidir. İşletme profilinin görsel elemanları: ürün, bilgi (logo, broşür), çevre (ofis, mağaza), tutum. Pazarlamanın tasarıma dahil olduğu 3 alan: pazar araştırması, tasarım kaynağı, tasarım brifi."],
-        ["İyi bir tasarım brifi", "İşletme altyapısı, işletme stratejisi ve brifle ilişkisi, tasarım problemi, müşteri ve pazar bilgisi, öngörülen zaman."]
-      ]
-    }
-  ],
-  "sorular": [
-    {"id":"u1-01","u":1,"s":"Girişimcilik terimini ilk kez 1730'larda kullanan düşünür kimdir?","c":["Richard Cantillon","J.B. Say","Joseph Schumpeter","Adam Smith","Max Weber"],"d":0,"a":"Terim, Fransızca 'entreprendre' fiilinden türetilmiştir."},
-    {"id":"u1-02","u":1,"s":"Aşağıdakilerden hangisi girişimciliğin tanımında yer almaz?","c":["Riskten kaçınmak","Yenilik yapmak","Üretim faktörlerini bir araya getirmek","Fırsatları öngörmek","Sorunları fark etmek"],"d":0,"a":"Girişimcilik risk almayı içerir. Tanımında risk alma, yenilik ve fırsat öngörme yer alır."},
-    {"id":"u1-03","u":1,"s":"Aşağıdakilerden hangisi girişimciliğin tanımında yer alan unsurlardan biri değildir?","c":["Statüko","Risk alma","Fırsatları değerlendirme","Fırsatları öngörme","Yenilikçilik"],"d":0,"a":"Statüko mevcut durumun korunması demektir. Girişimcilik ise değişimi ve yeniliği gerektirir."},
-    {"id":"u1-04","u":1,"s":"Aşağıdakilerden hangisi girişimciliğin yapı taşlarından biri değildir?","c":["Bürokrasiye uyum","Fırsatları görme","Yenilikçilik","Risk alma","Harekete geçme"],"d":0,"a":"Girişimciliğin yapı taşları fırsatları görme, yenilikçilik, risk alma ve harekete geçmedir."},
-    {"id":"u1-05","u":1,"s":"Aşağıdakilerden hangisi girişimciliğin alt süreçlerinden biri değildir?","c":["Denetleme","Arama","Seçme","Uygulama","Değerlendirme"],"d":0,"a":"Alt süreçler arama, seçme, uygulama ve değerlendirmedir."},
-    {"id":"u1-06","u":1,"s":"Aşağıdakilerden hangisi girişimcide bulunması gereken özelliklerden biri değildir?","c":["Statükoya bağlılık","Zekâ","Enerji","Deneyim","Rasyonel davranış yetisi"],"d":0,"a":"Girişimcide bulunması gereken özellikler zekâ, enerji, deneyim, girişimcilik ruhu, rasyonel davranış yetisi ve motivasyondur."},
-    {"id":"u1-07","u":1,"s":"Aşağıdakilerden hangisi girişimcilerle ilgili yanlış bilinen düşüncelerden (mitlerden) biri değildir?","c":["Girişimci başarısızlıkta yeni bir yol arar.","Sermayesi olan herkes iş kurup başarılı olabilir.","İş fikri yaratabilen herkes girişimci olabilir.","İflas eden girişimci yüz kızartıcı suç işlemiştir.","Girişimciler kumarbazdır."],"d":0,"a":"Başarısızlıkta yeni bir yol bulmak girişimcinin gerçek bir özelliğidir. Diğer seçenekler mittir."},
-    {"id":"u1-08","u":1,"s":"Kapsam bakımından girişimcilik hangi iki türe ayrılır?","c":["Dış (genel) girişimcilik ve iç girişimcilik","Ekonomik ve sosyal girişimcilik","Kadın ve genç girişimcilik","Geleneksel ve yeni girişimcilik","Bireysel ve kurumsal girişimcilik"],"d":0,"a":"İçerik bakımından ise ekonomik (ticari) ve sosyal girişimcilik olarak ikiye ayrılır."},
-    {"id":"u1-09","u":1,"s":"Kurulmuş ve yaşayan bir işletmenin sınırları içinde yeni ürün, yönetim, pazarlama gibi alanlarda yapılan yeniliklerin ticari hale getirilmesine ne ad verilir?","c":["İç girişimcilik","Dış girişimcilik","Sosyal girişimcilik","Başlangıç girişimciliği","Geleneksel girişimcilik"],"d":0,"a":"Buna kurum içi girişimcilik de denir. Bu sürece katkı veren çalışanlar iç girişimcidir."},
-    {"id":"u1-10","u":1,"s":"Aşağıdakilerden hangisi kendi işletmesini kuran girişimci ile iç girişimci arasındaki benzerliklerden biri değildir?","c":["Temsilcilik aracılığıyla katılım","Risk almaları","Kaynakları verimli kullanmaları","Fırsatları kovalamaları","İlişki ve iletişimde benzer olmaları"],"d":0,"a":"İkisinin katılımı da temsilcilik yoluyla değil, doğrudandır."},
-    {"id":"u1-11","u":1,"s":"İç girişimci ile dış girişimci karşılaştırıldığında aşağıdakilerden hangisi doğrudur?","c":["İç girişimci fon sağlama konusunda daha rahattır.","İç girişimci pazardaki engellerle uğraşır.","Dış girişimcinin riski yalnızca kariyeriyle ilgilidir.","İç girişimci risk almaz.","Dış girişimci şirket içi engellerle uğraşır."],"d":0,"a":"İç girişimcinin riski kariyeri ve istihdamıyla ilgilidir, şirketteki engellerle uğraşır. Dış girişimci pazardaki engellerle uğraşır."},
-    {"id":"u1-12","u":1,"s":"Sahibine kâr, müşterisine katma değer sağlayan ve bunu ürettiği ürün ya da hizmetle yapan girişimcilik türü hangisidir?","c":["Ticari (ekonomik) girişimcilik","Sosyal girişimcilik","İç girişimcilik","Kadın girişimciliği","Genel girişimcilik"],"d":0,"a":"Bu girişimcilikte faktör getirisi kârdır. Sınavda neredeyse her yıl çıkıyor."},
-    {"id":"u1-13","u":1,"s":"Sosyal girişimciliğin temelini oluşturan ana faktör hangisidir?","c":["Aldığından fazlasını vermek","Hisse değerini yükseltmek","Pazar payını artırmak","Rekabet üstünlüğü sağlamak","Patentli ürün geliştirmek"],"d":0,"a":"Sosyal girişimciliğin getirisi sosyal faydadır. Sosyal girişimci kendinden çok topluma çalışır."},
-    {"id":"u1-14","u":1,"s":"Sosyal girişimcilik alanındaki çalışmaları nedeniyle 2006 Nobel Barış Ödülü'nü alan kişi kimdir?","c":["Muhammed Yunus","Steve Jobs","Peter Drucker","Kofi Annan","Bill Gates"],"d":0,"a":"Bangladeşli Dr. Muhammed Yunus."},
-    {"id":"u1-15","u":1,"s":"Sosyal girişimcilik için aşağıdakilerden hangisi doğrudur?","c":["Getirisi sosyal faydadır ve devletin, STK'ların çözemediği toplumsal sorunlara yönelir.","Kurumsal sosyal sorumlulukla aynı kavramdır.","Hayırseverlikle aynı anlama gelir.","Faktör getirisi kârdır.","Taklit edilmesi engellenmelidir."],"d":0,"a":"Sosyal girişimcilik kurumsal sosyal sorumluluktan ve hayırseverlikten farklıdır. Taklit edilmesi teşvik edilmelidir."},
-    {"id":"u1-16","u":1,"s":"Türkiye'de kadınların çalışma hayatına katılma oranı yaklaşık yüzde kaçtır?","c":["%26","%46","%55","%80","%12"],"d":0,"a":"AB ortalaması %55, dünya ortalaması %46'dır. Türkiye'de yaklaşık 1,3 milyon erkek, 80 bin kadın girişimci vardır."},
-    {"id":"u1-17","u":1,"s":"Türkiye'deki girişimcilerin yaklaşık yüzde kaçı üniversite mezunu değildir?","c":["%80","%26","%50","%10","%99"],"d":0,"a":"Bu yüzden ilköğretimden başlayan girişimcilik eğitimine ihtiyaç olduğu vurgulanır."},
-    {"id":"u1-18","u":1,"s":"Geleneksel girişimciliğin temel özelliği hangisidir?","c":["Sorunları mevcut ürün, hizmet ve iş anlayışıyla çözmek","İnovasyona dayalı yeni sektörler geliştirmek","Küresel pazarlara açılmak","Teknolojiye dayalı iş fikirleri üretmek","Yüksek büyüme hızına sahip olmak"],"d":0,"a":"Geleneksel girişimcilikte büyüme hızı yüksek değildir. Diğer seçenekler yeni girişimciliğin özellikleridir."},
-    {"id":"u1-19","u":1,"s":"Yeni girişimcilik için aşağıdakilerden hangisi yanlıştır?","c":["İşsizliği geleneksel girişimcilikten daha zayıf çözer.","İnovasyon sektörlerine odaklıdır.","Finansmanı ve erişim hedefi küreseldir.","Bilim ve teknolojiye dayanır.","Ekonomik büyümeyi hızlandırır."],"d":0,"a":"Yeni girişimcilik işsizliği daha iyi çözer, bu yüzden pek çok ülke destekler."},
-    {"id":"u1-20","u":1,"s":"Gerçek girişimcilerin itibar kazanması ve toplumda saygı görmesi için gerekli şartlardan biri hangisidir?","c":["İflas hukukunda düzenleme yapılarak gerçek girişimcinin sözde girişimciden ayrılması","Etik dışı yollardan para kazanmaları","Kişisel kazancı toplumsal faydanın önüne koymaları","Başarısız girişimcilerin ağır suçlu sayılması","Yalnızca bireysel çıkarlarını gözetmeleri"],"d":0,"a":"Başarısızlığa tolerans gösterilmezse girişimci adayları denemekten korkar."},
-    {"id":"u1-21","u":1,"s":"Girişimcilik süreçlerinde yer alan iş fikrinin kişiye ait olması ve korunmasını sağlayan hak hangisidir?","c":["Fikri mülkiyet hakkı","Rekabet hakkı","Ticari sır hakkı","İflas hakkı","Lisans hakkı"],"d":0,"a":"Fikirlerin korunduğu ortamlarda yaratıcılık daha çok gelişir."},
-    {"id":"u1-22","u":1,"s":"İç girişimciliğin fonksiyonlarını yerine getirebilmesi için aşağıdakilerden hangisi gerekli değildir?","c":["Hatalara karşı sıfır tolerans","Yeni fikirlerin desteklenmesi","Ödüllendirme sistemi","Takım çalışmasının desteklenmesi","Üst yönetimin girişimciliğe sıcak bakması"],"d":0,"a":"İç girişimcilik için hatalara karşı toleranslı olmak gerekir."},
-    {"id":"u1-23","u":1,"s":"Girişimcilik ile girişimci arasındaki ilişki için hangisi doğrudur?","c":["Girişimcilik bir eylem, girişimci bu eylemi yapan kişidir.","Girişimci her alt süreçte mutlaka bulunur.","Girişimcilik eylem içermez.","Girişimcilik yalnızca ürün üretmektir.","Süreçlerde yapılan inovasyon girişimcilik sayılmaz."],"d":0,"a":"Her süreç eylem içerir ama girişimci her eylemde olmayabilir. Süreçte, örgütlemede ya da teknolojide yapılan inovasyon da girişimciliktir."},
-    {"id":"u1-24","u":1,"s":"Girişimcinin yaratıcılığını olumsuz etkileyen durum hangisidir?","c":["Hiyerarşi ve bürokrasi altında kalmak","Özgür olmak","Güçlü ilişki ağlarına sahip olmak","Risk almaya hazır olmak","Değişime istekli olmak"],"d":0,"a":"Girişimciliğin gücü özgürlükten gelir. Kontrol, otorite ve bürokrasi yaratıcılığı olumsuz etkiler."},
-
-    {"id":"u2-01","u":2,"s":"Küçük ve orta boy işletmeler (KOBİ) Türkiye'deki tüm işletmelerin yüzde kaçını oluşturur?","c":["%99,3","%76,7","%50","%85,2","%62,4"],"d":0,"a":"KOBİ'lerin istihdamdaki payı ise %76,7'dir."},
-    {"id":"u2-02","u":2,"s":"Aşağıdakilerden hangisi girişimciliğin son yıllarda popüler olmasının başlıca nedenlerinden biri değildir?","c":["Kaynakların sınırsız olması","İstihdam sorununun artması","Yeni ekonominin güçlenmesiyle değişen ekonomik yapı","Ekonomi ve işletme alanlarındaki teorik gelişmeler","Girişimciliğin genel kabulü"],"d":0,"a":"Üç neden: istihdam sorunu, yeni ekonomi, teorik gelişmeler ve girişimciliğin genel kabulü."},
-    {"id":"u2-03","u":2,"s":"Dünya Girişimcilik Platformu'nun 29 ülkede yaptığı araştırmanın sonucu nedir?","c":["Girişimcilik faaliyeti yüksek ülkeler ortalama ekonomik büyümenin üzerinde gelişme göstermektedir.","Girişimcilik ile büyüme arasında ilişki yoktur.","Girişimcilik işsizliği artırmaktadır.","Gelişmiş ülkelerde girişimcilik azalmaktadır.","KOBİ'lerin payı düşmektedir."],"d":0,"a":"Araştırma, girişimciliği yüksek ülkelerin daha hızlı büyüdüğünü ortaya koymuştur."},
-    {"id":"u2-04","u":2,"s":"Aşağıdakilerden hangisi girişimcinin üretim sürecine yaptığı katkılardan biri değildir?","c":["Üretim faktörlerinin kullanımını kısıtlaması","Kaynakları yeni bir tarzda birleştirip kullanılmayan faktörleri devreye sokması","Mevcut girdileri farklı şekillerde kullanarak üretimi artırması","Yeni düşüncelerin yaratılmasını ve yayılmasını hızlandırması","Kullanılmakta olan üretim araçlarını farklı kullanması"],"d":0,"a":"Girişimcinin üretim sürecine üç katkısı vardır. Hepsi üretimi artırır ve yeniliği hızlandırır."},
-    {"id":"u2-05","u":2,"s":"Marco Polo'nun parası olan insanların mallarını satmak üzere anlaşmalar yapması, günümüzde hangisinin ilk örneğidir?","c":["Risk sermayesi","Melek yatırımcılık","Ticaret","Piyasa","Franchising"],"d":0,"a":"Sermayedar kârın %75'ine kadarını, maceraperest tüccar ise yaklaşık %25'ini alırdı."},
-    {"id":"u2-06","u":2,"s":"Orta çağda girişimci kavramı için hangisi doğrudur?","c":["Risk üstlenmeyen, devlet kaynaklarıyla büyük projeleri yürüten kişiydi; tipik örnek din görevlileriydi.","Riskin tamamını üstlenen kişiydi.","Tipik örneği devlet görevlileriydi.","Sermaye sağlayıcı ile aynı anlama geliyordu.","Küçük esnaf için kullanılıyordu."],"d":0,"a":"Din görevlileri kale, sur, manastır, katedral gibi büyük yapıları yönetirdi. Tipik örnek devlet görevlileri değil, din görevlileridir."},
-    {"id":"u2-07","u":2,"s":"Risk ile girişimci arasındaki bağlantı hangi yüzyılda kurulmuştur?","c":["17. yüzyıl","15. yüzyıl","18. yüzyıl","19. yüzyıl","20. yüzyıl"],"d":0,"a":"Bu dönemde devletle sabit fiyatlı anlaşma yapan kişilere girişimci deniyordu. Kâr da zarar da girişimciye aitti."},
-    {"id":"u2-08","u":2,"s":"Sanayileşmeyle birlikte görülmeye başlanan farklılaşma hangi ikisi arasındadır?","c":["Girişimci – sermaye sağlayıcı","Girişimci – din adamı","Girişimci – üretici","Girişimci – devlet","Girişimci – işletme sahibi"],"d":0,"a":"18. yüzyılda mucitler icatlarını finanse edemiyordu. Bu kişiler sermaye kullanıcısı, yani girişimciydi; finansmanı sağlayanlar ise sermaye sağlayıcısıydı."},
-    {"id":"u2-09","u":2,"s":"Yirminci yüzyılda girişimci için hangisi doğrudur?","c":["Genellikle yöneticiden ayrılmamakta, en önemli işlevi yenilik yaratmaktır.","Risk üstlenmeyen kamu görevlisidir.","Sermaye sağlayıcıdır.","Devletle sabit fiyatlı anlaşma yapan kişidir.","Yalnızca ticaret yapan tüccardır."],"d":0,"a":"Bu dönemde girişimci, kişisel çıkarı için bir işletmeyi yöneten ve çalıştıran kişi olarak tanımlanmıştır."},
-    {"id":"u2-10","u":2,"s":"Girişimciliğin ekonomideki rolüne ilişkin ilk düşünceleri ortaya atan düşünür kimdir?","c":["Cantillon","Quesnay","Turgot","Beaudeu","J.B. Say"],"d":0,"a":"Bu isimlerin hepsi Fransız ekolündendir ama ilk düşünceleri Cantillon ortaya atmıştır."},
-    {"id":"u2-11","u":2,"s":"Cantillon'a göre ekonomiye etki eden ve onu biçimlendiren ekonomik unsurlar hangileridir?","c":["Kaynaklara sahip olanlar, girişimciler, istihdam edilenler","İşçiler, işverenler, profesyoneller","Mali sermaye, üretim araçları, pazar","Emek, sermaye, girişimcilik","Devlet, piyasa, aile"],"d":0,"a":"Birinci ve üçüncü grup pasiftir, girişimciler ise aktiftir ve bu iki grubu organize eder."},
-    {"id":"u2-12","u":2,"s":"Girişimcinin bir değişim, reform ya da devrim yapmasının ön planda tutulduğu ekol hangisidir?","c":["Alman ekolü","Neoklasik ekol","Avusturya ekolü","Klasik ekol","Amerika ekolü"],"d":0,"a":"Alman ekolünün temsilcileri von Thünen, Schumpeter ve Baumol'dur. Bu ekol potansiyel yaratmaya önem verir."},
-    {"id":"u2-13","u":2,"s":"Girişimcinin temel rolünü piyasaların dengede kalmasına katkı yapmak olarak gören ekol hangisidir?","c":["Neoklasik ekol","Alman ekolü","Avusturya ekolü","Fransız ekolü","Merkantilist ekol"],"d":0,"a":"Neoklasik ekolün temsilcileri Marshall, Say ve Knight'tır. Bu ekolde girişimcinin risk alan kapitalist ve yönetici işlevleri öne çıkar."},
-    {"id":"u2-14","u":2,"s":"Girişimcinin kâr fırsatlarını yakalama yeteneğini öne çıkaran ekol hangisidir?","c":["Avusturya ekolü","Alman ekolü","Neoklasik ekol","Klasik ekol","Fransız ekolü"],"d":0,"a":"Avusturya ekolünün temsilcileri Menger, von Mises ve Kirzner'dir. Bu ekol potansiyelin gerçekleştirilmesine önem verir."},
-    {"id":"u2-15","u":2,"s":"Jean Baptiste Say girişimciliği aşağıdakilerden hangisi olarak görmüştür?","c":["Dördüncü üretim faktörü","Risk","Servet","Mülkiyet","Kâr"],"d":0,"a":"Say'dan itibaren girişimcilik dördüncü üretim faktörü olarak genel kabul görmüştür."},
-    {"id":"u2-16","u":2,"s":"Girişimcileri eskiyi terk edip daha etkin yeni yöntemleri devreye sokan kişiler olarak tanımlayan ve 'yıkıcı yaratıcılık' kavramıyla bilinen düşünür kimdir?","c":["Schumpeter","Cantillon","Kirzner","Knight","Marshall"],"d":0,"a":"Schumpeter'e göre girişimciler ekonomik büyümenin en önemli aktörüdür."},
-    {"id":"u2-17","u":2,"s":"Aşağıdakilerden hangisi Alman ekolünün temsilcilerinden biridir?","c":["Baumol","Menger","Kirzner","Knight","Marshall"],"d":0,"a":"Alman ekolü: Thünen, Schumpeter, Baumol. Avusturya ekolü: Menger, Mises, Kirzner. Neoklasik ekol: Marshall, Say, Knight."},
-    {"id":"u2-18","u":2,"s":"Aşağıdakilerden hangisi girişimci kişiliğin öne çıkan özelliklerinden biridir?","c":["Güçlü sezgiler ve iyi gözlemcilik","Değişime direnç","Kısa vadeli düşünme","Sorumluluktan kaçınma","Yalnızca bireysel başarıyı önemseme"],"d":0,"a":"Başarılı girişimciler iyi gözlemci, sezgileri güçlü, sosyal yönü kuvvetli ve hayal gücü yüksek kişilerdir."},
-    {"id":"u2-19","u":2,"s":"Başarılı girişimcilerin üç temel özelliği hangileridir?","c":["Vizyon, misyon ve hırslı olma","Sermaye, eğitim ve deneyim","Sabır, itaat ve disiplin","Statü, imaj ve itibar","Zekâ, şans ve miras"],"d":0,"a":"Ayrıca başarı ihtiyacı, risk üstlenme, kontrol yeteneği ve esneklik de öne çıkan özelliklerdir."},
-    {"id":"u2-20","u":2,"s":"Aşağıdakilerden hangisi Batı iş kültürünün belirleyici boyutlarından biri değildir?","c":["Riskten kaçınan bir yapıda olması","Hiyerarşik sistemle çalışan bir yapıda olması","Yenilikçilik","Bağımsızlık","Yüksek bireysellik"],"d":0,"a":"Batı iş kültürü risk alan, hiyerarşik, yenilikçi, bireysel, hatalardan ders çıkaran ve bağımsız bir yapıdadır."},
-    {"id":"u2-21","u":2,"s":"Doğu girişimci kültürü için hangisi yanlıştır?","c":["Yüksek bireysellik kültürü olarak tanımlanır.","Yapılan iş bir sorumluluk ve ödev olarak görülür.","Statü, imaj, itibar ve şeref önemlidir.","Başarısızlık saygınlık kaybı olarak algılanır.","Girişimcilik aile ya da grup bağlamında yürür."],"d":0,"a":"Doğu kültürü düşük bireysellik kültürüdür. Yüksek bireysellik Batı kültürünün özelliğidir."},
-    {"id":"u2-22","u":2,"s":"Girişimcilerin tercihlerinin yöneldiği tutum ve davranışlara odaklanan yaklaşım hangisidir?","c":["Psikolojik ve davranışsal yaklaşım","Sosyolojik yaklaşım","Ekonomik yaklaşım","Hukuki yaklaşım","Tarihsel yaklaşım"],"d":0,"a":"Sosyolojik yaklaşım ise sosyal yapının bireysel kararlar üzerindeki etkisini vurgular."},
-    {"id":"u2-23","u":2,"s":"Max Weber'in Batı dünyasında girişimciliğe ilişkin çizdiği özelliklerden biri hangisidir?","c":["Çalışmanın bir ibadet olarak kutsallaştırılması ve geleceğe odaklı olma","İş ve özel hayatın iç içe geçmesi","Servet artışının ayıplanması","Sadece 'şimdi'ye odaklanma","Bireyselliğin önemini yitirmesi"],"d":0,"a":"Weber'e göre bireyselleşme önem kazanır, iş ve özel hayat ayrışır, çalışma kutsallaştırılır ve geleceğe odaklanılır."},
-    {"id":"u2-24","u":2,"s":"Ekonomik kaynakların düşük üretkenlik alanlarından yüksek üretkenlik alanlarına aktarılma sürecinin baş aktörü kimdir?","c":["Girişimci","Devlet","Tüketici","Banka","İşçi"],"d":0,"a":"Girişimci kendisinin ya da başkasının yarattığı yenilikleri ekonomiye kazandırır."},
-
-    {"id":"u3-01","u":3,"s":"Üretim faktörlerini, belirlediği müşterisine değer üretecek şekilde kullanarak onun istediği ürünü, ödeyebileceği fiyattan, istediği yerde ve zamanda sunma şeklini kapsayan işletme mantığına ne ad verilir?","c":["İş modeli","İş süreci modeli","İş stratejisi","İş politikası","İş taktiği"],"d":0,"a":"İş modeli 'başarısı kanıtlanmış bir iş yapış şekli'dir. İş süreci modeli değildir."},
-    {"id":"u3-02","u":3,"s":"İş modelini stratejiden ayıran temel özellik hangisidir?","c":["Taklit edilebilir olması","Eylem ve icra içermesi","Gizli olması","Sadece büyük işletmelerde bulunması","Yasal zorunluluk olması"],"d":0,"a":"Strateji eylem ve icra içerir. İş modeli ise işin bir sistem olarak nasıl çalıştığıyla ilgilidir."},
-    {"id":"u3-03","u":3,"s":"Aşağıdakilerden hangisi iş modelinde iç içe geçmiş dört bileşenden biri değildir?","c":["Rakipler","Müşteri Değer Önermesi","Kâr Formülü","Kilit Kaynaklar","Kilit Süreçler"],"d":0,"a":"İş modelinin dört bileşeni CVP, Kâr Formülü, Kilit Kaynaklar ve Kilit Süreçlerdir."},
-    {"id":"u3-04","u":3,"s":"Müşteriye sunulan değeri doğru şekilde formüle eden ifade hangisidir?","c":["Değer = Fayda / Fiyat","Değer = Fayda x Fiyat","Değer = Fiyat / Fayda","Değer = Fayda – Fiyat","Değer = Fayda + Fiyat"],"d":0,"a":"Değer üretimi hem müşteriyi hem işletmeyi kapsayacak şekilde çift yönlü olmalıdır."},
-    {"id":"u3-05","u":3,"s":"Müşteri değer önermesinin kârlı bir şekilde sunulabilmesi için gerekli olan insanlar, teknoloji, tesisler, kanallar, markalar gibi varlıklar hangi bileşeni oluşturur?","c":["Kilit kaynaklar","Kilit süreçler","Kâr formülü","Gelir modeli","Marka sinyali"],"d":0,"a":"Kaynaklar, değerin müşteriye ve firmaya nasıl sunulacağını belirler."},
-    {"id":"u3-06","u":3,"s":"------- operasyonel ve idari süreçler şeklinde ikiye ayrılır. Boşluğa hangisi gelir?","c":["Kilit süreçler","Kilit kaynaklar","Kâr formülü","Müşteri değer önermesi","İş planı"],"d":0,"a":"Kilit süreçler tasarım, pazarlama, üretim, bütçeleme gibi sürekli tekrarlanan işleri ve şirket normlarını kapsar."},
-    {"id":"u3-07","u":3,"s":"Aşağıdakilerden hangisi kâr formülünün alt bileşenlerinden biri değildir?","c":["Marka sinyali","Maliyet","Kâr marjı","Gelir modeli","Kaynak hızı"],"d":0,"a":"Kâr formülünün alt bileşenleri maliyet, kâr marjı, gelir modeli ve kaynak hızıdır."},
-    {"id":"u3-08","u":3,"s":"Bir markanın yönetimi ve gücünü oluşturan 'altın üçgen' unsurları hangileridir?","c":["İş modeli, ürün, marka sinyali","Fiyat, dağıtım, tutundurma","Ürün, dış kaynak, marka sinyali","İş planı, eylem planı, bütçe","Müşteri, rakip, tedarikçi"],"d":0,"a":"Eski ürün ve eski iş modeliyle ne kadar marka sinyali gönderilse de marka güçlenmez."},
-    {"id":"u3-09","u":3,"s":"İş modeli oluşturulurken soruların gruplandığı başlıklardan biri değildir?","c":["Bütçe","Müşteri","Değer üretme","Farklılaşma","Kapsam"],"d":0,"a":"Başlıklar Müşteri, Değer Üretme, Farklılaşma (stratejik durum) ve Kapsamdır."},
-    {"id":"u3-10","u":3,"s":"'Müşteri için hangi değeri üretmeliyim?' sorusu iş modelinin hangi başlığına aittir?","c":["Değer üretme","Müşteri","Kapsam","Farklılaşma","Kilit kaynaklar"],"d":0,"a":"'Benim müşterim kim?' veya 'Hangi müşteri grupları kâr sağlar?' gibi sorular ise Müşteri başlığına aittir."},
-    {"id":"u3-11","u":3,"s":"İş modelinin girişimcilik süreçleri içindeki yeri için hangisi doğrudur?","c":["İş planından önce gelir.","İş planından sonra gelir.","Deneme üretiminden sonra yapılır.","Fizibiliteden bağımsızdır.","Yalnızca büyük şirketler için gereklidir."],"d":0,"a":"İş planı geliştirmek önce bir iş modelinin kurulmasına bağlıdır."},
-    {"id":"u3-12","u":3,"s":"Araştırmalara göre inovasyon türleri arasında en öncelikli olan hangisidir?","c":["İş modeli inovasyonu","Ürün inovasyonu","Süreç inovasyonu","Pazarlama inovasyonu","Örgütsel inovasyon"],"d":0,"a":"Tek başına ürün inovasyonu başarılı olmaz. Mevcut iş modeli uygun değilse iş modeli inovasyonu gerekir."},
-    {"id":"u3-13","u":3,"s":"Girişimcilik süreçlerinin sıralaması hangisidir?","c":["Arama → Seçme → Uygulamaya hazırlama → Uygulama","Seçme → Arama → Uygulama → Hazırlama","Uygulama → Arama → Seçme → Hazırlama","Hazırlama → Seçme → Arama → Uygulama","Arama → Uygulama → Seçme → Hazırlama"],"d":0,"a":"Uygulama aşaması yatırımı, piyasaya çıkışı, ölçmeyi, değerlendirmeyi, öğrenmeyi ve tekrar aramayı kapsar."},
-    {"id":"u3-14","u":3,"s":"Girişimcilikte yaratıcılığın en fazla kullanıldığı ve girişimcilik ruhunun tetiklendiği aşama hangisidir?","c":["İş fikri arama ve bulma","İş fikrini seçme","Uygulamaya hazırlama","Uygulama","Değerlendirme"],"d":0,"a":"Bu aşama iç ve dış değişimden gelen sinyalleri (teknoloji, talep, pazar) algılamakla ilgilidir."},
-    {"id":"u3-15","u":3,"s":"Aşağıdakilerden hangisi yaşayan bir işletmede iş fikri arama ve bulmada kullanılan tekniklerden biri değildir?","c":["Kâr dağıtım analizi","GZFT analizi","PEST analizi","Senaryo analizi","Öncü kullanıcılar"],"d":0,"a":"Teknikler GZFT, öncü kullanıcılar, öngörü ve yol haritaları, PEST, senaryo, süreç ve temel yetenek analizidir."},
-    {"id":"u3-16","u":3,"s":"Girişimcinin amaçlarına ulaşmasının önünde engel olup olmadığının araştırıldığı, iş fikirlerinin adeta sınavdan geçtiği aşama hangisidir?","c":["Yapılabilirlik (fizibilite)","İş planı","Eylem planı","Deneme üretimi","Beyin fırtınası"],"d":0,"a":"Fizibilitede pazar, teknolojik, finansal, örgütsel ve yasal araştırmalar yapılır."},
-    {"id":"u3-17","u":3,"s":"Fizibilite çalışmalarında işletmenin nereye kurulacağı konusunda da bilgi veren araştırma hangisidir?","c":["Pazar araştırması","Yasal araştırma","Örgütsel araştırma","Finansal araştırma","Teknolojik araştırma"],"d":0,"a":"Pazar araştırması ürün veya hizmetin pazar durumunu inceler."},
-    {"id":"u3-18","u":3,"s":"Öz kaynak ile dış kaynak oranının ortaya çıktığı fizibilite araştırması hangisidir?","c":["Finansal/ekonomik araştırma","Pazar araştırması","Teknolojik araştırma","Örgütsel araştırma","Yasal araştırma"],"d":0,"a":"Gerekli finansman miktarı ve kaynakları da bu araştırmada belirlenir."},
-    {"id":"u3-19","u":3,"s":"Kârlı görünse de mevcut yasal yapıya uygun olmadığı için tefecilik gibi bir iş fikrinin elendiği araştırma hangisidir?","c":["Yasal araştırma","Pazar araştırması","Finansal araştırma","Örgütsel araştırma","Teknolojik araştırma"],"d":0,"a":"Yasal olmayan bir iş fikri fizibil değildir."},
-    {"id":"u3-20","u":3,"s":"Aşağıdakilerden hangisi iş planının özelliklerinden biri değildir?","c":["Vergi denetiminde kullanılan bir belge olması","30-40 sayfalık bir doküman olması","Girişimcinin işletmesi hakkında objektif olmasını sağlaması","Riskleri kâğıt üzerinde görme olanağı vermesi","Dış yatırımcılarla iletişimi sağlaması"],"d":0,"a":"İş planı odaklanmayı sağlar ve güçlü varsayımlara dayanan bir önermedir. Vergi belgesi değildir."},
-    {"id":"u3-21","u":3,"s":"İş planındaki işlerin ne zaman, kim tarafından, ne kadar sürede yapılacağını gösteren iş takvimi hangisidir?","c":["Eylem planı","Fizibilite raporu","Kâr formülü","Tasarım brifi","Ön proje"],"d":0,"a":"Eylem planı iş planının sonunda yer alır. İkisi birlikte iş fikrini uygulamaya hazırlar."},
-    {"id":"u3-22","u":3,"s":"En çok zaman ve paranın harcandığı, son aşamasında deneme üretiminin yapıldığı girişimcilik süreci hangisidir?","c":["İş fikrini uygulama","İş fikri arama","İş fikrini seçme","Uygulamaya hazırlama","Fizibilite"],"d":0,"a":"Girişimci iş fikri için ilk kez bu aşamada para harcamaya başlar."},
-    {"id":"u3-23","u":3,"s":"Bir iş fikrinin başarılı olması için sağlaması gereken kriterlerden hangisi yanlış verilmiştir?","c":["Yüksek risk taşıması","Müşteriye fayda sağlaması","Rekabet avantajı getirmesi","Paydaşlara ve bize kazanım sağlaması","Bir ihtiyacı gidermesi"],"d":0,"a":"Üç kriter vardır: müşteriye fayda, rekabet avantajı, paydaş kazanımı."},
-    {"id":"u3-24","u":3,"s":"Yenilikçi firmaların birbirine benzemek yerine farklılaşarak yeni pazarlar yaratıp yoğun rekabetten sıyrılmasını öngören strateji hangisidir?","c":["Mavi okyanus stratejisi","Kırmızı okyanus stratejisi","Maliyet liderliği","Taklit stratejisi","Odaklanma stratejisi"],"d":0,"a":"Rekabetten kaçmanın en iyi yolu farklı olmaktır."},
-    {"id":"u3-25","u":3,"s":"Rönesans'ın başlangıcında farklı insanların güçlü bağlar kurmasıyla farklılıkların kesişip yenilik doğurmasını anlatan kavram hangisidir?","c":["Medici etkisi","Mavi okyanus","Kelebek etkisi","Pareto ilkesi","Yıkıcı yaratıcılık"],"d":0,"a":"Bu kavram, fikir yaratma yollarından 'ilişkilendirme' ile ilgilidir."},
-    {"id":"u3-26","u":3,"s":"'İşin en zor ve önemli tarafı doğru cevapları değil, doğru soruları bulmaktır' sözü kime aittir ve hangi fikir yaratma yoluyla ilgilidir?","c":["Peter Drucker – Sorgulama","Steve Wozniak – Gözlemleme","Schumpeter – Deney yapma","Cantillon – Ağ kurma","Weber – İlişkilendirme"],"d":0,"a":"Girişimcilikteki en önemli sorulardan biri 'Neden olmasın?' sorusudur."},
-    {"id":"u3-27","u":3,"s":"Aşağıdakilerden hangisi iş fikri oluşturulurken sorulması gereken üç sorudan biri değildir?","c":["Rakibimiz bunu yapıyor mu?","Müşteri bunu talep edecek mi?","Bunu üretebilir miyiz?","Bundan para kazanacak mıyız?","Hiçbiri, hepsi sorulmalıdır."],"d":0,"a":"Üç soru talep, üretilebilirlik ve kârlılık üzerinedir."},
-
-    {"id":"u4-01","u":4,"s":"Tasarım (design) sözcüğü, 'işaret etmek' anlamına gelen hangi kökten gelmektedir?","c":["Signum","Projeter","Designa","Forma","Tasar"],"d":0,"a":"İngilizcede design, Fransızcada projeter karşılığıdır. Türkçede 'tasar' kökünden 'tasarı' türemiştir."},
-    {"id":"u4-02","u":4,"s":"Nesnelerin, süreçlerin, hizmetlerin ve bunların sistemlerinin çok yönlü niteliklerini bütün yaşam döngüleri içine yerleştirmeyi hedefleyen yaratıcı faaliyet hangisidir?","c":["Tasarım","Üretim","Teknoloji","Fayda","Ürün"],"d":0,"a":"Tasarımın üç dikkat çeken yönü vardır: somut çıktı, yaratıcı faaliyet ve bilginin somut çıktıya dönüştüğü bir süreç olması."},
-    {"id":"u4-03","u":4,"s":"Zihinsel altyapı, bilgi araştırması ve yardımcı olabilecek önceki deneyimler, yaratıcı davranış modelinin hangi aşamasında yer alır?","c":["Hazırlık","İlk kavrayış","Kuluçka","Aydınlanma","Doğrulama"],"d":0,"a":"Model sırasıyla İlk kavrayış, Hazırlık, Kuluçka, Aydınlanma ve Doğrulamadan oluşur. İki yıl sınavda çıktı."},
-    {"id":"u4-04","u":4,"s":"Test etme ve fikrin uygulanması yaratıcı davranış modelinin hangi aşamasıdır?","c":["Doğrulama","Aydınlanma","Kuluçka","Hazırlık","İlk kavrayış"],"d":0,"a":"Doğrulama modelin son aşamasıdır."},
-    {"id":"u4-05","u":4,"s":"İcat ile inovasyon arasındaki farka ilişkin hangisi doğrudur?","c":["İnovasyon icadı ortaya çıkarıp geniş kullanımını sağlamaktır ve birçok kişinin uzun süreli katkısını gerektirir.","İcat birçok kişinin katkısını gerektirir.","İnovasyon tek bir bireyin ilhamına dayanır.","İcat ile inovasyon aynı kavramdır.","İnovasyon yalnızca yeni bir şey icat etmektir."],"d":0,"a":"Ampul ve post-it gibi ürünler bu duruma örnektir."},
-    {"id":"u4-06","u":4,"s":"Ürün geliştirmede genellikle pazarı izleyen ya da pazara sonradan girenler tarafından uygulanan strateji hangisidir?","c":["Emprovizasyon (doğaçlama)","Mavi okyanus","Öncülük","Farklılaşma","Yıkıcı yaratıcılık"],"d":0,"a":"Emprovizasyon, ürün geliştirmede kullanılan bir stratejidir."},
-    {"id":"u4-07","u":4,"s":"Rothwell'e göre incelenen, test edilen, değerlendirilen ve geliştirilen maket, model ya da son tasarımın başlangıç versiyonunun üretildiği tasarım süreci basamağı hangisidir?","c":["Prototip ve test","Kavram geliştirme","Detaylı tasarım","Tasarım brifi","Tasarım spesifikasyonları"],"d":0,"a":"İki yıl üst üste sınavda çıktı."},
-    {"id":"u4-08","u":4,"s":"Aşağıdakilerden hangisi Walsh ve arkadaşlarının ortaya koyduğu tasarımın 4C'sinden biri değildir?","c":["Belirsizlik","Yaratıcılık (Creativity)","Karmaşıklık (Complexity)","Uzlaşma (Compromise)","Seçim (Choice)"],"d":0,"a":"Tasarımın 4C'si Creativity, Complexity, Compromise ve Choice'tur."},
-    {"id":"u4-09","u":4,"s":"Tasarım sürecindeki en önemli aşamalardan biri değildir?","c":["Fiyat listesinin hazırlanması","Tasarım brifinin hazırlanması","Kavram geliştirme","Detaylı tasarım","Son çıktıların değerlendirilmesi"],"d":0,"a":"Tasarım, brifteki amaçlarla birlikte pazar performansına göre değerlendirilmelidir."},
-    {"id":"u4-10","u":4,"s":"Aşağıdakilerden hangisi ürün geliştirmenin ilk basamağı olan 'fırsatın anlaşılması' faaliyetlerinden biri değildir?","c":["Fonksiyonel modelleme","Bir vizyon geliştirme","Pazar fırsat analizi","Müşteri ihtiyaç analizi","Rekabet analizi"],"d":0,"a":"Fonksiyonel modelleme ikinci aşama olan 'kavram geliştirme'ye aittir. İki yıl sınavda çıktı."},
-    {"id":"u4-11","u":4,"s":"Portfolyo planlama, fonksiyonel modelleme, ürün yapısının geliştirilmesi ve kavram mühendisliği ürün geliştirmenin hangi aşamasındadır?","c":["Bir kavram geliştirilmesi","Fırsatın anlaşılması","Kavramın uygulanması","Pazara sürme","Değerlendirme"],"d":0,"a":"Ürün geliştirme üç aşamadan oluşur: Fırsatın anlaşılması, Kavram geliştirme ve Kavramın uygulanması."},
-    {"id":"u4-12","u":4,"s":"Şekillendirme, fiziksel ve analitik modelleme, X için tasarım ve sağlam tasarım ürün geliştirmenin hangi aşamasındadır?","c":["Kavramın uygulanması","Fırsatın anlaşılması","Bir kavram geliştirilmesi","Tasarım brifi","Uyarıcı"],"d":0,"a":"Bu son aşamadaki modelleme çalışmasının amacı, müşteri isteklerine dayanan performans ölçütlerine göre en iyi tasarım şeklini belirlemektir."},
-    {"id":"u4-13","u":4,"s":"Ürün geliştirme sürecinin son aşamasında yapılan modelleme çalışmasının temel amacı nedir?","c":["Müşteri isteklerini yansıtan performans ölçütlerine göre en iyi tasarım şeklini belirlemek","Rakiplerin reklamlarını analiz etmek","Satış sonrası hizmetleri planlamak","Fiyatlandırma stratejisini belirlemek","Tasarım sürecini durdurmak"],"d":0,"a":"Bu modelleme, kavramın uygulanması aşamasında yer alır."},
-    {"id":"u4-14","u":4,"s":"Aşağıdakilerden hangisi stratejinin dört temel amacından biri değildir?","c":["Riskleri tamamen ortadan kaldırmak","Yön belirlemek","Yoğun çaba sarf etmek","Tutarlılık sağlamak","Esnekliği sağlamak"],"d":0,"a":"Stratejinin genel amacı uzun dönem rekabet avantajını tanımlamak ve güvence altına almaktır."},
-    {"id":"u4-15","u":4,"s":"Aşağıdakilerden hangisi tasarımcının rolünün stratejik önemini gösteren ve dikkat etmesi gereken konulardan biri değildir?","c":["Herkesin aynı fikirde olmasını sağlaması","Herkesi dinleyip fikir almaya çalışması","Düşünülmeyeni düşünmesi","Diğer çalışanlarla iyi ilişkiler kurması","Koşulların değişimine göre esnek olması"],"d":0,"a":"Tasarımcı fikir uyuşmazlıklarıyla mücadele etmeyi öğrenmelidir. Herkesi aynı fikre getirmek bu yedi faktörden biri değildir."},
-    {"id":"u4-16","u":4,"s":"Tasarımcıların fırsat kapılarını açtığı üç rolden biri değildir?","c":["Muhasebe kayıtlarını denetlemek","Yöneticilerin ufkunu açmak","Fikirleri ortaya çıkarıp gerçekleştirmek (prototip yapımı)","Fikirleri için mücadele edip karar sürecine farklılık getirmek","Hiçbiri, hepsi tasarımcının rolüdür."],"d":0,"a":"Tasarımcının üç rolü ufuk açmak, fikirleri gerçekleştirmek ve fikirleri için mücadele etmektir."},
-    {"id":"u4-17","u":4,"s":"İşletme fiyatı ön plana çıkaran bir strateji izliyorsa tasarımcı ne yapmalıdır?","c":["Ürün tasarımında maliyet avantajı sağlayacak çalışmalar yapmalıdır.","Farklılaşmayı yaratacak lüks ürünler tasarlamalıdır.","Yalnızca hedef pazar bölümüne odaklanmalıdır.","Ambalajı tamamen kaldırmalıdır.","Tasarımı dış kaynağa bırakmalıdır."],"d":0,"a":"Farklılaşma stratejisinde farklılaşma yaratılır, odaklanma stratejisinde hedef pazar bölümünün istekleri anlaşılır."},
-    {"id":"u4-18","u":4,"s":"Rekabet stratejisinin bir arada tutması gereken üç eleman hangileridir?","c":["Üstün değer yaratma, yeterli müşteri kazanma, maliyetlerin yönetimi","Ürün, fiyat, dağıtım","Yön, çaba, tutarlılık","Vizyon, misyon, hırs","Pazar, teknoloji, finans"],"d":0,"a":"Tasarım tarzı başarılı bir rekabet stratejisini garanti etmez ama ona destek olur."},
-    {"id":"u4-19","u":4,"s":"Gorb ve Dumas'a göre tasarım sürecini etkileyen kararlar veren, ancak tasarımcı olmayan kişilere ne ad verilir?","c":["Sessiz tasarımcı","Gizli tasarımcı","Dış tasarımcı","Kavram mühendisi","Tasarım yöneticisi"],"d":0,"a":"Gorb ve Dumas bu kavramları 'sessiz tasarım' ve 'sessiz tasarımcı' olarak adlandırır."},
-    {"id":"u4-20","u":4,"s":"Tasarım süreci işletme profilinin merkezindedir. Aşağıdakilerden hangisi bu profilin görsel elemanlarından biri değildir?","c":["Finansal tablolar","Ürün tasarımı","Bilgi tasarımı (logo, broşür, üniforma)","Çevre tasarımı (ofis, fabrika, satış noktası)","Tutum (müşteriyle ilişkiler)"],"d":0,"a":"İşletme profilinin dört görsel elemanı ürün, bilgi, çevre ve tutumdur."},
-    {"id":"u4-21","u":4,"s":"Pazarlamanın tasarım sürecine dahil olduğu üç önemli alandan biri değildir?","c":["Muhasebe denetimi","Pazar araştırması","Tasarım kaynağı","Tasarım brifinin hazırlanması","Hiçbiri, hepsi bu alanlardandır."],"d":0,"a":"Bu üç alan pazar araştırması, tasarım kaynağı ve tasarım brifidir."},
-    {"id":"u4-22","u":4,"s":"Aşağıdakilerden hangisi iyi bir tasarım brifinde genellikle yer almaz?","c":["Çalışanların maaş bordroları","İşletme altyapısı","Tasarım problemi","Müşteri ve pazar bilgisi","Öngörülen zaman"],"d":0,"a":"İyi bir brifte bunlara ek olarak işletme stratejisi ve brifle ilişkisi de yer alır."},
-    {"id":"u4-23","u":4,"s":"Tasarım ile pazarlama karmasının (4P) ilişkisi için hangisi doğrudur?","c":["Tasarım uzmanlığı 4P'nin her bir elemanında bulunur.","Tasarım yalnızca ürünle ilgilidir.","Tasarımın dağıtıma etkisi yoktur.","Fiyat tasarımdan bağımsızdır.","Promosyon görselliğe dayanmaz."],"d":0,"a":"Örneğin paketleme şekli depolamayı ve dağıtımı (yer) da etkiler."},
-    {"id":"u4-24","u":4,"s":"Ürün başarısızlığının genellikle nedeni olarak gösterilmeyen durum hangisidir?","c":["Fikirlerin yetersizliği","Tasarımın tam finanse edilememesi","Pazarlama yanlışları","Hedef pazar ve dağıtım kanalları hakkında bilgi eksikliği","Üretim tekniklerinin yetersizliği"],"d":0,"a":"Kitaba göre ürün başarısızlığı genellikle fikir yetersizliğinden kaynaklanmaz."},
-    {"id":"u4-25","u":4,"s":"Tasarım süreci kararlarına tedarikçilerin dahil edilmesi için hangisi doğrudur?","c":["Sürecin etkinliğine olumlu katkı sağlar.","Süreci yavaşlattığı için önerilmez.","Gizliliği bozduğu için yasaktır.","Yalnızca hizmet işletmelerinde yapılır.","Tasarımcının tekelini güçlendirir."],"d":0,"a":"Tasarım kararları tasarımcının tekelinde olmamalı, tüm fonksiyonların katılımıyla alınmalıdır."},
-    {"id":"u4-26","u":4,"s":"Yaratıcılığın tetiklenmesinde grup içi iletişimin bireysel yaratıcılığa göre daha etkili olmasının en önemli nedeni nedir?","c":["Farklı mesleklerden insanların farklı tecrübelerinin yarattığı farklı bakış açıları","Grupta kararların daha hızlı alınması","Bireylerin sorumluluktan kaçabilmesi","Hiyerarşinin güçlenmesi","Maliyetlerin düşmesi"],"d":0,"a":"İşletmeler yaratıcılığı tetikleyecek atmosferi ve araçları sağlamalıdır."}
-  ]
+ "id": "gik",
+ "ad": "Girişimcilik ve İş Kurma",
+ "kod": "İŞL203U",
+ "sinav": "Ara sınav: 20 soru, Ünite 1-4",
+ "uniteler": [
+  {
+   "no": 1,
+   "ad": "Girişimcilik Kavramı, Çeşitleri ve Etik",
+   "kartlar": [
+    [
+     "Terimin kökeni",
+     "Terimi ilk kez 1730'larda Fransız Richard Cantillon kullandı. Fransızca 'entreprendre' fiilinden 'entrepreneur' türedi. Kavramın temeli Endüstri Devrimi'ne dayanır. Eş anlamlısı: müteşebbislik."
+    ],
+    [
+     "Girişimciliğin yapı taşları",
+     "Fırsatları görme, yenilikçilik, risk alma ve harekete geçme. Eylem yoksa girişimcilik olmaz. Riskten kaçınmak tanımda yer almaz, statüko da yer almaz."
+    ],
+    [
+     "Alt süreçler",
+     "Arama, seçme, uygulama, değerlendirme."
+    ],
+    [
+     "Girişimcinin özellikleri",
+     "Zekâ, enerji, deneyim, girişimcilik ruhu, rasyonel davranış yetisi, motivasyon. Bu özellikler kalıcıdır. Girişimci aynı zamanda inovasyon lideridir ve gücünü özgürlükten alır."
+    ],
+    [
+     "Mitler (yanlış bilinenler)",
+     "Sermayesi olan herkes başarır. X'i taklit eden de kazanır. Okulda başarısız olan girişimcilikte de başarısız olur. İş fikri olan herkes girişimci olabilir. İflas yüz kızartıcı suçtur. Girişimci kumarbazdır."
+    ],
+    [
+     "Kapsam bakımından",
+     "Dış (genel, başlangıç) girişimcilik: yeni bir işletme ya da örgüt kurmak. İç (kurum içi) girişimcilik: mevcut bir işletmede yapılan yenilikleri ticari hale getirmek."
+    ],
+    [
+     "İç girişimci ile dış girişimci",
+     "Benzerlikler: fırsat kovalama, risk alma, kaynakları verimli kullanma, doğrudan katılım (temsilcilik yoluyla değil). Farklar: iç girişimci fon bulmakta daha rahattır, riski kariyeri ve istihdamıyla ilgilidir, şirketteki engellerle uğraşır. Dış girişimci pazardaki engellerle uğraşır."
+    ],
+    [
+     "İçerik bakımından",
+     "Ekonomik (ticari) girişimcilik: sahibine kâr, müşterisine katma değer sağlar, getirisi kârdır. Sosyal girişimcilik: getirisi sosyal faydadır, temeli 'aldığından fazlasını vermek'tir. 2006 Nobel Barış Ödülü: Muhammed Yunus (Bangladeş)."
+    ],
+    [
+     "Kadın ve genç girişimcilik",
+     "Türkiye'de yaklaşık 1,3 milyon erkek, 80 bin kadın girişimci var. Kadınların işgücüne katılımı: Türkiye %26, AB %55, dünya %46. Türkiye'deki girişimcilerin %80'i üniversite mezunu değil."
+    ],
+    [
+     "Geleneksel ve yeni girişimcilik",
+     "Geleneksel: sorunları mevcut ürün, hizmet ve iş anlayışıyla çözer, büyüme hızı düşüktür. Yeni: inovasyona dayanır, finansmanı ve hedefi küreseldir, bilim ve teknolojiye dayanır, işsizliği daha iyi çözer."
+    ],
+    [
+     "Etik ve itibar",
+     "İş fikri kişinin öz malıdır, fikri mülkiyet hakkıyla korunur. Etik dışı yollardan kazananlar itibarı düşürür. İflas hukuku düzenlenirse gerçek girişimci sözde girişimciden ayrılır."
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Ekonomik, Toplumsal ve Kültürel Temeller",
+   "kartlar": [
+    [
+     "KOBİ'ler",
+     "KOBİ'ler tüm işletmelerin %99,3'ünü, istihdamın %76,7'sini oluşturur."
+    ],
+    [
+     "Neden popüler oldu?",
+     "1) İstihdam sorununun artması. 2) Yeni ekonominin güçlenmesiyle değişen ekonomik yapı. 3) Ekonomi ve işletme alanındaki teorik gelişmeler ve girişimciliğin genel kabulü. Dünya Girişimcilik Platformu'nun 29 ülkelik araştırması: girişimciliği yüksek ülkeler ortalamanın üzerinde büyüyor."
+    ],
+    [
+     "Üretime 3 katkı",
+     "1) Kaynakları yeni bir tarzda birleştirip kullanılmayan faktörleri devreye sokar. 2) Mevcut araç ve girdileri farklı şekillerde kullanıp üretimi artırır. 3) Yeni düşüncelerin yaratılmasını, yayılmasını ve uygulanmasını hızlandırır."
+    ],
+    [
+     "19. yüzyıl ve öncesi",
+     "Marco Polo, risk sermayesinin ilk örneğidir (kârın %75'i sermayedara, %25'i tüccara). Orta çağda girişimci risk üstlenmez, kamu kaynaklarını kullanırdı; tipik örnek din görevlileridir. 17. yüzyılda risk ile girişimci arasındaki bağ kuruldu (devletle sabit fiyatlı anlaşma). 18. yüzyılda sanayileşmeyle girişimci sermaye sağlayıcıdan ayrıldı."
+    ],
+    [
+     "20. yüzyıl",
+     "Girişimci yöneticiden ayrılmıyor. Kişisel çıkarı için işletme yöneten kişi olarak görülüyor. En önemli işlevi yenilik yaratmak."
+    ],
+    [
+     "Fransız ekolü ve Cantillon",
+     "Cantillon, Say, Turgot, Quesnay, Beaudeu. Girişimciliğin ekonomideki rolüne dair ilk düşünceleri Cantillon ortaya attı. Cantillon'a göre üç grup: kaynak sahipleri, girişimciler (aktif olanlar), istihdam edilen profesyoneller."
+    ],
+    [
+     "Üç ekol",
+     "Alman (Thünen, Schumpeter, Baumol): değişim, reform, devrim; potansiyel yaratma. Neoklasik (Marshall, Say, Knight): piyasa dengesi; risk alan kapitalist, yönetici. Avusturya (Menger, Mises, Kirzner): kâr fırsatı yakalama; potansiyeli gerçekleştirme."
+    ],
+    [
+     "Say ve Schumpeter",
+     "J.B. Say: girişimcilik dördüncü üretim faktörüdür. Schumpeter: yıkıcı yaratıcılık; girişimci ekonomik büyümenin en önemli aktörüdür."
+    ],
+    [
+     "Girişimci kişiliği",
+     "Başarı ihtiyacı, risk üstlenme, yüksek kontrol, yenilikçilik, hayal gücü ve vizyon, esneklik, başarısızlığı kabul etmeme. Üç temel özellik: vizyon, misyon, hırs. Güçlü sezgiler ve iyi gözlemcilik."
+    ],
+    [
+     "Batı ve Doğu iş kültürü",
+     "Batı: bireysellik. Risk alan, hiyerarşik sistemle çalışan, yenilikçi, yüksek bireysellik, hatalardan ders çıkaran, bağımsız. Doğu: aile ve grup, düşük bireysellik. İş bir sorumluluk ve ödevdir; statü, imaj, itibar, şeref önemlidir; başarısızlık saygınlık kaybıdır."
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "İş Modeli, Girişimcilik Süreçleri ve İş Fikri",
+   "kartlar": [
+    [
+     "İş modeli",
+     "Başarısı kanıtlanmış bir iş yapış şeklidir. Müşteriye istediği ürünü, ödeyebileceği fiyattan, istediği yerde ve zamanda sunma mantığıdır. İş süreci modeli değildir. Taklit edilebilir olduğu için stratejiden ayrılır."
+    ],
+    [
+     "İş modeli soru başlıkları",
+     "Müşteri, Değer Üretme, Farklılaşma (stratejik durum), Kapsam."
+    ],
+    [
+     "Altın üçgen (marka gücü)",
+     "İş modeli + Ürün + Marka sinyali"
+    ],
+    [
+     "4 bileşen",
+     "Müşteri Değer Önermesi (CVP), Kâr Formülü (maliyet, kâr marjı, gelir modeli, kaynak hızı), Kilit Kaynaklar, Kilit Süreçler (operasyonel ve idari). Rakipler bu bileşenlerden biri değildir."
+    ],
+    [
+     "Değer formülü",
+     "Değer = Fayda / Fiyat"
+    ],
+    [
+     "Sıralama",
+     "İş modeli iş planından önce gelir. En öncelikli inovasyon türü iş modeli inovasyonudur."
+    ],
+    [
+     "Girişimcilik süreçleri",
+     "1) İş fikri arama ve bulma: yaratıcılığın en çok kullanıldığı safha. 2) Seçme. 3) Uygulamaya hazırlama: iş planı ve eylem planı. 4) Uygulama: en çok zaman ve paranın harcandığı aşama, sonunda deneme üretimi yapılır."
+    ],
+    [
+     "Fikir arama teknikleri",
+     "GZFT, öncü kullanıcılar, öngörü ve yol haritaları, PEST, senaryo analizi, süreç analizi, temel yetenek analizi."
+    ],
+    [
+     "Fizibilite araştırmaları",
+     "Pazar (işletmenin nereye kurulacağını da gösterir), teknolojik, finansal/ekonomik (öz kaynak / dış kaynak oranı), örgütsel, yasal (tefecilik kârlı olabilir ama yasal değildir)."
+    ],
+    [
+     "İş planı",
+     "30-40 sayfalık bir belgedir. Riskleri kâğıt üzerinde gösterir, girişimcinin objektif olmasını ve yatırımcıyla iletişim kurmasını sağlar, odaklanmaya yardım eder. Vergi denetimi belgesi DEĞİLDİR. Eylem planı bir iş takvimidir."
+    ],
+    [
+     "İş fikrinin 3 kriteri",
+     "Müşteriye fayda sağlamalı, rekabet avantajı getirmeli, paydaşlara ve bize kazanım sağlamalı. Sorulacak 3 soru: Talep edilecek mi? Üretebilir miyiz? Para kazanacak mıyız?"
+    ],
+    [
+     "Fikir yaratma yolları",
+     "İlişkilendirme (Medici etkisi), sorgulama (Drucker; 'Neden olmasın?'), gözlemleme, deney yapma (prototip), ağ kurma. Mavi okyanus stratejisi: yeni pazar yaratıp rekabetten sıyrılmak."
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Girişimcilikte Tasarım",
+   "kartlar": [
+    [
+     "Kelime kökeni",
+     "İngilizce design, Fransızca projeter. Latince 'signum' (işaret etmek) kökünden gelir. Türkçesi 'tasar' kökünden türeyen 'tasarı'dır."
+    ],
+    [
+     "Tasarım tanımı",
+     "Nesnelerin, süreçlerin, hizmetlerin ve bunların sistemlerinin çok yönlü niteliklerini bütün yaşam döngüleri içine yerleştirmeyi hedefleyen yaratıcı faaliyet."
+    ],
+    [
+     "Yaratıcılık modeli (5 aşama)",
+     "İlk kavrayış → Hazırlık (zihinsel altyapı, bilgi araştırması, önceki deneyimler) → Kuluçka → Aydınlanma → Doğrulama (test etme ve fikri uygulama)."
+    ],
+    [
+     "İcat ve inovasyon",
+     "İcat bireyin yeteneğine ve ilhamına dayanır. İnovasyon icadı yaygın kullanıma sokmaktır ve çok kişinin uzun süreli katkısını gerektirir (ampul, post-it). Emprovizasyon (doğaçlama) pazarı izleyenlerin ya da sonradan girenlerin stratejisidir."
+    ],
+    [
+     "Rothwell'e göre tasarım süreci",
+     "Uyarıcı → Kavram geliştirme → Proje planlama → Tasarım brifi → Tasarım yeteneği kaynağı → Kavram tasarımı → Spesifikasyonlar → Kavram geliştirme → Prototip ve test (maket ya da modelin üretilip test edildiği aşama) → Detaylı tasarım → Pazar / teknik geliştirme → Pazara sürme → Değerlendirme → Destek → Yeniden inovasyon."
+    ],
+    [
+     "En önemli aşamalar",
+     "Tasarım brifinin hazırlanması, kavram geliştirme, detaylı tasarım, son çıktıların değerlendirilmesi."
+    ],
+    [
+     "Walsh'ın 4C'si",
+     "Yaratıcılık (Creativity), Karmaşıklık (Complexity), Uzlaşma (Compromise), Seçim (Choice). Belirsizlik bunlardan biri DEĞİLDİR."
+    ],
+    [
+     "Ürün geliştirme (3 aşama)",
+     "1) Fırsatın anlaşılması: vizyon, pazar fırsat analizi, müşteri ihtiyaç analizi, rekabet analizi. 2) Kavram geliştirme: portfolyo planlama, fonksiyonel modelleme, ürün yapısı, kavram mühendisliği. 3) Kavramın uygulanması: şekillendirme, fiziksel ve analitik modelleme, X için tasarım, sağlam tasarım."
+    ],
+    [
+     "Strateji",
+     "4 amacı: yön belirlemek, yoğun çaba sarf etmek, tutarlılık, esneklik. Rekabet stratejisinin 3 elemanı: üstün değer yaratma, yeterli müşteri kazanma, maliyet yönetimi."
+    ],
+    [
+     "Tasarımcının rolü",
+     "3 rol: yöneticinin ufkunu açar, fikirleri gerçekleştirir (prototip), fikirleri için mücadele eder. 7 faktör: fikir lideri olabilmek, uyuşmazlıklarla mücadele, dikkat, herkesi dinlemek, düşünülmeyeni düşünmek, iyi ilişkiler, hızlı uyum. 'Herkesin aynı fikirde olmasını sağlamak' bu faktörlerden biri DEĞİLDİR."
+    ],
+    [
+     "Pazarlama ve tasarım",
+     "Tasarımın 4P'nin hepsinde yeri vardır. Gorb ve Dumas: 'sessiz tasarımcı', tasarımcı olmadığı halde tasarım kararlarını etkileyen kişidir. İşletme profilinin görsel elemanları: ürün, bilgi (logo, broşür), çevre (ofis, mağaza), tutum. Pazarlamanın tasarıma dahil olduğu 3 alan: pazar araştırması, tasarım kaynağı, tasarım brifi."
+    ],
+    [
+     "İyi bir tasarım brifi",
+     "İşletme altyapısı, işletme stratejisi ve brifle ilişkisi, tasarım problemi, müşteri ve pazar bilgisi, öngörülen zaman."
+    ]
+   ]
+  }
+ ],
+ "sorular": [
+  {
+   "id": "u1-01",
+   "u": 1,
+   "s": "Girişimcilik terimini ilk kez 1730'larda kullanan düşünür kimdir?",
+   "c": [
+    "Richard Cantillon",
+    "J.B. Say",
+    "Joseph Schumpeter",
+    "Adam Smith",
+    "Max Weber"
+   ],
+   "d": 0,
+   "a": "Terim, Fransızca 'entreprendre' fiilinden türetilmiştir."
+  },
+  {
+   "id": "u1-02",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimciliğin tanımında yer almaz?",
+   "c": [
+    "Riskten kaçınmak",
+    "Yenilik yapmak",
+    "Üretim faktörlerini bir araya getirmek",
+    "Fırsatları öngörmek",
+    "Sorunları fark etmek"
+   ],
+   "d": 0,
+   "a": "Girişimcilik risk almayı içerir. Tanımında risk alma, yenilik ve fırsat öngörme yer alır."
+  },
+  {
+   "id": "u1-03",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimciliğin tanımında yer alan unsurlardan biri değildir?",
+   "c": [
+    "Statüko",
+    "Risk alma",
+    "Fırsatları değerlendirme",
+    "Fırsatları öngörme",
+    "Yenilikçilik"
+   ],
+   "d": 0,
+   "a": "Statüko mevcut durumun korunması demektir. Girişimcilik ise değişimi ve yeniliği gerektirir."
+  },
+  {
+   "id": "u1-04",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimciliğin yapı taşlarından biri değildir?",
+   "c": [
+    "Bürokrasiye uyum",
+    "Fırsatları görme",
+    "Yenilikçilik",
+    "Risk alma",
+    "Harekete geçme"
+   ],
+   "d": 0,
+   "a": "Girişimciliğin yapı taşları fırsatları görme, yenilikçilik, risk alma ve harekete geçmedir."
+  },
+  {
+   "id": "u1-05",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimciliğin alt süreçlerinden biri değildir?",
+   "c": [
+    "Denetleme",
+    "Arama",
+    "Seçme",
+    "Uygulama",
+    "Değerlendirme"
+   ],
+   "d": 0,
+   "a": "Alt süreçler arama, seçme, uygulama ve değerlendirmedir."
+  },
+  {
+   "id": "u1-06",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimcide bulunması gereken özelliklerden biri değildir?",
+   "c": [
+    "Statükoya bağlılık",
+    "Zekâ",
+    "Enerji",
+    "Deneyim",
+    "Rasyonel davranış yetisi"
+   ],
+   "d": 0,
+   "a": "Girişimcide bulunması gereken özellikler zekâ, enerji, deneyim, girişimcilik ruhu, rasyonel davranış yetisi ve motivasyondur."
+  },
+  {
+   "id": "u1-07",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimcilerle ilgili yanlış bilinen düşüncelerden (mitlerden) biri değildir?",
+   "c": [
+    "Girişimci başarısızlıkta yeni bir yol arar.",
+    "Sermayesi olan herkes iş kurup başarılı olabilir.",
+    "İş fikri yaratabilen herkes girişimci olabilir.",
+    "İflas eden girişimci yüz kızartıcı suç işlemiştir.",
+    "Girişimciler kumarbazdır."
+   ],
+   "d": 0,
+   "a": "Başarısızlıkta yeni bir yol bulmak girişimcinin gerçek bir özelliğidir. Diğer seçenekler mittir."
+  },
+  {
+   "id": "u1-08",
+   "u": 1,
+   "s": "Kapsam bakımından girişimcilik hangi iki türe ayrılır?",
+   "c": [
+    "Dış (genel) girişimcilik ve iç girişimcilik",
+    "Ekonomik ve sosyal girişimcilik",
+    "Kadın ve genç girişimcilik",
+    "Geleneksel ve yeni girişimcilik",
+    "Bireysel ve kurumsal girişimcilik"
+   ],
+   "d": 0,
+   "a": "İçerik bakımından ise ekonomik (ticari) ve sosyal girişimcilik olarak ikiye ayrılır."
+  },
+  {
+   "id": "u1-09",
+   "u": 1,
+   "s": "Kurulmuş ve yaşayan bir işletmenin sınırları içinde yeni ürün, yönetim, pazarlama gibi alanlarda yapılan yeniliklerin ticari hale getirilmesine ne ad verilir?",
+   "c": [
+    "İç girişimcilik",
+    "Dış girişimcilik",
+    "Sosyal girişimcilik",
+    "Başlangıç girişimciliği",
+    "Geleneksel girişimcilik"
+   ],
+   "d": 0,
+   "a": "Buna kurum içi girişimcilik de denir. Bu sürece katkı veren çalışanlar iç girişimcidir."
+  },
+  {
+   "id": "u1-10",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi kendi işletmesini kuran girişimci ile iç girişimci arasındaki benzerliklerden biri değildir?",
+   "c": [
+    "Temsilcilik aracılığıyla katılım",
+    "Risk almaları",
+    "Kaynakları verimli kullanmaları",
+    "Fırsatları kovalamaları",
+    "İlişki ve iletişimde benzer olmaları"
+   ],
+   "d": 0,
+   "a": "İkisinin katılımı da temsilcilik yoluyla değil, doğrudandır."
+  },
+  {
+   "id": "u1-11",
+   "u": 1,
+   "s": "İç girişimci ile dış girişimci karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+   "c": [
+    "İç girişimci fon sağlama konusunda daha rahattır.",
+    "İç girişimci pazardaki engellerle uğraşır.",
+    "Dış girişimcinin riski yalnızca kariyeriyle ilgilidir.",
+    "İç girişimci risk almaz.",
+    "Dış girişimci şirket içi engellerle uğraşır."
+   ],
+   "d": 0,
+   "a": "İç girişimcinin riski kariyeri ve istihdamıyla ilgilidir, şirketteki engellerle uğraşır. Dış girişimci pazardaki engellerle uğraşır."
+  },
+  {
+   "id": "u1-12",
+   "u": 1,
+   "s": "Sahibine kâr, müşterisine katma değer sağlayan ve bunu ürettiği ürün ya da hizmetle yapan girişimcilik türü hangisidir?",
+   "c": [
+    "Ticari (ekonomik) girişimcilik",
+    "Sosyal girişimcilik",
+    "İç girişimcilik",
+    "Kadın girişimciliği",
+    "Genel girişimcilik"
+   ],
+   "d": 0,
+   "a": "Bu girişimcilikte faktör getirisi kârdır. Sınavda neredeyse her yıl çıkıyor."
+  },
+  {
+   "id": "u1-13",
+   "u": 1,
+   "s": "Sosyal girişimciliğin temelini oluşturan ana faktör hangisidir?",
+   "c": [
+    "Aldığından fazlasını vermek",
+    "Hisse değerini yükseltmek",
+    "Pazar payını artırmak",
+    "Rekabet üstünlüğü sağlamak",
+    "Patentli ürün geliştirmek"
+   ],
+   "d": 0,
+   "a": "Sosyal girişimciliğin getirisi sosyal faydadır. Sosyal girişimci kendinden çok topluma çalışır."
+  },
+  {
+   "id": "u1-14",
+   "u": 1,
+   "s": "Sosyal girişimcilik alanındaki çalışmaları nedeniyle 2006 Nobel Barış Ödülü'nü alan kişi kimdir?",
+   "c": [
+    "Muhammed Yunus",
+    "Steve Jobs",
+    "Peter Drucker",
+    "Kofi Annan",
+    "Bill Gates"
+   ],
+   "d": 0,
+   "a": "Bangladeşli Dr. Muhammed Yunus."
+  },
+  {
+   "id": "u1-15",
+   "u": 1,
+   "s": "Sosyal girişimcilik için aşağıdakilerden hangisi doğrudur?",
+   "c": [
+    "Getirisi sosyal faydadır ve devletin, STK'ların çözemediği toplumsal sorunlara yönelir.",
+    "Kurumsal sosyal sorumlulukla aynı kavramdır.",
+    "Hayırseverlikle aynı anlama gelir.",
+    "Faktör getirisi kârdır.",
+    "Taklit edilmesi engellenmelidir."
+   ],
+   "d": 0,
+   "a": "Sosyal girişimcilik kurumsal sosyal sorumluluktan ve hayırseverlikten farklıdır. Taklit edilmesi teşvik edilmelidir."
+  },
+  {
+   "id": "u1-16",
+   "u": 1,
+   "s": "Türkiye'de kadınların çalışma hayatına katılma oranı yaklaşık yüzde kaçtır?",
+   "c": [
+    "%26",
+    "%46",
+    "%55",
+    "%80",
+    "%12"
+   ],
+   "d": 0,
+   "a": "AB ortalaması %55, dünya ortalaması %46'dır. Türkiye'de yaklaşık 1,3 milyon erkek, 80 bin kadın girişimci vardır."
+  },
+  {
+   "id": "u1-17",
+   "u": 1,
+   "s": "Türkiye'deki girişimcilerin yaklaşık yüzde kaçı üniversite mezunu değildir?",
+   "c": [
+    "%80",
+    "%26",
+    "%50",
+    "%10",
+    "%99"
+   ],
+   "d": 0,
+   "a": "Bu yüzden ilköğretimden başlayan girişimcilik eğitimine ihtiyaç olduğu vurgulanır."
+  },
+  {
+   "id": "u1-18",
+   "u": 1,
+   "s": "Geleneksel girişimciliğin temel özelliği hangisidir?",
+   "c": [
+    "Sorunları mevcut ürün, hizmet ve iş anlayışıyla çözmek",
+    "İnovasyona dayalı yeni sektörler geliştirmek",
+    "Küresel pazarlara açılmak",
+    "Teknolojiye dayalı iş fikirleri üretmek",
+    "Yüksek büyüme hızına sahip olmak"
+   ],
+   "d": 0,
+   "a": "Geleneksel girişimcilikte büyüme hızı yüksek değildir. Diğer seçenekler yeni girişimciliğin özellikleridir."
+  },
+  {
+   "id": "u1-19",
+   "u": 1,
+   "s": "Yeni girişimcilik için aşağıdakilerden hangisi yanlıştır?",
+   "c": [
+    "İşsizliği geleneksel girişimcilikten daha zayıf çözer.",
+    "İnovasyon sektörlerine odaklıdır.",
+    "Finansmanı ve erişim hedefi küreseldir.",
+    "Bilim ve teknolojiye dayanır.",
+    "Ekonomik büyümeyi hızlandırır."
+   ],
+   "d": 0,
+   "a": "Yeni girişimcilik işsizliği daha iyi çözer, bu yüzden pek çok ülke destekler."
+  },
+  {
+   "id": "u1-20",
+   "u": 1,
+   "s": "Gerçek girişimcilerin itibar kazanması ve toplumda saygı görmesi için gerekli şartlardan biri hangisidir?",
+   "c": [
+    "İflas hukukunda düzenleme yapılarak gerçek girişimcinin sözde girişimciden ayrılması",
+    "Etik dışı yollardan para kazanmaları",
+    "Kişisel kazancı toplumsal faydanın önüne koymaları",
+    "Başarısız girişimcilerin ağır suçlu sayılması",
+    "Yalnızca bireysel çıkarlarını gözetmeleri"
+   ],
+   "d": 0,
+   "a": "Başarısızlığa tolerans gösterilmezse girişimci adayları denemekten korkar."
+  },
+  {
+   "id": "u1-21",
+   "u": 1,
+   "s": "Girişimcilik süreçlerinde yer alan iş fikrinin kişiye ait olması ve korunmasını sağlayan hak hangisidir?",
+   "c": [
+    "Fikri mülkiyet hakkı",
+    "Rekabet hakkı",
+    "Ticari sır hakkı",
+    "İflas hakkı",
+    "Lisans hakkı"
+   ],
+   "d": 0,
+   "a": "Fikirlerin korunduğu ortamlarda yaratıcılık daha çok gelişir."
+  },
+  {
+   "id": "u1-22",
+   "u": 1,
+   "s": "İç girişimciliğin fonksiyonlarını yerine getirebilmesi için aşağıdakilerden hangisi gerekli değildir?",
+   "c": [
+    "Hatalara karşı sıfır tolerans",
+    "Yeni fikirlerin desteklenmesi",
+    "Ödüllendirme sistemi",
+    "Takım çalışmasının desteklenmesi",
+    "Üst yönetimin girişimciliğe sıcak bakması"
+   ],
+   "d": 0,
+   "a": "İç girişimcilik için hatalara karşı toleranslı olmak gerekir."
+  },
+  {
+   "id": "u1-23",
+   "u": 1,
+   "s": "Girişimcilik ile girişimci arasındaki ilişki için hangisi doğrudur?",
+   "c": [
+    "Girişimcilik bir eylem, girişimci bu eylemi yapan kişidir.",
+    "Girişimci her alt süreçte mutlaka bulunur.",
+    "Girişimcilik eylem içermez.",
+    "Girişimcilik yalnızca ürün üretmektir.",
+    "Süreçlerde yapılan inovasyon girişimcilik sayılmaz."
+   ],
+   "d": 0,
+   "a": "Her süreç eylem içerir ama girişimci her eylemde olmayabilir. Süreçte, örgütlemede ya da teknolojide yapılan inovasyon da girişimciliktir."
+  },
+  {
+   "id": "u1-24",
+   "u": 1,
+   "s": "Girişimcinin yaratıcılığını olumsuz etkileyen durum hangisidir?",
+   "c": [
+    "Hiyerarşi ve bürokrasi altında kalmak",
+    "Özgür olmak",
+    "Güçlü ilişki ağlarına sahip olmak",
+    "Risk almaya hazır olmak",
+    "Değişime istekli olmak"
+   ],
+   "d": 0,
+   "a": "Girişimciliğin gücü özgürlükten gelir. Kontrol, otorite ve bürokrasi yaratıcılığı olumsuz etkiler."
+  },
+  {
+   "id": "u2-01",
+   "u": 2,
+   "s": "Küçük ve orta boy işletmeler (KOBİ) Türkiye'deki tüm işletmelerin yüzde kaçını oluşturur?",
+   "c": [
+    "%99,3",
+    "%76,7",
+    "%50",
+    "%85,2",
+    "%62,4"
+   ],
+   "d": 0,
+   "a": "KOBİ'lerin istihdamdaki payı ise %76,7'dir."
+  },
+  {
+   "id": "u2-02",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi girişimciliğin son yıllarda popüler olmasının başlıca nedenlerinden biri değildir?",
+   "c": [
+    "Kaynakların sınırsız olması",
+    "İstihdam sorununun artması",
+    "Yeni ekonominin güçlenmesiyle değişen ekonomik yapı",
+    "Ekonomi ve işletme alanlarındaki teorik gelişmeler",
+    "Girişimciliğin genel kabulü"
+   ],
+   "d": 0,
+   "a": "Üç neden: istihdam sorunu, yeni ekonomi, teorik gelişmeler ve girişimciliğin genel kabulü."
+  },
+  {
+   "id": "u2-03",
+   "u": 2,
+   "s": "Dünya Girişimcilik Platformu'nun 29 ülkede yaptığı araştırmanın sonucu nedir?",
+   "c": [
+    "Girişimcilik faaliyeti yüksek ülkeler ortalama ekonomik büyümenin üzerinde gelişme göstermektedir.",
+    "Girişimcilik ile büyüme arasında ilişki yoktur.",
+    "Girişimcilik işsizliği artırmaktadır.",
+    "Gelişmiş ülkelerde girişimcilik azalmaktadır.",
+    "KOBİ'lerin payı düşmektedir."
+   ],
+   "d": 0,
+   "a": "Araştırma, girişimciliği yüksek ülkelerin daha hızlı büyüdüğünü ortaya koymuştur."
+  },
+  {
+   "id": "u2-04",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi girişimcinin üretim sürecine yaptığı katkılardan biri değildir?",
+   "c": [
+    "Üretim faktörlerinin kullanımını kısıtlaması",
+    "Kaynakları yeni bir tarzda birleştirip kullanılmayan faktörleri devreye sokması",
+    "Mevcut girdileri farklı şekillerde kullanarak üretimi artırması",
+    "Yeni düşüncelerin yaratılmasını ve yayılmasını hızlandırması",
+    "Kullanılmakta olan üretim araçlarını farklı kullanması"
+   ],
+   "d": 0,
+   "a": "Girişimcinin üretim sürecine üç katkısı vardır. Hepsi üretimi artırır ve yeniliği hızlandırır."
+  },
+  {
+   "id": "u2-05",
+   "u": 2,
+   "s": "Marco Polo'nun parası olan insanların mallarını satmak üzere anlaşmalar yapması, günümüzde hangisinin ilk örneğidir?",
+   "c": [
+    "Risk sermayesi",
+    "Melek yatırımcılık",
+    "Ticaret",
+    "Piyasa",
+    "Franchising"
+   ],
+   "d": 0,
+   "a": "Sermayedar kârın %75'ine kadarını, maceraperest tüccar ise yaklaşık %25'ini alırdı."
+  },
+  {
+   "id": "u2-06",
+   "u": 2,
+   "s": "Orta çağda girişimci kavramı için hangisi doğrudur?",
+   "c": [
+    "Risk üstlenmeyen, devlet kaynaklarıyla büyük projeleri yürüten kişiydi; tipik örnek din görevlileriydi.",
+    "Riskin tamamını üstlenen kişiydi.",
+    "Tipik örneği devlet görevlileriydi.",
+    "Sermaye sağlayıcı ile aynı anlama geliyordu.",
+    "Küçük esnaf için kullanılıyordu."
+   ],
+   "d": 0,
+   "a": "Din görevlileri kale, sur, manastır, katedral gibi büyük yapıları yönetirdi. Tipik örnek devlet görevlileri değil, din görevlileridir."
+  },
+  {
+   "id": "u2-07",
+   "u": 2,
+   "s": "Risk ile girişimci arasındaki bağlantı hangi yüzyılda kurulmuştur?",
+   "c": [
+    "17. yüzyıl",
+    "15. yüzyıl",
+    "18. yüzyıl",
+    "19. yüzyıl",
+    "20. yüzyıl"
+   ],
+   "d": 0,
+   "a": "Bu dönemde devletle sabit fiyatlı anlaşma yapan kişilere girişimci deniyordu. Kâr da zarar da girişimciye aitti."
+  },
+  {
+   "id": "u2-08",
+   "u": 2,
+   "s": "Sanayileşmeyle birlikte görülmeye başlanan farklılaşma hangi ikisi arasındadır?",
+   "c": [
+    "Girişimci – sermaye sağlayıcı",
+    "Girişimci – din adamı",
+    "Girişimci – üretici",
+    "Girişimci – devlet",
+    "Girişimci – işletme sahibi"
+   ],
+   "d": 0,
+   "a": "18. yüzyılda mucitler icatlarını finanse edemiyordu. Bu kişiler sermaye kullanıcısı, yani girişimciydi; finansmanı sağlayanlar ise sermaye sağlayıcısıydı."
+  },
+  {
+   "id": "u2-09",
+   "u": 2,
+   "s": "Yirminci yüzyılda girişimci için hangisi doğrudur?",
+   "c": [
+    "Genellikle yöneticiden ayrılmamakta, en önemli işlevi yenilik yaratmaktır.",
+    "Risk üstlenmeyen kamu görevlisidir.",
+    "Sermaye sağlayıcıdır.",
+    "Devletle sabit fiyatlı anlaşma yapan kişidir.",
+    "Yalnızca ticaret yapan tüccardır."
+   ],
+   "d": 0,
+   "a": "Bu dönemde girişimci, kişisel çıkarı için bir işletmeyi yöneten ve çalıştıran kişi olarak tanımlanmıştır."
+  },
+  {
+   "id": "u2-10",
+   "u": 2,
+   "s": "Girişimciliğin ekonomideki rolüne ilişkin ilk düşünceleri ortaya atan düşünür kimdir?",
+   "c": [
+    "Cantillon",
+    "Quesnay",
+    "Turgot",
+    "Beaudeu",
+    "J.B. Say"
+   ],
+   "d": 0,
+   "a": "Bu isimlerin hepsi Fransız ekolündendir ama ilk düşünceleri Cantillon ortaya atmıştır."
+  },
+  {
+   "id": "u2-11",
+   "u": 2,
+   "s": "Cantillon'a göre ekonomiye etki eden ve onu biçimlendiren ekonomik unsurlar hangileridir?",
+   "c": [
+    "Kaynaklara sahip olanlar, girişimciler, istihdam edilenler",
+    "İşçiler, işverenler, profesyoneller",
+    "Mali sermaye, üretim araçları, pazar",
+    "Emek, sermaye, girişimcilik",
+    "Devlet, piyasa, aile"
+   ],
+   "d": 0,
+   "a": "Birinci ve üçüncü grup pasiftir, girişimciler ise aktiftir ve bu iki grubu organize eder."
+  },
+  {
+   "id": "u2-12",
+   "u": 2,
+   "s": "Girişimcinin bir değişim, reform ya da devrim yapmasının ön planda tutulduğu ekol hangisidir?",
+   "c": [
+    "Alman ekolü",
+    "Neoklasik ekol",
+    "Avusturya ekolü",
+    "Klasik ekol",
+    "Amerika ekolü"
+   ],
+   "d": 0,
+   "a": "Alman ekolünün temsilcileri von Thünen, Schumpeter ve Baumol'dur. Bu ekol potansiyel yaratmaya önem verir."
+  },
+  {
+   "id": "u2-13",
+   "u": 2,
+   "s": "Girişimcinin temel rolünü piyasaların dengede kalmasına katkı yapmak olarak gören ekol hangisidir?",
+   "c": [
+    "Neoklasik ekol",
+    "Alman ekolü",
+    "Avusturya ekolü",
+    "Fransız ekolü",
+    "Merkantilist ekol"
+   ],
+   "d": 0,
+   "a": "Neoklasik ekolün temsilcileri Marshall, Say ve Knight'tır. Bu ekolde girişimcinin risk alan kapitalist ve yönetici işlevleri öne çıkar."
+  },
+  {
+   "id": "u2-14",
+   "u": 2,
+   "s": "Girişimcinin kâr fırsatlarını yakalama yeteneğini öne çıkaran ekol hangisidir?",
+   "c": [
+    "Avusturya ekolü",
+    "Alman ekolü",
+    "Neoklasik ekol",
+    "Klasik ekol",
+    "Fransız ekolü"
+   ],
+   "d": 0,
+   "a": "Avusturya ekolünün temsilcileri Menger, von Mises ve Kirzner'dir. Bu ekol potansiyelin gerçekleştirilmesine önem verir."
+  },
+  {
+   "id": "u2-15",
+   "u": 2,
+   "s": "Jean Baptiste Say girişimciliği aşağıdakilerden hangisi olarak görmüştür?",
+   "c": [
+    "Dördüncü üretim faktörü",
+    "Risk",
+    "Servet",
+    "Mülkiyet",
+    "Kâr"
+   ],
+   "d": 0,
+   "a": "Say'dan itibaren girişimcilik dördüncü üretim faktörü olarak genel kabul görmüştür."
+  },
+  {
+   "id": "u2-16",
+   "u": 2,
+   "s": "Girişimcileri eskiyi terk edip daha etkin yeni yöntemleri devreye sokan kişiler olarak tanımlayan ve 'yıkıcı yaratıcılık' kavramıyla bilinen düşünür kimdir?",
+   "c": [
+    "Schumpeter",
+    "Cantillon",
+    "Kirzner",
+    "Knight",
+    "Marshall"
+   ],
+   "d": 0,
+   "a": "Schumpeter'e göre girişimciler ekonomik büyümenin en önemli aktörüdür."
+  },
+  {
+   "id": "u2-17",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi Alman ekolünün temsilcilerinden biridir?",
+   "c": [
+    "Baumol",
+    "Menger",
+    "Kirzner",
+    "Knight",
+    "Marshall"
+   ],
+   "d": 0,
+   "a": "Alman ekolü: Thünen, Schumpeter, Baumol. Avusturya ekolü: Menger, Mises, Kirzner. Neoklasik ekol: Marshall, Say, Knight."
+  },
+  {
+   "id": "u2-18",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi girişimci kişiliğin öne çıkan özelliklerinden biridir?",
+   "c": [
+    "Güçlü sezgiler ve iyi gözlemcilik",
+    "Değişime direnç",
+    "Kısa vadeli düşünme",
+    "Sorumluluktan kaçınma",
+    "Yalnızca bireysel başarıyı önemseme"
+   ],
+   "d": 0,
+   "a": "Başarılı girişimciler iyi gözlemci, sezgileri güçlü, sosyal yönü kuvvetli ve hayal gücü yüksek kişilerdir."
+  },
+  {
+   "id": "u2-19",
+   "u": 2,
+   "s": "Başarılı girişimcilerin üç temel özelliği hangileridir?",
+   "c": [
+    "Vizyon, misyon ve hırslı olma",
+    "Sermaye, eğitim ve deneyim",
+    "Sabır, itaat ve disiplin",
+    "Statü, imaj ve itibar",
+    "Zekâ, şans ve miras"
+   ],
+   "d": 0,
+   "a": "Ayrıca başarı ihtiyacı, risk üstlenme, kontrol yeteneği ve esneklik de öne çıkan özelliklerdir."
+  },
+  {
+   "id": "u2-20",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi Batı iş kültürünün belirleyici boyutlarından biri değildir?",
+   "c": [
+    "Riskten kaçınan bir yapıda olması",
+    "Hiyerarşik sistemle çalışan bir yapıda olması",
+    "Yenilikçilik",
+    "Bağımsızlık",
+    "Yüksek bireysellik"
+   ],
+   "d": 0,
+   "a": "Batı iş kültürü risk alan, hiyerarşik, yenilikçi, bireysel, hatalardan ders çıkaran ve bağımsız bir yapıdadır."
+  },
+  {
+   "id": "u2-21",
+   "u": 2,
+   "s": "Doğu girişimci kültürü için hangisi yanlıştır?",
+   "c": [
+    "Yüksek bireysellik kültürü olarak tanımlanır.",
+    "Yapılan iş bir sorumluluk ve ödev olarak görülür.",
+    "Statü, imaj, itibar ve şeref önemlidir.",
+    "Başarısızlık saygınlık kaybı olarak algılanır.",
+    "Girişimcilik aile ya da grup bağlamında yürür."
+   ],
+   "d": 0,
+   "a": "Doğu kültürü düşük bireysellik kültürüdür. Yüksek bireysellik Batı kültürünün özelliğidir."
+  },
+  {
+   "id": "u2-22",
+   "u": 2,
+   "s": "Girişimcilerin tercihlerinin yöneldiği tutum ve davranışlara odaklanan yaklaşım hangisidir?",
+   "c": [
+    "Psikolojik ve davranışsal yaklaşım",
+    "Sosyolojik yaklaşım",
+    "Ekonomik yaklaşım",
+    "Hukuki yaklaşım",
+    "Tarihsel yaklaşım"
+   ],
+   "d": 0,
+   "a": "Sosyolojik yaklaşım ise sosyal yapının bireysel kararlar üzerindeki etkisini vurgular."
+  },
+  {
+   "id": "u2-23",
+   "u": 2,
+   "s": "Max Weber'in Batı dünyasında girişimciliğe ilişkin çizdiği özelliklerden biri hangisidir?",
+   "c": [
+    "Çalışmanın bir ibadet olarak kutsallaştırılması ve geleceğe odaklı olma",
+    "İş ve özel hayatın iç içe geçmesi",
+    "Servet artışının ayıplanması",
+    "Sadece 'şimdi'ye odaklanma",
+    "Bireyselliğin önemini yitirmesi"
+   ],
+   "d": 0,
+   "a": "Weber'e göre bireyselleşme önem kazanır, iş ve özel hayat ayrışır, çalışma kutsallaştırılır ve geleceğe odaklanılır."
+  },
+  {
+   "id": "u2-24",
+   "u": 2,
+   "s": "Ekonomik kaynakların düşük üretkenlik alanlarından yüksek üretkenlik alanlarına aktarılma sürecinin baş aktörü kimdir?",
+   "c": [
+    "Girişimci",
+    "Devlet",
+    "Tüketici",
+    "Banka",
+    "İşçi"
+   ],
+   "d": 0,
+   "a": "Girişimci kendisinin ya da başkasının yarattığı yenilikleri ekonomiye kazandırır."
+  },
+  {
+   "id": "u3-01",
+   "u": 3,
+   "s": "Üretim faktörlerini, belirlediği müşterisine değer üretecek şekilde kullanarak onun istediği ürünü, ödeyebileceği fiyattan, istediği yerde ve zamanda sunma şeklini kapsayan işletme mantığına ne ad verilir?",
+   "c": [
+    "İş modeli",
+    "İş süreci modeli",
+    "İş stratejisi",
+    "İş politikası",
+    "İş taktiği"
+   ],
+   "d": 0,
+   "a": "İş modeli 'başarısı kanıtlanmış bir iş yapış şekli'dir. İş süreci modeli değildir."
+  },
+  {
+   "id": "u3-02",
+   "u": 3,
+   "s": "İş modelini stratejiden ayıran temel özellik hangisidir?",
+   "c": [
+    "Taklit edilebilir olması",
+    "Eylem ve icra içermesi",
+    "Gizli olması",
+    "Sadece büyük işletmelerde bulunması",
+    "Yasal zorunluluk olması"
+   ],
+   "d": 0,
+   "a": "Strateji eylem ve icra içerir. İş modeli ise işin bir sistem olarak nasıl çalıştığıyla ilgilidir."
+  },
+  {
+   "id": "u3-03",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi iş modelinde iç içe geçmiş dört bileşenden biri değildir?",
+   "c": [
+    "Rakipler",
+    "Müşteri Değer Önermesi",
+    "Kâr Formülü",
+    "Kilit Kaynaklar",
+    "Kilit Süreçler"
+   ],
+   "d": 0,
+   "a": "İş modelinin dört bileşeni CVP, Kâr Formülü, Kilit Kaynaklar ve Kilit Süreçlerdir."
+  },
+  {
+   "id": "u3-04",
+   "u": 3,
+   "s": "Müşteriye sunulan değeri doğru şekilde formüle eden ifade hangisidir?",
+   "c": [
+    "Değer = Fayda / Fiyat",
+    "Değer = Fayda x Fiyat",
+    "Değer = Fiyat / Fayda",
+    "Değer = Fayda – Fiyat",
+    "Değer = Fayda + Fiyat"
+   ],
+   "d": 0,
+   "a": "Değer üretimi hem müşteriyi hem işletmeyi kapsayacak şekilde çift yönlü olmalıdır."
+  },
+  {
+   "id": "u3-05",
+   "u": 3,
+   "s": "Müşteri değer önermesinin kârlı bir şekilde sunulabilmesi için gerekli olan insanlar, teknoloji, tesisler, kanallar, markalar gibi varlıklar hangi bileşeni oluşturur?",
+   "c": [
+    "Kilit kaynaklar",
+    "Kilit süreçler",
+    "Kâr formülü",
+    "Gelir modeli",
+    "Marka sinyali"
+   ],
+   "d": 0,
+   "a": "Kaynaklar, değerin müşteriye ve firmaya nasıl sunulacağını belirler."
+  },
+  {
+   "id": "u3-06",
+   "u": 3,
+   "s": "------- operasyonel ve idari süreçler şeklinde ikiye ayrılır. Boşluğa hangisi gelir?",
+   "c": [
+    "Kilit süreçler",
+    "Kilit kaynaklar",
+    "Kâr formülü",
+    "Müşteri değer önermesi",
+    "İş planı"
+   ],
+   "d": 0,
+   "a": "Kilit süreçler tasarım, pazarlama, üretim, bütçeleme gibi sürekli tekrarlanan işleri ve şirket normlarını kapsar."
+  },
+  {
+   "id": "u3-07",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi kâr formülünün alt bileşenlerinden biri değildir?",
+   "c": [
+    "Marka sinyali",
+    "Maliyet",
+    "Kâr marjı",
+    "Gelir modeli",
+    "Kaynak hızı"
+   ],
+   "d": 0,
+   "a": "Kâr formülünün alt bileşenleri maliyet, kâr marjı, gelir modeli ve kaynak hızıdır."
+  },
+  {
+   "id": "u3-08",
+   "u": 3,
+   "s": "Bir markanın yönetimi ve gücünü oluşturan 'altın üçgen' unsurları hangileridir?",
+   "c": [
+    "İş modeli, ürün, marka sinyali",
+    "Fiyat, dağıtım, tutundurma",
+    "Ürün, dış kaynak, marka sinyali",
+    "İş planı, eylem planı, bütçe",
+    "Müşteri, rakip, tedarikçi"
+   ],
+   "d": 0,
+   "a": "Eski ürün ve eski iş modeliyle ne kadar marka sinyali gönderilse de marka güçlenmez."
+  },
+  {
+   "id": "u3-09",
+   "u": 3,
+   "s": "İş modeli oluşturulurken soruların gruplandığı başlıklardan biri değildir?",
+   "c": [
+    "Bütçe",
+    "Müşteri",
+    "Değer üretme",
+    "Farklılaşma",
+    "Kapsam"
+   ],
+   "d": 0,
+   "a": "Başlıklar Müşteri, Değer Üretme, Farklılaşma (stratejik durum) ve Kapsamdır."
+  },
+  {
+   "id": "u3-10",
+   "u": 3,
+   "s": "'Müşteri için hangi değeri üretmeliyim?' sorusu iş modelinin hangi başlığına aittir?",
+   "c": [
+    "Değer üretme",
+    "Müşteri",
+    "Kapsam",
+    "Farklılaşma",
+    "Kilit kaynaklar"
+   ],
+   "d": 0,
+   "a": "'Benim müşterim kim?' veya 'Hangi müşteri grupları kâr sağlar?' gibi sorular ise Müşteri başlığına aittir."
+  },
+  {
+   "id": "u3-11",
+   "u": 3,
+   "s": "İş modelinin girişimcilik süreçleri içindeki yeri için hangisi doğrudur?",
+   "c": [
+    "İş planından önce gelir.",
+    "İş planından sonra gelir.",
+    "Deneme üretiminden sonra yapılır.",
+    "Fizibiliteden bağımsızdır.",
+    "Yalnızca büyük şirketler için gereklidir."
+   ],
+   "d": 0,
+   "a": "İş planı geliştirmek önce bir iş modelinin kurulmasına bağlıdır."
+  },
+  {
+   "id": "u3-12",
+   "u": 3,
+   "s": "Araştırmalara göre inovasyon türleri arasında en öncelikli olan hangisidir?",
+   "c": [
+    "İş modeli inovasyonu",
+    "Ürün inovasyonu",
+    "Süreç inovasyonu",
+    "Pazarlama inovasyonu",
+    "Örgütsel inovasyon"
+   ],
+   "d": 0,
+   "a": "Tek başına ürün inovasyonu başarılı olmaz. Mevcut iş modeli uygun değilse iş modeli inovasyonu gerekir."
+  },
+  {
+   "id": "u3-13",
+   "u": 3,
+   "s": "Girişimcilik süreçlerinin sıralaması hangisidir?",
+   "c": [
+    "Arama → Seçme → Uygulamaya hazırlama → Uygulama",
+    "Seçme → Arama → Uygulama → Hazırlama",
+    "Uygulama → Arama → Seçme → Hazırlama",
+    "Hazırlama → Seçme → Arama → Uygulama",
+    "Arama → Uygulama → Seçme → Hazırlama"
+   ],
+   "d": 0,
+   "a": "Uygulama aşaması yatırımı, piyasaya çıkışı, ölçmeyi, değerlendirmeyi, öğrenmeyi ve tekrar aramayı kapsar."
+  },
+  {
+   "id": "u3-14",
+   "u": 3,
+   "s": "Girişimcilikte yaratıcılığın en fazla kullanıldığı ve girişimcilik ruhunun tetiklendiği aşama hangisidir?",
+   "c": [
+    "İş fikri arama ve bulma",
+    "İş fikrini seçme",
+    "Uygulamaya hazırlama",
+    "Uygulama",
+    "Değerlendirme"
+   ],
+   "d": 0,
+   "a": "Bu aşama iç ve dış değişimden gelen sinyalleri (teknoloji, talep, pazar) algılamakla ilgilidir."
+  },
+  {
+   "id": "u3-15",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi yaşayan bir işletmede iş fikri arama ve bulmada kullanılan tekniklerden biri değildir?",
+   "c": [
+    "Kâr dağıtım analizi",
+    "GZFT analizi",
+    "PEST analizi",
+    "Senaryo analizi",
+    "Öncü kullanıcılar"
+   ],
+   "d": 0,
+   "a": "Teknikler GZFT, öncü kullanıcılar, öngörü ve yol haritaları, PEST, senaryo, süreç ve temel yetenek analizidir."
+  },
+  {
+   "id": "u3-16",
+   "u": 3,
+   "s": "Girişimcinin amaçlarına ulaşmasının önünde engel olup olmadığının araştırıldığı, iş fikirlerinin adeta sınavdan geçtiği aşama hangisidir?",
+   "c": [
+    "Yapılabilirlik (fizibilite)",
+    "İş planı",
+    "Eylem planı",
+    "Deneme üretimi",
+    "Beyin fırtınası"
+   ],
+   "d": 0,
+   "a": "Fizibilitede pazar, teknolojik, finansal, örgütsel ve yasal araştırmalar yapılır."
+  },
+  {
+   "id": "u3-17",
+   "u": 3,
+   "s": "Fizibilite çalışmalarında işletmenin nereye kurulacağı konusunda da bilgi veren araştırma hangisidir?",
+   "c": [
+    "Pazar araştırması",
+    "Yasal araştırma",
+    "Örgütsel araştırma",
+    "Finansal araştırma",
+    "Teknolojik araştırma"
+   ],
+   "d": 0,
+   "a": "Pazar araştırması ürün veya hizmetin pazar durumunu inceler."
+  },
+  {
+   "id": "u3-18",
+   "u": 3,
+   "s": "Öz kaynak ile dış kaynak oranının ortaya çıktığı fizibilite araştırması hangisidir?",
+   "c": [
+    "Finansal/ekonomik araştırma",
+    "Pazar araştırması",
+    "Teknolojik araştırma",
+    "Örgütsel araştırma",
+    "Yasal araştırma"
+   ],
+   "d": 0,
+   "a": "Gerekli finansman miktarı ve kaynakları da bu araştırmada belirlenir."
+  },
+  {
+   "id": "u3-19",
+   "u": 3,
+   "s": "Kârlı görünse de mevcut yasal yapıya uygun olmadığı için tefecilik gibi bir iş fikrinin elendiği araştırma hangisidir?",
+   "c": [
+    "Yasal araştırma",
+    "Pazar araştırması",
+    "Finansal araştırma",
+    "Örgütsel araştırma",
+    "Teknolojik araştırma"
+   ],
+   "d": 0,
+   "a": "Yasal olmayan bir iş fikri fizibil değildir."
+  },
+  {
+   "id": "u3-20",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi iş planının özelliklerinden biri değildir?",
+   "c": [
+    "Vergi denetiminde kullanılan bir belge olması",
+    "30-40 sayfalık bir doküman olması",
+    "Girişimcinin işletmesi hakkında objektif olmasını sağlaması",
+    "Riskleri kâğıt üzerinde görme olanağı vermesi",
+    "Dış yatırımcılarla iletişimi sağlaması"
+   ],
+   "d": 0,
+   "a": "İş planı odaklanmayı sağlar ve güçlü varsayımlara dayanan bir önermedir. Vergi belgesi değildir."
+  },
+  {
+   "id": "u3-21",
+   "u": 3,
+   "s": "İş planındaki işlerin ne zaman, kim tarafından, ne kadar sürede yapılacağını gösteren iş takvimi hangisidir?",
+   "c": [
+    "Eylem planı",
+    "Fizibilite raporu",
+    "Kâr formülü",
+    "Tasarım brifi",
+    "Ön proje"
+   ],
+   "d": 0,
+   "a": "Eylem planı iş planının sonunda yer alır. İkisi birlikte iş fikrini uygulamaya hazırlar."
+  },
+  {
+   "id": "u3-22",
+   "u": 3,
+   "s": "En çok zaman ve paranın harcandığı, son aşamasında deneme üretiminin yapıldığı girişimcilik süreci hangisidir?",
+   "c": [
+    "İş fikrini uygulama",
+    "İş fikri arama",
+    "İş fikrini seçme",
+    "Uygulamaya hazırlama",
+    "Fizibilite"
+   ],
+   "d": 0,
+   "a": "Girişimci iş fikri için ilk kez bu aşamada para harcamaya başlar."
+  },
+  {
+   "id": "u3-23",
+   "u": 3,
+   "s": "Bir iş fikrinin başarılı olması için sağlaması gereken kriterlerden hangisi yanlış verilmiştir?",
+   "c": [
+    "Yüksek risk taşıması",
+    "Müşteriye fayda sağlaması",
+    "Rekabet avantajı getirmesi",
+    "Paydaşlara ve bize kazanım sağlaması",
+    "Bir ihtiyacı gidermesi"
+   ],
+   "d": 0,
+   "a": "Üç kriter vardır: müşteriye fayda, rekabet avantajı, paydaş kazanımı."
+  },
+  {
+   "id": "u3-24",
+   "u": 3,
+   "s": "Yenilikçi firmaların birbirine benzemek yerine farklılaşarak yeni pazarlar yaratıp yoğun rekabetten sıyrılmasını öngören strateji hangisidir?",
+   "c": [
+    "Mavi okyanus stratejisi",
+    "Kırmızı okyanus stratejisi",
+    "Maliyet liderliği",
+    "Taklit stratejisi",
+    "Odaklanma stratejisi"
+   ],
+   "d": 0,
+   "a": "Rekabetten kaçmanın en iyi yolu farklı olmaktır."
+  },
+  {
+   "id": "u3-25",
+   "u": 3,
+   "s": "Rönesans'ın başlangıcında farklı insanların güçlü bağlar kurmasıyla farklılıkların kesişip yenilik doğurmasını anlatan kavram hangisidir?",
+   "c": [
+    "Medici etkisi",
+    "Mavi okyanus",
+    "Kelebek etkisi",
+    "Pareto ilkesi",
+    "Yıkıcı yaratıcılık"
+   ],
+   "d": 0,
+   "a": "Bu kavram, fikir yaratma yollarından 'ilişkilendirme' ile ilgilidir."
+  },
+  {
+   "id": "u3-26",
+   "u": 3,
+   "s": "'İşin en zor ve önemli tarafı doğru cevapları değil, doğru soruları bulmaktır' sözü kime aittir ve hangi fikir yaratma yoluyla ilgilidir?",
+   "c": [
+    "Peter Drucker – Sorgulama",
+    "Steve Wozniak – Gözlemleme",
+    "Schumpeter – Deney yapma",
+    "Cantillon – Ağ kurma",
+    "Weber – İlişkilendirme"
+   ],
+   "d": 0,
+   "a": "Girişimcilikteki en önemli sorulardan biri 'Neden olmasın?' sorusudur."
+  },
+  {
+   "id": "u3-27",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi iş fikri oluşturulurken sorulması gereken üç sorudan biri değildir?",
+   "c": [
+    "Rakibimiz bunu yapıyor mu?",
+    "Müşteri bunu talep edecek mi?",
+    "Bunu üretebilir miyiz?",
+    "Bundan para kazanacak mıyız?",
+    "Hiçbiri, hepsi sorulmalıdır."
+   ],
+   "d": 0,
+   "a": "Üç soru talep, üretilebilirlik ve kârlılık üzerinedir."
+  },
+  {
+   "id": "u4-01",
+   "u": 4,
+   "s": "Tasarım (design) sözcüğü, 'işaret etmek' anlamına gelen hangi kökten gelmektedir?",
+   "c": [
+    "Signum",
+    "Projeter",
+    "Designa",
+    "Forma",
+    "Tasar"
+   ],
+   "d": 0,
+   "a": "İngilizcede design, Fransızcada projeter karşılığıdır. Türkçede 'tasar' kökünden 'tasarı' türemiştir."
+  },
+  {
+   "id": "u4-02",
+   "u": 4,
+   "s": "Nesnelerin, süreçlerin, hizmetlerin ve bunların sistemlerinin çok yönlü niteliklerini bütün yaşam döngüleri içine yerleştirmeyi hedefleyen yaratıcı faaliyet hangisidir?",
+   "c": [
+    "Tasarım",
+    "Üretim",
+    "Teknoloji",
+    "Fayda",
+    "Ürün"
+   ],
+   "d": 0,
+   "a": "Tasarımın üç dikkat çeken yönü vardır: somut çıktı, yaratıcı faaliyet ve bilginin somut çıktıya dönüştüğü bir süreç olması."
+  },
+  {
+   "id": "u4-03",
+   "u": 4,
+   "s": "Zihinsel altyapı, bilgi araştırması ve yardımcı olabilecek önceki deneyimler, yaratıcı davranış modelinin hangi aşamasında yer alır?",
+   "c": [
+    "Hazırlık",
+    "İlk kavrayış",
+    "Kuluçka",
+    "Aydınlanma",
+    "Doğrulama"
+   ],
+   "d": 0,
+   "a": "Model sırasıyla İlk kavrayış, Hazırlık, Kuluçka, Aydınlanma ve Doğrulamadan oluşur. İki yıl sınavda çıktı."
+  },
+  {
+   "id": "u4-04",
+   "u": 4,
+   "s": "Test etme ve fikrin uygulanması yaratıcı davranış modelinin hangi aşamasıdır?",
+   "c": [
+    "Doğrulama",
+    "Aydınlanma",
+    "Kuluçka",
+    "Hazırlık",
+    "İlk kavrayış"
+   ],
+   "d": 0,
+   "a": "Doğrulama modelin son aşamasıdır."
+  },
+  {
+   "id": "u4-05",
+   "u": 4,
+   "s": "İcat ile inovasyon arasındaki farka ilişkin hangisi doğrudur?",
+   "c": [
+    "İnovasyon icadı ortaya çıkarıp geniş kullanımını sağlamaktır ve birçok kişinin uzun süreli katkısını gerektirir.",
+    "İcat birçok kişinin katkısını gerektirir.",
+    "İnovasyon tek bir bireyin ilhamına dayanır.",
+    "İcat ile inovasyon aynı kavramdır.",
+    "İnovasyon yalnızca yeni bir şey icat etmektir."
+   ],
+   "d": 0,
+   "a": "Ampul ve post-it gibi ürünler bu duruma örnektir."
+  },
+  {
+   "id": "u4-06",
+   "u": 4,
+   "s": "Ürün geliştirmede genellikle pazarı izleyen ya da pazara sonradan girenler tarafından uygulanan strateji hangisidir?",
+   "c": [
+    "Emprovizasyon (doğaçlama)",
+    "Mavi okyanus",
+    "Öncülük",
+    "Farklılaşma",
+    "Yıkıcı yaratıcılık"
+   ],
+   "d": 0,
+   "a": "Emprovizasyon, ürün geliştirmede kullanılan bir stratejidir."
+  },
+  {
+   "id": "u4-07",
+   "u": 4,
+   "s": "Rothwell'e göre incelenen, test edilen, değerlendirilen ve geliştirilen maket, model ya da son tasarımın başlangıç versiyonunun üretildiği tasarım süreci basamağı hangisidir?",
+   "c": [
+    "Prototip ve test",
+    "Kavram geliştirme",
+    "Detaylı tasarım",
+    "Tasarım brifi",
+    "Tasarım spesifikasyonları"
+   ],
+   "d": 0,
+   "a": "İki yıl üst üste sınavda çıktı."
+  },
+  {
+   "id": "u4-08",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi Walsh ve arkadaşlarının ortaya koyduğu tasarımın 4C'sinden biri değildir?",
+   "c": [
+    "Belirsizlik",
+    "Yaratıcılık (Creativity)",
+    "Karmaşıklık (Complexity)",
+    "Uzlaşma (Compromise)",
+    "Seçim (Choice)"
+   ],
+   "d": 0,
+   "a": "Tasarımın 4C'si Creativity, Complexity, Compromise ve Choice'tur."
+  },
+  {
+   "id": "u4-09",
+   "u": 4,
+   "s": "Tasarım sürecindeki en önemli aşamalardan biri değildir?",
+   "c": [
+    "Fiyat listesinin hazırlanması",
+    "Tasarım brifinin hazırlanması",
+    "Kavram geliştirme",
+    "Detaylı tasarım",
+    "Son çıktıların değerlendirilmesi"
+   ],
+   "d": 0,
+   "a": "Tasarım, brifteki amaçlarla birlikte pazar performansına göre değerlendirilmelidir."
+  },
+  {
+   "id": "u4-10",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi ürün geliştirmenin ilk basamağı olan 'fırsatın anlaşılması' faaliyetlerinden biri değildir?",
+   "c": [
+    "Fonksiyonel modelleme",
+    "Bir vizyon geliştirme",
+    "Pazar fırsat analizi",
+    "Müşteri ihtiyaç analizi",
+    "Rekabet analizi"
+   ],
+   "d": 0,
+   "a": "Fonksiyonel modelleme ikinci aşama olan 'kavram geliştirme'ye aittir. İki yıl sınavda çıktı."
+  },
+  {
+   "id": "u4-11",
+   "u": 4,
+   "s": "Portfolyo planlama, fonksiyonel modelleme, ürün yapısının geliştirilmesi ve kavram mühendisliği ürün geliştirmenin hangi aşamasındadır?",
+   "c": [
+    "Bir kavram geliştirilmesi",
+    "Fırsatın anlaşılması",
+    "Kavramın uygulanması",
+    "Pazara sürme",
+    "Değerlendirme"
+   ],
+   "d": 0,
+   "a": "Ürün geliştirme üç aşamadan oluşur: Fırsatın anlaşılması, Kavram geliştirme ve Kavramın uygulanması."
+  },
+  {
+   "id": "u4-12",
+   "u": 4,
+   "s": "Şekillendirme, fiziksel ve analitik modelleme, X için tasarım ve sağlam tasarım ürün geliştirmenin hangi aşamasındadır?",
+   "c": [
+    "Kavramın uygulanması",
+    "Fırsatın anlaşılması",
+    "Bir kavram geliştirilmesi",
+    "Tasarım brifi",
+    "Uyarıcı"
+   ],
+   "d": 0,
+   "a": "Bu son aşamadaki modelleme çalışmasının amacı, müşteri isteklerine dayanan performans ölçütlerine göre en iyi tasarım şeklini belirlemektir."
+  },
+  {
+   "id": "u4-13",
+   "u": 4,
+   "s": "Ürün geliştirme sürecinin son aşamasında yapılan modelleme çalışmasının temel amacı nedir?",
+   "c": [
+    "Müşteri isteklerini yansıtan performans ölçütlerine göre en iyi tasarım şeklini belirlemek",
+    "Rakiplerin reklamlarını analiz etmek",
+    "Satış sonrası hizmetleri planlamak",
+    "Fiyatlandırma stratejisini belirlemek",
+    "Tasarım sürecini durdurmak"
+   ],
+   "d": 0,
+   "a": "Bu modelleme, kavramın uygulanması aşamasında yer alır."
+  },
+  {
+   "id": "u4-14",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi stratejinin dört temel amacından biri değildir?",
+   "c": [
+    "Riskleri tamamen ortadan kaldırmak",
+    "Yön belirlemek",
+    "Yoğun çaba sarf etmek",
+    "Tutarlılık sağlamak",
+    "Esnekliği sağlamak"
+   ],
+   "d": 0,
+   "a": "Stratejinin genel amacı uzun dönem rekabet avantajını tanımlamak ve güvence altına almaktır."
+  },
+  {
+   "id": "u4-15",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi tasarımcının rolünün stratejik önemini gösteren ve dikkat etmesi gereken konulardan biri değildir?",
+   "c": [
+    "Herkesin aynı fikirde olmasını sağlaması",
+    "Herkesi dinleyip fikir almaya çalışması",
+    "Düşünülmeyeni düşünmesi",
+    "Diğer çalışanlarla iyi ilişkiler kurması",
+    "Koşulların değişimine göre esnek olması"
+   ],
+   "d": 0,
+   "a": "Tasarımcı fikir uyuşmazlıklarıyla mücadele etmeyi öğrenmelidir. Herkesi aynı fikre getirmek bu yedi faktörden biri değildir."
+  },
+  {
+   "id": "u4-16",
+   "u": 4,
+   "s": "Tasarımcıların fırsat kapılarını açtığı üç rolden biri değildir?",
+   "c": [
+    "Muhasebe kayıtlarını denetlemek",
+    "Yöneticilerin ufkunu açmak",
+    "Fikirleri ortaya çıkarıp gerçekleştirmek (prototip yapımı)",
+    "Fikirleri için mücadele edip karar sürecine farklılık getirmek",
+    "Hiçbiri, hepsi tasarımcının rolüdür."
+   ],
+   "d": 0,
+   "a": "Tasarımcının üç rolü ufuk açmak, fikirleri gerçekleştirmek ve fikirleri için mücadele etmektir."
+  },
+  {
+   "id": "u4-17",
+   "u": 4,
+   "s": "İşletme fiyatı ön plana çıkaran bir strateji izliyorsa tasarımcı ne yapmalıdır?",
+   "c": [
+    "Ürün tasarımında maliyet avantajı sağlayacak çalışmalar yapmalıdır.",
+    "Farklılaşmayı yaratacak lüks ürünler tasarlamalıdır.",
+    "Yalnızca hedef pazar bölümüne odaklanmalıdır.",
+    "Ambalajı tamamen kaldırmalıdır.",
+    "Tasarımı dış kaynağa bırakmalıdır."
+   ],
+   "d": 0,
+   "a": "Farklılaşma stratejisinde farklılaşma yaratılır, odaklanma stratejisinde hedef pazar bölümünün istekleri anlaşılır."
+  },
+  {
+   "id": "u4-18",
+   "u": 4,
+   "s": "Rekabet stratejisinin bir arada tutması gereken üç eleman hangileridir?",
+   "c": [
+    "Üstün değer yaratma, yeterli müşteri kazanma, maliyetlerin yönetimi",
+    "Ürün, fiyat, dağıtım",
+    "Yön, çaba, tutarlılık",
+    "Vizyon, misyon, hırs",
+    "Pazar, teknoloji, finans"
+   ],
+   "d": 0,
+   "a": "Tasarım tarzı başarılı bir rekabet stratejisini garanti etmez ama ona destek olur."
+  },
+  {
+   "id": "u4-19",
+   "u": 4,
+   "s": "Gorb ve Dumas'a göre tasarım sürecini etkileyen kararlar veren, ancak tasarımcı olmayan kişilere ne ad verilir?",
+   "c": [
+    "Sessiz tasarımcı",
+    "Gizli tasarımcı",
+    "Dış tasarımcı",
+    "Kavram mühendisi",
+    "Tasarım yöneticisi"
+   ],
+   "d": 0,
+   "a": "Gorb ve Dumas bu kavramları 'sessiz tasarım' ve 'sessiz tasarımcı' olarak adlandırır."
+  },
+  {
+   "id": "u4-20",
+   "u": 4,
+   "s": "Tasarım süreci işletme profilinin merkezindedir. Aşağıdakilerden hangisi bu profilin görsel elemanlarından biri değildir?",
+   "c": [
+    "Finansal tablolar",
+    "Ürün tasarımı",
+    "Bilgi tasarımı (logo, broşür, üniforma)",
+    "Çevre tasarımı (ofis, fabrika, satış noktası)",
+    "Tutum (müşteriyle ilişkiler)"
+   ],
+   "d": 0,
+   "a": "İşletme profilinin dört görsel elemanı ürün, bilgi, çevre ve tutumdur."
+  },
+  {
+   "id": "u4-21",
+   "u": 4,
+   "s": "Pazarlamanın tasarım sürecine dahil olduğu üç önemli alandan biri değildir?",
+   "c": [
+    "Muhasebe denetimi",
+    "Pazar araştırması",
+    "Tasarım kaynağı",
+    "Tasarım brifinin hazırlanması",
+    "Hiçbiri, hepsi bu alanlardandır."
+   ],
+   "d": 0,
+   "a": "Bu üç alan pazar araştırması, tasarım kaynağı ve tasarım brifidir."
+  },
+  {
+   "id": "u4-22",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi iyi bir tasarım brifinde genellikle yer almaz?",
+   "c": [
+    "Çalışanların maaş bordroları",
+    "İşletme altyapısı",
+    "Tasarım problemi",
+    "Müşteri ve pazar bilgisi",
+    "Öngörülen zaman"
+   ],
+   "d": 0,
+   "a": "İyi bir brifte bunlara ek olarak işletme stratejisi ve brifle ilişkisi de yer alır."
+  },
+  {
+   "id": "u4-23",
+   "u": 4,
+   "s": "Tasarım ile pazarlama karmasının (4P) ilişkisi için hangisi doğrudur?",
+   "c": [
+    "Tasarım uzmanlığı 4P'nin her bir elemanında bulunur.",
+    "Tasarım yalnızca ürünle ilgilidir.",
+    "Tasarımın dağıtıma etkisi yoktur.",
+    "Fiyat tasarımdan bağımsızdır.",
+    "Promosyon görselliğe dayanmaz."
+   ],
+   "d": 0,
+   "a": "Örneğin paketleme şekli depolamayı ve dağıtımı (yer) da etkiler."
+  },
+  {
+   "id": "u4-24",
+   "u": 4,
+   "s": "Ürün başarısızlığının genellikle nedeni olarak gösterilmeyen durum hangisidir?",
+   "c": [
+    "Fikirlerin yetersizliği",
+    "Tasarımın tam finanse edilememesi",
+    "Pazarlama yanlışları",
+    "Hedef pazar ve dağıtım kanalları hakkında bilgi eksikliği",
+    "Üretim tekniklerinin yetersizliği"
+   ],
+   "d": 0,
+   "a": "Kitaba göre ürün başarısızlığı genellikle fikir yetersizliğinden kaynaklanmaz."
+  },
+  {
+   "id": "u4-25",
+   "u": 4,
+   "s": "Tasarım süreci kararlarına tedarikçilerin dahil edilmesi için hangisi doğrudur?",
+   "c": [
+    "Sürecin etkinliğine olumlu katkı sağlar.",
+    "Süreci yavaşlattığı için önerilmez.",
+    "Gizliliği bozduğu için yasaktır.",
+    "Yalnızca hizmet işletmelerinde yapılır.",
+    "Tasarımcının tekelini güçlendirir."
+   ],
+   "d": 0,
+   "a": "Tasarım kararları tasarımcının tekelinde olmamalı, tüm fonksiyonların katılımıyla alınmalıdır."
+  },
+  {
+   "id": "u4-26",
+   "u": 4,
+   "s": "Yaratıcılığın tetiklenmesinde grup içi iletişimin bireysel yaratıcılığa göre daha etkili olmasının en önemli nedeni nedir?",
+   "c": [
+    "Farklı mesleklerden insanların farklı tecrübelerinin yarattığı farklı bakış açıları",
+    "Grupta kararların daha hızlı alınması",
+    "Bireylerin sorumluluktan kaçabilmesi",
+    "Hiyerarşinin güçlenmesi",
+    "Maliyetlerin düşmesi"
+   ],
+   "d": 0,
+   "a": "İşletmeler yaratıcılığı tetikleyecek atmosferi ve araçları sağlamalıdır."
+  },
+  {
+   "id": "r-001",
+   "u": 1,
+   "s": "\"Girişimci\" için hangi ifade yanlıştır?",
+   "c": [
+    "Girişimci işletmenin en önündedir",
+    "Girişimci sistemde mutlaka vardır, fakat alt sistemlerin tamamında olmayabilir",
+    "Bir girişimcide hem girişimci tutum hem girişimci davranış olmalıdır",
+    "Girişimci aynı zamanda inovasyon lideridir",
+    "Girişimcinin ilişkileri ve iletişimi güçlüdür"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-002",
+   "u": 1,
+   "s": "\"Girişimciler risk alır, ancak aldıkları risk hesap edilebilir kontrollü risktir\" açıklamasıyla çürütülen girişimcilik miti hangisidir?",
+   "c": [
+    "Girişimciler kumarbazdır",
+    "Sermayesi olan herkes iş kurup başarılı olabilir",
+    "Eğitimde başarısız olanlar girişimcilikte de başarısız olur",
+    "İş fikri yaratabilen herkes girişimci olabilir",
+    "Girişimcinin gecesi gündüzü yoktur"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-003",
+   "u": 1,
+   "s": "Girişimcilikte üretim girdilerinin örgütlenmesi ve yönetilmesi üzerinde duran kimdir?",
+   "c": [
+    "Jean Baptiste Say",
+    "Richard Cantillon",
+    "Joseph A. Schumpeter",
+    "Fowler",
+    "Hibbert"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-004",
+   "u": 1,
+   "s": "\"İç girişimcilik düzeyi düşük işletmelerin ...... potansiyelleri azalmaktadır.\" Boşluğa ne gelir?",
+   "c": [
+    "gelişme ve sürdürülebilirlik",
+    "gelişme",
+    "sermaye",
+    "sürdürülebilirlik",
+    "gelişme, sürdürülebilirlik ve sermaye"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-005",
+   "u": 1,
+   "s": "Çok sayıda küçük, inovatif ve esnek girişimci şirketi sistematik ve planlı şekilde destekleyerek elektronik sektöründe küresel başarı elde eden ülke hangisidir?",
+   "c": [
+    "Tayvan",
+    "ABD",
+    "Türkiye",
+    "İsrail",
+    "Hindistan"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-006",
+   "u": 2,
+   "s": "Girişimciliğin son dönemde popüler olmasının başlıca sebeplerinden biri hangisidir?",
+   "c": [
+    "İstihdam sorununun artması",
+    "Doğal afetler",
+    "Kıtlık",
+    "Enflasyon",
+    "Küreselleşme"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-007",
+   "u": 2,
+   "s": "Orta çağda yaşamış girişimciler hakkında hangisi doğrudur?",
+   "c": [
+    "Bireysel risk almamışlar",
+    "Şahsi imkânlarından yararlanmışlar",
+    "Faizsiz iş yapma yolunu seçmişler",
+    "Kamu kurumları adına faaliyet göstermemişler",
+    "Sadece iktisatçılardan oluşmaktaydılar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-008",
+   "u": 2,
+   "s": "Türkiye ekonomisinde KOBİ'ler tüm işletmelerin ne kadarını oluşturur?",
+   "c": [
+    "%99",
+    "%26",
+    "%33",
+    "%37",
+    "%76"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-009",
+   "u": 2,
+   "s": "Hangisi girişimcilik karakteri araştırmalarına göre özel kişilik karakterleri arasında yer almaz?",
+   "c": [
+    "Düşük kontrol yeteneği",
+    "Başarı ihtiyacı",
+    "Risk üstlenme",
+    "Hayal gücü, vizyon ve öngörü",
+    "Başarısızlığı kabul etmeyen kişilik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-010",
+   "u": 2,
+   "s": "Hangisi girişimcinin üretim sürecine katkılarından biri değildir?",
+   "c": [
+    "Kredi sağlamak",
+    "Kullanılmayan üretim faktörlerinin kullanılmasını sağlamak",
+    "Kullanılmakta olan üretim araçlarını değişik şekillerde kullanmak",
+    "Yeni düşünceler yaratmak",
+    "Üretim kaynaklarını yeni bir tarzda birleştirmek"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-011",
+   "u": 2,
+   "s": "I. Yüksek bireysellik II. Bağımsızlık III. Sosyal statü IV. İtibar — hangileri Batı girişimci kültürünün belirleyici boyutlarındandır?",
+   "c": [
+    "I ve II",
+    "Yalnız III",
+    "I ve III",
+    "III ve IV",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-012",
+   "u": 3,
+   "s": "Müşteri değer önermesi kapsamına hangisi girer?",
+   "c": [
+    "Hizmet",
+    "Kâr",
+    "Diyalog",
+    "Beklenti",
+    "Zarar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-013",
+   "u": 3,
+   "s": "İş modelinde sorulan sorulardan hangisi \"kapsam\" ile ilgilidir?",
+   "c": [
+    "Hangi faaliyetleri dışarıdan yaptırmalıyım?",
+    "Müşteri için hangi değeri üretmeliyim?",
+    "Kârlılığımı nasıl sürdürürüm?",
+    "Benim müşterim kim olacak?",
+    "Rekabetin önüne nasıl geçerim?"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-014",
+   "u": 3,
+   "s": "Yeni pazarlar yaratıp yoğun rekabetten sıyrılmayı öngören strateji hangisidir?",
+   "c": [
+    "Mavi okyanus",
+    "Pazarı zorlama",
+    "Melek yatırımcı",
+    "Ürün çeşitlendirme",
+    "Ürün geliştirme"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-015",
+   "u": 3,
+   "s": "İşletmenin ilk adımı ve başlangıcı olan kavram hangisidir?",
+   "c": [
+    "İş fikri",
+    "Pazar araştırması",
+    "Teknolojik araştırma",
+    "Finansal araştırma",
+    "Yasal araştırma"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-016",
+   "u": 3,
+   "s": "Hangisi iş modeli kavramını tanımlamaz?",
+   "c": [
+    "Stratejik icra ve eylemdir",
+    "Başarısı kanıtlanmış bir iş yapış şeklidir",
+    "Kârın nasıl elde edileceğinin ifadesidir",
+    "İşletme ne yaparsa para kazanır sorusunun yanıtıdır",
+    "Kurulmadan önce ve sonra hangi faaliyetlerin yapılacağı ve nasıl hareket edileceğidir"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-017",
+   "u": 4,
+   "s": "Gillette'in rakiplerinin iki bıçaklı tıraş bıçaklarına karşı 3 bıçaklı sistem geliştirmesi ürün geliştirmede hangi stratejidir?",
+   "c": [
+    "Emprovizasyon (doğaçlama)",
+    "Tasarım",
+    "İnovasyon",
+    "Yaratıcılık",
+    "Kuluçka"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-018",
+   "u": 4,
+   "s": "Girişimcinin tasarımdan beklediği en önemli destek hangisidir?",
+   "c": [
+    "Yenilikçi ürün",
+    "Düşük yatırım giderleri",
+    "Dayanıklı ürün",
+    "Servis edilebilir ürün",
+    "Ürün çeşitliliği"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-019",
+   "u": 4,
+   "s": "\"Uzun dönem işletme amaçları ile tasarım uyumunu sağlayarak tüm faaliyetlerde tasarım kaynaklarını koordine eden formal faaliyet programı olarak tasarımın uygulanması\" neyin tanımıdır?",
+   "c": [
+    "Tasarım yönetimi",
+    "Tasarım modelleme",
+    "İnovasyon yönetimi",
+    "Fiziksel ve analitik modelleme",
+    "Sağlam tasarım"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-020",
+   "u": 1,
+   "s": "Hangisi yaratıcılık sürecinin aşamalarından biri değildir?",
+   "c": [
+    "Yatırım",
+    "İlk kavrayış",
+    "Hazırlık",
+    "Kuluçka",
+    "Aydınlanma"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-021",
+   "u": 1,
+   "s": "Kadınların da girişimcilik yapabileceği, bu rolü üstlenebileceği görüşünü kapsayan girişimcilik çeşidine ne ad verilir?",
+   "c": [
+    "Kadın girişimci",
+    "Genç girişimci",
+    "Yeni girişimci",
+    "Yenilikçi girişimci",
+    "Feminist girişimci"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-022",
+   "u": 3,
+   "s": "Hangisi \"içerik açısından girişimcilik\" türüdür?",
+   "c": [
+    "Ekonomik (ticari) girişimcilik",
+    "Dış girişimcilik",
+    "İç girişimcilik",
+    "Başlangıç girişimciliği",
+    "Genel girişimcilik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-023",
+   "u": 1,
+   "s": "İçerik açısından girişimcilik türleri hangisinde doğru verilmiştir?",
+   "c": [
+    "Ekonomik (ticari) ve sosyal girişimcilik",
+    "Genel ve yeni girişimcilik",
+    "Sosyal ve genç girişimcilik",
+    "İç ve dış girişimcilik",
+    "Ticari ve iç girişimcilik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-024",
+   "u": 2,
+   "s": "Hangisi Batı girişimci kültürünün değerlerinden sayılmaz?",
+   "c": [
+    "Saygınlık",
+    "Yenilikçilik",
+    "Bireycilik",
+    "Bağımsızlık",
+    "Risk alma"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-025",
+   "u": 2,
+   "s": "Girişimciliğin dördüncü üretim faktörü olarak kabul görmesinde hangi kuramcının etkisi olmuştur?",
+   "c": [
+    "J. B. Say",
+    "Cantillon",
+    "Turgot",
+    "Quesnay",
+    "Beaudeu"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-026",
+   "u": 2,
+   "s": "Girişimcinin bir değişim, reform ya da devrim yapmasının ön planda olduğu ekol hangisidir?",
+   "c": [
+    "Alman ekolü",
+    "Neoklasik ekol",
+    "Klasik ekol",
+    "Avusturya ekolü",
+    "Amerika ekolü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-027",
+   "u": 2,
+   "s": "Alman ekolüne ait düşünce hangisidir?",
+   "c": [
+    "Girişimcinin bir değişim, reform ya da devrim yapması ön plandadır",
+    "Girişimcinin rolü piyasaların dengede bulunmasına katkıdır",
+    "Kâr fırsatlarını yakalama yeteneği ön plandadır",
+    "Piyasa etkinsizliklerini düzeltmektir",
+    "Girişimcinin yönetici fonksiyonları ön plandadır"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-028",
+   "u": 2,
+   "s": "Girişimciliğin açıklanmasında Alman ekolünün temsilcisi kimdir?",
+   "c": [
+    "Schumpeter",
+    "Marshall",
+    "Knight",
+    "Menger",
+    "Kirzner"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-029",
+   "u": 3,
+   "s": "Farklı parçaları bir araya getirerek yenilikçi ve yaratıcı fikirler üretmeye ne ad verilir?",
+   "c": [
+    "İlişkilendirme",
+    "Sorgulama",
+    "Gözlemleme",
+    "Deneyler yapma",
+    "Ağlar kurmak"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-030",
+   "u": 3,
+   "s": "Gary Hamel'e göre her yıl piyasaya sürülen ürünlerin ne kadarı başarısız olur?",
+   "c": [
+    "%90",
+    "%10",
+    "%25",
+    "%50",
+    "%75"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-031",
+   "u": 3,
+   "s": "Olayları dikkatlice inceleyerek fikir üretmeye yarayan unsur hangisidir?",
+   "c": [
+    "Gözlemleme",
+    "İlişkilendirme",
+    "Sorgulama",
+    "Deneyler yapmak",
+    "Ağlar kurmak"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-032",
+   "u": 3,
+   "s": "I. İş modeli II. Ürün III. Marka sinyali — hangileri bir markanın yönetiminde etkili unsurlardır (altın üçgen)?",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-033",
+   "u": 3,
+   "s": "Malların ve hizmetlerin gereksinim ve istekleri giderme özelliği hangi kavramla ifade edilir?",
+   "c": [
+    "Fayda",
+    "Maliyet",
+    "Kâr",
+    "Kota",
+    "Güdüleme"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-034",
+   "u": 3,
+   "s": "İş fikrinin finansal fizibilitesinde hangi analiz yapılır?",
+   "c": [
+    "Maliyet-fayda analizi",
+    "GZFT analizi",
+    "PEST analizi",
+    "SWOT analizi",
+    "Süreç analizi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-035",
+   "u": 3,
+   "s": "İş fikrinin uygunluğunun belirlendiği aşama hangisidir?",
+   "c": [
+    "Yapılabilirlik",
+    "Pazarlama",
+    "Gözlemleme",
+    "Sorgulama",
+    "Tasarım"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-036",
+   "u": 3,
+   "s": "\"Başarısı kanıtlanmış bir iş yapış şekli\" olarak tanımlanan kavram hangisidir?",
+   "c": [
+    "İş modeli",
+    "Yeni girişimci",
+    "Medici etkisi",
+    "Duygusal değer",
+    "İş fikri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-037",
+   "u": 4,
+   "s": "İnovasyon sürecinin tamamında yaratıcılık uygulamalarının amaca yönelik uygulanması hangisidir?",
+   "c": [
+    "Tasarım",
+    "Yenilikçilik",
+    "Öncülük",
+    "Taklit etme",
+    "Fırsat"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-038",
+   "u": 4,
+   "s": "Rekabet stratejisinin bir arada tutulmasını gerektiren üç eleman hangisidir? (I. Üstün değer yaratma II. Yeterli müşteri kazanma III. Vizyon oluşturma IV. Maliyetlerin yönetimi)",
+   "c": [
+    "I – II – IV",
+    "I – II – III",
+    "II – III – IV",
+    "I – III – IV",
+    "Hiçbiri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-039",
+   "u": 4,
+   "s": "Hangisi ürün geliştirme sürecinde \"kavramın uygulanması\" aşamasıyla ilgili değildir?",
+   "c": [
+    "Kavram mühendisliği",
+    "Şekillendirme",
+    "Fiziksel ve analitik modelleme",
+    "X için tasarım",
+    "Sağlam tasarım"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-040",
+   "u": 1,
+   "s": "Hangisi girişimcinin en önemli özelliklerinden biridir?",
+   "c": [
+    "Sezgileri güçlü olmalı",
+    "Çevik olmalı",
+    "Rasyonel davranmalı",
+    "Pratik olmalı",
+    "Sabırlı olmalı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-041",
+   "u": 1,
+   "s": "Kendi işini kuran girişimci ile iç girişimci arasındaki benzerliklerden biri hangisidir?",
+   "c": [
+    "Her ikisinin yenilikçilikleri, risk almaları, aile geçmişleri ve iletişimleri benzerdir",
+    "İç girişimci fon sağlamada daha rahattır",
+    "İkisi de risk alır ama iç girişimcinin riski kariyeriyle ilgilidir",
+    "İç girişimci güçlendirmek, diğeri geliştirmek için çalışır",
+    "İç girişimci şirketteki engellerle karşılaşır"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-042",
+   "u": 2,
+   "s": "Hangisi girişimcilik karakteri araştırmalarında bulunan özel kişilik karakterleri arasında yer almaz?",
+   "c": [
+    "Gelenekselcilik",
+    "Başarma ihtiyacı",
+    "Risk alma",
+    "Hayal gücü",
+    "Esneklik"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-043",
+   "u": 2,
+   "s": "Hangisi orta çağ girişimciliğinin özelliklerinden değildir?",
+   "c": [
+    "Girişimcilerin risk sermayedarlarından oluşması",
+    "Kamu kaynaklarını kullanmaları",
+    "Risk üstlenmemeleri",
+    "Genellikle din görevlilerinden oluşmaları",
+    "Uygulama alanlarının kale, sur, manastır, katedral gibi büyük yapılar olması"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-044",
+   "u": 2,
+   "s": "Schumpeter'in yeni tedarik kaynakları, yeni pazarlar, yeni ürünler, süreçler ve organizasyon şekilleri uygulayarak eskiyi yeniyle değiştiren kişi olarak tanımladığı girişimci hangisidir?",
+   "c": [
+    "Dinamik girişimci",
+    "Sanal girişimci",
+    "Kadın girişimci",
+    "Genç girişimci",
+    "Sosyal girişimci"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-045",
+   "u": 2,
+   "s": "İş adamının emeği istihdam etme ve mali sermaye tedarik etme işlevlerini bilinmeyen gelecek karşısındaki karar alma pozisyonundan ilk kez ayrı değerlendiren kimdir?",
+   "c": [
+    "Cantillon",
+    "Schumpeter",
+    "Turgot",
+    "Say",
+    "Marshall"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-046",
+   "u": 2,
+   "s": "Orta çağda kale, sur, kamu binaları, manastır, katedral gibi büyük mimari çalışmaları yapmakla görevli olan tipik girişimciler kimlerdi?",
+   "c": [
+    "Din görevlileri",
+    "Ustalar",
+    "Köylüler",
+    "Burjuvalar",
+    "Soylular"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-047",
+   "u": 3,
+   "s": "I. Maliyet II. Kâr marjı III. Gelir modeli — hangileri kâr formülünün alt bileşenleridir?",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-048",
+   "u": 3,
+   "s": "I. Müşteriye fayda sağlamalı II. Rekabet avantajı getirmeli III. Paydaşlara ve bize kazanım getirmeli — hangileri bir iş fikrinin sağlaması gereken kriterlerdir?",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-049",
+   "u": 3,
+   "s": "Hangisi değer kavramının ruhsal unsurları arasındadır?",
+   "c": [
+    "Huzur",
+    "Kolaylık",
+    "Tanınma",
+    "Güvenlik",
+    "Statü"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-050",
+   "u": 3,
+   "s": "İş modeli hazırlanırken hangi soru sorulmaz?",
+   "c": [
+    "Fizibilite yapmalı mıyım?",
+    "Müşteri kim?",
+    "Hangi ürün/hizmet?",
+    "Müşteri için hangi değeri üretmeliyim?",
+    "Kârlılığı nasıl sürdürürüm?"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-051",
+   "u": 3,
+   "s": "Hangisi iş modelinde \"farklılaşma\" için sorulan sorulardandır?",
+   "c": [
+    "Müşteriler neden benden alıyor?",
+    "Kâr modelim ne şekilde olmalı?",
+    "Hangi müşteri gruplarına fayda üretmeliyim?",
+    "Hangi faaliyetleri ben yapmalıyım?",
+    "Hangi faaliyetleri dışarıda yaptırmalıyım?"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-052",
+   "u": 3,
+   "s": "Hangisi faaliyetteki bir işletmede iş fikri arama ve bulma aşamasında yöneticilerin ihtiyaç duyacağı tekniklerden biri değildir?",
+   "c": [
+    "Regresyon analizi",
+    "GZFT analizi",
+    "Süreç analizi",
+    "PEST analizi",
+    "Yol haritaları"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-053",
+   "u": 3,
+   "s": "Hangisi iş modelinin kâr formülü bileşeninin alt bileşenlerindendir?",
+   "c": [
+    "Maliyet",
+    "Müşteri",
+    "Sorun",
+    "Hizmet",
+    "Teknoloji"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-054",
+   "u": 4,
+   "s": "I. Ürün II. Personel sayısı III. Yer — hangileri pazarlama karmasının klasik dört P'sindendir?",
+   "c": [
+    "I ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-055",
+   "u": 4,
+   "s": "Hangisi tasarımcının stratejik önemini göstermez?",
+   "c": [
+    "Geleneklere bağlıdır",
+    "Tasarımcı fikir lideridir",
+    "Fikir uyuşmazlıklarıyla mücadele eder",
+    "Herkesten fikir alır",
+    "Düşünülmeyeni düşünür"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-056",
+   "u": 4,
+   "s": "Rakip ürünlerin zayıf ve güçlü yönlerini, müşterileri ne kadar ve nasıl tatmin ettiğini inceleyen ürün geliştirme aşaması hangisidir?",
+   "c": [
+    "Rekabet analizi",
+    "Müşteri ihtiyaç analizi",
+    "Pazar fırsat analizi",
+    "Vizyon geliştirme",
+    "Portfolyo planlama"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-057",
+   "u": 4,
+   "s": "Girişimcilik sürecini oluşturan alt süreçlerden hangisi değildir?",
+   "c": [
+    "Araştırma",
+    "Arama",
+    "Seçme",
+    "Uygulama",
+    "Değerlendirme"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-058",
+   "u": 1,
+   "s": "Girişimcilik eylemini yapan kimseye ne ad verilir?",
+   "c": [
+    "Girişimci",
+    "Yatırımcı",
+    "Yönetici",
+    "Mucit",
+    "Müşteri"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-059",
+   "u": 2,
+   "s": "On dokuzuncu yüzyıl ve öncesinde günümüz \"risk sermayesi\"nin ilk örneği hangisidir?",
+   "c": [
+    "Marco Polo'nun parası olan insanların mallarını satmak için anlaşmalar yapması",
+    "Din görevlilerinin büyük mimari çalışmalar yapması",
+    "Thomas Edison'un icatları",
+    "Gutenberg'in metal harflerle basım tekniği",
+    "Avrupa'da ilk kâğıt paranın Stockholm'de basılması"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-060",
+   "u": 2,
+   "s": "Hangisi Batı iş kültürünün belirleyici boyutlarından biri değildir?",
+   "c": [
+    "Hiyerarşik sisteme karşı çıkan",
+    "Risk alan",
+    "Yenilikçi",
+    "Yüksek bireysellik",
+    "Hatalardan ders çıkaran"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-061",
+   "u": 2,
+   "s": "Hangisi Batı iş kültürünün belirleyici boyutlarından biri değildir? (II)",
+   "c": [
+    "Düşük bireysellik",
+    "Risk alan",
+    "Yenilikçi",
+    "Hiyerarşik sistemle çalışan",
+    "Hatalardan ders çıkaran"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-062",
+   "u": 2,
+   "s": "Girişimciliğin gerçek anlamdaki ilk örneği kabul edilen, Uzak Doğu ile ticaret yollarını geliştirme girişimi kime aittir?",
+   "c": [
+    "Marco Polo",
+    "Kristof Kolomb",
+    "Giovanni del Carpini",
+    "Vasco da Gama",
+    "Amerigo Vespucci"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-063",
+   "u": 2,
+   "s": "Risk ve girişimci arasındaki bağlantı kaçıncı yüzyılda kurulmuştur?",
+   "c": [
+    "17. yy",
+    "14. yy",
+    "20. yy",
+    "10. yy",
+    "15. yy"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-064",
+   "u": 3,
+   "s": "Hangisi iş modeli sisteminde cevabı aranan sorulardan biri değildir?",
+   "c": [
+    "Hafta sonunda mesai yapsam olur mu?",
+    "Hangi müşteri grupları benim kâr etmemi sağlar?",
+    "Hangi müşteri gruplarına fayda üretebilirim?",
+    "Hangi müşterilere ürün/hizmet vermeliyim?",
+    "Benim müşterim kim olacak?"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-065",
+   "u": 3,
+   "s": "Girişimcilik süreçlerinde iş fikri hangi aşamada test edilir?",
+   "c": [
+    "Yapılabilirlik (fizibilite)",
+    "Pazarlama araştırması",
+    "Teknolojik araştırma",
+    "Finansal araştırma",
+    "Örgütsel araştırma"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-066",
+   "u": 3,
+   "s": "Hangisi \"mavi okyanus stratejisini\" tanımlar?",
+   "c": [
+    "Yenilikçi firmalar birbirine benzemek yerine farklılaşarak güçlü olabilmişlerdir",
+    "İyi iş planıyla sunulan fikirler her zaman yatırımcı bulur",
+    "En iyi iş fikirleri global pazara hitap edenlerdir",
+    "Müşterinin değişen ihtiyaçlarını iş fikrine dönüştürmeyi amaçlar",
+    "Problem yaşayan insanlar varsa fırsatlar da vardır"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-067",
+   "u": 3,
+   "s": "Hangisi bir iş modelinin kilit kaynakları arasında yer almaz?",
+   "c": [
+    "İdari süreçler",
+    "Ürünler",
+    "Tesisler",
+    "Ekipmanlar",
+    "Markalar"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-068",
+   "u": 3,
+   "s": "Tasarım, dış kaynak kullanımı, pazarlama, işe alım, eğitim gibi tekrarlanan işler ile şirket kuralları, ölçümleri ve normları ........'dir. Boşluğa ne gelir?",
+   "c": [
+    "Kilit süreçler",
+    "İş modeli",
+    "İnovasyon",
+    "Kilit kaynaklar",
+    "Değer"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-069",
+   "u": 3,
+   "s": "Radikal iş yapma yöntemiyle iş modeli oluşturan şirketlere örnek hangisidir?",
+   "c": [
+    "Ikea",
+    "BMW",
+    "Opet",
+    "Bosch",
+    "Levi's"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-070",
+   "u": 3,
+   "s": "I. GZFT analizi II. PEST analizi III. Süreç analizi — hangileri iş fikri arama ve bulmada yöneticilerin ihtiyaç duyduğu tekniklerdir?",
+   "c": [
+    "I, II ve III",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "II ve III"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-071",
+   "u": 3,
+   "s": "Girişimcilik süreçlerinde yaratıcı yeteneklerin en fazla kullanıldığı aşama hangisidir?",
+   "c": [
+    "İş fikirleri arama, bulma",
+    "İş fikrini seçme",
+    "İş fikrini uygulamaya hazırlama",
+    "İş fikrini oluşturma",
+    "İş fikrini uygulama"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-072",
+   "u": 4,
+   "s": "Uluslararası Endüstriyel Tasarım Derneği tasarımı nasıl tanımlamıştır?",
+   "c": [
+    "Nesneleri, süreçleri, hizmetleri ve sistemlerinin çok yönlü niteliklerini bütün yaşam döngüleri içine yerleştirmeyi hedefleyen yaratıcı bir faaliyettir",
+    "Bir plan yaratma ve geliştirme sürecidir",
+    "Yapılması istenen şeyin zihinde aldığı biçimdir",
+    "Alternatifler arasından en iyi çözümün seçilmesidir",
+    "Uygulamalı ve görsel sanatlar çerçevesinde ele alınmalıdır"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-073",
+   "u": 4,
+   "s": "Hangisi yaratıcılık konusunda doğru söylenenlerden biri değildir?",
+   "c": [
+    "Birçok kişi yaratıcılığa sahip değildir",
+    "Farklılıklar yaratıcılığı oluşturur",
+    "Çocuklar yaratıcıdır",
+    "Yaratıcılık için sık sık hata yapmak gerekir",
+    "Yaratıcılıkta kalıba girmemek gerekir"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-074",
+   "u": 4,
+   "s": "Walsh ve arkadaşlarına göre tasarımın 4 C'sinde hangisi yoktur?",
+   "c": [
+    "Tasarlama (Conceive)",
+    "Yaratıcılık (Creativity)",
+    "Karmaşıklık (Complexity)",
+    "Uzlaşma (Compromise)",
+    "Seçim (Choice)"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-075",
+   "u": 4,
+   "s": "Hangisi ürün geliştirme sürecinde \"kavramın uygulanması\" aşamasına dahildir?",
+   "c": [
+    "Şekillendirme",
+    "Kavram mühendisliği",
+    "Müşteri ihtiyaç analizi",
+    "Fonksiyonel modelleme",
+    "Rekabet analizi"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "c-001",
+   "u": 3,
+   "s": "Üretim faktörlerini, belirlediği müşterisine değer üretecek şeklide kullanarak onun istediği ürünü/hizmeti, onun ödeyebileceği fiyattan, onun istediği yerde ve zamanda sunma şekli ve davranışını kapsayan işletme mantığına ne ad verilir?",
+   "c": [
+    "İş modeli",
+    "İş politikası",
+    "İş süreci modeli",
+    "İş taktiği",
+    "İş stratejisi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-002",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi İş modelinde iç içe geçmiş birbiriyle uyumlu ve birbirini destekleyen dört bileşenden biri değildir?",
+   "c": [
+    "Rakipler",
+    "Kilit Süreçler",
+    "Kilit Kaynaklar",
+    "Kâr Formülü",
+    "Müşteri Değer Önermesi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 2. soru."
+  },
+  {
+   "id": "c-003",
+   "u": 3,
+   "s": "I. Müşterim için hangi değeri üretmeliyim? II. Rekabetin önüne nasıl geçerim? III. Karlılığımı nasıl sürdürebilirim? IV. Benim farklı yönüm nedir? V. Hangi müşteri gruplarına fayda üretebilirim? Yukarıdakilerden hangileri, iş modeli için \"farklılaşma\" kategorisinde sorulan sorular arasında yer alır?",
+   "c": [
+    "II, III ve IV",
+    "I ve II",
+    "II ve V",
+    "III ve IV",
+    "III, IV ve V"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-004",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi iş planının özelliklerinden biri değildir?",
+   "c": [
+    "Vergi denetiminde kullanılan bir belge olması",
+    "Odaklanmayı sağlaması",
+    "Girişimcinin işletmesi hakkında eleştirel ve objektif olmasını sağlaması",
+    "Güçlü varsayımlara dayanan bir önerme olması",
+    "Girişimcinin dışarıdaki fon sağlayıcılar ve yatırımcılarla iletişimini sağlaması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 4. soru."
+  },
+  {
+   "id": "c-005",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi müşteriye sunulan değeri doğru şekilde formüle eder?",
+   "c": [
+    "Değer= Fayda / Fiyat",
+    "Değer=Fayda x Fiyat",
+    "Değer= Fiyat / Fayda",
+    "Değer= Fayda+ Fiyat",
+    "Değer=Fayda – Fiyat"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-006",
+   "u": 1,
+   "s": "I. Eğitim dönemlerinde pek başarılı olamayanlar girişimcilikte mutlaka başarılı olur. II. Sermayesi olan herkes iş kurabilir, başarılı olabilir. III. X girişimci şunu üretiyor, satıyor, kazanıyor, ben de bunu yaparsam kazanırım. IV. İş fikri yaratan herkes girişimci olabilir. Yukarıdakilerden hangisi girişimcilerle ilgili çok konuşulan ancak doğru olmayan MİT’ler arasında yeralmaz?",
+   "c": [
+    "Yalnız I",
+    "Yalnız III",
+    "I ve II",
+    "II ve III",
+    "I, III ve IV"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-007",
+   "u": 2,
+   "s": "Jean Baptise Say girişimciliği aşağıdakilerden hangisi olarak görmüştür?",
+   "c": [
+    "Üretim faktörü",
+    "Mülkiyet",
+    "Risk",
+    "Servet",
+    "Kâr"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-008",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimciliğin tanımında yer alan unsurlardan biri değildir?",
+   "c": [
+    "Statüko",
+    "Risk alma",
+    "Fırsatları değerlendirme",
+    "Fırsatları öngörme",
+    "Yenilikçilik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-009",
+   "u": 1,
+   "s": "Sahibine kâr, müşterisine katma değer sağlayan, bunu da ürettiği ürün ve hizmetle yapan girişimcilik türü aşağıdakilerden hangisidir?",
+   "c": [
+    "Ticari girişimcilik",
+    "Sosyal girişimcilik",
+    "İç girişimcilik",
+    "Kadın girişimciliği",
+    "Genel girişimcilik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-010",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi kendi işletmesini kuran girişimci ile bir işletmede çalışan iç girişimci arasındaki benzerliklerden biri değildir?",
+   "c": [
+    "Temsilcilik aracılığı ile katılımları",
+    "Risk almaları",
+    "İlişki ve iletişimde benzer olmaları",
+    "Kaynakları verimli kullanmaları",
+    "Yenilikçi olmaları"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-011",
+   "u": 2,
+   "s": "Girişimciliğin ekonomi içerisindeki rolünün ne olduğu konusunda ilk düşünceleri ortaya atan düşünür aşağıdakilerden hangisidir?",
+   "c": [
+    "Cantillon",
+    "Quesnay",
+    "Turgot",
+    "Beaudeu",
+    "J. B. Say"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-012",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi ürün geliştirme süreçlerinin ilk basamağı olan \"fırsatların anlaşılması\" faaliyetleri arasında yeralmaz?",
+   "c": [
+    "Fonksiyonel modelleme",
+    "Müşteri ihtiyaç analizi",
+    "Bir vizyon geliştirme",
+    "Rekabet analizi",
+    "Pazar fırsat analizi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-013",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi Walsh ve arkadaşlarının ortaya koyduğu tasarımın 4C’sinden biri değildir?",
+   "c": [
+    "Belirsizlik",
+    "Karmaşıklık",
+    "Seçim",
+    "Uzlaşma",
+    "Yaratıcılık"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-014",
+   "u": 4,
+   "s": "Rothwell’e göre, incelenen, test edilen, değerlendirilen ve geliştirilen maket, model ya da son tasarımın başlangıç versiyonu üretildiği tasarım süreci basamağı aşağıdakilerden hangisidir?",
+   "c": [
+    "Prototip ve test",
+    "Kavram geliştirme",
+    "Tasarım spesifikasyonları",
+    "Tasarım brifi",
+    "Detaylı tasarım"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 14. soru."
+  },
+  {
+   "id": "c-015",
+   "u": 3,
+   "s": "Bütün dünyada ortaya çıkan sanayileşmeyle birlikte görülmeye başlanan farklılaşma aşağıdakilerden hangi ikisi arasındaydı?",
+   "c": [
+    "Girişimci - sermaye sağlayıcı",
+    "Girişimci - din adamı",
+    "Girişimci - üretici",
+    "Girişimci - devlet",
+    "Girişimci - işletme sahibi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-016",
+   "u": 4,
+   "s": "Zihinsel alt yapı, bilgi araştırması ve yardımcı olabilecek daha önceki deneyimler,aşağıdaki yaratıcı davranışın izlediği modellerin hangisinde yer alır?",
+   "c": [
+    "Hazırlık",
+    "Aydınlanma",
+    "Doğrulama",
+    "Kuluçka",
+    "İlk kavrayış"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-017",
+   "u": 4,
+   "s": "Nesneleri, süreçleri, hizmetleri ve bunların sistemlerinin çok yönlü niteliklerini bütün yaşam döngüleri içerisine yerleştirmek hedefindeki yaratıcı bir faaliyet olarak tanımlayan kavram aşağıdakilerden hangisidir?",
+   "c": [
+    "Tasarım",
+    "Fayda",
+    "Üretim",
+    "Ürün",
+    "Teknoloji"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-018",
+   "u": 2,
+   "s": "I. Doğu girişimci kültürü yüksek bireysellik kültürü olarak da tanımlanır. II. Bu anlayışta yapılan iş kişisel memnuniyetten ve doyumdan çok yerine getirilmesi zorunlu bir sorumluluk ve ödev olarak görülür. III. Girişimcilik değerleri olarak sosyal statü, imaj, itibar, şeref, namus, şöhret gibi faktörler etkili olmaktadır. IV. Başarısızlık saygınlık kaybı olarak algılanan ve utanılan bir olgudur. Yukarıdakilerden hangisi ya da hangileri doğu girişimci kültürünü tanımlayan ifadeler arasında yer alır?",
+   "c": [
+    "II, III ve IV",
+    "Yalnız II",
+    "I ve II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-019",
+   "u": 2,
+   "s": "Marco Polo’nun parası olan insanların mallarını satmak üzere anlaşmalar yapması günümüzde aşağıdakilerden hangisinin ilk örneği olmuştur?",
+   "c": [
+    "Risk sermayesi",
+    "Melek yatırımcılık",
+    "Üretim",
+    "Ticaret",
+    "Piyasa"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-020",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi girişimciliğin son yıllarda popüler olmasının başlıca nedenleri arasında yeralmaz?",
+   "c": [
+    "Kaynakların sınırsız olması",
+    "Yeni ekonominin gittikçe güçlenmesiyle değişen ekonomik yapı",
+    "Ekonomi ve işletme alanlarında teorik gelişmeler",
+    "Girişimciliğin genel kabulü",
+    "İstihdam sorununun artması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023 Güz Ara (A), 20. soru."
+  },
+  {
+   "id": "c-021",
+   "u": 1,
+   "s": "Girişimcilikle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+   "c": [
+    "Girişimcilik, hayallerin gerçeğe dönüştürülmesi sürecini içerir, hem düşünsellik hem de eylemsellik gerektirir.",
+    "Girişimcilik sadece somut eylemleri içerir, düşünsel yönü yoktur.",
+    "Girişimcilik, hayata yeni başlayan işletmeler için çok gerekli değildir.",
+    "Girişimcilik terimi, ilk defa Rönesans döneminde kullanılmıştır ve o zamandan beri değişmemiştir.",
+    "Girişimcilik sadece bireysel hayalleri gerçekleştirmek için kullanılır, işletmelerle ilişkili değildir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-022",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi girişimciliğin alt süreçlerinden biri değildir?",
+   "c": [
+    "Kıyaslama",
+    "İş fikri seçme",
+    "İş fikri uygulama",
+    "Değerlendirme",
+    "İş fikri arama"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 2. soru."
+  },
+  {
+   "id": "c-023",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimcinin sahip olduğu genel anlamdaki özelliklerinden sayılan tutum ve davranışlarından biri değildir?",
+   "c": [
+    "Duygusal davranış yetisi",
+    "Motivasyon",
+    "Zeka",
+    "Enerji",
+    "Deneyim"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-024",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimcilik türlerinden biri değildir?",
+   "c": [
+    "Yabancı girişimciliği",
+    "Ticari girişimcilik",
+    "Sosyal girişimcilik",
+    "Dış girişimcilik",
+    "İç girişimcilik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 4. soru."
+  },
+  {
+   "id": "c-025",
+   "u": 1,
+   "s": "“İlk hareketin yapılması, ilk adımın atılması, girişimin doğuşu”, hangi girişimcilik türüne aittir?",
+   "c": [
+    "Genel (Dış) girişimcilik",
+    "Bağımsız girişimcilik",
+    "Bireysel girişimcilik",
+    "İç girişimcilik",
+    "Sosyal girişimcilik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-026",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi başarılı girişimcilerin özelliklerinden biri değildir?",
+   "c": [
+    "Statükoya bağlılığı yüksek",
+    "Sosyal yönü kuvvetli",
+    "Hayal gücü yüksek",
+    "Düşünme ve değerlendirme yeteneği gelişmiş",
+    "Sezgileri güçlü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-027",
+   "u": 2,
+   "s": "Girişimciliğin açıklanmasına yönelik olarak Cantillon'dan sonra ortaya çıkan temel yaklaşımlardan biri aşağıdakilerden hangisidir?",
+   "c": [
+    "Alman Ekolü: Temsilcileri von Thünen, Schumpeter ve Baumol'dur.",
+    "Fransız Ekolü: Temsilcileri Quesnay, Turgot ve Beaudelaire'dir.",
+    "Britanya Ekolü: Temsilcileri Smith, Ricardo ve Mill'dir.",
+    "İtalyan Ekolü: Temsilcileri Machiavelli, Dante ve Petrarch'dır.",
+    "Yunan Ekolü: Temsilcileri Aristotle, Plato ve Socrates'tir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-028",
+   "u": 1,
+   "s": "Ekonomik gelişme ve girişimcilik ilişkisi açısından aşağıdaki ifadelerden hangisi doğrudur?",
+   "c": [
+    "Ekonomik durgunluk dönemlerinde girişimcilerin ekonomik aktörler olarak değerlendirilmesi yaygın bir görüştür.",
+    "Stagflasyon ve yüksek işsizlik oranları, 1980'lerde iktisadi büyüme konularındaki ilgiyi azaltmıştır.",
+    "1980'lerde iktisadi büyümeyi etkileyen temel faktörlerin analizi, uzun dönemli faktör birikimi ve teknolojik gelişme konularına odaklanmamıştır.",
+    "1973'teki petrol krizi, çoğu OECD ülkesinde iktisadi büyümeyi hızlandırmıştır.",
+    "1960 ve 1970'lerde, talep yönetimi ve gelir dağılımı konularına olan ilgi, iktisadi büyümeyi açıklamak için kullanılan neoklasik teorinin odak noktasıydı."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-029",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi girişimcinin üretim sürecine başlıca katkılarından biri değildir?",
+   "c": [
+    "Yeni düşüncelerin yaratılmasını engellemesi",
+    "Kullanılmayan üretim faktörlerinin kullanılmasını sağlaması",
+    "Yeni düşüncelerin yayılmasını hızlandırması",
+    "Üretimi artırması",
+    "Diğer girişimcilere yol göstermesi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-030",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi yapılabilirlik (fizibilite) araştırmalarından biri değildir?",
+   "c": [
+    "Sosyal araştırmalar",
+    "Yasal araştırmalar",
+    "Pazar araştırmaları",
+    "Finansal araştırmalar",
+    "Teknolojik araştırmalar"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-031",
+   "u": 3,
+   "s": ". 30-40 sayfalık bir dokümandır. . Girişimcinin işletme hakkında objektif olmasını sağlar. . Riskleri ve hataları gerçek hayattan önce kâğıt üstünde görme olanağı sağlar. . İşletme planı da denilmektedir. Yukarıdaki özellikler aşağıdakilerden hangisinin kapsamında yer alır?",
+   "c": [
+    "İş planı",
+    "Emtialaşma",
+    "Kâr formülü",
+    "İyileştirme projesi",
+    "Tasarım brifi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-032",
+   "u": 3,
+   "s": "Müşteri değer önermesinin kârlı bir şekilde sunulabilmesi için gerekli olan kaynaklar; insan, teknoloji, ürünler, tesisler, ekipmanlar, istihbarat, kanallar, ortaklar, ittifaklar ve markalar gibi varlıklar aşağıdaki iş modeli bileşenlerinden hangisinin kapsamında yer alır?",
+   "c": [
+    "Kilit kaynaklar",
+    "Kâr formülü",
+    "Kilit süreçler",
+    "Müşteri değer önermesi",
+    "Gelir yapısı"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-033",
+   "u": 3,
+   "s": "İş modeli nedir?",
+   "c": [
+    "İşletmenin sürdürülebilir kâr elde etme şeklidir.",
+    "İşletmenin müşterilerini analiz etme sürecidir.",
+    "İşletmenin ürün ve hizmetlerini tanıtma stratejisidir.",
+    "İşletmenin ticari süreçlerini düzenleyen bir planlamadır.",
+    "İşletmenin yaratıcılık ve inovasyon stratejilerini içerir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-034",
+   "u": 3,
+   "s": "I. İş modeli II. Dış kaynak III. Ürün IV. Marka sinyali Bir markanın yönetimi ve gücü yukarıdaki unsurlardan hangisi/hangilerine bağlıdır?",
+   "c": [
+    "I, III ve IV",
+    "Yalnız II",
+    "I ve IV",
+    "I, II ve III",
+    "I, II, III ve IV"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 14. soru."
+  },
+  {
+   "id": "c-035",
+   "u": 3,
+   "s": "I. Girişimciliği, zamana yayılan çeşitli aktiviteler içeren süreçler bütünü olarak algılamak gerekir. II. Girişimcilik süreçleri, yatırımın bulunmasıyla başlar. III. Yatırımdan para kazanmaya kadar geçen süreye denir. IV. Süreçlerin her birinin kendine has yöntemi ve özelliği vardır. Girişimcilik süreçleri ile ilgili yukarıdaki bilgilerden hangileri doğrudur?",
+   "c": [
+    "I ve IV",
+    "I ve III",
+    "II ve III",
+    "I, II ve III",
+    "II, III ve IV"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-036",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi tasarım faaliyetlerinin aşamalarından birideğildir?",
+   "c": [
+    "Olası çözümün direkt uygulanması",
+    "Tasarım alternatiflerinin karşılaştırılması",
+    "En iyi olası çözümün seçilmesi",
+    "Olası çözümün analiz edilmesi",
+    "Olası çözümün denenmesi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-037",
+   "u": 4,
+   "s": "Teknik, finansal, pazarlama ve tasarım ile ilgili bilgileri barındırır. Tasarımcılar amaçlar, iş çizelgesi, iş listesi ve bütçeyi içeren iletişim raporlarını hazırlar. Yukarıda verilen ifade tasarım sürecinin hangi basamağı ile ilgilidir?",
+   "c": [
+    "Tasarım brifi",
+    "Kavram tasarımı",
+    "Uyarıcı / başlatan",
+    "Değerlendirme",
+    "Proje planlama"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-038",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi tasarımcının rolünün stratejik önemini gösteren ve dikkat etmesi gereken konulardan biri değildir?",
+   "c": [
+    "Herkesin aynı fikirde olmasını sağlaması",
+    "Herkesi dinleyip fikir almaya çalışması",
+    "Düşünülmeyeni düşünmesi",
+    "Koşulların değişimine göre esnek olması",
+    "Diğer çalışanlarla iyi ilişkiler kurulması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-039",
+   "u": 4,
+   "s": "Strateji ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "c": [
+    "Strateji, işletme için uzun dönem rekabet avantajını tanımlamak ve güvence altına almak amacını taşır.",
+    "Strateji, yalnızca finansal ihtiyaçları çözümlemekle ilgilidir.",
+    "Strateji, yalnızca işletmelerin değişikliklere hazırlıklı olması anlamında esnekliği içerir.",
+    "Strateji, belirli bir marka ile pazara giren bir işletmenin daha sonra bu markayı farklı ürünler içinde kullanarak pazarda yerini sağlamlaştırmasıdır.",
+    "Stratejide önemli olan değerleri görülebilir kılmak değil kârlılığı artırmaktır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-040",
+   "u": 4,
+   "s": "Problem üzerine şuursuzca çalışmak, yaratıcılık davranışının izlediği modelde hangi basamağın kapsamında yer alır?",
+   "c": [
+    "Kuluçka",
+    "Aydınlanma",
+    "Hazırlık",
+    "Doğrulama",
+    "İlk kavrayış"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2023-2024 Güz Ara (A), 20. soru."
+  },
+  {
+   "id": "c-041",
+   "u": 1,
+   "s": "Sosyal fayda elde etme ve sürdürme olanağı sağlayan yaşanabilir ekonomik yapıların, ilişkilerin, kurumların, organizasyonların ve uygulamaların yaratılmasına ne ad verilir?",
+   "c": [
+    "Sosyal girişimcilik",
+    "İç girişimcilik",
+    "Kadın girişimciliği",
+    "Genel girişimcilik",
+    "Ticari girişimcilik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-042",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi iç girişimcilik (intrapreneurship) kavramını ifade etmektedir?",
+   "c": [
+    "Kurulmuş işletmelerin sınırları içinde yeniliklerin ticari hale gelme çabası",
+    "Sadece belirli departmanlarda uygulanan bir süreç",
+    "Sadece dışarıda yeni işletmeler kurma süreci",
+    "Yalnızca yöneticilerin karar verme yetkisi",
+    "İyi tanımlanmış bir pazarlama stratejisi oluşturma"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-043",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi kapsam bakımından girişimcilik çeşitlerinden biridir?",
+   "c": [
+    "Dış girişimcilik",
+    "Yeni girişimcilik",
+    "Genç girişimcilik",
+    "Ekonomik girişimcilik",
+    "Sosyal girişimcilik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 4. soru."
+  },
+  {
+   "id": "c-044",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi girişimcinin üretim süreçlerine başlıca katkılarından biridir?",
+   "c": [
+    "Üretim kaynaklarını yeni tarzda birleştirmek, üretimi artırmak ve yeni düşüncelerin yayılmasını hızlandırmak",
+    "Üretim araçlarını sadece mevcut kullanım şekilleriyle sınırlı tutmak",
+    "Yenilik yapmadan ekonomik kaynakları aynı şekilde kullanmak",
+    "Sadece büyük ölçekli firmalara odaklanmak",
+    "Diğer girişimcilerin faaliyetlerinden etkilenmeden bağımsız çalışmak"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-045",
+   "u": 2,
+   "s": "I. Risk alan II. Hiyerarşik sistemle çalışan III. Yenilikçi IV. Bireysellikten uzak Yukarıdakilerden hangileri Batı iş kültürünün belirleyici boyutları arasındadır?",
+   "c": [
+    "I, II ve III",
+    "I ve II",
+    "II ve III",
+    "III ve IV",
+    "II, III ve IV"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-046",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi neoklasik ekolün temsilcilerinden biridir?",
+   "c": [
+    "Marshall",
+    "Kirzner",
+    "Schumpeter",
+    "Von Mises",
+    "Von Thünen"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-047",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi yirminci yüzyıl girişimcisinin özelliklerinden biri değildir?",
+   "c": [
+    "Yirminci yüzyılda girişimciler genellikle yöneticilerden ayrılmaktadır.",
+    "Yirminci yüzyılda girişimci kaybetme ve önceden beklenmeyen durumlarla karşılaşma riskini de kabul etmektedir.",
+    "Yirminci yüzyılın ortalarında girişimcinin yenilikçi fonksiyonu ön plana çıkmıştır.",
+    "Yirminci yüzyılda girişimci kişisel çıkarı için bir işletmeyi yöneten ve çalıştıran kişi olarak tanımlanmaya başlamıştır.",
+    "Yirminci yüzyılda girişimci çabası, yeteneği, organizasyon ve yönetim becerilerini de girişimcilik süreçlerinde kullanmaktadır."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-048",
+   "u": 3,
+   "s": "-------, operasyonel ve idari süreçler şeklinde gruplandırılır. Müşteri değer önermesi ve kâr formülü, şirket açısından bir değer ifade eder. Şirkette bunun nasıl yapılacağını belirler. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+   "c": [
+    "Kilit süreçler",
+    "Gelir yapısı",
+    "Kâr formülü",
+    "Kilit kaynaklar",
+    "Müşteri değer önermesi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-049",
+   "u": 3,
+   "s": "I. İş modeli II. Ürün III. Marka sinyali IV. İş süreci modeli Yukarıdakilerden hangisi ya da hangileri altın üçgende yer alır?",
+   "c": [
+    "I, II ve III",
+    "Yalnız III",
+    "II ve III",
+    "II, III ve IV",
+    "I, II, III ve IV"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-050",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi iş fikirleri arama ve bulma sürecinde işletme yöneticileri tarafından kullanılan yöntemlerden biridir?",
+   "c": [
+    "PEST Analizi, Senaryo Analizi ve Süreç Analizi gibi metodları kullanarak fikir üretme",
+    "Sadece girişimci tarafından değil, işletme dışındaki kişilerin de katılımıyla oluşturulan fikirlerin değerlendirilmesi",
+    "Sadece girişimcinin kendi yaratıcılığına dayanarak fikir üretme",
+    "Rastgele ve plansız bir şekilde fikir üretme, daha sonra bu fikirleri değerlendirm",
+    "Girişimciliğin tarihçesine odaklanma ve yalnızca geçmiş başarılı iş fikirlerini tekrarlama"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-051",
+   "u": 3,
+   "s": "I. Uygulanan iş modelinin en küçük parçasını bile bilmek II. İnsanların sorunlarını çözebilmek için çok iddialı önerilerle ortaya çıkmak III. Yapılacak çabaya değip değmeme konusunda zaman kaybetmeden yeni iş modelinin peşinden gitmek IV. Yeni bir iş modeli ihtiyacı doğduğunda eski modelin yeni modele engel olmamasını sağlamak Yukarıdakilerden hangileri iş modeli inovasyonunda dikkat edilmesi gerekenler hususlardandır?",
+   "c": [
+    "I, II ve IV",
+    "I ve II",
+    "II ve III",
+    "II, III ve IV",
+    "I, II, III ve IV"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-052",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi tasarım ile ilişkili olan klasik pazarlama karmasının 4P’sinden biri değildir?",
+   "c": [
+    "Tüketici",
+    "Ürün",
+    "Fiyat",
+    "Yer",
+    "Promosyon"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-053",
+   "u": 4,
+   "s": "Test etme ve fikrin uygulanması aşağıda verilen yaratıcılık safhalarının hangisinde yer alır?",
+   "c": [
+    "Doğrulama",
+    "Kuluçka",
+    "Aydınlanma",
+    "Hazırlık",
+    "İlk kavrayış"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-054",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi, girişimcinin yeni bir pazara girerken rekabet avantajı sağlamak için atması gereken adımlardan biridir?",
+   "c": [
+    "Rakip ürünleri ve potansiyel müşterilerin isteklerini iyi araştırmak",
+    "Sadece maliyetleri düşürmeye odaklanmak",
+    "Rakip ürünleri göz ardı ederek pazara girmek",
+    "Potansiyel müşterilerin isteklerini dikkate almamak",
+    "Pazara risksiz bir strateji ile girmek"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-055",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi iyi bir tasarım brifi ögesi değildir?",
+   "c": [
+    "Rakip bilgisi",
+    "İşletme alt yapısı",
+    "İşletme stratejisi",
+    "Tasarım problemi",
+    "Öngörülen zaman"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 19. soru."
+  },
+  {
+   "id": "c-056",
+   "u": 4,
+   "s": "Tasarım süreci işletme profilinin merkezindedir ve bu profil tüm görsel elemanları içermektedir. Bu görsel elemanlar dört grupta toplanabilir. Buna göre; aşağıdakilerden hangisi bu elemanlardan biri değildir?",
+   "c": [
+    "Mali tasarım",
+    "Ürün tasarımı",
+    "Tutum ( müşteri ilişkileri)",
+    "Bilgi tasarımı (logo, broşür, üniforma vb.)",
+    "Çevre tasarımı ( ofis , fabrika, satış noktası)"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2024-2025 Güz Ara (A), 20. soru."
+  },
+  {
+   "id": "c-057",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi sosyal girişimciliğin temelini oluşturan ana faktördür?",
+   "c": [
+    "Aldığından fazlasını vermek",
+    "Hisse değerini yükseltmek",
+    "Pazar payını artırmak",
+    "Rekabet üstünlüğü sağlamak",
+    "Patentli ürün geliştirmek"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-058",
+   "u": 1,
+   "s": "Geleneksel girişimciliğin temel özelliği aşağıdakilerden hangisidir?",
+   "c": [
+    "Mevcut ürün/hizmet ve iş anlayışıyla sorunları çözmek",
+    "Eğitimli gençlerin yönelim gösterdiği alan olmak",
+    "Teknolojiye dayalı iş fikirleri üretmek",
+    "Küresel pazarlara açılmak",
+    "İnovasyona dayalı yeni sektörler geliştirmek"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 2. soru."
+  },
+  {
+   "id": "c-059",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimciliğin tanımında yeralmaz?",
+   "c": [
+    "Riskten kaçınmak",
+    "Yenilik yapmak",
+    "Üretim faktörlerini bir araya getirebilmek",
+    "Fırsatları öngörmek",
+    "Sorunları fark etmek"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-060",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi gerçek girişimcilerin itibar kazanması ve toplumda saygı görmeleri için gerekli şartlardan biridir?",
+   "c": [
+    "İflas hukukunda düzenlemeler yapılarak gerçek ve sözde girişimcilerin ayrılması",
+    "Etik değerlere aykırı yollardan para kazanmaları",
+    "Toplumsal fayda yerine kişisel kazancı öncelemeleri",
+    "Sadece bireysel çıkarlarını gözetmeleri",
+    "Başarısız girişimcilerin ağır suçlu olarak görülmesi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-061",
+   "u": 2,
+   "s": "I. Orta çağlarda girişimci kavramı hem yönetici hem de çalışan olarak büyük ölçekli üretim projelerini yöneten kişi için kullanılmaktaydı. II. Büyük üretim projelerinde bireyler riskleri üstlenmemekte, genellikle devlet tarafından sağlanan kaynaklarla projeyi yürütmekteydiler. III. Orta çağlardaki tipik girişimci örneği devlet görevlileriydi. Yukarıda verilen orta çağda girişimcilik ile ilgili ifadelerden hangileri doğrudur?",
+   "c": [
+    "I ve II",
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-062",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi batı iş kültürünün belirleyici boyutları arasında yeralmaz?",
+   "c": [
+    "Riskten kaçınan bir yapıda olması",
+    "Hiyerarşik sistemle çalışan bir yapıda olması",
+    "Yenilikçilik",
+    "Bağımsızlık",
+    "Yüksek bireysellik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-063",
+   "u": 2,
+   "s": "Aşağıdakilerden hangisi Cantillon'a göre ekonomiye etki eden ve onları biçimlendiren ekonomik unsurlardır?",
+   "c": [
+    "Kaynaklara sahip olanlar, girişimciler, istihdam edilenler",
+    "İşçiler, işverenler, profesyoneller",
+    "Mali sermaye, üretim araçları, pazar",
+    "Girdiler, işletme işlevleri, karar verme pozisyonu",
+    "Emek,sermaye, girişimcilik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-064",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimci kişiliğin öne çıkan özelliklerinden biridir?",
+   "c": [
+    "Güçlü sezgiler ve iyi gözlemcilik",
+    "Değişime direnç",
+    "Yalnızca bireysel başarıyı önemseme",
+    "Kısa vadeli düşünme",
+    "Sorumluluktan kaçınma"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-065",
+   "u": 2,
+   "s": "Girişimcinin bir değişim, reform ya da devrim yapmasının ön planda ele alındığı ekol aşağıdakilerden hangisidir?",
+   "c": [
+    "Alman ekolü",
+    "Neoklasik ekol",
+    "Klasik ekol",
+    "Avusturya ekolü",
+    "Amerika ekolü"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 10. soru."
+  },
+  {
+   "id": "c-066",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi iş modeli için “müşteri” kategorisinde sorulan sorulardan biri değildir?",
+   "c": [
+    "Müşteri için hangi değeri üretmeliyim?",
+    "Benim müşterim kim olacak?",
+    "Hangi müşteri grupları benim kâr üretmemi sağlar?",
+    "Hangi müşteri gruplarına fayda üretebilirim?",
+    "Hangi müşterilere ürün vermeliyim?"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-067",
+   "u": 3,
+   "s": "I. İş fikirlerini arama II. İş fikrini seçme III. İş fikrini uygulamaya hazırlama IV. İş fikrini uygulama Yukarıdakilerden hangileri girişimcilik süreçleri arasında yer alır?",
+   "c": [
+    "I, II, III ve IV",
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 13. soru."
+  },
+  {
+   "id": "c-068",
+   "u": 3,
+   "s": "I. Müşteriye fayda sağlaması II. Rekabet avantajı getirmeli III. Yüksek risk taşıması Yukarıdakilerden hangileri bir iş fikrinin başarılı olabilmesi için gerekli kriterlerden biridir?",
+   "c": [
+    "I ve II",
+    "Yalnız I",
+    "I ve III",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-069",
+   "u": 4,
+   "s": "Ürün geliştirme sürecinin son aşamasında yapılan modelleme çalışmasının temel amacı aşağıdakilerden hangisidir?",
+   "c": [
+    "Müşteri isteklerini yansıtan performans ölçütlerine göre en iyi tasarım şeklini belirlemek",
+    "Rakip ürünlerin reklamlarını analiz etmek",
+    "Ürünün satış sonrası hizmetlerini planlamak",
+    "Ürünün fiyatlandırma stratejisini belirlemek",
+    "Tasarım sürecini tamamen durdurmak"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2025-2026 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-070",
+   "u": 1,
+   "s": "Aşağıdaki ifadelerden hangisi girişimciler için söylenen, doğru bilinen yanlışlardan biridir?",
+   "c": [
+    "Sermayesi olan herkes başarılı iş kurabilir.",
+    "Girişimci için kâra götüren her yol meşru değildir.",
+    "Yaratıcı iş fikri olan girişimci sermaye bulabilir.",
+    "İflas girişimci için yüz kızartıcı suç değildir.",
+    "Eğitimli olmayanlar da başarılı girişimci olabilirler."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 1. soru."
+  },
+  {
+   "id": "c-071",
+   "u": 3,
+   "s": "Girişimcilik süreçlerinin başında yer alan iş fikrinin, kişinin öz malı olması ve ona ait olması durumuna ne ad verilir?",
+   "c": [
+    "Fikri mülkiyet hakkı",
+    "Fikir yaratma",
+    "Girişimcilik",
+    "Sahiplik",
+    "Üstünlük kurma"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 2. soru."
+  },
+  {
+   "id": "c-072",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi öne çıkan girişimci tutum ve davranışlardan biri değildir?",
+   "c": [
+    "Duygusal davranış",
+    "Motivasyon",
+    "Girişimcilik ruhu",
+    "Enerji",
+    "Zekâ"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 3. soru."
+  },
+  {
+   "id": "c-073",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi girişimcinin özelliklerinden biridir?",
+   "c": [
+    "Önsezilerini çok kullanması",
+    "Piyasayla ilişkilerinin kötü olması",
+    "Önceden hareket etmemesi",
+    "Risk almamaması",
+    "Başarısızlıkla karşılaştığında daima vazgeçmesi"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 4. soru."
+  },
+  {
+   "id": "c-074",
+   "u": 1,
+   "s": "Yeni girişimcilik ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+   "c": [
+    "Eski ve yeni sorunları yeni ürünlerle çözmektir.",
+    "Eski ve yeni sorunları mevcut ürünlerle çözmektir.",
+    "Sadece gençlerin yaptığı girişimciliktir.",
+    "Mevcut ürünleri üreten yeni işletmeler kurmaktır.",
+    "Sadece kadınların yaptığı girişimciliktir."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 5. soru."
+  },
+  {
+   "id": "c-075",
+   "u": 2,
+   "s": "Girişimci olma düşüncesini kişinin ait olduğu toplumun kültürü, ailesi, çevresi ve eğitiminden gelen motivasyona bağlayan yaklaşım aşağıdakilerden hangisidir?",
+   "c": [
+    "Sosyo kültürel yaklaşımlar",
+    "Yönetsel yaklaşımlar",
+    "Ekonomik yaklaşımlar",
+    "Psikolojik ve davranışsal yaklaşımlar",
+    "Coğrafi yaklaşımlar"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 6. soru."
+  },
+  {
+   "id": "c-076",
+   "u": 2,
+   "s": "Dünya Girişimcilik Platformu tarafından 29 ülke arasında yapılan araştırma sonucunda aşağıdakilerden hangisi ortaya konmuştur?",
+   "c": [
+    "Girişimciliğin yüksek olduğu ülkelerde ortalamanın üzerinde ekonomik büyümenin olduğu",
+    "Girişimciliğin yüksek olduğu ülkelerde ortalama bir büyümenin olduğu",
+    "Girişimciliğin yüksek olduğu ülkelerde büyümenin düştüğü",
+    "Girişimciliğin yüksek olduğu ülkelerde büyümenin olmadığı",
+    "Girişimciliğin yüksek olduğu ülkelerde ortalamanın altında bir büyümenin olduğu"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 7. soru."
+  },
+  {
+   "id": "c-077",
+   "u": 1,
+   "s": "Aşağıdakilerden hangisi günümüze kadar yapılan girişimcilik tanımlarının ortak özelliklerinden biri değildir?",
+   "c": [
+    "Başarı için tek ihtiyacın iş fikri olması",
+    "Üretim girdilerini örgütleme yeteneğinin olması",
+    "Yeni fırsatlar yaratılabilmesi",
+    "Risk alma özelliğinin olması",
+    "Ortaya çıkan fırsatlardan yararlanılması"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 8. soru."
+  },
+  {
+   "id": "c-078",
+   "u": 2,
+   "s": "On dokuzuncu yüzyıl ve öncesinde günümüz “risk sermayesi”nin ilk örneği kim tarafından gerçekleştirilmiştir?",
+   "c": [
+    "Marco Polo",
+    "Keynes",
+    "Walras",
+    "Schumpeter",
+    "Adam Smith"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 9. soru."
+  },
+  {
+   "id": "c-079",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi girişimcilik süreçlerinden biri değildir?",
+   "c": [
+    "Sermaye arama",
+    "İş fikri bulma",
+    "İş fikri uygulama",
+    "İş fikri seçme",
+    "İş fikri arama"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 11. soru."
+  },
+  {
+   "id": "c-080",
+   "u": 3,
+   "s": "Aşağıdakilerden hangisi iş fikri yaratmakta kullanılamaz?",
+   "c": [
+    "Sorun olmayanı bulma",
+    "İlişkilendirme",
+    "Sorgulama",
+    "Gözlemleme",
+    "Deneyler yapma"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 12. soru."
+  },
+  {
+   "id": "c-081",
+   "u": 3,
+   "s": "Başarısı kanıtlanmış iş yapış şekli aşağıdakilerden hangisidir?",
+   "c": [
+    "İş modeli",
+    "İş fikri",
+    "İş planı",
+    "İş analizi",
+    "Verimlilik"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 15. soru."
+  },
+  {
+   "id": "c-082",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi temel tasarım elemanlarından biri değildir?",
+   "c": [
+    "Fiyat",
+    "Kalite",
+    "Dayanıklılık",
+    "Maliyet",
+    "Görünüm"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 16. soru."
+  },
+  {
+   "id": "c-083",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi tasarımcıların işletme stratejisine katkıları arasında yer almaz?",
+   "c": [
+    "Maliyetleri düşürmeleri",
+    "Fikirleri ortaya çıkarmaları",
+    "Yöneticilerin ufkunu açmaları",
+    "Yapılabilecekler konusunda işletmeye rehberlik etmeleri",
+    "Yöneticilerin karar verme sürecine farklılık getirmeleri"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 17. soru."
+  },
+  {
+   "id": "c-084",
+   "u": 4,
+   "s": "Tasarım süreci ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+   "c": [
+    "İşletmeden işletmeye farklılık göstermez.",
+    "Aşamalarından bazılarının birkaç hafta bazılarının aylar sürmesi söz konusudur.",
+    "İşletmeye uyumu başarı açısından önemlidir.",
+    "Her zaman ileriye hareket etmez.",
+    "Hiçbir zaman doğrusal hareket etmez."
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 18. soru."
+  },
+  {
+   "id": "c-085",
+   "u": 4,
+   "s": "Aşağıdakilerden hangisi tasarım kararları içinde yeralmaz?",
+   "c": [
+    "İstihdam",
+    "Üretim",
+    "Maliyet",
+    "Ergonomi",
+    "Kalite"
+   ],
+   "d": 0,
+   "k": "cikmis",
+   "a": "Çıkmış soru — 2022 Güz Ara (A), 19. soru."
+  }
+ ]
 }

@@ -2538,6 +2538,96 @@
    "a": "Resmi eKampüs deneme sınavından."
   },
   {
+   "id": "r-054",
+   "u": 1,
+   "s": "Hangisi Microsoft Office uygulamaları arasında yer almaz?",
+   "c": [
+    "Autocad",
+    "Access",
+    "Outlook",
+    "Project",
+    "Publisher"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-055",
+   "u": 2,
+   "s": "\"... Visual Basic kodlarıyla oluşturulan özellikler, yöntemler ve olayları içerebilir.\" Boşluğa ne gelir?",
+   "c": [
+    "Sınıf Modülleri",
+    "Yordamlar",
+    "Altyordamlar",
+    "İşlevler",
+    "Özellik Altyordamları"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-056",
+   "u": 3,
+   "s": "Bir döngünün en basit türü hangisidir?",
+   "c": [
+    "For … Next",
+    "If … Then",
+    "Select … Case",
+    "For Each … Next",
+    "Do While … Loop"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-057",
+   "u": 1,
+   "s": "VBA, Office uygulamalarına ilk olarak hangi sürümle tam olarak entegre edilmiştir?",
+   "c": [
+    "Office 97",
+    "Office 4.0",
+    "Office 95",
+    "Office 2000",
+    "Office 2003"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-058",
+   "u": 1,
+   "s": "RISC ve CISC karşılaştırmasında hangisi yanlıştır?",
+   "c": [
+    "Günümüz kişisel ve dizüstü bilgisayarlarında ağırlıklı olarak RISC tabanlı PowerPC ve Sun Sparc işlemciler tercih edilir",
+    "RISC komut kümesini yalın seviyeye indirger",
+    "CISC işlemcide çok sayıda farklı komut bulundurmayı amaçlar",
+    "RISC işlemciler az elektrik tükettiği için telefon ve navigasyonda yaygındır",
+    "CISC işlemcilerin maliyetinin düşmesi Intel ve AMD'yi birinci tercih yaptı"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
+   "id": "r-059",
+   "u": 1,
+   "s": "\"Etkileşimi artırarak uygulamaların daha kullanıcı dostu olmasını sağlayan özel kullanıcı formları ve denetimleri tasarlayabilen\" araç hangisidir?",
+   "c": [
+    "VBE",
+    "VBA",
+    "VB",
+    "Makro",
+    "Developer"
+   ],
+   "d": 0,
+   "k": "deneme",
+   "a": "Resmi eKampüs deneme sınavından."
+  },
+  {
    "id": "c-001",
    "u": 1,
    "s": "Bir makro kaydını Visual Basic Editörü'nde adım adım inceleyerek çalıştırmak için kullanılan işlem aşağıdakilerden hangisidir?",
